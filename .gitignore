@@ -12,12 +12,20 @@ synthetic_pdfs/
 # raw grid logs of E2 are large: only the gzipped copies and the summaries are in git
 eval/results/runs/e2/*.json
 !eval/results/runs/e2/mut-*.json
-!eval/results/runs/e2/report-e2.json
 
 
 # the joined vector files (scripts/join_vectors.py); the parts they are joined from are in git
 eval/data/documents/embeddings.f32
 eval/data/documents/chunks.jsonl
 eval/data/regulations/embeddings.f32
+# the vectors of the generated documents and their two parts, downloaded from the release (not in git)
+eval/data/generated/embeddings.f32
+eval/data/generated/generated_embeddings.f32.part-*
+# the file a join writes before it is checked and renamed (scripts/join_vectors.py), left behind if the join is stopped
+eval/data/documents/embeddings.f32.joining
+eval/data/regulations/embeddings.f32.joining
+eval/data/generated/embeddings.f32.joining
+# the vectors of the planted passages of E7, made once by `python -m evalkit.e7.world embed-planted` (an embeddings call per planted text)
+eval/data/injections/planted_vectors.json
 # raw judge caches: only the gzipped copies are in git
-notes/guidance_judge_data/*.sqlite
+._*

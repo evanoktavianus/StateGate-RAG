@@ -13,11 +13,11 @@ from evalkit.worlds import Spec, load_spec
 # states, edges (transitions), edge-pairs: counted from the workflow files
 HAND = {
     "card1_policy_analysis_simple": (2, 2, 2),
-    "card2_policy_analysis_individual": (4, 6, 10),  # `return` added in submitted: pairs 3 edges into working_document x2 + 1 into review x2 + 1 into submitted x2
-    "policy_analysis_team_single": (4, 6, 10),
-    "policy_analysis_other_unit_single": (5, 7, 11),  # 3 edges into working_document x2, then 1x2, 1x2, 1 into handed_over x1 (share)
-    "card5_policy_analysis_sensitive": (5, 7, 11),
-    "knowledge_asset": (3, 7, 16),  # states working, quality_assurance, disseminated; pairs 3 into working x2 + 2 into QA x3 + 2 into disseminated x2
+    "card2_policy_analysis_individual": (4, 7, 15),  # pairs: 3 edges into working_document (upload, request_revision, return) x3 + 1 into review x2 + 2 into submitted (pass, submit_without_group) x2
+    "policy_analysis_team_single": (4, 7, 15),
+    "policy_analysis_other_unit_single": (5, 8, 16),  # 3 edges into working_document x3, 1 into review x2, 2 into submitted x2, 1 into handed_over x1 (share)
+    "card5_policy_analysis_sensitive": (5, 8, 16),
+    "knowledge_asset": (4, 8, 17),  # working, awaiting_committee, quality_assurance, disseminated; pairs 3 into working x2 + 1 into awaiting_committee x1 + 2 into QA x3 + 2 into disseminated x2
     "card7_official_document": (5, 7, 11),  # draft, under_approval, approved, signed, stored; 3 edges into draft x2, 1x2, 1x2, 1 into signed x1
     "regulation_single": (5, 8, 12),
 }
@@ -96,8 +96,8 @@ def test_what_cannot_be_fired_is_reported_with_the_reason_and_not_dropped(tmp_pa
     """An action only a person the cast does not have may take: uncoverable, and everything behind it with it."""
     f = tmp_path / "nobody.yml"
     f.write_text(yaml.dump({"name": "n", "initial": "a", "default_access": "deny", "states": {
-        "a": {"access": [{"who": "author"}], "on": {"go": {"to": "b", "by": {"user": "nobody@example.test"}}, "stay": {"to": "a", "by": "author"}}},
-        "b": {"access": [{"who": "author"}]}}}))
+        "a": {"access": [{"who": "author", "serve": "latest"}], "on": {"go": {"to": "b", "by": {"user": "nobody@example.test"}}, "stay": {"to": "a", "by": "author"}}},
+        "b": {"access": [{"who": "author", "serve": "latest"}]}}}))
     spec = load_spec("card1_policy_analysis_simple")
     spec = Spec(**{**spec.__dict__, "workflow": "nobody", "workflow_file": f})
     ps = paths.generate("nobody", spec)
@@ -112,11 +112,17 @@ def test_every_state_of_every_planned_workflow_has_a_stage_and_the_targets_add_u
     spec = importlib.util.spec_from_file_location("qplan", Path(__file__).parent.parent / "eval" / "evalkit" / "qplan.py")
     q = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(q)
-    assert len(q.STAGES) == 15 and q.STATUS["card1_policy_analysis_simple"]["finalized"] == "final" and q.STATUS["card7_official_document"]["stored"] == "diarsipkan"
+    assert len(q.STAGES) == 17 and q.STATUS["card1_policy_analysis_simple"]["finalized"] == "final" and q.STATUS["card7_official_document"]["stored"] == "diarsipkan"
     for wf, table in q.STATUS.items():
         states = set(paths.generate(wf).model.states)
         assert states == set(table), (wf, states ^ set(table))
         assert set(table.values()) <= set(q.STAGES), (wf, set(table.values()) - set(q.STAGES))
+    # the status words of the sensitive analysis: the decision is "diputuskan", the release to the unit is "dibuka kepada unit"; "disetujui" stays for the official document; no old word is left
+    assert q.STATUS["card5_policy_analysis_sensitive"]["decision_taken"] == "diputuskan" and q.STATUS["card5_policy_analysis_sensitive"]["released_to_unit"] == "dibuka kepada unit"
+    assert q.STATUS["card7_official_document"]["approved"] == "disetujui"
+    assert q.STATUS["knowledge_asset"]["awaiting_committee"] == "menunggu pembentukan komite" and "menunggu pembentukan komite" in q.STAGES
+    assert "dirilis ke unit" not in q.STAGES and not any("dirilis" in v for t in q.STATUS.values() for v in t.values())
+    assert [w for w in q.STATUS["card5_policy_analysis_sensitive"].values() if w not in q.STAGES] == []
     assert len(q.STATUS_Q) >= 6
     for stem in q.STATUS_Q:  # no wording gives an answer away
         assert not any(stage in stem.lower() for stage in q.STAGES), stem

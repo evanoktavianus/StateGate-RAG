@@ -11,11 +11,13 @@ steps:
   - act: { doc: d, by: analyst, action: upload }
   - expect_access:
       docs: { D: d }
+      guidance: { D: "Working draft, not finalized; do not present it as the unit's analysis." }
       table: { analyst: D, staff: "", other: "", ext: "" }
       versions: { D: 2 }
   - act: { doc: d, by: analyst, action: mark_finalized }
   - expect_access:
       docs: { D: d }
+      guidance: { D: null }
       table: { analyst: D, staff: D, other: "", ext: "" }
       versions: { D: 2 }
   - expect_refused: { step: { act: { doc: d, by: analyst, action: upload } }, reason: not_accepted }   # a finalized analysis takes no new version

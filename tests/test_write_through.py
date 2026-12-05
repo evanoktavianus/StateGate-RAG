@@ -14,7 +14,7 @@ from docflow.document_service.retrieve import PartitionedIndex
 from docflow.stores.repository import BadRecord, PassageIn
 from docflow.stores.workflow_definitions import _Loader
 from docflow.stores.world import World
-from docflow.stores.world_store import MissingContent, WriteThrough, load_world
+from docflow.stores.world_store import MissingContent, WriteThrough, load_world, release_all_first_versions
 from docflow.support import scenario
 from conftest import WORKFLOWS
 from conftest_ministry import world  # noqa: F401
@@ -32,7 +32,8 @@ def provider(doc_id, version):
 @pytest.fixture
 def live(world, h):
     """The ministry world, writing through to the repository; `d1` is a working draft of ann's."""
-    world.store = WriteThrough(h.repo, FILES, provider)
+    world.store = WriteThrough(h.repo, provider)
+    release_all_first_versions(world, by="ann", approved_by="bob")  # the first release of the workflow, approved by a second person, is written first
     world.add_document("d1", "ws", "ann", "knowledge_asset")  # the first flush writes the people, the unit, the workflows and the document
     return world, h
 
@@ -45,7 +46,7 @@ def watch(monkeypatch, repo):
     """Counts every call that would write, so a test can say nothing was written."""
     calls = []
     for name in ("append_event", "put_document", "put_person", "put_workspace", "put_unit", "put_org", "ingest_version",
-                 "put_workflow", "transaction"):
+                 "put_workflow", "put_workflow_version", "release_workflow", "append_release", "transaction"):
         original = getattr(repo, name)
         monkeypatch.setattr(repo, name, lambda *a, _o=original, _n=name, **k: (calls.append(_n), _o(*a, **k))[1])
     return calls
@@ -73,7 +74,8 @@ def test_a_world_that_writes_through_loads_back_from_the_repository_alone(h, pat
     """Run a scenario with the world writing through, throw the world away, load a new one from the repository (no workflow file, no
     corpus), and get the same states, versions, guidance and answers."""
     sc = yaml.load(path.read_text(), Loader=_Loader)
-    runner = scenario.Runner(sc, ROOT / "workflows", repository=h.repo)
+    by, approved_by = list(sc["people"])[:2]  # the first two people of the scenario make and approve the first releases
+    runner = scenario.Runner(sc, ROOT / "workflows", repository=h.repo, release_by="anyone", approve_by="anyone", released_by=by, approved_by=approved_by)
     assert runner.run().ok  # the scenario's own expectations hold on the live world
     assert runner.world.store.in_sync(runner.world)  # nothing is waiting to be saved
     before = snapshot(runner.world, DocumentService(runner.world, runner.corpus))
@@ -86,7 +88,7 @@ def test_a_world_that_writes_through_loads_back_from_the_repository_alone(h, pat
 # ── A refused action writes nothing ────────────────────────────────────
 
 @pytest.mark.parametrize("attempt", [
-    lambda w: w.act("d1", "ext", "submit", input={"committee": COMMITTEE}),    # someone with no standing
+    lambda w: w.act("d1", "ext", "submit"),    # someone with no standing
     lambda w: w.act("d1", "ann", "nonsense"),                                   # an action the state does not have
     lambda w: w.act("d1", "ann", "approve"),                                    # the right person, the wrong state
 ], ids=["no standing", "no such action", "wrong state"])
@@ -104,19 +106,19 @@ def test_a_refused_action_writes_nothing(live, monkeypatch, attempt):
 def test_an_accepted_action_writes_its_new_entries_and_nothing_else(live, monkeypatch):
     world, h = live
     calls = watch(monkeypatch, h.repo)
-    world.act("d1", "ann", "submit", input={"committee": COMMITTEE})
+    world.act("d1", "ann", "submit")
     # one transaction; the document's new history entries; no person, no workflow, no version
     assert calls.count("transaction") == 1 and set(calls) <= {"transaction", "append_event"}, calls
-    assert [e["entry"] for e in h.repo.events("U1", "d1")][-1] == ["state", "quality_assurance"]
+    assert [e["entry"] for e in h.repo.events("U1", "d1")][-1] == ["state", "awaiting_committee"]
 
 
 # ── A failure halfway leaves nothing ───────────────────────────────────
 
 def released(world):
-    world.act("d1", "ann", "submit", input={"committee": COMMITTEE})
+    world.act("d1", "ann", "submit")
+    world.act("d1", "km1", "form_committee", input={"committee": COMMITTEE})
     world.act("d1", "c1", "set_level", input={"level": "public", "readers": []})
-    world.act("d1", "c1", "approve")
-    world.act("d1", "c2", "approve")
+    world.act("d1", "c1", "approve")  # one of three: the majority is not reached yet
 
 
 def fail_on_nth_call(monkeypatch, repo, name, n, error):
@@ -132,19 +134,20 @@ def fail_on_nth_call(monkeypatch, repo, name, n, error):
 
 
 def test_a_failure_halfway_through_an_action_leaves_no_partial_entries(live, monkeypatch):
-    """`submit` adds two entries: the committee chosen, then the move to quality assurance. The repository fails while the second is
+    """`form_committee` adds two entries: the committee chosen, then the move to quality assurance. The repository fails while the second is
     being appended."""
     world, h = live
+    world.act("d1", "ann", "submit")
     before = counts(h.repo, ["d1"])
     entries, state = world.documents["d1"].timeline.entries, world.state_of("d1")
     fail_on_nth_call(monkeypatch, h.repo, "append_event", 2, RuntimeError("the disk is full"))
     with pytest.raises(RuntimeError, match="disk is full"):
-        world.act("d1", "ann", "submit", input={"committee": COMMITTEE})
+        world.act("d1", "km1", "form_committee", input={"committee": COMMITTEE})
     assert counts(h.repo, ["d1"]) == before  # the first entry that was appended is gone too
     assert world.documents["d1"].timeline.entries == entries and world.state_of("d1") == state  # the world agrees with the repository
     assert world.store.in_sync(world) and load_world(h.repo).state_of("d1") == state
     monkeypatch.undo()
-    world.act("d1", "ann", "submit", input={"committee": COMMITTEE})  # and the same action goes through once the failure is gone
+    world.act("d1", "km1", "form_committee", input={"committee": COMMITTEE})  # and the same action goes through once the failure is gone
     assert world.state_of("d1") == "quality_assurance" and load_world(h.repo).state_of("d1") == "quality_assurance"
 
 
@@ -201,8 +204,8 @@ def test_a_world_loaded_from_the_repository_goes_on_writing_through(live):
     del world
     world2 = load_world(h.repo)
     assert world2.state_of("d1") == state_before
-    world2.store = WriteThrough(h.repo, FILES, provider)
-    world2.act("d1", "c3", "approve")
+    world2.store = WriteThrough(h.repo, provider)
+    world2.act("d1", "c2", "approve")  # two of three: the majority
     after = counts(h.repo, ["d1"])
     assert after["d1"] > first["d1"] and world2.state_of("d1") == "disseminated"
     world3 = load_world(h.repo)
@@ -221,11 +224,13 @@ def test_a_world_loaded_from_the_repository_goes_on_writing_through(live):
 def regulation_live(h):
     """Regulations of unit U1 writing through to the repository: T (in force) and S1 (in review), and W, a working draft."""
     files = {"regulation_single": WORKFLOWS / "regulation_single.yml"}
-    w = World({"regulation_single": Machine.load(files["regulation_single"])}, WriteThrough(h.repo, files, provider))
+    w = World({"regulation_single": Machine.load(files["regulation_single"])}, WriteThrough(h.repo, provider))
+    w.set_release_rights(release_by="anyone", approve_by="anyone")
     w.add_org("O1")
     w.add_workspace("ws", "O1")
     w.add_user("lead", "O1", unit="U1", positions=("leadership",))
     w.add_user("team", "O1", unit="U1")
+    release_all_first_versions(w, by="lead", approved_by="team")
     for rid in ("T", "S1"):
         w.add_document(rid, "ws", "team", "regulation_single", creator="lead", assign={"drafting_team": ["team"], "invited": []})
         w.act(rid, "team", "submit_for_review")

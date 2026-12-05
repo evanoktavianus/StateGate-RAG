@@ -5,6 +5,7 @@ default_access: deny
 
 states:
   working_document:
+    guidance: "Working draft, not finalized; do not present it as the unit's analysis."
     access:
       - { who: author, serve: latest, find: latest }
     on:

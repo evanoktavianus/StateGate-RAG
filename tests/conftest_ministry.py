@@ -12,6 +12,7 @@ NAMES = ("knowledge_asset",)
 @pytest.fixture
 def world():
     w = World({n: Machine.load(WORKFLOWS / f"{n}.yml") for n in NAMES})
+    w.set_release_rights(release_by="anyone", approve_by="anyone")  # a world starts with nobody holding either right
     w.add_org("O1"), w.add_org("O2")
     for u, unit in (("ann", "U1"), ("bob", "U1"), ("cat", "U2")):  # three authors
         w.add_user(u, "O1", unit=unit)

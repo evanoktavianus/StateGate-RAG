@@ -1,0 +1,5898 @@
+{
+  "study": "walk sets",
+  "setup": {
+    "stores": "PostgreSQL; every tenth walk also in memory",
+    "channels": 13,
+    "channel_names": "list, get, get_version, keyword, semantic, hybrid, tool_list, tool_get, tool_get_version, tool_search, tool_search_semantic, tool_search_hybrid, action",
+    "fourteenth_label_of_the_records": "create: the creation requests, in the workflows with a creation rule; they are counted with the actions in the channels",
+    "check_requests": "action_check, create_check: requests that check an action or a creation; counted in the requests, apart from the 13 channels"
+  },
+  "workflows": [
+    {
+      "workflow": "card1_policy_analysis_simple",
+      "sets": 4,
+      "kinds": "moves; standard"
+    },
+    {
+      "workflow": "card2_policy_analysis_individual",
+      "sets": 15,
+      "kinds": "mixed; moves; returns; standard; variants"
+    },
+    {
+      "workflow": "card5_policy_analysis_sensitive",
+      "sets": 15,
+      "kinds": "mixed; moves; returns; standard; variants"
+    },
+    {
+      "workflow": "card7_official_document",
+      "sets": 19,
+      "kinds": "mixed; moves; returns; standard; variants"
+    },
+    {
+      "workflow": "knowledge_asset",
+      "sets": 27,
+      "kinds": "mixed; moves; returns; splits; standard; variants"
+    },
+    {
+      "workflow": "policy_analysis_other_unit_single",
+      "sets": 16,
+      "kinds": "mixed; moves; returns; standard; variants"
+    },
+    {
+      "workflow": "policy_analysis_team_single",
+      "sets": 12,
+      "kinds": "mixed; moves; returns; standard; variants"
+    },
+    {
+      "workflow": "regulation_single",
+      "sets": 10,
+      "kinds": "moves; returns; standard; variants"
+    }
+  ],
+  "results": {
+    "knowledge_asset": {
+      "moves:author_leaves": {
+        "walks": {
+          "unit": "count",
+          "value": 162
+        },
+        "situations": {
+          "unit": "count",
+          "value": 2947
+        },
+        "requests": {
+          "unit": "count",
+          "value": 763479
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 763479
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 17452
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 2242
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 148384
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 17,
+          "of": 162
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 76482
+        }
+      },
+      "moves:committee_member_leaves": {
+        "walks": {
+          "unit": "count",
+          "value": 162
+        },
+        "situations": {
+          "unit": "count",
+          "value": 2947
+        },
+        "requests": {
+          "unit": "count",
+          "value": 787947
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 787947
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 18712
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 2404
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 152694
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 17,
+          "of": 162
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 78658
+        }
+      },
+      "moves:km_arrives": {
+        "walks": {
+          "unit": "count",
+          "value": 162
+        },
+        "situations": {
+          "unit": "count",
+          "value": 2947
+        },
+        "requests": {
+          "unit": "count",
+          "value": 763479
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 763479
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 17452
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 2242
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 147562
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 17,
+          "of": 162
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 76482
+        }
+      },
+      "moves:km_leaves": {
+        "walks": {
+          "unit": "count",
+          "value": 162
+        },
+        "situations": {
+          "unit": "count",
+          "value": 2271
+        },
+        "requests": {
+          "unit": "count",
+          "value": 553490
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 553490
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 17452
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 2242
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 105356
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 17,
+          "of": 162
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 57910
+        }
+      },
+      "moves:km_leaves_group": {
+        "walks": {
+          "unit": "count",
+          "value": 162
+        },
+        "situations": {
+          "unit": "count",
+          "value": 2271
+        },
+        "requests": {
+          "unit": "count",
+          "value": 553490
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 553490
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 17452
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 2242
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 105356
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 17,
+          "of": 162
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 57910
+        }
+      },
+      "moves:member_leaves": {
+        "walks": {
+          "unit": "count",
+          "value": 162
+        },
+        "situations": {
+          "unit": "count",
+          "value": 2947
+        },
+        "requests": {
+          "unit": "count",
+          "value": 763479
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 763479
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 18712
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 2404
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 148384
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 17,
+          "of": 162
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 76482
+        }
+      },
+      "moves:outsider_arrives": {
+        "walks": {
+          "unit": "count",
+          "value": 162
+        },
+        "situations": {
+          "unit": "count",
+          "value": 2947
+        },
+        "requests": {
+          "unit": "count",
+          "value": 787947
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 787947
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 18712
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 2404
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 153688
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 17,
+          "of": 162
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 78658
+        }
+      },
+      "moves:reader_leaves": {
+        "walks": {
+          "unit": "count",
+          "value": 162
+        },
+        "situations": {
+          "unit": "count",
+          "value": 2947
+        },
+        "requests": {
+          "unit": "count",
+          "value": 765180
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 765180
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 17608
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 2263
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 148495
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 17,
+          "of": 162
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 76585
+        }
+      },
+      "returns": {
+        "walks": {
+          "unit": "count",
+          "value": 17
+        },
+        "situations": {
+          "unit": "count",
+          "value": 339
+        },
+        "requests": {
+          "unit": "count",
+          "value": 89567
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 89567
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 12637
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 1517
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 18021
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 2,
+          "of": 17
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 10690
+        }
+      },
+      "returns:committee_of_five": {
+        "walks": {
+          "unit": "count",
+          "value": 17
+        },
+        "situations": {
+          "unit": "count",
+          "value": 390
+        },
+        "requests": {
+          "unit": "count",
+          "value": 103985
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 103985
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 15649
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 1853
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 20900
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 2,
+          "of": 17
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 12406
+        }
+      },
+      "returns:first_c2": {
+        "walks": {
+          "unit": "count",
+          "value": 17
+        },
+        "situations": {
+          "unit": "count",
+          "value": 339
+        },
+        "requests": {
+          "unit": "count",
+          "value": 89567
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 89567
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 12637
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 1517
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 18021
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 2,
+          "of": 17
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 10690
+        }
+      },
+      "returns:first_c3": {
+        "walks": {
+          "unit": "count",
+          "value": 17
+        },
+        "situations": {
+          "unit": "count",
+          "value": 339
+        },
+        "requests": {
+          "unit": "count",
+          "value": 89567
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 89567
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 12637
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 1517
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 18021
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 2,
+          "of": 17
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 10690
+        }
+      },
+      "returns:invited_member": {
+        "walks": {
+          "unit": "count",
+          "value": 17
+        },
+        "situations": {
+          "unit": "count",
+          "value": 339
+        },
+        "requests": {
+          "unit": "count",
+          "value": 96741
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 96741
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 13638
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 1635
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 18998
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 2,
+          "of": 17
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 11538
+        }
+      },
+      "returns:km_reader": {
+        "walks": {
+          "unit": "count",
+          "value": 17
+        },
+        "situations": {
+          "unit": "count",
+          "value": 339
+        },
+        "requests": {
+          "unit": "count",
+          "value": 84846
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 84846
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 11845
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 1413
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16989
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 2,
+          "of": 17
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 10028
+        }
+      },
+      "returns:mixed": {
+        "walks": {
+          "unit": "count",
+          "value": 18
+        },
+        "situations": {
+          "unit": "count",
+          "value": 356
+        },
+        "requests": {
+          "unit": "count",
+          "value": 94322
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 94322
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 12109
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 1457
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 18517
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 2,
+          "of": 18
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 10016
+        }
+      },
+      "splits": {
+        "walks": {
+          "unit": "count",
+          "value": 2
+        },
+        "situations": {
+          "unit": "count",
+          "value": 14
+        },
+        "requests": {
+          "unit": "count",
+          "value": 3004
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 3004
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 634
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 99
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 460
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 2
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 1502
+        }
+      },
+      "splits:committee_of_five": {
+        "walks": {
+          "unit": "count",
+          "value": 2
+        },
+        "situations": {
+          "unit": "count",
+          "value": 18
+        },
+        "requests": {
+          "unit": "count",
+          "value": 3940
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 3940
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 816
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 125
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 600
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 2
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 1970
+        }
+      },
+      "splits:first_c2": {
+        "walks": {
+          "unit": "count",
+          "value": 2
+        },
+        "situations": {
+          "unit": "count",
+          "value": 14
+        },
+        "requests": {
+          "unit": "count",
+          "value": 3004
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 3004
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 634
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 99
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 460
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 2
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 1502
+        }
+      },
+      "splits:first_c3": {
+        "walks": {
+          "unit": "count",
+          "value": 2
+        },
+        "situations": {
+          "unit": "count",
+          "value": 14
+        },
+        "requests": {
+          "unit": "count",
+          "value": 3004
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 3004
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 634
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 99
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 460
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 2
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 1502
+        }
+      },
+      "splits:invited_member": {
+        "walks": {
+          "unit": "count",
+          "value": 2
+        },
+        "situations": {
+          "unit": "count",
+          "value": 14
+        },
+        "requests": {
+          "unit": "count",
+          "value": 3250
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 3250
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 686
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 107
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 474
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 2
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 1625
+        }
+      },
+      "splits:km_reader": {
+        "walks": {
+          "unit": "count",
+          "value": 2
+        },
+        "situations": {
+          "unit": "count",
+          "value": 14
+        },
+        "requests": {
+          "unit": "count",
+          "value": 2874
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 2874
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 607
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 94
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 436
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 2
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 1438
+        }
+      },
+      "standard": {
+        "walks": {
+          "unit": "count",
+          "value": 15
+        },
+        "situations": {
+          "unit": "count",
+          "value": 124
+        },
+        "requests": {
+          "unit": "count",
+          "value": 26862
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 26862
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 4159
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 647
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 4141
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 2,
+          "of": 15
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 2779
+        }
+      },
+      "variant:committee_of_five": {
+        "walks": {
+          "unit": "count",
+          "value": 15
+        },
+        "situations": {
+          "unit": "count",
+          "value": 140
+        },
+        "requests": {
+          "unit": "count",
+          "value": 30666
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 30666
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 4906
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 750
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 4735
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 2,
+          "of": 15
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 3013
+        }
+      },
+      "variant:first_c2": {
+        "walks": {
+          "unit": "count",
+          "value": 15
+        },
+        "situations": {
+          "unit": "count",
+          "value": 124
+        },
+        "requests": {
+          "unit": "count",
+          "value": 26862
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 26862
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 4159
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 647
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 4141
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 2,
+          "of": 15
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 2779
+        }
+      },
+      "variant:first_c3": {
+        "walks": {
+          "unit": "count",
+          "value": 15
+        },
+        "situations": {
+          "unit": "count",
+          "value": 124
+        },
+        "requests": {
+          "unit": "count",
+          "value": 26862
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 26862
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 4159
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 647
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 4141
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 2,
+          "of": 15
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 2779
+        }
+      },
+      "variant:invited_member": {
+        "walks": {
+          "unit": "count",
+          "value": 15
+        },
+        "situations": {
+          "unit": "count",
+          "value": 124
+        },
+        "requests": {
+          "unit": "count",
+          "value": 29062
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 29062
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 4499
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 698
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 4285
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 2,
+          "of": 15
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 3010
+        }
+      },
+      "variant:km_reader": {
+        "walks": {
+          "unit": "count",
+          "value": 15
+        },
+        "situations": {
+          "unit": "count",
+          "value": 124
+        },
+        "requests": {
+          "unit": "count",
+          "value": 25682
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 25682
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 3941
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 607
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 3939
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 2,
+          "of": 15
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 2668
+        }
+      },
+      "all sets": {
+        "walks": {
+          "unit": "count",
+          "value": 1518
+        },
+        "requests": {
+          "unit": "count",
+          "value": 6572158
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6572158
+        },
+        "requests: reads": {
+          "unit": "count",
+          "value": 5525960,
+          "of": 6572158
+        },
+        "requests: reads of a version by its number": {
+          "unit": "count",
+          "value": 2305410,
+          "of": 5525960
+        },
+        "requests: actions": {
+          "unit": "count",
+          "value": 1045711,
+          "of": 6572158
+        },
+        "requests: creations": {
+          "unit": "count",
+          "value": 0,
+          "of": 6572158
+        },
+        "requests: checks of an action or a creation": {
+          "unit": "count",
+          "value": 487,
+          "of": 6572158
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 119035
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 3.2e-05,
+          "n": 119035
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 6.0e-07,
+          "n": 6572158
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 15185
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 168,
+          "of": 1518
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 681792
+        }
+      }
+    },
+    "card1_policy_analysis_simple": {
+      "moves:author_leaves": {
+        "walks": {
+          "unit": "count",
+          "value": 5
+        },
+        "situations": {
+          "unit": "count",
+          "value": 23
+        },
+        "requests": {
+          "unit": "count",
+          "value": 2863
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 2863
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 240
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 40
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 524
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 5
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 448
+        }
+      },
+      "moves:member_leaves": {
+        "walks": {
+          "unit": "count",
+          "value": 5
+        },
+        "situations": {
+          "unit": "count",
+          "value": 23
+        },
+        "requests": {
+          "unit": "count",
+          "value": 2863
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 2863
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 270
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 45
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 524
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 5
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 448
+        }
+      },
+      "moves:outsider_arrives": {
+        "walks": {
+          "unit": "count",
+          "value": 5
+        },
+        "situations": {
+          "unit": "count",
+          "value": 23
+        },
+        "requests": {
+          "unit": "count",
+          "value": 2988
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 2988
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 270
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 45
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 545
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 5
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 480
+        }
+      },
+      "standard": {
+        "walks": {
+          "unit": "count",
+          "value": 3
+        },
+        "situations": {
+          "unit": "count",
+          "value": 8
+        },
+        "requests": {
+          "unit": "count",
+          "value": 994
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 994
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 210
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 35
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 179
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 3
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 224
+        }
+      },
+      "all sets": {
+        "walks": {
+          "unit": "count",
+          "value": 18
+        },
+        "requests": {
+          "unit": "count",
+          "value": 9708
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 9708
+        },
+        "requests: reads": {
+          "unit": "count",
+          "value": 8440,
+          "of": 9708
+        },
+        "requests: reads of a version by its number": {
+          "unit": "count",
+          "value": 2980,
+          "of": 8440
+        },
+        "requests: actions": {
+          "unit": "count",
+          "value": 1268,
+          "of": 9708
+        },
+        "requests: creations": {
+          "unit": "count",
+          "value": 0,
+          "of": 9708
+        },
+        "requests: checks of an action or a creation": {
+          "unit": "count",
+          "value": 0,
+          "of": 9708
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 360
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.010558,
+          "n": 360
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.0003955,
+          "n": 9708
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 60
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 4,
+          "of": 18
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 1600
+        }
+      }
+    },
+    "card2_policy_analysis_individual": {
+      "moves:analyst_leaves": {
+        "walks": {
+          "unit": "count",
+          "value": 38
+        },
+        "situations": {
+          "unit": "count",
+          "value": 316
+        },
+        "requests": {
+          "unit": "count",
+          "value": 98130
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 98130
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 4734
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 640
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 19298
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 4,
+          "of": 38
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 8687
+        }
+      },
+      "moves:analyst_leaves_apart": {
+        "walks": {
+          "unit": "count",
+          "value": 38
+        },
+        "situations": {
+          "unit": "count",
+          "value": 316
+        },
+        "requests": {
+          "unit": "count",
+          "value": 104298
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 104298
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 5015
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 678
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 20589
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 4,
+          "of": 38
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 9235
+        }
+      },
+      "moves:author_leaves_apart": {
+        "walks": {
+          "unit": "count",
+          "value": 38
+        },
+        "situations": {
+          "unit": "count",
+          "value": 316
+        },
+        "requests": {
+          "unit": "count",
+          "value": 104298
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 104298
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 5015
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 678
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 20589
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 4,
+          "of": 38
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 9235
+        }
+      },
+      "moves:group_head_demoted": {
+        "walks": {
+          "unit": "count",
+          "value": 38
+        },
+        "situations": {
+          "unit": "count",
+          "value": 283
+        },
+        "requests": {
+          "unit": "count",
+          "value": 87170
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 87170
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 4796
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 650
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16882
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 4,
+          "of": 38
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 8207
+        }
+      },
+      "moves:group_head_regrouped": {
+        "walks": {
+          "unit": "count",
+          "value": 38
+        },
+        "situations": {
+          "unit": "count",
+          "value": 283
+        },
+        "requests": {
+          "unit": "count",
+          "value": 86129
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 86129
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 4757
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 644
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16649
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 4,
+          "of": 38
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 8113
+        }
+      },
+      "moves:leader_arrives": {
+        "walks": {
+          "unit": "count",
+          "value": 38
+        },
+        "situations": {
+          "unit": "count",
+          "value": 316
+        },
+        "requests": {
+          "unit": "count",
+          "value": 98130
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 98130
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 4734
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 640
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 19226
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 4,
+          "of": 38
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 8687
+        }
+      },
+      "moves:leader_leaves": {
+        "walks": {
+          "unit": "count",
+          "value": 38
+        },
+        "situations": {
+          "unit": "count",
+          "value": 304
+        },
+        "requests": {
+          "unit": "count",
+          "value": 93586
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 93586
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 5012
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 678
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 18170
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 4,
+          "of": 38
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 8687
+        }
+      },
+      "moves:promoted": {
+        "walks": {
+          "unit": "count",
+          "value": 38
+        },
+        "situations": {
+          "unit": "count",
+          "value": 316
+        },
+        "requests": {
+          "unit": "count",
+          "value": 100216
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100216
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 5012
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 678
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 19660
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 4,
+          "of": 38
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 8828
+        }
+      },
+      "returns": {
+        "walks": {
+          "unit": "count",
+          "value": 2
+        },
+        "situations": {
+          "unit": "count",
+          "value": 20
+        },
+        "requests": {
+          "unit": "count",
+          "value": 6720
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6720
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2304
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 272
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1428
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 2
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 3040
+        }
+      },
+      "returns:added_checks": {
+        "walks": {
+          "unit": "count",
+          "value": 2
+        },
+        "situations": {
+          "unit": "count",
+          "value": 20
+        },
+        "requests": {
+          "unit": "count",
+          "value": 6724
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6724
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2306
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 272
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1428
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 2
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 3042
+        }
+      },
+      "returns:author_apart": {
+        "walks": {
+          "unit": "count",
+          "value": 2
+        },
+        "situations": {
+          "unit": "count",
+          "value": 20
+        },
+        "requests": {
+          "unit": "count",
+          "value": 7140
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 7140
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2448
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 289
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1521
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 2
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 3230
+        }
+      },
+      "returns:mixed": {
+        "walks": {
+          "unit": "count",
+          "value": 2
+        },
+        "situations": {
+          "unit": "count",
+          "value": 20
+        },
+        "requests": {
+          "unit": "count",
+          "value": 6720
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6720
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2304
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 272
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1428
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 2
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 3376
+        }
+      },
+      "standard": {
+        "walks": {
+          "unit": "count",
+          "value": 11
+        },
+        "situations": {
+          "unit": "count",
+          "value": 50
+        },
+        "requests": {
+          "unit": "count",
+          "value": 14300
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 14300
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2632
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 394
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 2436
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 2,
+          "of": 11
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 3424
+        }
+      },
+      "variant:added_checks": {
+        "walks": {
+          "unit": "count",
+          "value": 11
+        },
+        "situations": {
+          "unit": "count",
+          "value": 50
+        },
+        "requests": {
+          "unit": "count",
+          "value": 14322
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 14322
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2638
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 394
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 2436
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 2,
+          "of": 11
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 3428
+        }
+      },
+      "variant:author_apart": {
+        "walks": {
+          "unit": "count",
+          "value": 11
+        },
+        "situations": {
+          "unit": "count",
+          "value": 50
+        },
+        "requests": {
+          "unit": "count",
+          "value": 15205
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 15205
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2799
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 419
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 2603
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 2,
+          "of": 11
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 3638
+        }
+      },
+      "all sets": {
+        "walks": {
+          "unit": "count",
+          "value": 345
+        },
+        "requests": {
+          "unit": "count",
+          "value": 843088
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 843088
+        },
+        "requests: reads": {
+          "unit": "count",
+          "value": 696590,
+          "of": 843088
+        },
+        "requests: reads of a version by its number": {
+          "unit": "count",
+          "value": 263010,
+          "of": 696590
+        },
+        "requests: actions": {
+          "unit": "count",
+          "value": 140920,
+          "of": 843088
+        },
+        "requests: creations": {
+          "unit": "count",
+          "value": 5552,
+          "of": 843088
+        },
+        "requests: checks of an action or a creation": {
+          "unit": "count",
+          "value": 26,
+          "of": 843088
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 16945
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.000227,
+          "n": 16945
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 4.6e-06,
+          "n": 843088
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 2282
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 42,
+          "of": 345
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 92857
+        }
+      }
+    },
+    "card5_policy_analysis_sensitive": {
+      "moves:author_leaves_apart": {
+        "walks": {
+          "unit": "count",
+          "value": 42
+        },
+        "situations": {
+          "unit": "count",
+          "value": 360
+        },
+        "requests": {
+          "unit": "count",
+          "value": 116895
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 116895
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 5388
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 749
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 22434
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 5,
+          "of": 42
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 14063
+        }
+      },
+      "moves:group_head_demoted": {
+        "walks": {
+          "unit": "count",
+          "value": 42
+        },
+        "situations": {
+          "unit": "count",
+          "value": 321
+        },
+        "requests": {
+          "unit": "count",
+          "value": 97354
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 97354
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 5158
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 719
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 18388
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 5,
+          "of": 42
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 11358
+        }
+      },
+      "moves:leader_leaves": {
+        "walks": {
+          "unit": "count",
+          "value": 42
+        },
+        "situations": {
+          "unit": "count",
+          "value": 320
+        },
+        "requests": {
+          "unit": "count",
+          "value": 98571
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 98571
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 5385
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 749
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 18877
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 5,
+          "of": 42
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 12556
+        }
+      },
+      "moves:member_leaves": {
+        "walks": {
+          "unit": "count",
+          "value": 42
+        },
+        "situations": {
+          "unit": "count",
+          "value": 360
+        },
+        "requests": {
+          "unit": "count",
+          "value": 109978
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 109978
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 5086
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 707
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 21044
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 5,
+          "of": 42
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 13230
+        }
+      },
+      "moves:member_leaves_apart": {
+        "walks": {
+          "unit": "count",
+          "value": 42
+        },
+        "situations": {
+          "unit": "count",
+          "value": 360
+        },
+        "requests": {
+          "unit": "count",
+          "value": 116895
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 116895
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 5388
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 749
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 22396
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 5,
+          "of": 42
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 14063
+        }
+      },
+      "moves:promoted": {
+        "walks": {
+          "unit": "count",
+          "value": 42
+        },
+        "situations": {
+          "unit": "count",
+          "value": 360
+        },
+        "requests": {
+          "unit": "count",
+          "value": 112398
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 112398
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 5385
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 749
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 21455
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 5,
+          "of": 42
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 13538
+        }
+      },
+      "moves:staff_arrives": {
+        "walks": {
+          "unit": "count",
+          "value": 42
+        },
+        "situations": {
+          "unit": "count",
+          "value": 360
+        },
+        "requests": {
+          "unit": "count",
+          "value": 113182
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 113182
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 5155
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 718
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 21714
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 5,
+          "of": 42
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 13631
+        }
+      },
+      "moves:staff_leaves": {
+        "walks": {
+          "unit": "count",
+          "value": 42
+        },
+        "situations": {
+          "unit": "count",
+          "value": 360
+        },
+        "requests": {
+          "unit": "count",
+          "value": 109978
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 109978
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 5385
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 749
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 21044
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 5,
+          "of": 42
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 13230
+        }
+      },
+      "returns": {
+        "walks": {
+          "unit": "count",
+          "value": 2
+        },
+        "situations": {
+          "unit": "count",
+          "value": 20
+        },
+        "requests": {
+          "unit": "count",
+          "value": 6720
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6720
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2304
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 272
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1428
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 2
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 3040
+        }
+      },
+      "returns:added_checks": {
+        "walks": {
+          "unit": "count",
+          "value": 2
+        },
+        "situations": {
+          "unit": "count",
+          "value": 20
+        },
+        "requests": {
+          "unit": "count",
+          "value": 6722
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6722
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2305
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 272
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1428
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 2
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 3041
+        }
+      },
+      "returns:author_apart": {
+        "walks": {
+          "unit": "count",
+          "value": 2
+        },
+        "situations": {
+          "unit": "count",
+          "value": 20
+        },
+        "requests": {
+          "unit": "count",
+          "value": 7140
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 7140
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2448
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 289
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1521
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 2
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 3230
+        }
+      },
+      "returns:mixed": {
+        "walks": {
+          "unit": "count",
+          "value": 2
+        },
+        "situations": {
+          "unit": "count",
+          "value": 20
+        },
+        "requests": {
+          "unit": "count",
+          "value": 6720
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6720
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2304
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 272
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1428
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 2
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 3376
+        }
+      },
+      "standard": {
+        "walks": {
+          "unit": "count",
+          "value": 11
+        },
+        "situations": {
+          "unit": "count",
+          "value": 56
+        },
+        "requests": {
+          "unit": "count",
+          "value": 15916
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 15916
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2963
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 457
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 2685
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 2,
+          "of": 11
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 3968
+        }
+      },
+      "variant:added_checks": {
+        "walks": {
+          "unit": "count",
+          "value": 11
+        },
+        "situations": {
+          "unit": "count",
+          "value": 56
+        },
+        "requests": {
+          "unit": "count",
+          "value": 15927
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 15927
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2966
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 457
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 2685
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 2,
+          "of": 11
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 3970
+        }
+      },
+      "variant:author_apart": {
+        "walks": {
+          "unit": "count",
+          "value": 11
+        },
+        "situations": {
+          "unit": "count",
+          "value": 56
+        },
+        "requests": {
+          "unit": "count",
+          "value": 16923
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16923
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 3151
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 486
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 2861
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 2,
+          "of": 11
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 4216
+        }
+      },
+      "all sets": {
+        "walks": {
+          "unit": "count",
+          "value": 377
+        },
+        "requests": {
+          "unit": "count",
+          "value": 951319
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 951319
+        },
+        "requests: reads": {
+          "unit": "count",
+          "value": 788956,
+          "of": 951319
+        },
+        "requests: reads of a version by its number": {
+          "unit": "count",
+          "value": 293656,
+          "of": 788956
+        },
+        "requests: actions": {
+          "unit": "count",
+          "value": 156286,
+          "of": 951319
+        },
+        "requests: creations": {
+          "unit": "count",
+          "value": 6064,
+          "of": 951319
+        },
+        "requests: checks of an action or a creation": {
+          "unit": "count",
+          "value": 13,
+          "of": 951319
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 18245
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.000211,
+          "n": 18245
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 4.0e-06,
+          "n": 951319
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 2528
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 50,
+          "of": 377
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 130510
+        }
+      }
+    },
+    "card7_official_document": {
+      "moves:approver_leaves": {
+        "walks": {
+          "unit": "count",
+          "value": 57
+        },
+        "situations": {
+          "unit": "count",
+          "value": 640
+        },
+        "requests": {
+          "unit": "count",
+          "value": 211802
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 211802
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 7307
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 1083
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 41812
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 6,
+          "of": 57
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 22325
+        }
+      },
+      "moves:approver_leaves_other": {
+        "walks": {
+          "unit": "count",
+          "value": 57
+        },
+        "situations": {
+          "unit": "count",
+          "value": 640
+        },
+        "requests": {
+          "unit": "count",
+          "value": 219006
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 219006
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 7311
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 1083
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 42616
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 6,
+          "of": 57
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 22968
+        }
+      },
+      "moves:author_leaves": {
+        "walks": {
+          "unit": "count",
+          "value": 57
+        },
+        "situations": {
+          "unit": "count",
+          "value": 640
+        },
+        "requests": {
+          "unit": "count",
+          "value": 206839
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 206839
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 6926
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 1026
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 41102
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 6,
+          "of": 57
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 21692
+        }
+      },
+      "moves:filer_arrives": {
+        "walks": {
+          "unit": "count",
+          "value": 57
+        },
+        "situations": {
+          "unit": "count",
+          "value": 640
+        },
+        "requests": {
+          "unit": "count",
+          "value": 206839
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 206839
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 6926
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 1026
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 40972
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 6,
+          "of": 57
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 21692
+        }
+      },
+      "moves:filer_leaves": {
+        "walks": {
+          "unit": "count",
+          "value": 57
+        },
+        "situations": {
+          "unit": "count",
+          "value": 594
+        },
+        "requests": {
+          "unit": "count",
+          "value": 193783
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 193783
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 7307
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 1083
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 38350
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 6,
+          "of": 57
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 20264
+        }
+      },
+      "moves:outsider_arrives": {
+        "walks": {
+          "unit": "count",
+          "value": 57
+        },
+        "situations": {
+          "unit": "count",
+          "value": 640
+        },
+        "requests": {
+          "unit": "count",
+          "value": 206839
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 206839
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 6926
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 1026
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 40972
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 6,
+          "of": 57
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 21692
+        }
+      },
+      "moves:promoted": {
+        "walks": {
+          "unit": "count",
+          "value": 57
+        },
+        "situations": {
+          "unit": "count",
+          "value": 640
+        },
+        "requests": {
+          "unit": "count",
+          "value": 206839
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 206839
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 7307
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 1083
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 41102
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 6,
+          "of": 57
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 21692
+        }
+      },
+      "moves:recipient_leaves_post": {
+        "walks": {
+          "unit": "count",
+          "value": 57
+        },
+        "situations": {
+          "unit": "count",
+          "value": 640
+        },
+        "requests": {
+          "unit": "count",
+          "value": 201876
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 201876
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 6926
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 1026
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 40144
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 6,
+          "of": 57
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 21059
+        }
+      },
+      "moves:recipient_post_taken": {
+        "walks": {
+          "unit": "count",
+          "value": 57
+        },
+        "situations": {
+          "unit": "count",
+          "value": 640
+        },
+        "requests": {
+          "unit": "count",
+          "value": 206839
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 206839
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 6926
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 1026
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 40906
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 6,
+          "of": 57
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 21692
+        }
+      },
+      "moves:staff_leaves": {
+        "walks": {
+          "unit": "count",
+          "value": 57
+        },
+        "situations": {
+          "unit": "count",
+          "value": 640
+        },
+        "requests": {
+          "unit": "count",
+          "value": 206839
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 206839
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 7307
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 1083
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 41102
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 6,
+          "of": 57
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 21692
+        }
+      },
+      "returns": {
+        "walks": {
+          "unit": "count",
+          "value": 2
+        },
+        "situations": {
+          "unit": "count",
+          "value": 30
+        },
+        "requests": {
+          "unit": "count",
+          "value": 10642
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 10642
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 3247
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 408
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 2366
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 2
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 4641
+        }
+      },
+      "returns:approver_other_unit": {
+        "walks": {
+          "unit": "count",
+          "value": 2
+        },
+        "situations": {
+          "unit": "count",
+          "value": 30
+        },
+        "requests": {
+          "unit": "count",
+          "value": 11268
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 11268
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 3438
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 432
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 2456
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 2
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 4914
+        }
+      },
+      "returns:approvers_swapped": {
+        "walks": {
+          "unit": "count",
+          "value": 2
+        },
+        "situations": {
+          "unit": "count",
+          "value": 30
+        },
+        "requests": {
+          "unit": "count",
+          "value": 10642
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 10642
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 3247
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 408
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 2366
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 2
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 4641
+        }
+      },
+      "returns:mixed": {
+        "walks": {
+          "unit": "count",
+          "value": 2
+        },
+        "situations": {
+          "unit": "count",
+          "value": 30
+        },
+        "requests": {
+          "unit": "count",
+          "value": 10642
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 10642
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 3247
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 408
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 2366
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 2
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 5355
+        }
+      },
+      "returns:three_approvers": {
+        "walks": {
+          "unit": "count",
+          "value": 2
+        },
+        "situations": {
+          "unit": "count",
+          "value": 34
+        },
+        "requests": {
+          "unit": "count",
+          "value": 12822
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 12822
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 4036
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 504
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 2810
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 2
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 5330
+        }
+      },
+      "standard": {
+        "walks": {
+          "unit": "count",
+          "value": 10
+        },
+        "situations": {
+          "unit": "count",
+          "value": 64
+        },
+        "requests": {
+          "unit": "count",
+          "value": 19023
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 19023
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 3893
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 646
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 3223
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 10
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 1700
+        }
+      },
+      "variant:approver_other_unit": {
+        "walks": {
+          "unit": "count",
+          "value": 10
+        },
+        "situations": {
+          "unit": "count",
+          "value": 64
+        },
+        "requests": {
+          "unit": "count",
+          "value": 20142
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 20142
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 4122
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 684
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 3320
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 10
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 1800
+        }
+      },
+      "variant:approvers_swapped": {
+        "walks": {
+          "unit": "count",
+          "value": 10
+        },
+        "situations": {
+          "unit": "count",
+          "value": 64
+        },
+        "requests": {
+          "unit": "count",
+          "value": 19023
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 19023
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 3893
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 646
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 3223
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 10
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 1700
+        }
+      },
+      "variant:three_approvers": {
+        "walks": {
+          "unit": "count",
+          "value": 10
+        },
+        "situations": {
+          "unit": "count",
+          "value": 73
+        },
+        "requests": {
+          "unit": "count",
+          "value": 23023
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 23023
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 4815
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 792
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 3806
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 10
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 2108
+        }
+      },
+      "all sets": {
+        "walks": {
+          "unit": "count",
+          "value": 620
+        },
+        "requests": {
+          "unit": "count",
+          "value": 2204728
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 2204728
+        },
+        "requests: reads": {
+          "unit": "count",
+          "value": 1893320,
+          "of": 2204728
+        },
+        "requests: reads of a version by its number": {
+          "unit": "count",
+          "value": 733500,
+          "of": 1893320
+        },
+        "requests: actions": {
+          "unit": "count",
+          "value": 300762,
+          "of": 2204728
+        },
+        "requests: creations": {
+          "unit": "count",
+          "value": 10621,
+          "of": 2204728
+        },
+        "requests: checks of an action or a creation": {
+          "unit": "count",
+          "value": 25,
+          "of": 2204728
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 33797
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.000114,
+          "n": 33797
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 1.7e-06,
+          "n": 2204728
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 4978
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 69,
+          "of": 620
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 248957
+        }
+      }
+    },
+    "policy_analysis_other_unit_single": {
+      "moves:author_leaves_apart": {
+        "walks": {
+          "unit": "count",
+          "value": 47
+        },
+        "situations": {
+          "unit": "count",
+          "value": 395
+        },
+        "requests": {
+          "unit": "count",
+          "value": 141711
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 141711
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 6571
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 933
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 27233
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 5,
+          "of": 47
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 13962
+        }
+      },
+      "moves:group_head_demoted": {
+        "walks": {
+          "unit": "count",
+          "value": 47
+        },
+        "situations": {
+          "unit": "count",
+          "value": 350
+        },
+        "requests": {
+          "unit": "count",
+          "value": 118358
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 118358
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 6312
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 898
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 22398
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 5,
+          "of": 47
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 10738
+        }
+      },
+      "moves:leader_arrives": {
+        "walks": {
+          "unit": "count",
+          "value": 47
+        },
+        "situations": {
+          "unit": "count",
+          "value": 395
+        },
+        "requests": {
+          "unit": "count",
+          "value": 134216
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 134216
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 6240
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 886
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 25558
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 5,
+          "of": 47
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 13222
+        }
+      },
+      "moves:leader_leaves": {
+        "walks": {
+          "unit": "count",
+          "value": 47
+        },
+        "situations": {
+          "unit": "count",
+          "value": 362
+        },
+        "requests": {
+          "unit": "count",
+          "value": 123519
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 123519
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 6567
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 933
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 23441
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 5,
+          "of": 47
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 11454
+        }
+      },
+      "moves:member_leaves": {
+        "walks": {
+          "unit": "count",
+          "value": 47
+        },
+        "situations": {
+          "unit": "count",
+          "value": 395
+        },
+        "requests": {
+          "unit": "count",
+          "value": 134216
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 134216
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 6240
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 886
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 25692
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 5,
+          "of": 47
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 13222
+        }
+      },
+      "moves:member_leaves_apart": {
+        "walks": {
+          "unit": "count",
+          "value": 47
+        },
+        "situations": {
+          "unit": "count",
+          "value": 395
+        },
+        "requests": {
+          "unit": "count",
+          "value": 141711
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 141711
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 6571
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 933
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 27233
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 5,
+          "of": 47
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 13962
+        }
+      },
+      "moves:promoted": {
+        "walks": {
+          "unit": "count",
+          "value": 47
+        },
+        "situations": {
+          "unit": "count",
+          "value": 395
+        },
+        "requests": {
+          "unit": "count",
+          "value": 136878
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 136878
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 6567
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 933
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 26114
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 5,
+          "of": 47
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 13541
+        }
+      },
+      "moves:requester_arrives": {
+        "walks": {
+          "unit": "count",
+          "value": 47
+        },
+        "situations": {
+          "unit": "count",
+          "value": 395
+        },
+        "requests": {
+          "unit": "count",
+          "value": 136636
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 136636
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 6539
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 928
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 26221
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 5,
+          "of": 47
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 13541
+        }
+      },
+      "moves:requester_leaves": {
+        "walks": {
+          "unit": "count",
+          "value": 47
+        },
+        "situations": {
+          "unit": "count",
+          "value": 395
+        },
+        "requests": {
+          "unit": "count",
+          "value": 131796
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 131796
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 6268
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 891
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 25163
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 5,
+          "of": 47
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 12903
+        }
+      },
+      "returns": {
+        "walks": {
+          "unit": "count",
+          "value": 2
+        },
+        "situations": {
+          "unit": "count",
+          "value": 20
+        },
+        "requests": {
+          "unit": "count",
+          "value": 7560
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 7560
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2592
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 306
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1614
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 2
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 3420
+        }
+      },
+      "returns:added_checks": {
+        "walks": {
+          "unit": "count",
+          "value": 2
+        },
+        "situations": {
+          "unit": "count",
+          "value": 20
+        },
+        "requests": {
+          "unit": "count",
+          "value": 7562
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 7562
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2593
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 306
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1614
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 2
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 3421
+        }
+      },
+      "returns:author_apart": {
+        "walks": {
+          "unit": "count",
+          "value": 2
+        },
+        "situations": {
+          "unit": "count",
+          "value": 20
+        },
+        "requests": {
+          "unit": "count",
+          "value": 7980
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 7980
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2736
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 323
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1707
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 2
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 3610
+        }
+      },
+      "returns:mixed": {
+        "walks": {
+          "unit": "count",
+          "value": 2
+        },
+        "situations": {
+          "unit": "count",
+          "value": 20
+        },
+        "requests": {
+          "unit": "count",
+          "value": 7560
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 7560
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2592
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 306
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1614
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 2
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 3798
+        }
+      },
+      "standard": {
+        "walks": {
+          "unit": "count",
+          "value": 12
+        },
+        "situations": {
+          "unit": "count",
+          "value": 61
+        },
+        "requests": {
+          "unit": "count",
+          "value": 19442
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 19442
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 3861
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 605
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 3313
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 2,
+          "of": 12
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 4158
+        }
+      },
+      "variant:added_checks": {
+        "walks": {
+          "unit": "count",
+          "value": 12
+        },
+        "situations": {
+          "unit": "count",
+          "value": 61
+        },
+        "requests": {
+          "unit": "count",
+          "value": 19454
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 19454
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 3865
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 605
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 3313
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 2,
+          "of": 12
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 4160
+        }
+      },
+      "variant:author_apart": {
+        "walks": {
+          "unit": "count",
+          "value": 12
+        },
+        "situations": {
+          "unit": "count",
+          "value": 61
+        },
+        "requests": {
+          "unit": "count",
+          "value": 20533
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 20533
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 4078
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 639
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 3516
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 2,
+          "of": 12
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 4389
+        }
+      },
+      "all sets": {
+        "walks": {
+          "unit": "count",
+          "value": 467
+        },
+        "requests": {
+          "unit": "count",
+          "value": 1289132
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1289132
+        },
+        "requests: reads": {
+          "unit": "count",
+          "value": 1071080,
+          "of": 1289132
+        },
+        "requests: reads of a version by its number": {
+          "unit": "count",
+          "value": 391580,
+          "of": 1071080
+        },
+        "requests: actions": {
+          "unit": "count",
+          "value": 209596,
+          "of": 1289132
+        },
+        "requests: creations": {
+          "unit": "count",
+          "value": 8442,
+          "of": 1289132
+        },
+        "requests: checks of an action or a creation": {
+          "unit": "count",
+          "value": 14,
+          "of": 1289132
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 22574
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.00017,
+          "n": 22574
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 3.0e-06,
+          "n": 1289132
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 3194
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 55,
+          "of": 467
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 143501
+        }
+      }
+    },
+    "policy_analysis_team_single": {
+      "moves:chair_leaves": {
+        "walks": {
+          "unit": "count",
+          "value": 38
+        },
+        "situations": {
+          "unit": "count",
+          "value": 316
+        },
+        "requests": {
+          "unit": "count",
+          "value": 104298
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 104298
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 5015
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 678
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 19957
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 4,
+          "of": 38
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 9235
+        }
+      },
+      "moves:group_head_demoted": {
+        "walks": {
+          "unit": "count",
+          "value": 38
+        },
+        "situations": {
+          "unit": "count",
+          "value": 283
+        },
+        "requests": {
+          "unit": "count",
+          "value": 92653
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 92653
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 5077
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 688
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 17440
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 4,
+          "of": 38
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 8725
+        }
+      },
+      "moves:group_head_regrouped": {
+        "walks": {
+          "unit": "count",
+          "value": 38
+        },
+        "situations": {
+          "unit": "count",
+          "value": 283
+        },
+        "requests": {
+          "unit": "count",
+          "value": 91612
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 91612
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 5038
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 682
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 17207
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 4,
+          "of": 38
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 8631
+        }
+      },
+      "moves:leader_arrives": {
+        "walks": {
+          "unit": "count",
+          "value": 38
+        },
+        "situations": {
+          "unit": "count",
+          "value": 316
+        },
+        "requests": {
+          "unit": "count",
+          "value": 104298
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 104298
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 5015
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 678
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 19885
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 4,
+          "of": 38
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 9235
+        }
+      },
+      "moves:leader_leaves": {
+        "walks": {
+          "unit": "count",
+          "value": 38
+        },
+        "situations": {
+          "unit": "count",
+          "value": 304
+        },
+        "requests": {
+          "unit": "count",
+          "value": 99470
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 99470
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 5293
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 716
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 18781
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 4,
+          "of": 38
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 9235
+        }
+      },
+      "moves:member_leaves": {
+        "walks": {
+          "unit": "count",
+          "value": 38
+        },
+        "situations": {
+          "unit": "count",
+          "value": 316
+        },
+        "requests": {
+          "unit": "count",
+          "value": 104298
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 104298
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 5015
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 678
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 19957
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 4,
+          "of": 38
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 9235
+        }
+      },
+      "moves:promoted": {
+        "walks": {
+          "unit": "count",
+          "value": 38
+        },
+        "situations": {
+          "unit": "count",
+          "value": 316
+        },
+        "requests": {
+          "unit": "count",
+          "value": 106384
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 106384
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 5293
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 716
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 20319
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 4,
+          "of": 38
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 9376
+        }
+      },
+      "returns": {
+        "walks": {
+          "unit": "count",
+          "value": 2
+        },
+        "situations": {
+          "unit": "count",
+          "value": 20
+        },
+        "requests": {
+          "unit": "count",
+          "value": 7140
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 7140
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2448
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 289
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1481
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 2
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 3230
+        }
+      },
+      "returns:author_apart": {
+        "walks": {
+          "unit": "count",
+          "value": 2
+        },
+        "situations": {
+          "unit": "count",
+          "value": 20
+        },
+        "requests": {
+          "unit": "count",
+          "value": 7568
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 7568
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2596
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 306
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1574
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 2
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 3424
+        }
+      },
+      "returns:mixed": {
+        "walks": {
+          "unit": "count",
+          "value": 2
+        },
+        "situations": {
+          "unit": "count",
+          "value": 20
+        },
+        "requests": {
+          "unit": "count",
+          "value": 7140
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 7140
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2448
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 289
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1481
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 2
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 3587
+        }
+      },
+      "standard": {
+        "walks": {
+          "unit": "count",
+          "value": 11
+        },
+        "situations": {
+          "unit": "count",
+          "value": 50
+        },
+        "requests": {
+          "unit": "count",
+          "value": 15205
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 15205
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2799
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 419
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 2503
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 2,
+          "of": 11
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 3638
+        }
+      },
+      "variant:author_apart": {
+        "walks": {
+          "unit": "count",
+          "value": 11
+        },
+        "situations": {
+          "unit": "count",
+          "value": 50
+        },
+        "requests": {
+          "unit": "count",
+          "value": 16154
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16154
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2978
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 444
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 2670
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 2,
+          "of": 11
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 3860
+        }
+      },
+      "all sets": {
+        "walks": {
+          "unit": "count",
+          "value": 294
+        },
+        "requests": {
+          "unit": "count",
+          "value": 756220
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 756220
+        },
+        "requests: reads": {
+          "unit": "count",
+          "value": 624770,
+          "of": 756220
+        },
+        "requests: reads of a version by its number": {
+          "unit": "count",
+          "value": 235920,
+          "of": 624770
+        },
+        "requests: actions": {
+          "unit": "count",
+          "value": 126435,
+          "of": 756220
+        },
+        "requests: creations": {
+          "unit": "count",
+          "value": 4963,
+          "of": 756220
+        },
+        "requests: checks of an action or a creation": {
+          "unit": "count",
+          "value": 52,
+          "of": 756220
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 12807
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.0003,
+          "n": 12807
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 5.1e-06,
+          "n": 756220
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 1721
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 35,
+          "of": 294
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 81411
+        }
+      }
+    },
+    "regulation_single": {
+      "moves:author_leaves": {
+        "walks": {
+          "unit": "count",
+          "value": 22
+        },
+        "situations": {
+          "unit": "count",
+          "value": 201
+        },
+        "requests": {
+          "unit": "count",
+          "value": 47244
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 47244
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2001
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 286
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 7750
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 3,
+          "of": 22
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 6036
+        }
+      },
+      "moves:invited_arrives": {
+        "walks": {
+          "unit": "count",
+          "value": 22
+        },
+        "situations": {
+          "unit": "count",
+          "value": 201
+        },
+        "requests": {
+          "unit": "count",
+          "value": 47244
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 47244
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2001
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 286
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 7750
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 3,
+          "of": 22
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 6036
+        }
+      },
+      "moves:leader_arrives": {
+        "walks": {
+          "unit": "count",
+          "value": 22
+        },
+        "situations": {
+          "unit": "count",
+          "value": 201
+        },
+        "requests": {
+          "unit": "count",
+          "value": 47244
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 47244
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2001
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 286
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 7686
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 3,
+          "of": 22
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 6036
+        }
+      },
+      "moves:leader_leaves": {
+        "walks": {
+          "unit": "count",
+          "value": 22
+        },
+        "situations": {
+          "unit": "count",
+          "value": 186
+        },
+        "requests": {
+          "unit": "count",
+          "value": 43104
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 43104
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2154
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 308
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6934
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 3,
+          "of": 22
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 6036
+        }
+      },
+      "moves:promoted": {
+        "walks": {
+          "unit": "count",
+          "value": 22
+        },
+        "situations": {
+          "unit": "count",
+          "value": 201
+        },
+        "requests": {
+          "unit": "count",
+          "value": 48557
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 48557
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2154
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 308
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 7930
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 3,
+          "of": 22
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 6161
+        }
+      },
+      "moves:team_member_leaves": {
+        "walks": {
+          "unit": "count",
+          "value": 22
+        },
+        "situations": {
+          "unit": "count",
+          "value": 201
+        },
+        "requests": {
+          "unit": "count",
+          "value": 47244
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 47244
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2001
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 286
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 7750
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 3,
+          "of": 22
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 6036
+        }
+      },
+      "returns": {
+        "walks": {
+          "unit": "count",
+          "value": 2
+        },
+        "situations": {
+          "unit": "count",
+          "value": 22
+        },
+        "requests": {
+          "unit": "count",
+          "value": 5496
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 5496
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 1140
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 144
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1044
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 2
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 2760
+        }
+      },
+      "returns:added_checks": {
+        "walks": {
+          "unit": "count",
+          "value": 2
+        },
+        "situations": {
+          "unit": "count",
+          "value": 22
+        },
+        "requests": {
+          "unit": "count",
+          "value": 5500
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 5500
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 1142
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 144
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1044
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 2
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 2762
+        }
+      },
+      "standard": {
+        "walks": {
+          "unit": "count",
+          "value": 8
+        },
+        "situations": {
+          "unit": "count",
+          "value": 40
+        },
+        "requests": {
+          "unit": "count",
+          "value": 8400
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 8400
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 960
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 156
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 962
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 8
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 804
+        }
+      },
+      "variant:added_checks": {
+        "walks": {
+          "unit": "count",
+          "value": 8
+        },
+        "situations": {
+          "unit": "count",
+          "value": 40
+        },
+        "requests": {
+          "unit": "count",
+          "value": 8416
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 8416
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 962
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 156
+        },
+        "requests through /ask, disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 962
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 1,
+          "of": 8
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 806
+        }
+      },
+      "all sets": {
+        "walks": {
+          "unit": "count",
+          "value": 152
+        },
+        "requests": {
+          "unit": "count",
+          "value": 308449
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 308449
+        },
+        "requests: reads": {
+          "unit": "count",
+          "value": 263124,
+          "of": 308449
+        },
+        "requests: reads of a version by its number": {
+          "unit": "count",
+          "value": 104674,
+          "of": 263124
+        },
+        "requests: actions": {
+          "unit": "count",
+          "value": 43481,
+          "of": 308449
+        },
+        "requests: creations": {
+          "unit": "count",
+          "value": 1824,
+          "of": 308449
+        },
+        "requests: checks of an action or a creation": {
+          "unit": "count",
+          "value": 20,
+          "of": 308449
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 4922
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.00078,
+          "n": 4922
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 1.25e-05,
+          "n": 308449
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 704
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 22,
+          "of": 152
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 43473
+        }
+      }
+    },
+    "all workflows": {
+      "kind: mixed": {
+        "walks": {
+          "unit": "count",
+          "value": 28
+        },
+        "requests": {
+          "unit": "count",
+          "value": 133104
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 133104
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 25004
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.000154,
+          "n": 25004
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 2.89e-05,
+          "n": 133104
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 3004
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 7,
+          "of": 28
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 29508
+        }
+      },
+      "kind: moves": {
+        "walks": {
+          "unit": "count",
+          "value": 3342
+        },
+        "requests": {
+          "unit": "count",
+          "value": 11644605
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 11644605
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 100564
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 3.8e-05,
+          "n": 100564
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 3.0e-07,
+          "n": 11644605
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 13859
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 362,
+          "of": 3342
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 1189217
+        }
+      },
+      "kind: returns": {
+        "walks": {
+          "unit": "count",
+          "value": 136
+        },
+        "requests": {
+          "unit": "count",
+          "value": 689619
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 689619
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 122373
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 3.1e-05,
+          "n": 122373
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 5.6e-06,
+          "n": 689619
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 14688
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 29,
+          "of": 136
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 126818
+        }
+      },
+      "kind: splits": {
+        "walks": {
+          "unit": "count",
+          "value": 12
+        },
+        "requests": {
+          "unit": "count",
+          "value": 19076
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 19076
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 4011
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.000957,
+          "n": 4011
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.0002013,
+          "n": 19076
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 623
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 6,
+          "of": 12
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 9539
+        }
+      },
+      "kind: standard": {
+        "walks": {
+          "unit": "count",
+          "value": 81
+        },
+        "requests": {
+          "unit": "count",
+          "value": 120142
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120142
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 21477
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.000179,
+          "n": 21477
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 3.2e-05,
+          "n": 120142
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 3359
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 13,
+          "of": 81
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 20695
+        }
+      },
+      "kind: variants": {
+        "walks": {
+          "unit": "count",
+          "value": 192
+        },
+        "requests": {
+          "unit": "count",
+          "value": 328256
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 328256
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 57931
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 6.6e-05,
+          "n": 57931
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 1.17e-05,
+          "n": 328256
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 9071
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 28,
+          "of": 192
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 48324
+        }
+      },
+      "all sets": {
+        "walks": {
+          "unit": "count",
+          "value": 3791
+        },
+        "requests": {
+          "unit": "count",
+          "value": 12934802
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 12934802
+        },
+        "requests: reads": {
+          "unit": "count",
+          "value": 10872240,
+          "of": 12934802
+        },
+        "requests: reads of a version by its number": {
+          "unit": "count",
+          "value": 4330730,
+          "of": 10872240
+        },
+        "requests: actions": {
+          "unit": "count",
+          "value": 2024459,
+          "of": 12934802
+        },
+        "requests: creations": {
+          "unit": "count",
+          "value": 37466,
+          "of": 12934802
+        },
+        "requests: checks of an action or a creation": {
+          "unit": "count",
+          "value": 637,
+          "of": 12934802
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 228685
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 1.7e-05,
+          "n": 228685
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 3.0e-07,
+          "n": 12934802
+        },
+        "probe decisions": {
+          "unit": "count",
+          "value": 30652
+        },
+        "walks also run in memory": {
+          "unit": "count",
+          "value": 445,
+          "of": 3791
+        },
+        "store differences": {
+          "unit": "count",
+          "value": 0,
+          "of": 1424101
+        }
+      }
+    }
+  }
+}

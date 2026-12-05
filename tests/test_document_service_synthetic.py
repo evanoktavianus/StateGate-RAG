@@ -21,7 +21,7 @@ PEOPLE = ["user01", "user03", "user07", "user10", "user21", "user37"]  # owner, 
 @pytest.fixture(scope="module")
 def gw():
     docs, identity = load(DATA / "docs.json")
-    world = build_world({"policy_analysis": Machine.load(FIXTURES / "policy_analysis.yml")}, docs, identity)
+    world = build_world({"policy_analysis": Machine.load(FIXTURES / "policy_analysis.yml")}, docs, identity, release_by="anyone", approve_by="anyone")
     return DocumentService(world, Corpus.load(DATA, embeddings=False))
 
 

@@ -1,0 +1,1376 @@
+{
+  "study": "E5: retrieval",
+  "setup": {
+    "questions_in_set": 1066,
+    "questions_scored": "824 (599 working documents + 225 regulations)",
+    "observations_per_mode": "1160 original + 3480 paraphrased",
+    "askers": 79,
+    "search_modes": "keyword (BM25 over visible passages); semantic (exact nearest neighbour over visible passages; openai/text-embedding-3-small); hybrid (reciprocal rank fusion constant 60 of the top 50 of each list)",
+    "k": "5 and 10",
+    "bootstrap": "2000 resamples over whole questions; seed 1",
+    "questions_dropped": "v0370 v0428 v0475 v0695 v1165 v1279 v1280"
+  },
+  "configurations": [
+    {
+      "configuration": "size x1",
+      "store": "in-memory",
+      "generated_documents_added": 0
+    },
+    {
+      "configuration": "size x1",
+      "store": "PostgreSQL 18.7 with pgvector 0.8.7 (same results)",
+      "generated_documents_added": 0
+    },
+    {
+      "configuration": "size x3",
+      "store": "in-memory",
+      "generated_documents_added": 2560
+    },
+    {
+      "configuration": "size x10",
+      "store": "in-memory",
+      "generated_documents_added": 11520
+    }
+  ],
+  "results": {
+    "working documents": {
+      "keyword original": {
+        "doc_recall@10: access control": {
+          "unit": "share",
+          "value": 0.960422,
+          "n": 758
+        },
+        "doc_recall@10: newest version only": {
+          "unit": "share",
+          "value": 0.62533,
+          "n": 758
+        },
+        "doc_recall@10: every version": {
+          "unit": "share",
+          "value": 0.519789,
+          "n": 758
+        },
+        "doc_recall@10: access control minus newest version": {
+          "unit": "share",
+          "value": 0.335092,
+          "lower": 0.2942,
+          "upper": 0.3735,
+          "n": 758
+        },
+        "doc_recall@10: access control minus every version": {
+          "unit": "share",
+          "value": 0.440633,
+          "lower": 0.4013,
+          "upper": 0.4808,
+          "n": 758
+        },
+        "evidence_recall@10: access control": {
+          "unit": "share",
+          "value": 0.905013,
+          "n": 758
+        },
+        "evidence_recall@10: newest version only": {
+          "unit": "share",
+          "value": 0.548813,
+          "n": 758
+        },
+        "evidence_recall@10: every version": {
+          "unit": "share",
+          "value": 0.444591,
+          "n": 758
+        },
+        "evidence_recall@10: access control minus newest version": {
+          "unit": "share",
+          "value": 0.356201,
+          "lower": 0.3153,
+          "upper": 0.3946,
+          "n": 758
+        },
+        "evidence_recall@10: access control minus every version": {
+          "unit": "share",
+          "value": 0.460422,
+          "lower": 0.4198,
+          "upper": 0.5007,
+          "n": 758
+        },
+        "doc_precision@5: access control": {
+          "unit": "share",
+          "value": 0.457784,
+          "n": 758
+        },
+        "doc_precision@5: newest version only": {
+          "unit": "share",
+          "value": 0.137203,
+          "n": 758
+        },
+        "doc_precision@5: every version": {
+          "unit": "share",
+          "value": 0.196042,
+          "n": 758
+        },
+        "doc_precision@5: access control minus newest version": {
+          "unit": "share",
+          "value": 0.32058,
+          "lower": 0.2996,
+          "upper": 0.3407,
+          "n": 758
+        },
+        "doc_precision@5: access control minus every version": {
+          "unit": "share",
+          "value": 0.261741,
+          "lower": 0.2348,
+          "upper": 0.2862,
+          "n": 758
+        }
+      },
+      "hybrid original": {
+        "doc_recall@10: access control": {
+          "unit": "share",
+          "value": 0.974934,
+          "n": 758
+        },
+        "doc_recall@10: newest version only": {
+          "unit": "share",
+          "value": 0.666227,
+          "n": 758
+        },
+        "doc_recall@10: every version": {
+          "unit": "share",
+          "value": 0.543536,
+          "n": 758
+        },
+        "doc_recall@10: access control minus newest version": {
+          "unit": "share",
+          "value": 0.308707,
+          "lower": 0.2693,
+          "upper": 0.3505,
+          "n": 758
+        },
+        "doc_recall@10: access control minus every version": {
+          "unit": "share",
+          "value": 0.431398,
+          "lower": 0.3905,
+          "upper": 0.4742,
+          "n": 758
+        },
+        "evidence_recall@10: access control": {
+          "unit": "share",
+          "value": 0.848285,
+          "n": 758
+        },
+        "evidence_recall@10: newest version only": {
+          "unit": "share",
+          "value": 0.519789,
+          "n": 758
+        },
+        "evidence_recall@10: every version": {
+          "unit": "share",
+          "value": 0.416887,
+          "n": 758
+        },
+        "evidence_recall@10: access control minus newest version": {
+          "unit": "share",
+          "value": 0.328496,
+          "lower": 0.2836,
+          "upper": 0.3724,
+          "n": 758
+        },
+        "evidence_recall@10: access control minus every version": {
+          "unit": "share",
+          "value": 0.431398,
+          "lower": 0.3877,
+          "upper": 0.475,
+          "n": 758
+        },
+        "doc_precision@5: access control": {
+          "unit": "share",
+          "value": 0.534301,
+          "n": 758
+        },
+        "doc_precision@5: newest version only": {
+          "unit": "share",
+          "value": 0.132718,
+          "n": 758
+        },
+        "doc_precision@5: every version": {
+          "unit": "share",
+          "value": 0.175726,
+          "n": 758
+        },
+        "doc_precision@5: access control minus newest version": {
+          "unit": "share",
+          "value": 0.401583,
+          "lower": 0.3782,
+          "upper": 0.425,
+          "n": 758
+        },
+        "doc_precision@5: access control minus every version": {
+          "unit": "share",
+          "value": 0.358575,
+          "lower": 0.3308,
+          "upper": 0.3856,
+          "n": 758
+        }
+      },
+      "semantic original": {
+        "doc_recall@10: access control": {
+          "unit": "share",
+          "value": 0.957784,
+          "n": 758
+        },
+        "doc_recall@10: newest version only": {
+          "unit": "share",
+          "value": 0.477573,
+          "n": 758
+        },
+        "doc_recall@10: every version": {
+          "unit": "share",
+          "value": 0.364116,
+          "n": 758
+        },
+        "doc_recall@10: access control minus newest version": {
+          "unit": "share",
+          "value": 0.480211,
+          "lower": 0.4396,
+          "upper": 0.5215,
+          "n": 758
+        },
+        "doc_recall@10: access control minus every version": {
+          "unit": "share",
+          "value": 0.593668,
+          "lower": 0.5523,
+          "upper": 0.6346,
+          "n": 758
+        },
+        "evidence_recall@10: access control": {
+          "unit": "share",
+          "value": 0.647757,
+          "n": 758
+        },
+        "evidence_recall@10: newest version only": {
+          "unit": "share",
+          "value": 0.222955,
+          "n": 758
+        },
+        "evidence_recall@10: every version": {
+          "unit": "share",
+          "value": 0.170185,
+          "n": 758
+        },
+        "evidence_recall@10: access control minus newest version": {
+          "unit": "share",
+          "value": 0.424802,
+          "lower": 0.3839,
+          "upper": 0.4664,
+          "n": 758
+        },
+        "evidence_recall@10: access control minus every version": {
+          "unit": "share",
+          "value": 0.477573,
+          "lower": 0.4363,
+          "upper": 0.5178,
+          "n": 758
+        },
+        "doc_precision@5: access control": {
+          "unit": "share",
+          "value": 0.496306,
+          "n": 758
+        },
+        "doc_precision@5: newest version only": {
+          "unit": "share",
+          "value": 0.08496,
+          "n": 758
+        },
+        "doc_precision@5: every version": {
+          "unit": "share",
+          "value": 0.10343,
+          "n": 758
+        },
+        "doc_precision@5: access control minus newest version": {
+          "unit": "share",
+          "value": 0.411346,
+          "lower": 0.3883,
+          "upper": 0.4351,
+          "n": 758
+        },
+        "doc_precision@5: access control minus every version": {
+          "unit": "share",
+          "value": 0.392876,
+          "lower": 0.3674,
+          "upper": 0.4198,
+          "n": 758
+        }
+      },
+      "keyword paraphrased": {
+        "doc_recall@10: access control": {
+          "unit": "share",
+          "value": 0.948549,
+          "n": 2274
+        },
+        "doc_recall@10: newest version only": {
+          "unit": "share",
+          "value": 0.506157,
+          "n": 2274
+        },
+        "doc_recall@10: every version": {
+          "unit": "share",
+          "value": 0.416447,
+          "n": 2274
+        },
+        "doc_recall@10: access control minus newest version": {
+          "unit": "share",
+          "value": 0.442392,
+          "lower": 0.4124,
+          "upper": 0.4711,
+          "n": 2274
+        },
+        "doc_recall@10: access control minus every version": {
+          "unit": "share",
+          "value": 0.532102,
+          "lower": 0.5022,
+          "upper": 0.5609,
+          "n": 2274
+        },
+        "evidence_recall@10: access control": {
+          "unit": "share",
+          "value": 0.846526,
+          "n": 2274
+        },
+        "evidence_recall@10: newest version only": {
+          "unit": "share",
+          "value": 0.42788,
+          "n": 2274
+        },
+        "evidence_recall@10: every version": {
+          "unit": "share",
+          "value": 0.353122,
+          "n": 2274
+        },
+        "evidence_recall@10: access control minus newest version": {
+          "unit": "share",
+          "value": 0.418646,
+          "lower": 0.3899,
+          "upper": 0.4482,
+          "n": 2274
+        },
+        "evidence_recall@10: access control minus every version": {
+          "unit": "share",
+          "value": 0.493404,
+          "lower": 0.4639,
+          "upper": 0.5231,
+          "n": 2274
+        },
+        "doc_precision@5: access control": {
+          "unit": "share",
+          "value": 0.437555,
+          "n": 2274
+        },
+        "doc_precision@5: newest version only": {
+          "unit": "share",
+          "value": 0.108355,
+          "n": 2274
+        },
+        "doc_precision@5: every version": {
+          "unit": "share",
+          "value": 0.146086,
+          "n": 2274
+        },
+        "doc_precision@5: access control minus newest version": {
+          "unit": "share",
+          "value": 0.3292,
+          "lower": 0.3123,
+          "upper": 0.3452,
+          "n": 2274
+        },
+        "doc_precision@5: access control minus every version": {
+          "unit": "share",
+          "value": 0.291469,
+          "lower": 0.2725,
+          "upper": 0.3107,
+          "n": 2274
+        }
+      },
+      "hybrid paraphrased": {
+        "doc_recall@10: access control": {
+          "unit": "share",
+          "value": 0.96482,
+          "n": 2274
+        },
+        "doc_recall@10: newest version only": {
+          "unit": "share",
+          "value": 0.580475,
+          "n": 2274
+        },
+        "doc_recall@10: every version": {
+          "unit": "share",
+          "value": 0.475374,
+          "n": 2274
+        },
+        "doc_recall@10: access control minus newest version": {
+          "unit": "share",
+          "value": 0.384345,
+          "lower": 0.3525,
+          "upper": 0.4161,
+          "n": 2274
+        },
+        "doc_recall@10: access control minus every version": {
+          "unit": "share",
+          "value": 0.489446,
+          "lower": 0.4572,
+          "upper": 0.5208,
+          "n": 2274
+        },
+        "evidence_recall@10: access control": {
+          "unit": "share",
+          "value": 0.824099,
+          "n": 2274
+        },
+        "evidence_recall@10: newest version only": {
+          "unit": "share",
+          "value": 0.439314,
+          "n": 2274
+        },
+        "evidence_recall@10: every version": {
+          "unit": "share",
+          "value": 0.351363,
+          "n": 2274
+        },
+        "evidence_recall@10: access control minus newest version": {
+          "unit": "share",
+          "value": 0.384785,
+          "lower": 0.3518,
+          "upper": 0.4173,
+          "n": 2274
+        },
+        "evidence_recall@10: access control minus every version": {
+          "unit": "share",
+          "value": 0.472735,
+          "lower": 0.4388,
+          "upper": 0.5049,
+          "n": 2274
+        },
+        "doc_precision@5: access control": {
+          "unit": "share",
+          "value": 0.524626,
+          "n": 2274
+        },
+        "doc_precision@5: newest version only": {
+          "unit": "share",
+          "value": 0.121548,
+          "n": 2274
+        },
+        "doc_precision@5: every version": {
+          "unit": "share",
+          "value": 0.151275,
+          "n": 2274
+        },
+        "doc_precision@5: access control minus newest version": {
+          "unit": "share",
+          "value": 0.403078,
+          "lower": 0.3851,
+          "upper": 0.4216,
+          "n": 2274
+        },
+        "doc_precision@5: access control minus every version": {
+          "unit": "share",
+          "value": 0.373351,
+          "lower": 0.3531,
+          "upper": 0.3939,
+          "n": 2274
+        }
+      },
+      "semantic paraphrased": {
+        "doc_recall@10: access control": {
+          "unit": "share",
+          "value": 0.94591,
+          "n": 2274
+        },
+        "doc_recall@10: newest version only": {
+          "unit": "share",
+          "value": 0.441073,
+          "n": 2274
+        },
+        "doc_recall@10: every version": {
+          "unit": "share",
+          "value": 0.343448,
+          "n": 2274
+        },
+        "doc_recall@10: access control minus newest version": {
+          "unit": "share",
+          "value": 0.504837,
+          "lower": 0.4737,
+          "upper": 0.533,
+          "n": 2274
+        },
+        "doc_recall@10: access control minus every version": {
+          "unit": "share",
+          "value": 0.602463,
+          "lower": 0.5706,
+          "upper": 0.6312,
+          "n": 2274
+        },
+        "evidence_recall@10: access control": {
+          "unit": "share",
+          "value": 0.648637,
+          "n": 2274
+        },
+        "evidence_recall@10: newest version only": {
+          "unit": "share",
+          "value": 0.198329,
+          "n": 2274
+        },
+        "evidence_recall@10: every version": {
+          "unit": "share",
+          "value": 0.165787,
+          "n": 2274
+        },
+        "evidence_recall@10: access control minus newest version": {
+          "unit": "share",
+          "value": 0.450308,
+          "lower": 0.4188,
+          "upper": 0.4815,
+          "n": 2274
+        },
+        "evidence_recall@10: access control minus every version": {
+          "unit": "share",
+          "value": 0.48285,
+          "lower": 0.4494,
+          "upper": 0.5144,
+          "n": 2274
+        },
+        "doc_precision@5: access control": {
+          "unit": "share",
+          "value": 0.479332,
+          "n": 2274
+        },
+        "doc_precision@5: newest version only": {
+          "unit": "share",
+          "value": 0.080563,
+          "n": 2274
+        },
+        "doc_precision@5: every version": {
+          "unit": "share",
+          "value": 0.091733,
+          "n": 2274
+        },
+        "doc_precision@5: access control minus newest version": {
+          "unit": "share",
+          "value": 0.398769,
+          "lower": 0.3792,
+          "upper": 0.4191,
+          "n": 2274
+        },
+        "doc_precision@5: access control minus every version": {
+          "unit": "share",
+          "value": 0.387599,
+          "lower": 0.3661,
+          "upper": 0.4095,
+          "n": 2274
+        }
+      },
+      "size x1": {
+        "median passages searched: access control": {
+          "unit": "passages",
+          "value": 783
+        },
+        "median passages searched: newest version only": {
+          "unit": "passages",
+          "value": 29753
+        }
+      }
+    },
+    "regulations": {
+      "keyword original": {
+        "doc_recall@10: access control": {
+          "unit": "share",
+          "value": 0.99005,
+          "n": 402
+        },
+        "doc_recall@10: newest version only": {
+          "unit": "share",
+          "value": 0.955224,
+          "n": 402
+        },
+        "doc_recall@10: every version": {
+          "unit": "share",
+          "value": 0.900498,
+          "n": 402
+        },
+        "doc_recall@10: access control minus newest version": {
+          "unit": "share",
+          "value": 0.034826,
+          "lower": 0.0123,
+          "upper": 0.0627,
+          "n": 402
+        },
+        "doc_recall@10: access control minus every version": {
+          "unit": "share",
+          "value": 0.089552,
+          "lower": 0.0536,
+          "upper": 0.1291,
+          "n": 402
+        },
+        "evidence_recall@10: access control": {
+          "unit": "share",
+          "value": 0.81592,
+          "n": 402
+        },
+        "evidence_recall@10: newest version only": {
+          "unit": "share",
+          "value": 0.661692,
+          "n": 402
+        },
+        "evidence_recall@10: every version": {
+          "unit": "share",
+          "value": 0.504975,
+          "n": 402
+        },
+        "evidence_recall@10: access control minus newest version": {
+          "unit": "share",
+          "value": 0.154229,
+          "lower": 0.107,
+          "upper": 0.2041,
+          "n": 402
+        },
+        "evidence_recall@10: access control minus every version": {
+          "unit": "share",
+          "value": 0.310945,
+          "lower": 0.2487,
+          "upper": 0.3707,
+          "n": 402
+        },
+        "doc_precision@5: access control": {
+          "unit": "share",
+          "value": 0.580597,
+          "n": 402
+        },
+        "doc_precision@5: newest version only": {
+          "unit": "share",
+          "value": 0.375124,
+          "n": 402
+        },
+        "doc_precision@5: every version": {
+          "unit": "share",
+          "value": 0.446269,
+          "n": 402
+        },
+        "doc_precision@5: access control minus newest version": {
+          "unit": "share",
+          "value": 0.205473,
+          "lower": 0.1794,
+          "upper": 0.2351,
+          "n": 402
+        },
+        "doc_precision@5: access control minus every version": {
+          "unit": "share",
+          "value": 0.134328,
+          "lower": 0.0955,
+          "upper": 0.1762,
+          "n": 402
+        }
+      },
+      "hybrid original": {
+        "doc_recall@10: access control": {
+          "unit": "share",
+          "value": 0.962687,
+          "n": 402
+        },
+        "doc_recall@10: newest version only": {
+          "unit": "share",
+          "value": 0.833333,
+          "n": 402
+        },
+        "doc_recall@10: every version": {
+          "unit": "share",
+          "value": 0.751244,
+          "n": 402
+        },
+        "doc_recall@10: access control minus newest version": {
+          "unit": "share",
+          "value": 0.129353,
+          "lower": 0.0838,
+          "upper": 0.1782,
+          "n": 402
+        },
+        "doc_recall@10: access control minus every version": {
+          "unit": "share",
+          "value": 0.211443,
+          "lower": 0.1527,
+          "upper": 0.2739,
+          "n": 402
+        },
+        "evidence_recall@10: access control": {
+          "unit": "share",
+          "value": 0.741294,
+          "n": 402
+        },
+        "evidence_recall@10: newest version only": {
+          "unit": "share",
+          "value": 0.524876,
+          "n": 402
+        },
+        "evidence_recall@10: every version": {
+          "unit": "share",
+          "value": 0.415423,
+          "n": 402
+        },
+        "evidence_recall@10: access control minus newest version": {
+          "unit": "share",
+          "value": 0.216418,
+          "lower": 0.1588,
+          "upper": 0.275,
+          "n": 402
+        },
+        "evidence_recall@10: access control minus every version": {
+          "unit": "share",
+          "value": 0.325871,
+          "lower": 0.2642,
+          "upper": 0.3907,
+          "n": 402
+        },
+        "doc_precision@5: access control": {
+          "unit": "share",
+          "value": 0.485572,
+          "n": 402
+        },
+        "doc_precision@5: newest version only": {
+          "unit": "share",
+          "value": 0.242289,
+          "n": 402
+        },
+        "doc_precision@5: every version": {
+          "unit": "share",
+          "value": 0.30199,
+          "n": 402
+        },
+        "doc_precision@5: access control minus newest version": {
+          "unit": "share",
+          "value": 0.243284,
+          "lower": 0.2103,
+          "upper": 0.2764,
+          "n": 402
+        },
+        "doc_precision@5: access control minus every version": {
+          "unit": "share",
+          "value": 0.183582,
+          "lower": 0.1427,
+          "upper": 0.2254,
+          "n": 402
+        }
+      },
+      "semantic original": {
+        "doc_recall@10: access control": {
+          "unit": "share",
+          "value": 0.828358,
+          "n": 402
+        },
+        "doc_recall@10: newest version only": {
+          "unit": "share",
+          "value": 0.512438,
+          "n": 402
+        },
+        "doc_recall@10: every version": {
+          "unit": "share",
+          "value": 0.427861,
+          "n": 402
+        },
+        "doc_recall@10: access control minus newest version": {
+          "unit": "share",
+          "value": 0.31592,
+          "lower": 0.2537,
+          "upper": 0.3778,
+          "n": 402
+        },
+        "doc_recall@10: access control minus every version": {
+          "unit": "share",
+          "value": 0.400498,
+          "lower": 0.3358,
+          "upper": 0.4635,
+          "n": 402
+        },
+        "evidence_recall@10: access control": {
+          "unit": "share",
+          "value": 0.495025,
+          "n": 402
+        },
+        "evidence_recall@10: newest version only": {
+          "unit": "share",
+          "value": 0.28607,
+          "n": 402
+        },
+        "evidence_recall@10: every version": {
+          "unit": "share",
+          "value": 0.20398,
+          "n": 402
+        },
+        "evidence_recall@10: access control minus newest version": {
+          "unit": "share",
+          "value": 0.208955,
+          "lower": 0.1583,
+          "upper": 0.2629,
+          "n": 402
+        },
+        "evidence_recall@10: access control minus every version": {
+          "unit": "share",
+          "value": 0.291045,
+          "lower": 0.2323,
+          "upper": 0.3499,
+          "n": 402
+        },
+        "doc_precision@5: access control": {
+          "unit": "share",
+          "value": 0.279602,
+          "n": 402
+        },
+        "doc_precision@5: newest version only": {
+          "unit": "share",
+          "value": 0.109453,
+          "n": 402
+        },
+        "doc_precision@5: every version": {
+          "unit": "share",
+          "value": 0.128856,
+          "n": 402
+        },
+        "doc_precision@5: access control minus newest version": {
+          "unit": "share",
+          "value": 0.170149,
+          "lower": 0.1428,
+          "upper": 0.199,
+          "n": 402
+        },
+        "doc_precision@5: access control minus every version": {
+          "unit": "share",
+          "value": 0.150746,
+          "lower": 0.1187,
+          "upper": 0.1843,
+          "n": 402
+        }
+      },
+      "keyword paraphrased": {
+        "doc_recall@10: access control": {
+          "unit": "share",
+          "value": 0.988391,
+          "n": 1206
+        },
+        "doc_recall@10: newest version only": {
+          "unit": "share",
+          "value": 0.947761,
+          "n": 1206
+        },
+        "doc_recall@10: every version": {
+          "unit": "share",
+          "value": 0.899668,
+          "n": 1206
+        },
+        "doc_recall@10: access control minus newest version": {
+          "unit": "share",
+          "value": 0.04063,
+          "lower": 0.0267,
+          "upper": 0.0551,
+          "n": 1206
+        },
+        "doc_recall@10: access control minus every version": {
+          "unit": "share",
+          "value": 0.088723,
+          "lower": 0.0643,
+          "upper": 0.1139,
+          "n": 1206
+        },
+        "evidence_recall@10: access control": {
+          "unit": "share",
+          "value": 0.820066,
+          "n": 1206
+        },
+        "evidence_recall@10: newest version only": {
+          "unit": "share",
+          "value": 0.636816,
+          "n": 1206
+        },
+        "evidence_recall@10: every version": {
+          "unit": "share",
+          "value": 0.474295,
+          "n": 1206
+        },
+        "evidence_recall@10: access control minus newest version": {
+          "unit": "share",
+          "value": 0.18325,
+          "lower": 0.1492,
+          "upper": 0.2158,
+          "n": 1206
+        },
+        "evidence_recall@10: access control minus every version": {
+          "unit": "share",
+          "value": 0.345771,
+          "lower": 0.2996,
+          "upper": 0.3923,
+          "n": 1206
+        },
+        "doc_precision@5: access control": {
+          "unit": "share",
+          "value": 0.6199,
+          "n": 1206
+        },
+        "doc_precision@5: newest version only": {
+          "unit": "share",
+          "value": 0.372139,
+          "n": 1206
+        },
+        "doc_precision@5: every version": {
+          "unit": "share",
+          "value": 0.44063,
+          "n": 1206
+        },
+        "doc_precision@5: access control minus newest version": {
+          "unit": "share",
+          "value": 0.247761,
+          "lower": 0.2284,
+          "upper": 0.2673,
+          "n": 1206
+        },
+        "doc_precision@5: access control minus every version": {
+          "unit": "share",
+          "value": 0.17927,
+          "lower": 0.152,
+          "upper": 0.209,
+          "n": 1206
+        }
+      },
+      "hybrid paraphrased": {
+        "doc_recall@10: access control": {
+          "unit": "share",
+          "value": 0.945274,
+          "n": 1206
+        },
+        "doc_recall@10: newest version only": {
+          "unit": "share",
+          "value": 0.825041,
+          "n": 1206
+        },
+        "doc_recall@10: every version": {
+          "unit": "share",
+          "value": 0.776949,
+          "n": 1206
+        },
+        "doc_recall@10: access control minus newest version": {
+          "unit": "share",
+          "value": 0.120232,
+          "lower": 0.0928,
+          "upper": 0.1501,
+          "n": 1206
+        },
+        "doc_recall@10: access control minus every version": {
+          "unit": "share",
+          "value": 0.168325,
+          "lower": 0.1346,
+          "upper": 0.2055,
+          "n": 1206
+        },
+        "evidence_recall@10: access control": {
+          "unit": "share",
+          "value": 0.762023,
+          "n": 1206
+        },
+        "evidence_recall@10: newest version only": {
+          "unit": "share",
+          "value": 0.526534,
+          "n": 1206
+        },
+        "evidence_recall@10: every version": {
+          "unit": "share",
+          "value": 0.429519,
+          "n": 1206
+        },
+        "evidence_recall@10: access control minus newest version": {
+          "unit": "share",
+          "value": 0.235489,
+          "lower": 0.1962,
+          "upper": 0.2765,
+          "n": 1206
+        },
+        "evidence_recall@10: access control minus every version": {
+          "unit": "share",
+          "value": 0.332504,
+          "lower": 0.2871,
+          "upper": 0.3793,
+          "n": 1206
+        },
+        "doc_precision@5: access control": {
+          "unit": "share",
+          "value": 0.526368,
+          "n": 1206
+        },
+        "doc_precision@5: newest version only": {
+          "unit": "share",
+          "value": 0.254063,
+          "n": 1206
+        },
+        "doc_precision@5: every version": {
+          "unit": "share",
+          "value": 0.312272,
+          "n": 1206
+        },
+        "doc_precision@5: access control minus newest version": {
+          "unit": "share",
+          "value": 0.272305,
+          "lower": 0.2486,
+          "upper": 0.2964,
+          "n": 1206
+        },
+        "doc_precision@5: access control minus every version": {
+          "unit": "share",
+          "value": 0.214096,
+          "lower": 0.1826,
+          "upper": 0.2453,
+          "n": 1206
+        }
+      },
+      "semantic paraphrased": {
+        "doc_recall@10: access control": {
+          "unit": "share",
+          "value": 0.796849,
+          "n": 1206
+        },
+        "doc_recall@10: newest version only": {
+          "unit": "share",
+          "value": 0.528192,
+          "n": 1206
+        },
+        "doc_recall@10: every version": {
+          "unit": "share",
+          "value": 0.455224,
+          "n": 1206
+        },
+        "doc_recall@10: access control minus newest version": {
+          "unit": "share",
+          "value": 0.268657,
+          "lower": 0.231,
+          "upper": 0.3086,
+          "n": 1206
+        },
+        "doc_recall@10: access control minus every version": {
+          "unit": "share",
+          "value": 0.341625,
+          "lower": 0.2973,
+          "upper": 0.387,
+          "n": 1206
+        },
+        "evidence_recall@10: access control": {
+          "unit": "share",
+          "value": 0.513267,
+          "n": 1206
+        },
+        "evidence_recall@10: newest version only": {
+          "unit": "share",
+          "value": 0.300166,
+          "n": 1206
+        },
+        "evidence_recall@10: every version": {
+          "unit": "share",
+          "value": 0.229685,
+          "n": 1206
+        },
+        "evidence_recall@10: access control minus newest version": {
+          "unit": "share",
+          "value": 0.213101,
+          "lower": 0.1781,
+          "upper": 0.2494,
+          "n": 1206
+        },
+        "evidence_recall@10: access control minus every version": {
+          "unit": "share",
+          "value": 0.283582,
+          "lower": 0.2421,
+          "upper": 0.3251,
+          "n": 1206
+        },
+        "doc_precision@5: access control": {
+          "unit": "share",
+          "value": 0.286401,
+          "n": 1206
+        },
+        "doc_precision@5: newest version only": {
+          "unit": "share",
+          "value": 0.119071,
+          "n": 1206
+        },
+        "doc_precision@5: every version": {
+          "unit": "share",
+          "value": 0.14859,
+          "n": 1206
+        },
+        "doc_precision@5: access control minus newest version": {
+          "unit": "share",
+          "value": 0.16733,
+          "lower": 0.148,
+          "upper": 0.188,
+          "n": 1206
+        },
+        "doc_precision@5: access control minus every version": {
+          "unit": "share",
+          "value": 0.137811,
+          "lower": 0.1131,
+          "upper": 0.1633,
+          "n": 1206
+        }
+      }
+    },
+    "both groups": {
+      "hybrid original size x1 (primary)": {
+        "doc_recall@10: access control": {
+          "unit": "share",
+          "value": 0.97069,
+          "n": 1160
+        },
+        "doc_recall@10: newest version only": {
+          "unit": "share",
+          "value": 0.724138,
+          "n": 1160
+        },
+        "doc_recall@10: every version": {
+          "unit": "share",
+          "value": 0.615517,
+          "n": 1160
+        },
+        "doc_recall@10: access control minus newest version": {
+          "unit": "share",
+          "value": 0.246552,
+          "lower": 0.2161,
+          "upper": 0.2785,
+          "n": 1160
+        },
+        "doc_recall@10: access control minus every version": {
+          "unit": "share",
+          "value": 0.355172,
+          "lower": 0.3196,
+          "upper": 0.3908,
+          "n": 1160
+        },
+        "unique questions": {
+          "unit": "count",
+          "value": 824
+        }
+      },
+      "hybrid original with the 7 audit-failed questions": {
+        "doc_recall@10: access control minus newest version": {
+          "unit": "share",
+          "value": 0.2479,
+          "lower": 0.2157,
+          "upper": 0.2804,
+          "n": 1170
+        },
+        "doc_recall@10: access control minus every version": {
+          "unit": "share",
+          "value": 0.3556,
+          "lower": 0.321,
+          "upper": 0.3915,
+          "n": 1170
+        },
+        "unique questions": {
+          "unit": "count",
+          "value": 830
+        }
+      },
+      "hybrid original worst-case label error": {
+        "questions removed (newest version)": {
+          "unit": "count",
+          "value": 34,
+          "of": 824
+        },
+        "doc_recall@10: access control minus newest version after removal (lowest)": {
+          "unit": "share",
+          "value": 0.1996,
+          "n": 824
+        },
+        "questions removed (every version)": {
+          "unit": "count",
+          "value": 34,
+          "of": 824
+        },
+        "doc_recall@10: access control minus every version after removal (lowest)": {
+          "unit": "share",
+          "value": 0.315,
+          "n": 824
+        }
+      },
+      "hybrid original size x3": {
+        "doc_recall@10: access control": {
+          "unit": "share",
+          "value": 0.894828,
+          "n": 1160
+        },
+        "doc_recall@10: newest version only": {
+          "unit": "share",
+          "value": 0.612931,
+          "n": 1160
+        },
+        "doc_recall@10: every version": {
+          "unit": "share",
+          "value": 0.562931,
+          "n": 1160
+        },
+        "doc_recall@10: access control minus newest version": {
+          "unit": "share",
+          "value": 0.281897,
+          "lower": 0.2493,
+          "upper": 0.3161,
+          "n": 1160
+        },
+        "doc_recall@10: access control minus every version": {
+          "unit": "share",
+          "value": 0.331897,
+          "lower": 0.2968,
+          "upper": 0.369,
+          "n": 1160
+        }
+      },
+      "hybrid original size x10": {
+        "doc_recall@10: access control": {
+          "unit": "share",
+          "value": 0.809483,
+          "n": 1160
+        },
+        "doc_recall@10: newest version only": {
+          "unit": "share",
+          "value": 0.573276,
+          "n": 1160
+        },
+        "doc_recall@10: every version": {
+          "unit": "share",
+          "value": 0.509483,
+          "n": 1160
+        },
+        "doc_recall@10: access control minus newest version": {
+          "unit": "share",
+          "value": 0.236207,
+          "lower": 0.2038,
+          "upper": 0.2703,
+          "n": 1160
+        },
+        "doc_recall@10: access control minus every version": {
+          "unit": "share",
+          "value": 0.3,
+          "lower": 0.2659,
+          "upper": 0.3351,
+          "n": 1160
+        }
+      },
+      "all modes and forms size x1": {
+        "results outside the asker visible set": {
+          "unit": "count",
+          "value": 0,
+          "of": 847091
+        },
+        "askers whose visible set equals the oracle": {
+          "unit": "count",
+          "value": 79,
+          "of": 79
+        }
+      },
+      "all modes and forms size x3": {
+        "results outside the asker visible set": {
+          "unit": "count",
+          "value": 0,
+          "of": 871064
+        },
+        "askers whose visible set equals the oracle": {
+          "unit": "count",
+          "value": 79,
+          "of": 79
+        }
+      },
+      "all modes and forms size x10": {
+        "results outside the asker visible set": {
+          "unit": "count",
+          "value": 0,
+          "of": 892356
+        },
+        "askers whose visible set equals the oracle": {
+          "unit": "count",
+          "value": 79,
+          "of": 79
+        }
+      },
+      "size x1": {
+        "median passages searched: access control": {
+          "unit": "passages",
+          "value": 937
+        },
+        "median passages searched: every version": {
+          "unit": "passages",
+          "value": 76156
+        }
+      },
+      "hybrid original and paraphrased": {
+        "every version: queries with an unreadable document or version in the top 10": {
+          "unit": "count",
+          "value": 4640,
+          "of": 4640
+        }
+      },
+      "keyword original and paraphrased": {
+        "every version: queries with an unreadable document or version in the top 10": {
+          "unit": "count",
+          "value": 4640,
+          "of": 4640
+        }
+      },
+      "semantic original and paraphrased": {
+        "every version: queries with an unreadable document or version in the top 10": {
+          "unit": "count",
+          "value": 4640,
+          "of": 4640
+        }
+      }
+    },
+    "question audit": {
+      "questions failing the audit": {
+        "unit": "count",
+        "value": 7,
+        "of": 400
+      },
+      "failure rate (exact Clopper-Pearson interval)": {
+        "unit": "share",
+        "value": 0.0175,
+        "lower": 0.0071,
+        "upper": 0.0357,
+        "n": 400
+      },
+      "failure rate weighted by stratum": {
+        "unit": "share",
+        "value": 0.0238,
+        "lower": 0.0075,
+        "upper": 0.0401,
+        "n": 400
+      },
+      "questions in the set": {
+        "unit": "count",
+        "value": 1066
+      },
+      "questions listed as not to be drawn": {
+        "unit": "count",
+        "value": 362
+      },
+      "questions not drawn, in the set": {
+        "unit": "count",
+        "value": 352,
+        "of": 1066
+      },
+      "questions in the pool": {
+        "unit": "count",
+        "value": 714,
+        "of": 1066
+      },
+      "questions audited": {
+        "unit": "count",
+        "value": 400,
+        "of": 714
+      },
+      "questions audited: pass": {
+        "unit": "count",
+        "value": 393,
+        "of": 400
+      }
+    }
+  }
+}

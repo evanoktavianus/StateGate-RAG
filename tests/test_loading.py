@@ -78,7 +78,7 @@ def test_unknown_requirement_and_bad_pass():
         )
     )
     assert any("unknown requirement type 'telepathy'" in p for p in found)
-    assert any("`pass` must be `any`, `all` or a whole number" in p for p in found)
+    assert any("`pass` must be `any`, `all`, `majority` or a whole number" in p for p in found)
 
 
 def test_access_rule_checks():
@@ -199,7 +199,7 @@ def test_every_shipped_workflow_follows_the_upload_rule():
 
 
 def test_an_access_rule_may_carry_guidance_and_it_must_be_text():
-    good = Machine.from_dict(mk(a={"access": [{"who": "author", "guidance": "for authors"}, {"who": "anyone"}]}))
+    good = Machine.from_dict(mk(a={"access": [{"who": "author", "serve": "latest", "guidance": "for authors"}, {"who": "anyone", "serve": "latest"}]}))
     assert [r.guidance for r in good.access_rules("a")] == ["for authors", None]
     found = problems(mk(a={"access": [{"who": "author", "guidance": 5}]}))
     assert any("`guidance` is text, got 5" in p for p in found)

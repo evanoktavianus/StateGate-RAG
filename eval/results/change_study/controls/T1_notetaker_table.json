@@ -1,0 +1,14 @@
+{"states": ["draft", "circulated", "approved"],
+ "reads": [
+  {"state": "draft", "persons": ["sec"], "open": "latest", "find": "latest", "guidance": "Draft minutes; not circulated."},
+  {"state": "circulated", "persons": ["sec", "chair", "p1", "p2"], "open": "asof:circulated", "find": "asof:circulated", "guidance": "Circulated for correction; not approved."},
+  {"state": "approved", "persons": ["sec", "chair", "p1", "p2", "UNIT:U1"], "open": "asof:approved", "find": "asof:approved", "guidance": "none"}],
+ "actions": [
+  {"state": "draft", "action": "upload", "persons": ["sec"], "to": "draft", "entries": "version"},
+  {"state": "draft", "action": "circulate", "persons": ["sec"], "to": "circulated"},
+  {"state": "circulated", "action": "correct", "persons": ["chair", "p1", "p2"], "to": "draft"},
+  {"state": "circulated", "action": "approve", "persons": ["chair"], "to": "approved"}],
+ "slots": [
+  {"state": "create", "slot": "notetaker", "from": ["UNIT:U1"], "min": 1, "max": 1, "odd": false},
+  {"state": "create", "slot": "participants", "from": ["ORG:O1"], "min": 1, "max": null, "odd": false}],
+ "create": {"persons": ["POS:leadership"], "result": "to:draft|version;asg:notetaker=sec;asg:participants=p1,p2"}}

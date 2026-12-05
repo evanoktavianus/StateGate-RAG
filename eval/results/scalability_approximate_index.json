@@ -1,0 +1,423 @@
+{
+  "study": "scalability: approximate vector index",
+  "setup": {
+    "index": "HNSW (pgvector), cosine distance, one index over the passages of each unit",
+    "m": 16,
+    "ef_construction": 64,
+    "pgvector": "0.8.7",
+    "postgresql": "18.6",
+    "request_pairs": 120,
+    "questions": 95,
+    "askers": 98,
+    "rows_asked": 10,
+    "passes": 3,
+    "hnsw_max_scan_tuples": 20000,
+    "statement": "the store's filtered semantic statement without the order by row number, sent to the database directly",
+    "exact_search": "the store's own statement on the same pairs; a row with the tenth exact score counts",
+    "interval": "95%, bootstrap of 2000 resamples of whole questions and of whole askers, the wider one"
+  },
+  "collections": [
+    {
+      "documents": 1280,
+      "passages": 46537
+    },
+    {
+      "documents": 3840,
+      "passages": 135827
+    },
+    {
+      "documents": 12800,
+      "passages": 449017
+    }
+  ],
+  "results": {
+    "1280": {
+      "index left to the planner, ef_search 40": {
+        "share of the exact top ten returned, semantic search": {
+          "unit": "share",
+          "value": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "n": 120
+        },
+        "rows of the exact top ten returned, semantic search": {
+          "unit": "count",
+          "value": 1200,
+          "of": 1200
+        },
+        "unit searches that used the index": {
+          "unit": "count",
+          "value": 0,
+          "of": 1560
+        },
+        "mean rows returned of the ten asked, units where the asker may read under 1% of the passages": {
+          "unit": "rows",
+          "value": 9.5,
+          "n": 360
+        }
+      },
+      "index forced, ef_search 40": {
+        "share of the exact top ten returned, semantic search": {
+          "unit": "share",
+          "value": 0.758333,
+          "lower": 0.6992,
+          "upper": 0.809402,
+          "n": 120
+        },
+        "rows of the exact top ten returned, semantic search": {
+          "unit": "count",
+          "value": 910,
+          "of": 1200
+        },
+        "unit searches that used the index": {
+          "unit": "count",
+          "value": 1560,
+          "of": 1560
+        },
+        "mean rows returned of the ten asked, units where the asker may read under 1% of the passages": {
+          "unit": "rows",
+          "value": 0.136111,
+          "n": 360
+        }
+      },
+      "index forced, ef_search 400": {
+        "share of the exact top ten returned, semantic search": {
+          "unit": "share",
+          "value": 1.0,
+          "lower": 1.0,
+          "upper": 1.0,
+          "n": 120
+        },
+        "rows of the exact top ten returned, semantic search": {
+          "unit": "count",
+          "value": 1200,
+          "of": 1200
+        },
+        "unit searches that used the index": {
+          "unit": "count",
+          "value": 1560,
+          "of": 1560
+        },
+        "mean rows returned of the ten asked, units where the asker may read under 1% of the passages": {
+          "unit": "rows",
+          "value": 1.294444,
+          "n": 360
+        }
+      },
+      "index forced, ef_search 40, iterative scan (strict order)": {
+        "share of the exact top ten returned, semantic search": {
+          "unit": "share",
+          "value": 0.931667,
+          "lower": 0.910256,
+          "upper": 0.950769,
+          "n": 120
+        },
+        "rows of the exact top ten returned, semantic search": {
+          "unit": "count",
+          "value": 1118,
+          "of": 1200
+        },
+        "unit searches that used the index": {
+          "unit": "count",
+          "value": 1560,
+          "of": 1560
+        },
+        "mean rows returned of the ten asked, units where the asker may read under 1% of the passages": {
+          "unit": "rows",
+          "value": 9.466667,
+          "n": 360
+        }
+      },
+      "index over only the passages the asker may read, forced, ef_search 40": {
+        "share of the exact top ten returned, semantic search": {
+          "unit": "share",
+          "value": 0.996667,
+          "lower": 0.993162,
+          "upper": 0.9992,
+          "n": 120
+        },
+        "rows of the exact top ten returned, semantic search": {
+          "unit": "count",
+          "value": 1196,
+          "of": 1200
+        },
+        "unit searches that used the index": {
+          "unit": "count",
+          "value": 1560,
+          "of": 1560
+        }
+      }
+    },
+    "3840": {
+      "index left to the planner, ef_search 40": {
+        "share of the exact top ten returned, semantic search": {
+          "unit": "share",
+          "value": 0.8225,
+          "lower": 0.765517,
+          "upper": 0.87265,
+          "n": 120
+        },
+        "rows of the exact top ten returned, semantic search": {
+          "unit": "count",
+          "value": 987,
+          "of": 1200
+        },
+        "unit searches that used the index": {
+          "unit": "count",
+          "value": 470,
+          "of": 1560
+        },
+        "mean rows returned of the ten asked, units where the asker may read under 1% of the passages": {
+          "unit": "rows",
+          "value": 10.0,
+          "n": 360
+        }
+      },
+      "index forced, ef_search 40": {
+        "share of the exact top ten returned, semantic search": {
+          "unit": "share",
+          "value": 0.786667,
+          "lower": 0.726364,
+          "upper": 0.8416,
+          "n": 120
+        },
+        "rows of the exact top ten returned, semantic search": {
+          "unit": "count",
+          "value": 944,
+          "of": 1200
+        },
+        "unit searches that used the index": {
+          "unit": "count",
+          "value": 1560,
+          "of": 1560
+        },
+        "mean rows returned of the ten asked, units where the asker may read under 1% of the passages": {
+          "unit": "rows",
+          "value": 0.219444,
+          "n": 360
+        }
+      },
+      "index forced, ef_search 400": {
+        "share of the exact top ten returned, semantic search": {
+          "unit": "share",
+          "value": 0.9975,
+          "lower": 0.992982,
+          "upper": 1.0,
+          "n": 120
+        },
+        "rows of the exact top ten returned, semantic search": {
+          "unit": "count",
+          "value": 1197,
+          "of": 1200
+        },
+        "unit searches that used the index": {
+          "unit": "count",
+          "value": 1560,
+          "of": 1560
+        },
+        "mean rows returned of the ten asked, units where the asker may read under 1% of the passages": {
+          "unit": "rows",
+          "value": 1.613889,
+          "n": 360
+        }
+      },
+      "index forced, ef_search 40, iterative scan (strict order)": {
+        "share of the exact top ten returned, semantic search": {
+          "unit": "share",
+          "value": 0.905,
+          "lower": 0.859836,
+          "upper": 0.941322,
+          "n": 120
+        },
+        "rows of the exact top ten returned, semantic search": {
+          "unit": "count",
+          "value": 1086,
+          "of": 1200
+        },
+        "unit searches that used the index": {
+          "unit": "count",
+          "value": 1560,
+          "of": 1560
+        },
+        "mean rows returned of the ten asked, units where the asker may read under 1% of the passages": {
+          "unit": "rows",
+          "value": 9.963889,
+          "n": 360
+        }
+      },
+      "index over only the passages the asker may read, forced, ef_search 40": {
+        "share of the exact top ten returned, semantic search": {
+          "unit": "share",
+          "value": 0.995833,
+          "lower": 0.990083,
+          "upper": 1.0,
+          "n": 120
+        },
+        "rows of the exact top ten returned, semantic search": {
+          "unit": "count",
+          "value": 1195,
+          "of": 1200
+        },
+        "unit searches that used the index": {
+          "unit": "count",
+          "value": 1560,
+          "of": 1560
+        }
+      }
+    },
+    "12800": {
+      "index left to the planner, ef_search 40": {
+        "share of the exact top ten returned, semantic search": {
+          "unit": "share",
+          "value": 0.824167,
+          "lower": 0.773109,
+          "upper": 0.870229,
+          "n": 120
+        },
+        "rows of the exact top ten returned, semantic search": {
+          "unit": "count",
+          "value": 989,
+          "of": 1200
+        },
+        "unit searches that used the index": {
+          "unit": "count",
+          "value": 120,
+          "of": 1560
+        },
+        "mean rows returned of the ten asked, units where the asker may read under 1% of the passages": {
+          "unit": "rows",
+          "value": 10.0,
+          "n": 360
+        }
+      },
+      "index forced, ef_search 40": {
+        "share of the exact top ten returned, semantic search": {
+          "unit": "share",
+          "value": 0.790833,
+          "lower": 0.736885,
+          "upper": 0.837398,
+          "n": 120
+        },
+        "rows of the exact top ten returned, semantic search": {
+          "unit": "count",
+          "value": 949,
+          "of": 1200
+        },
+        "unit searches that used the index": {
+          "unit": "count",
+          "value": 1560,
+          "of": 1560
+        },
+        "mean rows returned of the ten asked, units where the asker may read under 1% of the passages": {
+          "unit": "rows",
+          "value": 0.263889,
+          "n": 360
+        }
+      },
+      "index forced, ef_search 400": {
+        "share of the exact top ten returned, semantic search": {
+          "unit": "share",
+          "value": 0.990833,
+          "lower": 0.983898,
+          "upper": 0.99661,
+          "n": 120
+        },
+        "rows of the exact top ten returned, semantic search": {
+          "unit": "count",
+          "value": 1189,
+          "of": 1200
+        },
+        "unit searches that used the index": {
+          "unit": "count",
+          "value": 1560,
+          "of": 1560
+        },
+        "mean rows returned of the ten asked, units where the asker may read under 1% of the passages": {
+          "unit": "rows",
+          "value": 1.386111,
+          "n": 360
+        }
+      },
+      "index forced, ef_search 40, iterative scan (strict order)": {
+        "share of the exact top ten returned, semantic search": {
+          "unit": "share",
+          "value": 0.8675,
+          "lower": 0.829508,
+          "upper": 0.900735,
+          "n": 120
+        },
+        "rows of the exact top ten returned, semantic search": {
+          "unit": "count",
+          "value": 1041,
+          "of": 1200
+        },
+        "unit searches that used the index": {
+          "unit": "count",
+          "value": 1560,
+          "of": 1560
+        },
+        "mean rows returned of the ten asked, units where the asker may read under 1% of the passages": {
+          "unit": "rows",
+          "value": 8.725,
+          "n": 360
+        }
+      },
+      "index over only the passages the asker may read, forced, ef_search 40": {
+        "share of the exact top ten returned, semantic search": {
+          "unit": "share",
+          "value": 0.975833,
+          "lower": 0.945455,
+          "upper": 0.99386,
+          "n": 120
+        },
+        "rows of the exact top ten returned, semantic search": {
+          "unit": "count",
+          "value": 1171,
+          "of": 1200
+        },
+        "unit searches that used the index": {
+          "unit": "count",
+          "value": 1560,
+          "of": 1560
+        }
+      }
+    },
+    "all sizes": {
+      "index left to the planner, ef_search 40": {
+        "unit searches that used the index": {
+          "unit": "count",
+          "value": 590,
+          "of": 4680
+        }
+      },
+      "index forced, ef_search 40": {
+        "unit searches that used the index": {
+          "unit": "count",
+          "value": 4680,
+          "of": 4680
+        }
+      },
+      "index forced, ef_search 400": {
+        "unit searches that used the index": {
+          "unit": "count",
+          "value": 4680,
+          "of": 4680
+        }
+      },
+      "index forced, ef_search 40, iterative scan (strict order)": {
+        "unit searches that used the index": {
+          "unit": "count",
+          "value": 4680,
+          "of": 4680
+        }
+      },
+      "index over only the passages the asker may read, forced, ef_search 40": {
+        "unit searches that used the index": {
+          "unit": "count",
+          "value": 4680,
+          "of": 4680
+        }
+      }
+    }
+  }
+}

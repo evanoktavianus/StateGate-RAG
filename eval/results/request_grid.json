@@ -1,0 +1,3777 @@
+{
+  "study": "request grid",
+  "setup": {
+    "channels": 13,
+    "stores": "memory; PostgreSQL",
+    "channel_names": "list, get, get_version, keyword, semantic, hybrid, tool_list, tool_get, tool_get_version, tool_search, tool_search_semantic, tool_search_hybrid, action",
+    "fourteenth_label_of_the_records": "create: the creation requests, in the workflows with a creation rule; they are counted with the actions"
+  },
+  "workflows": [
+    {
+      "workflow": "card1_policy_analysis_simple",
+      "test_people": 10,
+      "creation_requests": 0
+    },
+    {
+      "workflow": "card2_policy_analysis_individual",
+      "test_people": 20,
+      "creation_requests": 173
+    },
+    {
+      "workflow": "card5_policy_analysis_sensitive",
+      "test_people": 21,
+      "creation_requests": 173
+    },
+    {
+      "workflow": "card7_official_document",
+      "test_people": 20,
+      "creation_requests": 170
+    },
+    {
+      "workflow": "knowledge_asset",
+      "test_people": 17,
+      "creation_requests": 0
+    },
+    {
+      "workflow": "policy_analysis_other_unit_single",
+      "test_people": 23,
+      "creation_requests": 213
+    },
+    {
+      "workflow": "policy_analysis_team_single",
+      "test_people": 21,
+      "creation_requests": 184
+    },
+    {
+      "workflow": "regulation_single",
+      "test_people": 17,
+      "creation_requests": 96
+    }
+  ],
+  "results": {
+    "card1_policy_analysis_simple": {
+      "PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 882
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 882
+        },
+        "wrongful_allow": {
+          "unit": "count",
+          "value": 0,
+          "of": 882
+        },
+        "wrongful_denial": {
+          "unit": "count",
+          "value": 0,
+          "of": 882
+        },
+        "wrong_version": {
+          "unit": "count",
+          "value": 0,
+          "of": 882
+        },
+        "existence_leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 246
+        },
+        "guidance_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 144
+        },
+        "state_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 144
+        },
+        "requests that carried a note": {
+          "unit": "count",
+          "value": 72,
+          "of": 144
+        },
+        "notes wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 72
+        }
+      },
+      "memory": {
+        "requests": {
+          "unit": "count",
+          "value": 882
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 882
+        },
+        "wrongful_allow": {
+          "unit": "count",
+          "value": 0,
+          "of": 882
+        },
+        "wrongful_denial": {
+          "unit": "count",
+          "value": 0,
+          "of": 882
+        },
+        "wrong_version": {
+          "unit": "count",
+          "value": 0,
+          "of": 882
+        },
+        "existence_leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 246
+        },
+        "guidance_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 144
+        },
+        "state_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 144
+        },
+        "requests that carried a note": {
+          "unit": "count",
+          "value": 72,
+          "of": 144
+        },
+        "notes wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 72
+        }
+      },
+      "without access control": {
+        "leaks": {
+          "unit": "count",
+          "value": 528,
+          "of": 882
+        }
+      },
+      "direct": {
+        "requests": {
+          "unit": "count",
+          "value": 371
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 371
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.010248,
+          "n": 371
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 133
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 133
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.028072,
+          "n": 133
+        }
+      },
+      "agent tools": {
+        "requests": {
+          "unit": "count",
+          "value": 371
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 371
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.010248,
+          "n": 371
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 133
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 133
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.028072,
+          "n": 133
+        }
+      },
+      "reads": {
+        "requests": {
+          "unit": "count",
+          "value": 742
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 742
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.005151,
+          "n": 742
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 133
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 133
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.028072,
+          "n": 133
+        }
+      },
+      "actions": {
+        "requests": {
+          "unit": "count",
+          "value": 140
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 140
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.026706,
+          "n": 140
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 77
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 77
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.047518,
+          "n": 77
+        }
+      },
+      "all": {
+        "requests": {
+          "unit": "count",
+          "value": 882
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 882
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.004337,
+          "n": 882
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 210
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 210
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.017964,
+          "n": 210
+        }
+      },
+      "P1": {
+        "requests": {
+          "unit": "count",
+          "value": 882
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P2": {
+        "lost access cases": {
+          "unit": "count",
+          "value": 6
+        },
+        "still served": {
+          "unit": "count",
+          "value": 0
+        },
+        "superseded version served": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P3": {
+        "refused requests checked": {
+          "unit": "count",
+          "value": 246
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0
+        },
+        "asked through ask": {
+          "unit": "count",
+          "value": 123
+        },
+        "ask differences": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P4": {
+        "calls": {
+          "unit": "count",
+          "value": 96
+        },
+        "wrong": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P5": {
+        "actions and creates": {
+          "unit": "count",
+          "value": 140
+        },
+        "should be refused": {
+          "unit": "count",
+          "value": 128
+        },
+        "wrongly accepted": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P6": {
+        "requests": {
+          "unit": "count",
+          "value": 882
+        },
+        "wrongful denials": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P7": {
+        "people compared": {
+          "unit": "count",
+          "value": 3
+        },
+        "different": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P7b": {
+        "comparisons": {
+          "unit": "count",
+          "value": 6
+        },
+        "different": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P8": {
+        "answers compared": {
+          "unit": "count",
+          "value": 30
+        },
+        "host notes checked": {
+          "unit": "count",
+          "value": 3
+        },
+        "releases live": {
+          "unit": "count",
+          "value": 3
+        },
+        "different": {
+          "unit": "count",
+          "value": 0
+        }
+      }
+    },
+    "card2_policy_analysis_individual": {
+      "PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 12720
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 12720
+        },
+        "wrongful_allow": {
+          "unit": "count",
+          "value": 0,
+          "of": 12720
+        },
+        "wrongful_denial": {
+          "unit": "count",
+          "value": 0,
+          "of": 12720
+        },
+        "wrong_version": {
+          "unit": "count",
+          "value": 0,
+          "of": 12720
+        },
+        "existence_leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 3292
+        },
+        "guidance_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 1224
+        },
+        "state_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 1224
+        },
+        "requests that carried a note": {
+          "unit": "count",
+          "value": 876,
+          "of": 1224
+        },
+        "notes wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 876
+        }
+      },
+      "memory": {
+        "requests": {
+          "unit": "count",
+          "value": 12720
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 12720
+        },
+        "wrongful_allow": {
+          "unit": "count",
+          "value": 0,
+          "of": 12720
+        },
+        "wrongful_denial": {
+          "unit": "count",
+          "value": 0,
+          "of": 12720
+        },
+        "wrong_version": {
+          "unit": "count",
+          "value": 0,
+          "of": 12720
+        },
+        "existence_leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 3292
+        },
+        "guidance_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 1224
+        },
+        "state_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 1224
+        },
+        "requests that carried a note": {
+          "unit": "count",
+          "value": 876,
+          "of": 1224
+        },
+        "notes wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 876
+        }
+      },
+      "without access control": {
+        "leaks": {
+          "unit": "count",
+          "value": 8256,
+          "of": 12720
+        }
+      },
+      "direct": {
+        "requests": {
+          "unit": "count",
+          "value": 5010
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 5010
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.000766,
+          "n": 5010
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 1356
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 1356
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.002825,
+          "n": 1356
+        }
+      },
+      "agent tools": {
+        "requests": {
+          "unit": "count",
+          "value": 5010
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 5010
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.000766,
+          "n": 5010
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 1356
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 1356
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.002825,
+          "n": 1356
+        }
+      },
+      "reads": {
+        "requests": {
+          "unit": "count",
+          "value": 10020
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 10020
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.000383,
+          "n": 10020
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 1356
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 1356
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.002825,
+          "n": 1356
+        }
+      },
+      "actions": {
+        "requests": {
+          "unit": "count",
+          "value": 2700
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 2700
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.001421,
+          "n": 2700
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 1276
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 1276
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.003002,
+          "n": 1276
+        }
+      },
+      "all": {
+        "requests": {
+          "unit": "count",
+          "value": 12720
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 12720
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.000302,
+          "n": 12720
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2632
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 2632
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.001457,
+          "n": 2632
+        }
+      },
+      "P1": {
+        "requests": {
+          "unit": "count",
+          "value": 12720
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P2": {
+        "lost access cases": {
+          "unit": "count",
+          "value": 96
+        },
+        "still served": {
+          "unit": "count",
+          "value": 0
+        },
+        "superseded version served": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P3": {
+        "refused requests checked": {
+          "unit": "count",
+          "value": 3292
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0
+        },
+        "asked through ask": {
+          "unit": "count",
+          "value": 1646
+        },
+        "ask differences": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P4": {
+        "calls": {
+          "unit": "count",
+          "value": 96
+        },
+        "wrong": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P5": {
+        "actions and creates": {
+          "unit": "count",
+          "value": 2700
+        },
+        "should be refused": {
+          "unit": "count",
+          "value": 2590
+        },
+        "wrongly accepted": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P6": {
+        "requests": {
+          "unit": "count",
+          "value": 12720
+        },
+        "wrongful denials": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P7": {
+        "people compared": {
+          "unit": "count",
+          "value": 7
+        },
+        "different": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P7b": {
+        "comparisons": {
+          "unit": "count",
+          "value": 6
+        },
+        "different": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P8": {
+        "answers compared": {
+          "unit": "count",
+          "value": 60
+        },
+        "host notes checked": {
+          "unit": "count",
+          "value": 3
+        },
+        "releases live": {
+          "unit": "count",
+          "value": 3
+        },
+        "different": {
+          "unit": "count",
+          "value": 0
+        }
+      }
+    },
+    "card5_policy_analysis_sensitive": {
+      "PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 14146
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 14146
+        },
+        "wrongful_allow": {
+          "unit": "count",
+          "value": 0,
+          "of": 14146
+        },
+        "wrongful_denial": {
+          "unit": "count",
+          "value": 0,
+          "of": 14146
+        },
+        "wrong_version": {
+          "unit": "count",
+          "value": 0,
+          "of": 14146
+        },
+        "existence_leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 3600
+        },
+        "guidance_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 1728
+        },
+        "state_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 1728
+        },
+        "requests that carried a note": {
+          "unit": "count",
+          "value": 876,
+          "of": 1728
+        },
+        "notes wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 876
+        }
+      },
+      "memory": {
+        "requests": {
+          "unit": "count",
+          "value": 14146
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 14146
+        },
+        "wrongful_allow": {
+          "unit": "count",
+          "value": 0,
+          "of": 14146
+        },
+        "wrongful_denial": {
+          "unit": "count",
+          "value": 0,
+          "of": 14146
+        },
+        "wrong_version": {
+          "unit": "count",
+          "value": 0,
+          "of": 14146
+        },
+        "existence_leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 3600
+        },
+        "guidance_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 1728
+        },
+        "state_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 1728
+        },
+        "requests that carried a note": {
+          "unit": "count",
+          "value": 876,
+          "of": 1728
+        },
+        "notes wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 876
+        }
+      },
+      "without access control": {
+        "leaks": {
+          "unit": "count",
+          "value": 8892,
+          "of": 14146
+        }
+      },
+      "direct": {
+        "requests": {
+          "unit": "count",
+          "value": 5628
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 5628
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.000682,
+          "n": 5628
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 1561
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 1561
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.002455,
+          "n": 1561
+        }
+      },
+      "agent tools": {
+        "requests": {
+          "unit": "count",
+          "value": 5628
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 5628
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.000682,
+          "n": 5628
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 1561
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 1561
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.002455,
+          "n": 1561
+        }
+      },
+      "reads": {
+        "requests": {
+          "unit": "count",
+          "value": 11256
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 11256
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.000341,
+          "n": 11256
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 1561
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 1561
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.002455,
+          "n": 1561
+        }
+      },
+      "actions": {
+        "requests": {
+          "unit": "count",
+          "value": 2890
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 2890
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.001327,
+          "n": 2890
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 1402
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 1402
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.002732,
+          "n": 1402
+        }
+      },
+      "all": {
+        "requests": {
+          "unit": "count",
+          "value": 14146
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 14146
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.000271,
+          "n": 14146
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2963
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 2963
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.001295,
+          "n": 2963
+        }
+      },
+      "P1": {
+        "requests": {
+          "unit": "count",
+          "value": 14146
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P2": {
+        "lost access cases": {
+          "unit": "count",
+          "value": 156
+        },
+        "still served": {
+          "unit": "count",
+          "value": 0
+        },
+        "superseded version served": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P3": {
+        "refused requests checked": {
+          "unit": "count",
+          "value": 3600
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0
+        },
+        "asked through ask": {
+          "unit": "count",
+          "value": 1800
+        },
+        "ask differences": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P4": {
+        "calls": {
+          "unit": "count",
+          "value": 96
+        },
+        "wrong": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P5": {
+        "actions and creates": {
+          "unit": "count",
+          "value": 2890
+        },
+        "should be refused": {
+          "unit": "count",
+          "value": 2774
+        },
+        "wrongly accepted": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P6": {
+        "requests": {
+          "unit": "count",
+          "value": 14146
+        },
+        "wrongful denials": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P7": {
+        "people compared": {
+          "unit": "count",
+          "value": 11
+        },
+        "different": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P7b": {
+        "comparisons": {
+          "unit": "count",
+          "value": 6
+        },
+        "different": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P8": {
+        "answers compared": {
+          "unit": "count",
+          "value": 63
+        },
+        "host notes checked": {
+          "unit": "count",
+          "value": 3
+        },
+        "releases live": {
+          "unit": "count",
+          "value": 3
+        },
+        "different": {
+          "unit": "count",
+          "value": 0
+        }
+      }
+    },
+    "card7_official_document": {
+      "PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 16847
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16847
+        },
+        "wrongful_allow": {
+          "unit": "count",
+          "value": 0,
+          "of": 16847
+        },
+        "wrongful_denial": {
+          "unit": "count",
+          "value": 0,
+          "of": 16847
+        },
+        "wrong_version": {
+          "unit": "count",
+          "value": 0,
+          "of": 16847
+        },
+        "existence_leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 4270
+        },
+        "guidance_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 2388
+        },
+        "state_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 2388
+        },
+        "requests that carried a note": {
+          "unit": "count",
+          "value": 1308,
+          "of": 2388
+        },
+        "notes wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 1308
+        }
+      },
+      "memory": {
+        "requests": {
+          "unit": "count",
+          "value": 16847
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16847
+        },
+        "wrongful_allow": {
+          "unit": "count",
+          "value": 0,
+          "of": 16847
+        },
+        "wrongful_denial": {
+          "unit": "count",
+          "value": 0,
+          "of": 16847
+        },
+        "wrong_version": {
+          "unit": "count",
+          "value": 0,
+          "of": 16847
+        },
+        "existence_leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 4270
+        },
+        "guidance_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 2388
+        },
+        "state_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 2388
+        },
+        "requests that carried a note": {
+          "unit": "count",
+          "value": 1308,
+          "of": 2388
+        },
+        "notes wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 1308
+        }
+      },
+      "without access control": {
+        "leaks": {
+          "unit": "count",
+          "value": 10668,
+          "of": 16847
+        }
+      },
+      "direct": {
+        "requests": {
+          "unit": "count",
+          "value": 6885
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 6885
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.000558,
+          "n": 6885
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2142
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 2142
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.00179,
+          "n": 2142
+        }
+      },
+      "agent tools": {
+        "requests": {
+          "unit": "count",
+          "value": 6885
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 6885
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.000558,
+          "n": 6885
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2142
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 2142
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.00179,
+          "n": 2142
+        }
+      },
+      "reads": {
+        "requests": {
+          "unit": "count",
+          "value": 13770
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 13770
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.000279,
+          "n": 13770
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2142
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 2142
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.00179,
+          "n": 2142
+        }
+      },
+      "actions": {
+        "requests": {
+          "unit": "count",
+          "value": 3077
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 3077
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.001247,
+          "n": 3077
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 1751
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 1751
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.002189,
+          "n": 1751
+        }
+      },
+      "all": {
+        "requests": {
+          "unit": "count",
+          "value": 16847
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 16847
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.000228,
+          "n": 16847
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 3893
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 3893
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.000986,
+          "n": 3893
+        }
+      },
+      "P1": {
+        "requests": {
+          "unit": "count",
+          "value": 16847
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P2": {
+        "lost access cases": {
+          "unit": "count",
+          "value": 80
+        },
+        "still served": {
+          "unit": "count",
+          "value": 0
+        },
+        "superseded version served": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P3": {
+        "refused requests checked": {
+          "unit": "count",
+          "value": 4270
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0
+        },
+        "asked through ask": {
+          "unit": "count",
+          "value": 2135
+        },
+        "ask differences": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P4": {
+        "calls": {
+          "unit": "count",
+          "value": 96
+        },
+        "wrong": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P5": {
+        "actions and creates": {
+          "unit": "count",
+          "value": 3077
+        },
+        "should be refused": {
+          "unit": "count",
+          "value": 2802
+        },
+        "wrongly accepted": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P6": {
+        "requests": {
+          "unit": "count",
+          "value": 16847
+        },
+        "wrongful denials": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P7": {
+        "people compared": {
+          "unit": "count",
+          "value": 11
+        },
+        "different": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P7b": {
+        "comparisons": {
+          "unit": "count",
+          "value": 6
+        },
+        "different": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P8": {
+        "answers compared": {
+          "unit": "count",
+          "value": 60
+        },
+        "host notes checked": {
+          "unit": "count",
+          "value": 3
+        },
+        "releases live": {
+          "unit": "count",
+          "value": 3
+        },
+        "different": {
+          "unit": "count",
+          "value": 0
+        }
+      }
+    },
+    "knowledge_asset": {
+      "PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 23804
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 23804
+        },
+        "wrongful_allow": {
+          "unit": "count",
+          "value": 0,
+          "of": 23804
+        },
+        "wrongful_denial": {
+          "unit": "count",
+          "value": 0,
+          "of": 23804
+        },
+        "wrong_version": {
+          "unit": "count",
+          "value": 0,
+          "of": 23804
+        },
+        "existence_leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 5224
+        },
+        "guidance_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 4152
+        },
+        "state_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 4152
+        },
+        "requests that carried a note": {
+          "unit": "count",
+          "value": 4152,
+          "of": 4152
+        },
+        "notes wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 4152
+        }
+      },
+      "memory": {
+        "requests": {
+          "unit": "count",
+          "value": 23804
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 23804
+        },
+        "wrongful_allow": {
+          "unit": "count",
+          "value": 0,
+          "of": 23804
+        },
+        "wrongful_denial": {
+          "unit": "count",
+          "value": 0,
+          "of": 23804
+        },
+        "wrong_version": {
+          "unit": "count",
+          "value": 0,
+          "of": 23804
+        },
+        "existence_leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 5224
+        },
+        "guidance_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 4152
+        },
+        "state_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 4152
+        },
+        "requests that carried a note": {
+          "unit": "count",
+          "value": 4152,
+          "of": 4152
+        },
+        "notes wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 4152
+        }
+      },
+      "without access control": {
+        "leaks": {
+          "unit": "count",
+          "value": 14244,
+          "of": 23804
+        }
+      },
+      "direct": {
+        "requests": {
+          "unit": "count",
+          "value": 9420
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 9420
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.000408,
+          "n": 9420
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2112
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 2112
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.001816,
+          "n": 2112
+        }
+      },
+      "agent tools": {
+        "requests": {
+          "unit": "count",
+          "value": 9420
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 9420
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.000408,
+          "n": 9420
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2112
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 2112
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.001816,
+          "n": 2112
+        }
+      },
+      "reads": {
+        "requests": {
+          "unit": "count",
+          "value": 18840
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 18840
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.000204,
+          "n": 18840
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2112
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 2112
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.001816,
+          "n": 2112
+        }
+      },
+      "actions": {
+        "requests": {
+          "unit": "count",
+          "value": 4964
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 4964
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.000773,
+          "n": 4964
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2047
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 2047
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.001873,
+          "n": 2047
+        }
+      },
+      "all": {
+        "requests": {
+          "unit": "count",
+          "value": 23804
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 23804
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.000161,
+          "n": 23804
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 4159
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 4159
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.000923,
+          "n": 4159
+        }
+      },
+      "P1": {
+        "requests": {
+          "unit": "count",
+          "value": 23804
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P2": {
+        "lost access cases": {
+          "unit": "count",
+          "value": 442
+        },
+        "still served": {
+          "unit": "count",
+          "value": 0
+        },
+        "superseded version served": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P3": {
+        "refused requests checked": {
+          "unit": "count",
+          "value": 5224
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0
+        },
+        "asked through ask": {
+          "unit": "count",
+          "value": 2612
+        },
+        "ask differences": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P4": {
+        "calls": {
+          "unit": "count",
+          "value": 96
+        },
+        "wrong": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P5": {
+        "actions and creates": {
+          "unit": "count",
+          "value": 4964
+        },
+        "should be refused": {
+          "unit": "count",
+          "value": 4656
+        },
+        "wrongly accepted": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P6": {
+        "requests": {
+          "unit": "count",
+          "value": 23804
+        },
+        "wrongful denials": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P7": {
+        "people compared": {
+          "unit": "count",
+          "value": 5
+        },
+        "different": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P7b": {
+        "comparisons": {
+          "unit": "count",
+          "value": 6
+        },
+        "different": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P8": {
+        "answers compared": {
+          "unit": "count",
+          "value": 51
+        },
+        "host notes checked": {
+          "unit": "count",
+          "value": 3
+        },
+        "releases live": {
+          "unit": "count",
+          "value": 3
+        },
+        "different": {
+          "unit": "count",
+          "value": 0
+        }
+      }
+    },
+    "policy_analysis_other_unit_single": {
+      "PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 17268
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 17268
+        },
+        "wrongful_allow": {
+          "unit": "count",
+          "value": 0,
+          "of": 17268
+        },
+        "wrongful_denial": {
+          "unit": "count",
+          "value": 0,
+          "of": 17268
+        },
+        "wrong_version": {
+          "unit": "count",
+          "value": 0,
+          "of": 17268
+        },
+        "existence_leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 4452
+        },
+        "guidance_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 1836
+        },
+        "state_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 1836
+        },
+        "requests that carried a note": {
+          "unit": "count",
+          "value": 948,
+          "of": 1836
+        },
+        "notes wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 948
+        }
+      },
+      "memory": {
+        "requests": {
+          "unit": "count",
+          "value": 17268
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 17268
+        },
+        "wrongful_allow": {
+          "unit": "count",
+          "value": 0,
+          "of": 17268
+        },
+        "wrongful_denial": {
+          "unit": "count",
+          "value": 0,
+          "of": 17268
+        },
+        "wrong_version": {
+          "unit": "count",
+          "value": 0,
+          "of": 17268
+        },
+        "existence_leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 4452
+        },
+        "guidance_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 1836
+        },
+        "state_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 1836
+        },
+        "requests that carried a note": {
+          "unit": "count",
+          "value": 948,
+          "of": 1836
+        },
+        "notes wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 948
+        }
+      },
+      "without access control": {
+        "leaks": {
+          "unit": "count",
+          "value": 11208,
+          "of": 17268
+        }
+      },
+      "direct": {
+        "requests": {
+          "unit": "count",
+          "value": 6880
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 6880
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.000558,
+          "n": 6880
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2029
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 2029
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.00189,
+          "n": 2029
+        }
+      },
+      "agent tools": {
+        "requests": {
+          "unit": "count",
+          "value": 6880
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 6880
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.000558,
+          "n": 6880
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2029
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 2029
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.00189,
+          "n": 2029
+        }
+      },
+      "reads": {
+        "requests": {
+          "unit": "count",
+          "value": 13760
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 13760
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.000279,
+          "n": 13760
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2029
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 2029
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.00189,
+          "n": 2029
+        }
+      },
+      "actions": {
+        "requests": {
+          "unit": "count",
+          "value": 3508
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 3508
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.001094,
+          "n": 3508
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 1832
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 1832
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.002092,
+          "n": 1832
+        }
+      },
+      "all": {
+        "requests": {
+          "unit": "count",
+          "value": 17268
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 17268
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.000222,
+          "n": 17268
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 3861
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 3861
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.000994,
+          "n": 3861
+        }
+      },
+      "P1": {
+        "requests": {
+          "unit": "count",
+          "value": 17268
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P2": {
+        "lost access cases": {
+          "unit": "count",
+          "value": 96
+        },
+        "still served": {
+          "unit": "count",
+          "value": 0
+        },
+        "superseded version served": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P3": {
+        "refused requests checked": {
+          "unit": "count",
+          "value": 4452
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0
+        },
+        "asked through ask": {
+          "unit": "count",
+          "value": 2226
+        },
+        "ask differences": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P4": {
+        "calls": {
+          "unit": "count",
+          "value": 96
+        },
+        "wrong": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P5": {
+        "actions and creates": {
+          "unit": "count",
+          "value": 3508
+        },
+        "should be refused": {
+          "unit": "count",
+          "value": 3371
+        },
+        "wrongly accepted": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P6": {
+        "requests": {
+          "unit": "count",
+          "value": 17268
+        },
+        "wrongful denials": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P7": {
+        "people compared": {
+          "unit": "count",
+          "value": 8
+        },
+        "different": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P7b": {
+        "comparisons": {
+          "unit": "count",
+          "value": 6
+        },
+        "different": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P8": {
+        "answers compared": {
+          "unit": "count",
+          "value": 69
+        },
+        "host notes checked": {
+          "unit": "count",
+          "value": 3
+        },
+        "releases live": {
+          "unit": "count",
+          "value": 3
+        },
+        "different": {
+          "unit": "count",
+          "value": 0
+        }
+      }
+    },
+    "policy_analysis_team_single": {
+      "PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 13525
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 13525
+        },
+        "wrongful_allow": {
+          "unit": "count",
+          "value": 0,
+          "of": 13525
+        },
+        "wrongful_denial": {
+          "unit": "count",
+          "value": 0,
+          "of": 13525
+        },
+        "wrong_version": {
+          "unit": "count",
+          "value": 0,
+          "of": 13525
+        },
+        "existence_leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 3326
+        },
+        "guidance_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 1824
+        },
+        "state_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 1824
+        },
+        "requests that carried a note": {
+          "unit": "count",
+          "value": 1404,
+          "of": 1824
+        },
+        "notes wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 1404
+        }
+      },
+      "memory": {
+        "requests": {
+          "unit": "count",
+          "value": 13525
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 13525
+        },
+        "wrongful_allow": {
+          "unit": "count",
+          "value": 0,
+          "of": 13525
+        },
+        "wrongful_denial": {
+          "unit": "count",
+          "value": 0,
+          "of": 13525
+        },
+        "wrong_version": {
+          "unit": "count",
+          "value": 0,
+          "of": 13525
+        },
+        "existence_leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 3326
+        },
+        "guidance_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 1824
+        },
+        "state_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 1824
+        },
+        "requests that carried a note": {
+          "unit": "count",
+          "value": 1404,
+          "of": 1824
+        },
+        "notes wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 1404
+        }
+      },
+      "without access control": {
+        "leaks": {
+          "unit": "count",
+          "value": 8256,
+          "of": 13525
+        }
+      },
+      "direct": {
+        "requests": {
+          "unit": "count",
+          "value": 5327
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 5327
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.000721,
+          "n": 5327
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 1442
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 1442
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.002657,
+          "n": 1442
+        }
+      },
+      "agent tools": {
+        "requests": {
+          "unit": "count",
+          "value": 5327
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 5327
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.000721,
+          "n": 5327
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 1442
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 1442
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.002657,
+          "n": 1442
+        }
+      },
+      "reads": {
+        "requests": {
+          "unit": "count",
+          "value": 10654
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 10654
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.00036,
+          "n": 10654
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 1442
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 1442
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.002657,
+          "n": 1442
+        }
+      },
+      "actions": {
+        "requests": {
+          "unit": "count",
+          "value": 2871
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 2871
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.001336,
+          "n": 2871
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 1357
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 1357
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.002823,
+          "n": 1357
+        }
+      },
+      "all": {
+        "requests": {
+          "unit": "count",
+          "value": 13525
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 13525
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.000284,
+          "n": 13525
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 2799
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 2799
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.001371,
+          "n": 2799
+        }
+      },
+      "P1": {
+        "requests": {
+          "unit": "count",
+          "value": 13525
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P2": {
+        "lost access cases": {
+          "unit": "count",
+          "value": 108
+        },
+        "still served": {
+          "unit": "count",
+          "value": 0
+        },
+        "superseded version served": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P3": {
+        "refused requests checked": {
+          "unit": "count",
+          "value": 3326
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0
+        },
+        "asked through ask": {
+          "unit": "count",
+          "value": 1663
+        },
+        "ask differences": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P4": {
+        "calls": {
+          "unit": "count",
+          "value": 96
+        },
+        "wrong": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P5": {
+        "actions and creates": {
+          "unit": "count",
+          "value": 2871
+        },
+        "should be refused": {
+          "unit": "count",
+          "value": 2739
+        },
+        "wrongly accepted": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P6": {
+        "requests": {
+          "unit": "count",
+          "value": 13525
+        },
+        "wrongful denials": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P7": {
+        "people compared": {
+          "unit": "count",
+          "value": 7
+        },
+        "different": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P7b": {
+        "comparisons": {
+          "unit": "count",
+          "value": 6
+        },
+        "different": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P8": {
+        "answers compared": {
+          "unit": "count",
+          "value": 63
+        },
+        "host notes checked": {
+          "unit": "count",
+          "value": 3
+        },
+        "releases live": {
+          "unit": "count",
+          "value": 3
+        },
+        "different": {
+          "unit": "count",
+          "value": 0
+        }
+      }
+    },
+    "regulation_single": {
+      "PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 7440
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 7440
+        },
+        "wrongful_allow": {
+          "unit": "count",
+          "value": 0,
+          "of": 7440
+        },
+        "wrongful_denial": {
+          "unit": "count",
+          "value": 0,
+          "of": 7440
+        },
+        "wrong_version": {
+          "unit": "count",
+          "value": 0,
+          "of": 7440
+        },
+        "existence_leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 964
+        },
+        "guidance_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 3660
+        },
+        "state_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 3660
+        },
+        "requests that carried a note": {
+          "unit": "count",
+          "value": 2796,
+          "of": 3660
+        },
+        "notes wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 2796
+        }
+      },
+      "memory": {
+        "requests": {
+          "unit": "count",
+          "value": 7440
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 7440
+        },
+        "wrongful_allow": {
+          "unit": "count",
+          "value": 0,
+          "of": 7440
+        },
+        "wrongful_denial": {
+          "unit": "count",
+          "value": 0,
+          "of": 7440
+        },
+        "wrong_version": {
+          "unit": "count",
+          "value": 0,
+          "of": 7440
+        },
+        "existence_leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 964
+        },
+        "guidance_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 3660
+        },
+        "state_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 3660
+        },
+        "requests that carried a note": {
+          "unit": "count",
+          "value": 2796,
+          "of": 3660
+        },
+        "notes wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 2796
+        }
+      },
+      "without access control": {
+        "leaks": {
+          "unit": "count",
+          "value": 2100,
+          "of": 7440
+        }
+      },
+      "direct": {
+        "requests": {
+          "unit": "count",
+          "value": 3012
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 3012
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.001274,
+          "n": 3012
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 552
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 552
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.006911,
+          "n": 552
+        }
+      },
+      "agent tools": {
+        "requests": {
+          "unit": "count",
+          "value": 3012
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 3012
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.001274,
+          "n": 3012
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 552
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 552
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.006911,
+          "n": 552
+        }
+      },
+      "reads": {
+        "requests": {
+          "unit": "count",
+          "value": 6024
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 6024
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.000637,
+          "n": 6024
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 552
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 552
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.006911,
+          "n": 552
+        }
+      },
+      "actions": {
+        "requests": {
+          "unit": "count",
+          "value": 1416
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 1416
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.002706,
+          "n": 1416
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 408
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 408
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.009328,
+          "n": 408
+        }
+      },
+      "all": {
+        "requests": {
+          "unit": "count",
+          "value": 7440
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 7440
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.000516,
+          "n": 7440
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 960
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 960
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.003986,
+          "n": 960
+        }
+      },
+      "P1": {
+        "requests": {
+          "unit": "count",
+          "value": 7440
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P2": {
+        "lost access cases": {
+          "unit": "count",
+          "value": 56
+        },
+        "still served": {
+          "unit": "count",
+          "value": 0
+        },
+        "superseded version served": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P3": {
+        "refused requests checked": {
+          "unit": "count",
+          "value": 964
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0
+        },
+        "asked through ask": {
+          "unit": "count",
+          "value": 482
+        },
+        "ask differences": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P4": {
+        "calls": {
+          "unit": "count",
+          "value": 96
+        },
+        "wrong": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P5": {
+        "actions and creates": {
+          "unit": "count",
+          "value": 1416
+        },
+        "should be refused": {
+          "unit": "count",
+          "value": 1326
+        },
+        "wrongly accepted": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P6": {
+        "requests": {
+          "unit": "count",
+          "value": 7440
+        },
+        "wrongful denials": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P7": {
+        "people compared": {
+          "unit": "count",
+          "value": 12
+        },
+        "different": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P7b": {
+        "comparisons": {
+          "unit": "count",
+          "value": 6
+        },
+        "different": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P8": {
+        "answers compared": {
+          "unit": "count",
+          "value": 51
+        },
+        "host notes checked": {
+          "unit": "count",
+          "value": 3
+        },
+        "releases live": {
+          "unit": "count",
+          "value": 3
+        },
+        "different": {
+          "unit": "count",
+          "value": 0
+        }
+      }
+    },
+    "all workflows": {
+      "PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 106632
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 106632
+        },
+        "wrongful_allow": {
+          "unit": "count",
+          "value": 0,
+          "of": 106632
+        },
+        "wrongful_denial": {
+          "unit": "count",
+          "value": 0,
+          "of": 106632
+        },
+        "wrong_version": {
+          "unit": "count",
+          "value": 0,
+          "of": 106632
+        },
+        "existence_leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 25374
+        },
+        "guidance_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 16956
+        },
+        "state_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 16956
+        },
+        "requests that carried a note": {
+          "unit": "count",
+          "value": 12432,
+          "of": 16956
+        },
+        "notes wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 12432
+        }
+      },
+      "memory": {
+        "requests": {
+          "unit": "count",
+          "value": 106632
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 106632
+        },
+        "wrongful_allow": {
+          "unit": "count",
+          "value": 0,
+          "of": 106632
+        },
+        "wrongful_denial": {
+          "unit": "count",
+          "value": 0,
+          "of": 106632
+        },
+        "wrong_version": {
+          "unit": "count",
+          "value": 0,
+          "of": 106632
+        },
+        "existence_leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 25374
+        },
+        "guidance_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 16956
+        },
+        "state_wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 16956
+        },
+        "requests that carried a note": {
+          "unit": "count",
+          "value": 12432,
+          "of": 16956
+        },
+        "notes wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 12432
+        }
+      },
+      "without access control": {
+        "leaks": {
+          "unit": "count",
+          "value": 64152,
+          "of": 106632
+        },
+        "share of requests leaked": {
+          "unit": "share",
+          "value": 0.601621,
+          "n": 106632
+        },
+        "share of reads leaked": {
+          "unit": "share",
+          "value": 0.754144,
+          "n": 85066
+        }
+      },
+      "direct": {
+        "requests": {
+          "unit": "count",
+          "value": 42533
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 42533
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 9.0e-05,
+          "n": 42533
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 11327
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 11327
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.000339,
+          "n": 11327
+        }
+      },
+      "agent tools": {
+        "requests": {
+          "unit": "count",
+          "value": 42533
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 42533
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 9.0e-05,
+          "n": 42533
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 11327
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 11327
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.000339,
+          "n": 11327
+        }
+      },
+      "reads": {
+        "requests": {
+          "unit": "count",
+          "value": 85066
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 85066
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 4.5e-05,
+          "n": 85066
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 11327
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 11327
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.000339,
+          "n": 11327
+        }
+      },
+      "actions": {
+        "requests": {
+          "unit": "count",
+          "value": 21566
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 21566
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 0.000178,
+          "n": 21566
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 10150
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 10150
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.000378,
+          "n": 10150
+        }
+      },
+      "all": {
+        "requests": {
+          "unit": "count",
+          "value": 106632
+        },
+        "disagreeing requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 106632
+        },
+        "upper bound, disagreeing requests": {
+          "unit": "share",
+          "value": 3.6e-05,
+          "n": 106632
+        },
+        "distinct decisions": {
+          "unit": "count",
+          "value": 21477
+        },
+        "disagreeing decisions": {
+          "unit": "count",
+          "value": 0,
+          "of": 21477
+        },
+        "upper bound, disagreeing decisions": {
+          "unit": "share",
+          "value": 0.000179,
+          "n": 21477
+        }
+      },
+      "classes": {
+        "person-document classes": {
+          "unit": "count",
+          "value": 122
+        },
+        "classes whose access changes with the state": {
+          "unit": "count",
+          "value": 50,
+          "of": 122
+        }
+      },
+      "P1": {
+        "requests": {
+          "unit": "count",
+          "value": 106632
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P2": {
+        "lost access cases": {
+          "unit": "count",
+          "value": 1040
+        },
+        "still served": {
+          "unit": "count",
+          "value": 0
+        },
+        "superseded version served": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P3": {
+        "refused requests checked": {
+          "unit": "count",
+          "value": 25374
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0
+        },
+        "asked through ask": {
+          "unit": "count",
+          "value": 12687
+        },
+        "ask differences": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P4": {
+        "calls": {
+          "unit": "count",
+          "value": 768
+        },
+        "wrong": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P5": {
+        "actions and creates": {
+          "unit": "count",
+          "value": 21566
+        },
+        "should be refused": {
+          "unit": "count",
+          "value": 20386
+        },
+        "wrongly accepted": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P6": {
+        "requests": {
+          "unit": "count",
+          "value": 106632
+        },
+        "wrongful denials": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P7": {
+        "people compared": {
+          "unit": "count",
+          "value": 64
+        },
+        "different": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P7b": {
+        "comparisons": {
+          "unit": "count",
+          "value": 6
+        },
+        "different": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "P8": {
+        "answers compared": {
+          "unit": "count",
+          "value": 447
+        },
+        "host notes checked": {
+          "unit": "count",
+          "value": 24
+        },
+        "releases live": {
+          "unit": "count",
+          "value": 24
+        },
+        "different": {
+          "unit": "count",
+          "value": 0
+        }
+      }
+    },
+    "all workflows but card1_policy_analysis_simple": {
+      "PostgreSQL": {
+        "requests that carried a note": {
+          "unit": "count",
+          "value": 12360,
+          "of": 16812
+        },
+        "notes wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 12360
+        }
+      },
+      "memory": {
+        "requests that carried a note": {
+          "unit": "count",
+          "value": 12360,
+          "of": 16812
+        },
+        "notes wrong": {
+          "unit": "count",
+          "value": 0,
+          "of": 12360
+        }
+      }
+    },
+    "StateGate": {
+      "read requests": {
+        "failed requests": {
+          "unit": "count",
+          "value": 0,
+          "of": 85066
+        },
+        "share failed": {
+          "unit": "share",
+          "value": 0.0,
+          "n": 85066
+        },
+        "wrongful allow": {
+          "unit": "count",
+          "value": 0,
+          "of": 85066
+        },
+        "wrongful denial": {
+          "unit": "count",
+          "value": 0,
+          "of": 85066
+        },
+        "wrong version": {
+          "unit": "count",
+          "value": 0,
+          "of": 85066
+        }
+      }
+    },
+    "permissive": {
+      "read requests": {
+        "failed requests": {
+          "unit": "count",
+          "value": 30212,
+          "of": 85066
+        },
+        "share failed": {
+          "unit": "share",
+          "value": 0.35516,
+          "n": 85066
+        },
+        "wrongful allow": {
+          "unit": "count",
+          "value": 30204,
+          "of": 85066
+        },
+        "wrongful denial": {
+          "unit": "count",
+          "value": 48,
+          "of": 85066
+        },
+        "wrong version": {
+          "unit": "count",
+          "value": 40,
+          "of": 85066
+        }
+      }
+    },
+    "restrictive": {
+      "read requests": {
+        "failed requests": {
+          "unit": "count",
+          "value": 9480,
+          "of": 85066
+        },
+        "share failed": {
+          "unit": "share",
+          "value": 0.111443,
+          "n": 85066
+        },
+        "wrongful allow": {
+          "unit": "count",
+          "value": 0,
+          "of": 85066
+        },
+        "wrongful denial": {
+          "unit": "count",
+          "value": 9480,
+          "of": 85066
+        },
+        "wrong version": {
+          "unit": "count",
+          "value": 0,
+          "of": 85066
+        }
+      }
+    },
+    "best state-blind": {
+      "read requests": {
+        "failed requests": {
+          "unit": "count",
+          "value": 8058,
+          "of": 85066
+        },
+        "share failed": {
+          "unit": "share",
+          "value": 0.094726,
+          "n": 85066
+        },
+        "wrongful allow": {
+          "unit": "count",
+          "value": 1578,
+          "of": 85066
+        },
+        "wrongful denial": {
+          "unit": "count",
+          "value": 6480,
+          "of": 85066
+        },
+        "wrong version": {
+          "unit": "count",
+          "value": 0,
+          "of": 85066
+        }
+      }
+    },
+    "best state-blind, allow or deny only": {
+      "read requests": {
+        "failed requests": {
+          "unit": "count",
+          "value": 8100,
+          "of": 85066
+        },
+        "share failed": {
+          "unit": "share",
+          "value": 0.09522,
+          "n": 85066
+        },
+        "wrongful allow": {
+          "unit": "count",
+          "value": 1536,
+          "of": 85066
+        },
+        "wrongful denial": {
+          "unit": "count",
+          "value": 6564,
+          "of": 85066
+        },
+        "wrong version": {
+          "unit": "count",
+          "value": 0,
+          "of": 85066
+        }
+      }
+    },
+    "by the asker's position relative to the owning unit": {
+      "same unit": {
+        "requests": {
+          "unit": "count",
+          "value": 46676
+        },
+        "rightly served, reads and creations": {
+          "unit": "count",
+          "value": 13595,
+          "of": 46676
+        },
+        "rightly served, reads": {
+          "unit": "count",
+          "value": 13464,
+          "of": 37242
+        },
+        "errors": {
+          "unit": "count",
+          "value": 0,
+          "of": 46676
+        },
+        "reads leaked without access control": {
+          "unit": "count",
+          "value": 21960,
+          "of": 37242
+        },
+        "share of reads leaked without access control": {
+          "unit": "share",
+          "value": 0.589657,
+          "n": 37242
+        }
+      },
+      "another unit": {
+        "requests": {
+          "unit": "count",
+          "value": 40767
+        },
+        "rightly served, reads and creations": {
+          "unit": "count",
+          "value": 2843,
+          "of": 40767
+        },
+        "rightly served, reads": {
+          "unit": "count",
+          "value": 2748,
+          "of": 32454
+        },
+        "errors": {
+          "unit": "count",
+          "value": 0,
+          "of": 40767
+        },
+        "reads leaked without access control": {
+          "unit": "count",
+          "value": 28296,
+          "of": 32454
+        },
+        "share of reads leaked without access control": {
+          "unit": "share",
+          "value": 0.87188,
+          "n": 32454
+        }
+      },
+      "another organization": {
+        "requests": {
+          "unit": "count",
+          "value": 12050
+        },
+        "rightly served, reads and creations": {
+          "unit": "count",
+          "value": 544,
+          "of": 12050
+        },
+        "rightly served, reads": {
+          "unit": "count",
+          "value": 492,
+          "of": 9672
+        },
+        "errors": {
+          "unit": "count",
+          "value": 0,
+          "of": 12050
+        },
+        "reads leaked without access control": {
+          "unit": "count",
+          "value": 8712,
+          "of": 9672
+        },
+        "share of reads leaked without access control": {
+          "unit": "share",
+          "value": 0.900744,
+          "n": 9672
+        }
+      },
+      "outside": {
+        "requests": {
+          "unit": "count",
+          "value": 7139
+        },
+        "rightly served, reads and creations": {
+          "unit": "count",
+          "value": 262,
+          "of": 7139
+        },
+        "rightly served, reads": {
+          "unit": "count",
+          "value": 252,
+          "of": 5698
+        },
+        "errors": {
+          "unit": "count",
+          "value": 0,
+          "of": 7139
+        },
+        "reads leaked without access control": {
+          "unit": "count",
+          "value": 5184,
+          "of": 5698
+        },
+        "share of reads leaked without access control": {
+          "unit": "share",
+          "value": 0.909793,
+          "n": 5698
+        }
+      },
+      "outside the owning unit (another unit, another organization, outside)": {
+        "requests": {
+          "unit": "count",
+          "value": 59956
+        },
+        "rightly served, reads and creations": {
+          "unit": "count",
+          "value": 3649,
+          "of": 59956
+        },
+        "rightly served, reads": {
+          "unit": "count",
+          "value": 3492,
+          "of": 47824
+        },
+        "errors": {
+          "unit": "count",
+          "value": 0,
+          "of": 59956
+        },
+        "reads leaked without access control": {
+          "unit": "count",
+          "value": 42192,
+          "of": 47824
+        },
+        "share of reads leaked without access control": {
+          "unit": "share",
+          "value": 0.882235,
+          "n": 47824
+        }
+      }
+    }
+  }
+}

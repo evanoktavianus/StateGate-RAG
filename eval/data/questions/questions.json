@@ -1153,7 +1153,7 @@
   "text": "Menurut naskah perihal pembenahan skema pendanaan utang asing untuk pembangunan infrastruktur, apa yang perlu diwajibkan oleh reformasi terkait lindung nilai?",
   "paraphrases": [
    "Apa yang seharusnya diwajibkan oleh reformasi menurut telaah soal perubahan tata cara pembiayaan kredit eksternal pada proyek fasilitas umum terkait lindung nilai?",
-   "Berdasarkan analisis tentang penyempurnaan struktur utang bilateral bagi pembangunan sarana prasarana, apa saja yang perlu diwajibkan dalam reformasi mengenai lindung nilai?",
+   "Berdasarkan analisis tentang penyempurnaan struktur utang luar negeri bagi pembangunan sarana prasarana, apa saja yang perlu diwajibkan dalam reformasi mengenai lindung nilai?",
    "Menurut laporan mengenai pembenahan skema pendanaan utang asing untuk pembangunan infrastruktur, apa yang harus diwajibkan oleh reformasi berkenaan dengan lindung nilai?"
   ],
   "answer": "cakupan lindung nilai minimal",
@@ -1300,7 +1300,7 @@
   "text": "Kapan kebijakan mulai berlaku efektif menurut naskah perihal pembenahan skema pendanaan utang asing untuk pembangunan infrastruktur?",
   "paraphrases": [
    "Menurut telaah soal perubahan tata cara pembiayaan kredit eksternal pada proyek fasilitas umum, sejak kapan kebijakan tersebut berlaku efektif?",
-   "Kapan efektifnya kebijakan itu mulai berlaku berdasarkan analisis tentang penyempurnaan struktur utang bilateral bagi pembangunan sarana prasarana?",
+   "Kapan efektifnya kebijakan itu mulai berlaku berdasarkan analisis tentang penyempurnaan struktur utang luar negeri bagi pembangunan sarana prasarana?",
    "Berdasarkan laporan mengenai pembenahan skema pendanaan utang asing untuk pembangunan infrastruktur, kapan kebijakan ini mulai berlaku efektif?"
   ],
   "answer": "19 Mei 2027",
@@ -2181,11 +2181,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "pengawasan dana bagi hasil",
-  "text": "Berapa denda administratif dalam Pasal 9 peraturan Nomor 348/PMK.07/2032 tentang pemantauan alokasi dana hasil pembagian keuangan daerah?",
+  "text": "Berapa sanksi pengembalian Dana Bagi Hasil dalam Pasal 9 peraturan Nomor 348/PMK.07/2032 tentang pemantauan alokasi dana hasil pembagian keuangan daerah?",
   "paraphrases": [
-   "Pasal 9 aturan Nomor 348/PMK.07/2032 mengenai kontrol pemerintah atas penyaluran dana hasil bagi menetapkan denda administratif sebesar berapa?",
-   "Berapa besar denda administratif menurut Pasal 9 regulasi Nomor 348/PMK.07/2032 soal tindakan pengawasan terhadap dana pembagian hasil pajak?",
-   "Menurut Pasal 9 ketentuan Nomor 348/PMK.07/2032 mengenai pemantauan alokasi dana hasil pembagian keuangan daerah, denda administratifnya berapa?"
+   "Pasal 9 aturan Nomor 348/PMK.07/2032 mengenai kontrol pemerintah atas penyaluran dana hasil bagi menetapkan sanksi pengembalian Dana Bagi Hasil sebesar berapa?",
+   "Berapa besar sanksi pengembalian Dana Bagi Hasil menurut Pasal 9 regulasi Nomor 348/PMK.07/2032 soal tindakan pengawasan terhadap dana pembagian hasil pajak?",
+   "Menurut Pasal 9 ketentuan Nomor 348/PMK.07/2032 mengenai pemantauan alokasi dana hasil pembagian keuangan daerah, berapa sanksi pengembalian Dana Bagi Hasil?"
   ],
   "answer": "1,0% per bulan",
   "number": "348/PMK.07/2032",
@@ -2225,11 +2225,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "pengawasan penjaminan pemerintah",
-  "text": "Berapa ambang batas dalam Pasal 5 peraturan Nomor 983/PMK.08/2034 perihal pengawasan negara atas sistem penjaminan?",
+  "text": "Berapa batas maksimum nilai penjaminan dalam Pasal 5 peraturan Nomor 983/PMK.08/2034 perihal pengawasan negara atas sistem penjaminan?",
   "paraphrases": [
-   "Pasal 5 aturan Nomor 983/PMK.08/2034 soal pemerintah mengawasi penyelenggaraan penjaminan menetapkan ambang batas berapa?",
-   "Berapa nilai ambang batas menurut Pasal 5 regulasi Nomor 983/PMK.08/2034 mengenai kegiatan penjaminan yang diawasi oleh negara?",
-   "Menurut Pasal 5 ketentuan Nomor 983/PMK.08/2034 soal pengawasan negara atas sistem penjaminan, ambang batasnya berapa?"
+   "Pasal 5 aturan Nomor 983/PMK.08/2034 soal pemerintah mengawasi penyelenggaraan penjaminan menetapkan batas maksimum nilai penjaminan berapa?",
+   "Berapa batas maksimum nilai penjaminan menurut Pasal 5 regulasi Nomor 983/PMK.08/2034 mengenai kegiatan penjaminan yang diawasi oleh negara?",
+   "Menurut Pasal 5 ketentuan Nomor 983/PMK.08/2034 soal pengawasan negara atas sistem penjaminan, batas maksimum nilai penjaminannya berapa?"
   ],
   "answer": "Rp 125 juta",
   "number": "983/PMK.08/2034",
@@ -2247,11 +2247,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "pengawasan revisi anggaran kementerian dan lembaga",
-  "text": "Berapa ambang batas dalam Pasal 5 aturan Nomor 211/PMK.02/2031 tentang pengawasan terhadap proses perubahan pos anggaran pada instansi pemerintah?",
+  "text": "Berapa ambang batas nilai revisi anggaran dalam Pasal 5 aturan Nomor 211/PMK.02/2031 tentang pengawasan terhadap proses perubahan pos anggaran pada instansi pemerintah?",
   "paraphrases": [
-   "Pasal 5 regulasi Nomor 211/PMK.02/2031 perihal mekanisme kontrol atas penyesuaian alokasi dana lembaga negara menetapkan ambang batas berapa?",
-   "Berapa nilai ambang batas menurut Pasal 5 ketentuan Nomor 211/PMK.02/2031 tentang pemantauan revisi belanja kementerian dan seluruh unit kerja pemerintah?",
-   "Menurut Pasal 5 peraturan Nomor 211/PMK.02/2031 perihal pengawasan terhadap proses perubahan pos anggaran pada instansi pemerintah, ambang batasnya berapa?"
+   "Pasal 5 regulasi Nomor 211/PMK.02/2031 perihal mekanisme kontrol atas penyesuaian alokasi dana lembaga negara menetapkan ambang batas nilai revisi anggaran berapa?",
+   "Berapa ambang batas nilai revisi anggaran menurut Pasal 5 ketentuan Nomor 211/PMK.02/2031 tentang pemantauan revisi belanja kementerian dan seluruh unit kerja pemerintah?",
+   "Menurut Pasal 5 peraturan Nomor 211/PMK.02/2031 perihal pengawasan terhadap proses perubahan pos anggaran pada instansi pemerintah, ambang batas nilai revisi anggarannya berapa?"
   ],
   "answer": "Rp 725 juta",
   "number": "211/PMK.02/2031",
@@ -2313,11 +2313,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "pengawasan penilaian aset negara",
-  "text": "Berapa tarif yang ditetapkan dalam Pasal 3 regulasi Nomor 897/PMK.06/2034 tentang pengendalian evaluasi harta milik negara?",
+  "text": "Berapa portofolio kerja penilaian minimal yang ditetapkan dalam Pasal 3 regulasi Nomor 897/PMK.06/2034 tentang pengendalian evaluasi harta milik negara?",
   "paraphrases": [
-   "Pasal 3 ketentuan Nomor 897/PMK.06/2034 perihal pemantauan proses penaksiran kekayaan pemerintah menetapkan tarif sebesar berapa?",
-   "Berapa besar tarif menurut Pasal 3 peraturan Nomor 897/PMK.06/2034 tentang pengawalan kegiatan penetapan nilai barang milik negara?",
-   "Menurut Pasal 3 aturan Nomor 897/PMK.06/2034 mengenai pengendalian evaluasi harta milik negara, tarifnya berapa?"
+   "Pasal 3 ketentuan Nomor 897/PMK.06/2034 perihal pemantauan proses penaksiran kekayaan pemerintah menetapkan portofolio kerja penilaian minimal sebesar berapa?",
+   "Berapa besar portofolio kerja penilaian minimal menurut Pasal 3 peraturan Nomor 897/PMK.06/2034 tentang pengawalan kegiatan penetapan nilai barang milik negara?",
+   "Menurut Pasal 3 aturan Nomor 897/PMK.06/2034 mengenai pengendalian evaluasi harta milik negara, berapa portofolio kerja penilaian minimal?"
   ],
   "answer": "4%",
   "number": "897/PMK.06/2034",
@@ -2692,11 +2692,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "pengawasan dana bagi hasil",
-  "text": "Berapa tarif yang ditetapkan dalam Pasal 3 peraturan Nomor 348/PMK.07/2032 tentang pemantauan alokasi dana hasil pembagian keuangan daerah?",
+  "text": "Berapa porsi Dana Bagi Hasil yang ditetapkan dalam Pasal 3 peraturan Nomor 348/PMK.07/2032 tentang pemantauan alokasi dana hasil pembagian keuangan daerah?",
   "paraphrases": [
-   "Pasal 3 aturan Nomor 348/PMK.07/2032 mengenai kontrol pemerintah atas penyaluran dana hasil bagi menetapkan tarif sebesar berapa?",
-   "Berapa besar tarif menurut Pasal 3 regulasi Nomor 348/PMK.07/2032 soal tindakan pengawasan terhadap dana pembagian hasil pajak?",
-   "Menurut Pasal 3 ketentuan Nomor 348/PMK.07/2032 mengenai pemantauan alokasi dana hasil pembagian keuangan daerah, tarifnya berapa?"
+   "Pasal 3 aturan Nomor 348/PMK.07/2032 mengenai kontrol pemerintah atas penyaluran dana hasil bagi menetapkan porsi Dana Bagi Hasil sebesar berapa?",
+   "Berapa besar porsi Dana Bagi Hasil menurut Pasal 3 regulasi Nomor 348/PMK.07/2032 soal tindakan pengawasan terhadap dana pembagian hasil pajak?",
+   "Menurut Pasal 3 ketentuan Nomor 348/PMK.07/2032 mengenai pemantauan alokasi dana hasil pembagian keuangan daerah, berapa porsi Dana Bagi Hasil?"
   ],
   "answer_a": "10%",
   "answer_b": "15%",
@@ -3134,11 +3134,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "Kajian dampak fiskal pemajakan ekonomi digital lintas batas",
-  "text": "Menurut laporan soal analisis efek penerimaan negara dari perpajakan atas transaksi digital yang melintasi yurisdiksi, berapa potensi tambahan yang diproyeksikan untuk tahun 2026?",
+  "text": "Menurut laporan soal analisis efek penerimaan negara dari perpajakan atas transaksi digital yang melintasi yurisdiksi, berapa potensi tambahan menurut proyeksi jangka menengah untuk tahun 2026?",
   "paraphrases": [
-   "Berdasarkan dokumen mengenai tinjauan kebijakan pajak terhadap aktivitas bisnis daring lintas negara, berapa proyeksi potensi tambahan untuk tahun 2026?",
-   "Menurut kajian perihal evaluasi kontribusi pungutan digital internasional terhadap pendapatan fiskal, seberapa besar potensi tambahan yang diproyeksikan pada tahun 2026?",
-   "Dalam naskah soal analisis efek penerimaan negara dari perpajakan atas transaksi digital yang melintasi yurisdiksi, berapa perkiraan potensi tambahan untuk tahun 2026?"
+   "Berdasarkan dokumen mengenai tinjauan kebijakan pajak terhadap aktivitas bisnis daring lintas negara, berapa potensi tambahan untuk tahun 2026 menurut proyeksi jangka menengah?",
+   "Menurut kajian perihal evaluasi kontribusi pungutan digital internasional terhadap pendapatan fiskal, seberapa besar potensi tambahan pada tahun 2026 dalam proyeksi jangka menengah?",
+   "Dalam naskah soal analisis efek penerimaan negara dari perpajakan atas transaksi digital yang melintasi yurisdiksi, berapa potensi tambahan tahun 2026 yang ditempatkan oleh proyeksi jangka menengah?"
   ],
   "answer": "6,3 triliun ARD",
   "world_versions": 3,
@@ -3158,7 +3158,7 @@
   "text": "Kapan kebijakan mulai berlaku efektif menurut naskah tentang perubahan skema tarif pajak minuman manis?",
   "paraphrases": [
    "Menurut telaah mengenai pembaruan kebijakan pemungutan cukai minuman manis, kapan kebijakan tersebut mulai berlaku efektif?",
-   "Kapan efektifnya kebijakan ini mulai berlaku berdasarkan analisis perihal penyesuaian retribusi terhadap minuman berpemanis?",
+   "Kapan efektifnya kebijakan ini mulai berlaku berdasarkan analisis perihal penyesuaian cukai terhadap minuman berpemanis?",
    "Mulai kapan kebijakan berlaku efektif menurut laporan soal perubahan skema tarif pajak minuman manis?"
   ],
   "answer": "3 Maret 2028",
@@ -3783,27 +3783,6 @@
   "batch": 2
  },
  {
-  "id": "v0208",
-  "kind": "content",
-  "workflow": "card2_policy_analysis_individual",
-  "state": "working_document",
-  "unit": "U3",
-  "doc": "doc-0533",
-  "lang": "id",
-  "doc_lang": "id",
-  "title": "Evaluasi efektivitas pensiun sosial lanjut usia",
-  "text": "Menurut telaah soal santunan tunai bagi warga lanjut usia, berapa jumlah penerima pensiun sosial pada 2025?",
-  "paraphrases": [
-   "Berdasarkan analisis tentang pemeriksaan hasil program dana pensiun lansia, berapa banyak penerima pensiun sosial di tahun 2025?",
-   "Menurut laporan mengenai penilaian manfaat uang santunan kaum sepuh, jumlah penerima pensiun sosial pada tahun 2025 seberapa besar?",
-   "Menurut dokumen soal santunan tunai bagi warga lanjut usia, berapa banyak orang yang menerima pensiun sosial pada tahun 2025?"
-  ],
-  "answer": "3,12 juta",
-  "world_versions": 3,
-  "evidence_passage": "sosial melebar 0,12 poin persentase terhadap produk domestik bruto Arunika, sehingga skenario penahapan menjadi relevan. Sumber: KKA, diolah. Pembaruan Data Cakupan data pensiun sosial meluas menjadi 3,12 juta penerima pada 2025, naik dari 2,87 juta pada 2024 menurut Badan Statistik Arunika (BSA). Perluasan didorong integrasi Survei Rumah Tangga Arunika (SRTA) dengan administrasi Kementerian Keuangan Arunika (KKA) di Surya Barat dan Tirta Selatan melalui pemadanan nomor identitas dan rekening penyaluran di sektor logistik dan pariwisata. Konsumsi penerima tumbuh 5,4% (yoy) pada 2025 dibanding 4,1% pada 2024, sehingga basis evaluasi efektivitas makin representatif untuk kebijakan. Sumber: BSA, diolah.",
-  "batch": 2
- },
- {
   "id": "v0209",
   "kind": "content",
   "workflow": "card2_policy_analysis_individual",
@@ -4004,17 +3983,17 @@
   "title": "Penyederhanaan prosedur anggaran pengadaan rumah sakit daerah",
   "text": "Menurut kajian mengenai pengembangan sistem pengelolaan dana pembelian peralatan medis milik pemerintah kabupaten, berapa perkiraan dampak fiskal tahunan?",
   "paraphrases": [
-   "Menurut naskah perihal upaya merampingkan aliran biaya untuk kebutuhan sarana kesehatan milik pemerintah provinsi, berapa saja estimasi dampak fiskal dari tahun ke tahun?",
+   "Menurut naskah perihal upaya merampingkan aliran biaya untuk kebutuhan sarana kesehatan milik pemerintah kabupaten, berapa estimasi dampak fiskal tahunan?",
    "Berdasarkan telaah soal reformasi tata cara pemakaian dana belanja fasilitas kesehatan milik pemda, berapa perkiraan besaran dampak fiskal setiap tahunnya?",
    "Dalam analisis tentang pengembangan sistem pengelolaan dana pembelian peralatan medis milik pemerintah kabupaten, berapa angka estimasi dampak fiskal per tahun?"
   ],
-  "answer_a": "ARD 1,46",
-  "answer_b": "ARD 5,75",
+  "answer_a": "ARD 1,46 miliar",
+  "answer_b": "ARD 5,75 miliar",
   "pair": {
    "a": 1,
    "b": 2,
-   "sent_a": "Dampak fiskal tahunan diperkirakan sebesar ARD 1,46",
-   "sent_b": "Dampak fiskal tahunan diperkirakan sebesar ARD 5,75"
+   "sent_a": "Dampak fiskal tahunan diperkirakan sebesar ARD 1,46 miliar",
+   "sent_b": "Dampak fiskal tahunan diperkirakan sebesar ARD 5,75 miliar"
   },
   "world_versions": 2,
   "evidence_passage": null,
@@ -4090,11 +4069,11 @@
   "paraphrases": [
    "Berdasarkan telaah mengenai perbaikan sistem pembelian barang oleh kementerian, apa yang menahan pemborosan yang bersifat permanen dan mempertahankan momentum disiplin sampai tahun 2029?",
    "Menurut analisis perihal optimalisasi pengeluaran negara untuk pembelian aset pemerintah, faktor apa yang mencegah pemborosan secara permanen serta menjaga momentum disiplin hingga 2029?",
-   "Menurut laporan soal peningkatan manajemen pengadaan barang di instansi pusat, apakah hal yang menghalangi pemborosan permanen dan menjaga momentum disiplin sampai dengan 2029?"
+   "Menurut laporan soal peningkatan manajemen pengadaan barang di instansi pusat, apa yang menghalangi pemborosan permanen dan menjaga momentum disiplin sampai dengan 2029?"
   ],
-  "answer": "Batas tegas",
+  "answer": "Aturan kedaluwarsa dengan sendirinya sesudah 52 bulan dengan jeda tinjau pada bulan ke-18 dan ke-36",
   "world_versions": 1,
-  "evidence_passage": "setiap bulan. Batas tegas tersebut mencegah pemborosan permanen, memberi kepastian bagi perencana anggaran dan menjaga momentum disiplin hingga 2029. Acuan serapan awal menjadi tolok ukur keberhasilan reformasi tata kelola. Level realisasi mula-mula terukur 64,5% atas pagu ARD 195,3 triliun pada 2024 berdasarkan arsip KKA. Rentang antar daerah membentang 58,2% di Sendang Hijau sampai 71,8% di Rimba Utara dengan rerata nasional 66,1%. Olahan 1.860 kontrak oleh BSA mengonfirmasi pola musiman. Perbaikan jadwal dan pendampingan lelang diproyeksikan mengangkat serapan 5,4 poin persentase pada 2026–2028 tanpa menambah pagu. Penjadwalan implementasi disesuaikan dengan kalender anggaran dan kesiapan infrastruktur. Start efektif ditetapkan 14 April 2027 pasca pagu indikatif 2028 ARD 205,6 triliun disahkan KKA. Persiapan katalog di Gita Kencana, Cendana Raya dan Dharma Jaya dikerjakan BPPA bersama unit strategi fiskal. Inflasi 2,8% (yoy) versi BSNA memberi ruang penyesuaian. Tenggang 11 bulan memungkinkan pelatihan 2.340 pengelola dan migrasi kontrak sehingga gangguan transisi dapat ditekan minimal.",
+  "evidence_passage": "Durasi keberlakuan dirancang terbatas agar kebijakan tetap akuntabel dan adaptif. Aturan kedaluwarsa dengan sendirinya sesudah 52 bulan dengan jeda tinjau pada bulan ke-18 dan ke-36. Pemantauan 412 indikator senilai ARD 45,3 triliun di Tirta Selatan, Lintang Mas dan Cendana Raya dikelola BPPA. Data harga disediakan BSNA setiap bulan. Batas tegas tersebut mencegah pemborosan permanen, memberi kepastian bagi perencana anggaran dan menjaga momentum disiplin hingga 2029.",
   "batch": 2
  },
  {
@@ -4130,7 +4109,7 @@
   "title": "Evaluasi efektivitas harga energi dan inflasi",
   "text": "Apa implikasi dari jeda persiapan yang panjang menurut laporan tentang penilaian manfaat kebijakan tarif bahan bakar terhadap laju kenaikan harga?",
   "paraphrases": [
-   "Menurut dokumen perihal kajian dampak biaya listrik dan gas pada daya beli masyarakat, apa akibat dari waktu persiapan yang lama?",
+   "Menurut dokumen perihal kajian dampak harga energi terhadap laju inflasi, apa akibat dari waktu persiapan yang lama?",
    "Bagaimana kajian soal analisis pengaruh fluktuasi biaya energi terhadap tingkat inflasi menjelaskan dampak dari jeda persiapan yang panjang?",
    "Apa saja konsekuensi dari masa persiapan yang panjang berdasarkan naskah tentang penilaian manfaat kebijakan tarif bahan bakar terhadap laju kenaikan harga?"
   ],
@@ -4858,7 +4837,7 @@
   "title": "Evaluasi efektivitas kepatuhan eksportir kecil dan menengah",
   "text": "Menurut kajian perihal penilaian kinerja pemenuhan kewajiban ekspor bagi pelaku usaha skala kecil, berapa persen sampel wilayah Tirta Selatan?",
   "paraphrases": [
-   "Menurut naskah soal analisis efektivitas penerapan aturan ekspor pada usaha menengah, berapa persentase sampel dari wilayah Tirta Selatan?",
+   "Menurut naskah soal analisis efektivitas penerapan aturan ekspor pada usaha kecil maupun menengah, berapa persentase sampel dari wilayah Tirta Selatan?",
    "Berdasarkan telaah tentang ukuran keberhasilan pelaksanaan regulasi ekspor oleh eksportir berskala kecil, berapa persen sampel yang berasal dari wilayah Tirta Selatan?",
    "Sesuai analisis mengenai penilaian kinerja pemenuhan kewajiban ekspor bagi pelaku usaha skala kecil, berapa persen wilayah Tirta Selatan dalam sampel tersebut?"
   ],
@@ -4928,27 +4907,6 @@
   "answer": "12 bulan",
   "world_versions": 1,
   "evidence_passage": "manfaat per kohor upah, sehingga dampak perubahan tarif atau batas upah dapat dilacak transparan dan memberi landasan kuantitatif bagi pilihan skema. Simulasi manfaat menetapkan penggantian upah 45,0% selama maksimal enam bulan dengan masa iur minimum 12 bulan dalam 24 bulan terakhir, mengacu pada praktik perlindungan di sektor manufaktur dan logistik. Verifikasi kelayakan klaim memakai data pemutusan hubungan kerja dari dinas daerah di Sendang Hijau, Rimba Utara dan Dharma Jaya yang mencakup 18.450 kasus pada 2024. Parameter tersebut menjaga keseimbangan antara kecukupan perlindungan dan insentif kembali bekerja, dengan catatan pengawasan ketat diperlukan agar risiko penyalahgunaan tetap rendah pada fase implementasi.",
-  "batch": 2
- },
- {
-  "id": "v0398",
-  "kind": "content",
-  "workflow": "card7_official_document",
-  "state": "signed",
-  "unit": "U1",
-  "doc": "doc-0572",
-  "lang": "id",
-  "doc_lang": "id",
-  "title": "Evaluasi efektivitas pendataan terpadu penerima manfaat",
-  "text": "Berapa persen akurasi di Samudra Kecil pada pengukuran 2025 menurut telaah tentang seberapa berhasil sistem registrasi terpadu?",
-  "paraphrases": [
-   "Menurut analisis mengenai penilaian kinerja pengumpulan data penerima program, berapa persentase akurasi di Samudra Kecil pada pengukuran tahun 2025?",
-   "Berapa persen akurasi yang dicatat di Samudra Kecil saat pengukuran 2025 berdasarkan laporan perihal analisis keberhasilan basis data penerima bantuan terintegrasi?",
-   "Menurut dokumen tentang seberapa berhasil sistem registrasi terpadu, berapa persen akurasi Samudra Kecil pada pengukuran 2025?"
-  ],
-  "answer": "41,7%",
-  "world_versions": 1,
-  "evidence_passage": "verifikasi di Nirwana Dalam dan Kirana Atas. Angka SRTA 2025 olahan internal itu mengisyaratkan kebutuhan investasi jaringan pendataan kecamatan. Bocornya belanja akibat salah sasaran setara ARD 2,47 triliun pada 2024 atau 12,8% total pos perlindungan sosial, terutama karena tumpang tindih instrumen di Gita Kencana dan Bayu Laut. Keterlambatan distribusi di Wiyata Pesisir dan Dharma Jaya menekan konsumsi desil terbawah 2,1% (yoy) pada triwulan III 2025 menurut catatan Bank Sentral Arunika (BSNA). Direktorat Strategi Fiskal menaksir inefisiensi 0,34% terhadap produk domestik bruto Arunika. Fakta KKA yang ditelaah bersama BSNA itu membuka ruang realokasi menuju belanja produktif. Kesenjangan kinerja antarwilayah tetap lebar dengan akurasi 62,3% di Surya Barat berbanding 41,7% di Samudra Kecil pada pengukuran 2025. Mobilitas musiman pekerja",
   "batch": 2
  },
  {
@@ -5066,11 +5024,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "Penyelarasan kebijakan bantuan pangan non-tunai",
-  "text": "Berapa persen warga di Mentari Timur yang mengusulkan transparansi daftar penerima menurut telaah perihal upaya menyesuaikan program distribusi beras bertahap bagi penerima manfaat?",
+  "text": "Berapa persen peserta forum konsultasi di Mentari Timur yang mengusulkan jadwal pencairan pasti tiap bulan menurut telaah perihal upaya menyesuaikan program distribusi beras bertahap bagi penerima manfaat?",
   "paraphrases": [
-   "Menurut analisis soal harmonisasi aturan pendistribusian sembako digital antara instansi pemerintah, berapa persentase penduduk di Mentari Timur yang menyarankan agar daftar penerima dibuat transparan?",
-   "Sesuai laporan tentang sinkronisasi regulasi skema gizi dari program sosial pemerintah, berapa persen masyarakat Mentari Timur yang mengusulkan keterbukaan daftar penerima?",
-   "Berapa persen penduduk Mentari Timur yang memberi usulan agar daftar penerima disajikan secara transparan, berdasarkan dokumen perihal upaya menyesuaikan program distribusi beras bertahap bagi penerima manfaat?"
+   "Menurut analisis soal harmonisasi aturan pendistribusian sembako digital antara instansi pemerintah, berapa persentase peserta forum konsultasi di Mentari Timur yang menyarankan jadwal pencairan pasti tiap bulan?",
+   "Sesuai laporan tentang sinkronisasi regulasi skema gizi dari program sosial pemerintah, berapa persen peserta forum konsultasi di Mentari Timur yang mengusulkan jadwal pencairan yang pasti setiap bulan?",
+   "Berapa persen peserta forum konsultasi di Mentari Timur yang memberi usulan agar jadwal pencairan dibuat pasti tiap bulan, berdasarkan dokumen perihal upaya menyesuaikan program distribusi beras bertahap bagi penerima manfaat?"
   ],
   "answer": "64,2%",
   "world_versions": 1,
@@ -5196,7 +5154,7 @@
   "paraphrases": [
    "Menurut laporan soal pembenahan program subsidi pangan dengan sistem nontunai bagi rumah tangga, apa faktor yang berada di balik lonjakan ketepatan waktu hingga 88,4% pada Maret 2025 di Surya Barat?",
    "Berdasarkan dokumen mengenai penyempurnaan skema distribusi bantuan sembako digital untuk keluarga kurang mampu, penyebab apa yang membuat tingkat ketepatan waktu mencapai 88,4% di Surya Barat pada Maret 2025?",
-   "Apa yang menjadi penyebab kenaikan ketepatan waktu sebesar 88,4% pada Maret 2025 di Surya Barat menurut kajian perihal perubahan tata kelola penerima bantuan pangan berupa uang elektronik?"
+   "Apa yang menjadi penyebab kenaikan ketepatan waktu hingga 88,4% pada Maret 2025 di Surya Barat menurut kajian perihal perubahan tata kelola penerima bantuan pangan berupa uang elektronik?"
   ],
   "answer": "integrasi pembayaran OJKA",
   "world_versions": 1,
@@ -5769,7 +5727,7 @@
   "text": "Menurut analisis tentang reformasi alokasi anggaran bantuan bahan bakar bagi keluarga, berapa dampak fiskal tahunan yang diperkirakan dari kebijakan yang diusulkan?",
   "paraphrases": [
    "Berdasarkan laporan mengenai perombakan skema pendanaan dukungan harga BBM rumahan, berapa besar dampak fiskal tahunan yang diperkirakan dari kebijakan usulan?",
-   "Menurut dokumen soal penyusunan ulang pos pengeluaran bantuan listrik dan gas, berapa angka dampak fiskal tahunan yang diproyeksikan dari kebijakan yang diusulkan?",
+   "Menurut dokumen soal penyusunan ulang pos pengeluaran bantuan energi bagi rumah tangga, berapa angka dampak fiskal tahunan yang diproyeksikan dari kebijakan yang diusulkan?",
    "Dalam kajian tentang reformasi alokasi anggaran bantuan bahan bakar bagi keluarga, dampak fiskal tahunan dari kebijakan yang diusulkan diperkirakan sebesar berapa?"
   ],
   "answer": "ARD 3,31 miliar",
@@ -5790,7 +5748,7 @@
   "text": "Menurut analisis tentang reformasi alokasi anggaran bantuan bahan bakar bagi keluarga, berapa jumlah penghematan anggaran yang ditunjukkan oleh analisis?",
   "paraphrases": [
    "Berdasarkan laporan mengenai perombakan skema pendanaan dukungan harga BBM rumahan, berapa besar penghematan anggaran yang terungkap dari analisis tersebut?",
-   "Menurut dokumen soal penyusunan ulang pos pengeluaran bantuan listrik dan gas, seberapa banyak penghematan anggaran yang teridentifikasi dalam analisis itu?",
+   "Menurut dokumen soal penyusunan ulang pos pengeluaran bantuan energi bagi rumah tangga, seberapa banyak penghematan anggaran yang teridentifikasi dalam analisis itu?",
    "Menurut kajian tentang reformasi alokasi anggaran bantuan bahan bakar bagi keluarga, berapa angka penghematan anggaran yang dipaparkan oleh hasil analisis?"
   ],
   "answer": "ARD 3,31 miliar",
@@ -5853,7 +5811,7 @@
   "text": "Menurut naskah perihal pembenahan skema pendanaan utang asing untuk pembangunan infrastruktur, unit negosiasi terpusat berada di bawah lembaga mana?",
   "paraphrases": [
    "Berdasarkan telaah soal perubahan tata cara pembiayaan kredit eksternal pada proyek fasilitas umum, lembaga mana yang menaungi unit negosiasi terpusat?",
-   "Menurut analisis tentang penyempurnaan struktur utang bilateral bagi pembangunan sarana prasarana, di bawah lembaga apa unit negosiasi terpusat itu berada?",
+   "Menurut analisis tentang penyempurnaan struktur utang luar negeri bagi pembangunan sarana prasarana, di bawah lembaga apa unit negosiasi terpusat itu berada?",
    "Sesuai laporan mengenai pembenahan skema pendanaan utang asing untuk pembangunan infrastruktur, unit negosiasi terpusat itu berada di bawah lembaga apa?"
   ],
   "answer": "Kementerian Keuangan Arunika",
@@ -5892,11 +5850,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "Perluasan cakupan basis investor ritel surat berharga negara",
-  "text": "Apa yang dituntut oleh ketimpangan sebaran kepemilikan menurut telaah tentang upaya memperluas peminat ritel atas SBN di kalangan masyarakat?",
+  "text": "Menurut telaah tentang upaya memperluas peminat ritel atas SBN di kalangan masyarakat, apa yang dituntut oleh ketimpangan sebaran kepemilikan ritel dengan konsentrasi Karang Biru 48,3% dan Mentari Timur 21,7%?",
   "paraphrases": [
-   "Menurut analisis mengenai langkah menambah jumlah pemilik individu untuk instrumen utang pemerintah, tuntutan apa yang ditimbulkan oleh ketimpangan dalam sebaran kepemilikan?",
-   "Apa saja tuntutan yang muncul akibat ketimpangan sebaran kepemilikan berdasarkan laporan perihal strategi menggandakan partisipasi segmen individual dalam pasar surat utang negara?",
-   "Berdasarkan dokumen tentang upaya memperluas peminat ritel atas SBN di kalangan masyarakat, tuntutan seperti apa yang ditimbulkan dari ketimpangan penyebaran kepemilikan?"
+   "Menurut analisis mengenai langkah menambah jumlah pemilik individu untuk instrumen utang pemerintah, tuntutan apa yang ditimbulkan oleh ketimpangan sebaran kepemilikan ritel dengan konsentrasi Karang Biru 48,3% dan Mentari Timur 21,7%?",
+   "Apa tuntutan yang muncul akibat ketimpangan sebaran kepemilikan ritel dengan konsentrasi Karang Biru 48,3% dan Mentari Timur 21,7% berdasarkan laporan perihal strategi memperluas partisipasi segmen individual dalam pasar surat utang negara?",
+   "Berdasarkan dokumen tentang upaya memperluas peminat ritel atas SBN di kalangan masyarakat, tuntutan seperti apa yang ditimbulkan dari ketimpangan sebaran kepemilikan ritel dengan konsentrasi Karang Biru 48,3% dan Mentari Timur 21,7%?"
   ],
   "answer": "perluasan akses agar basis pendanaan lebih merata dan tahan guncangan",
   "world_versions": 1,
@@ -6294,7 +6252,7 @@
   "text": "Menurut analisis tentang reformasi alokasi anggaran bantuan bahan bakar bagi keluarga, mengapa implementasi disarankan dilakukan secara bertahap selama dua tahun?",
   "paraphrases": [
    "Berdasarkan laporan mengenai perombakan skema pendanaan dukungan harga BBM rumahan, apa alasan penerapan disarankan dilaksanakan secara bertahap selama dua tahun?",
-   "Menurut dokumen soal penyusunan ulang pos pengeluaran bantuan listrik dan gas, kenapa pelaksanaan disarankan dilakukan secara progresif dalam kurun waktu dua tahun?",
+   "Menurut dokumen soal penyusunan ulang pos pengeluaran bantuan energi bagi rumah tangga, kenapa pelaksanaan disarankan dilakukan secara bertahap dalam kurun waktu dua tahun?",
    "Apa yang menjadikan kajian tentang reformasi alokasi anggaran bantuan bahan bakar bagi keluarga merekomendasikan agar implementasi dilakukan bertahap selama dua tahun?"
   ],
   "answer": "untuk meminimalkan shock konsumsi rumah tangga",
@@ -6970,11 +6928,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "Penyederhanaan prosedur transisi energi terbarukan",
-  "text": "Menurut analisis mengenai langkah pemangkasan aturan peralihan ke sumber energi hijau, berapa persen insentif fiskal yang direkomendasikan bagi pembangkit terbarukan berskala?",
+  "text": "Menurut analisis mengenai langkah pemangkasan aturan peralihan ke sumber energi hijau, berapa persen insentif fiskal yang direkomendasikan bagi pembangkit terbarukan berskala kecil dan menengah?",
   "paraphrases": [
-   "Berdasarkan laporan perihal upaya mempermudah birokrasi pengalihan ke tenaga terbarukan, berapa persentase insentif fiskal yang direkomendasikan untuk pembangkit terbarukan berskala?",
-   "Menurut dokumen tentang perubahan tata cara pergantian menuju energi bersih, insentif fiskal bagi pembangkit terbarukan berskala direkomendasikan sebesar berapa persen?",
-   "Kajian mengenai langkah pemangkasan aturan peralihan ke sumber energi hijau menyatakan rekomendasi insentif fiskal untuk pembangkit terbarukan berskala sebesar berapa persen?"
+   "Berdasarkan laporan perihal upaya mempermudah birokrasi pengalihan ke tenaga terbarukan, berapa persentase insentif fiskal yang direkomendasikan untuk pembangkit terbarukan berskala kecil dan menengah?",
+   "Menurut dokumen tentang perubahan tata cara pergantian menuju energi bersih, insentif fiskal bagi pembangkit terbarukan berskala kecil dan menengah direkomendasikan sebesar berapa persen?",
+   "Kajian mengenai langkah pemangkasan aturan peralihan ke sumber energi hijau menyatakan rekomendasi insentif fiskal untuk pembangkit terbarukan berskala kecil dan menengah sebesar berapa persen?"
   ],
   "answer_a": "11,36%",
   "answer_b": "8,45%",
@@ -7026,11 +6984,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "Perluasan cakupan insentif fiskal energi bersih",
-  "text": "Menurut naskah perihal perluasan pemberian insentif untuk energi terbarukan, penerimaan negara tahunan mencapai berapa?",
+  "text": "Menurut naskah perihal perluasan pemberian insentif untuk energi terbarukan, estimasi beban fiskal tahunan bagi kas negara mencapai berapa?",
   "paraphrases": [
-   "Berdasarkan telaah soal perluasan manfaat fiskal bagi sumber energi hijau, berapa jumlah penerimaan negara per tahun?",
-   "Menurut analisis tentang penambahan lingkup dukungan pajak sektor energi ramah lingkungan, angka penerimaan negara setiap tahun adalah berapa?",
-   "Sebagaimana disebutkan dalam laporan mengenai perluasan pemberian insentif untuk energi terbarukan, berapa besar penerimaan negara tahunan?"
+   "Berdasarkan telaah soal perluasan manfaat fiskal bagi sumber energi hijau, berapa estimasi beban fiskal per tahun bagi kas negara?",
+   "Menurut analisis tentang penambahan lingkup dukungan pajak sektor energi ramah lingkungan, angka estimasi beban fiskal bagi kas negara setiap tahun adalah berapa?",
+   "Sebagaimana disebutkan dalam laporan mengenai perluasan pemberian insentif untuk energi terbarukan, berapa besar estimasi beban fiskal tahunan bagi kas negara?"
   ],
   "answer_a": "ARD 8,66 miliar",
   "answer_b": "ARD 2,21 miliar",
@@ -7526,7 +7484,7 @@
   "text": "Menurut dokumen mengenai kajian dampak program bantuan tanggap bencana, berapa persen dari upah minimum regional yang diusulkan?",
   "paraphrases": [
    "Menurut kajian perihal penilaian kapasitas jaring pengaman sosial saat bencana, berapa persentase upah minimum regional yang diusulkan?",
-   "Berdasarkan naskah soal analisis keberhasilan skema perlindungan rakyat terdampak bencana, berapa persen usulan kenaikan upah minimum regional?",
+   "Berdasarkan naskah soal analisis keberhasilan skema perlindungan rakyat terdampak bencana, berapa persen dari upah minimum regional yang diusulkan?",
    "Sesuai telaah tentang kajian dampak program bantuan tanggap bencana, berapa persen dari upah minimum regional yang diusulkan?"
   ],
   "answer_a": "10,53%",
@@ -7976,34 +7934,6 @@
   "batch": 2
  },
  {
-  "id": "v0988",
-  "kind": "version",
-  "workflow": "policy_analysis_team_single",
-  "state": "working_document",
-  "unit": "U4",
-  "doc": "doc-0054",
-  "lang": "id",
-  "doc_lang": "id",
-  "title": "Evaluasi efektivitas pajak atas properti perkotaan",
-  "text": "Menurut kajian efektivitas pungutan daerah atas bangunan perkotaan, berapa elastisitas penerimaan terhadap harga properti yang tercatat pada periode 2022-2025?",
-  "paraphrases": [
-   "Sesuai naskah tentang penilaian kinerja pemungutan pajak bumi dan bangunan di wilayah kota, seberapa besar elastisitas penerimaan terhadap harga properti yang dilaporkan sepanjang tahun 2022 hingga 2025?",
-   "Berapa nilai elastisitas penerimaan terhadap harga properti yang didokumentasikan dalam telaah mengenai analisis keberhasilan sistem perpajakan properti di lingkungan perkotaan untuk rentang waktu 2022-2025?",
-   "Berdasarkan analisis perihal kajian efektivitas pungutan daerah atas bangunan perkotaan, berapakah angka elastisitas penerimaan terhadap harga properti pada masa 2022 sampai 2025?"
-  ],
-  "answer_a": "0,84",
-  "answer_b": "0,82",
-  "pair": {
-   "a": 1,
-   "b": 2,
-   "sent_a": "Elastisitas penerimaan terhadap harga properti tercatat 0,84 pada periode 2022-2025,",
-   "sent_b": "Elastisitas penerimaan terhadap harga properti tercatat 0,82 pada periode 2022-2025"
-  },
-  "world_versions": 3,
-  "evidence_passage": null,
-  "batch": 2
- },
- {
   "id": "v0991",
   "kind": "version",
   "workflow": "policy_analysis_team_single",
@@ -8157,11 +8087,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "tarif pemeriksaan pajak",
-  "text": "Berapa denda administratif dalam Pasal 9 peraturan Nomor 626/PMK.03/2033 soal biaya audit pajak atas wajib?",
+  "text": "Berapa sanksi bunga dalam Pasal 9 peraturan Nomor 626/PMK.03/2033 soal biaya audit pajak atas wajib?",
   "paraphrases": [
-   "Pasal 9 aturan Nomor 626/PMK.03/2033 tentang tarif untuk kegiatan pemeriksaan pajak menetapkan denda administratif sebesar berapa?",
-   "Berapa besar denda administratif menurut Pasal 9 regulasi Nomor 626/PMK.03/2033 perihal ketentuan biaya pemeriksaan oleh aparat pajak?",
-   "Menurut Pasal 9 ketentuan Nomor 626/PMK.03/2033 tentang biaya audit pajak atas wajib, denda administratifnya berapa?"
+   "Pasal 9 aturan Nomor 626/PMK.03/2033 tentang tarif untuk kegiatan pemeriksaan pajak menetapkan sanksi bunga sebesar berapa?",
+   "Berapa besar sanksi bunga menurut Pasal 9 regulasi Nomor 626/PMK.03/2033 perihal ketentuan biaya pemeriksaan oleh aparat pajak?",
+   "Menurut Pasal 9 ketentuan Nomor 626/PMK.03/2033 tentang biaya audit pajak atas wajib, berapa sanksi bunga?"
   ],
   "answer": "2,0% per bulan",
   "number": "626/PMK.03/2033",
@@ -8289,11 +8219,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "administrasi pajak penghasilan atas usaha kecil",
-  "text": "Berapa ambang batas dalam Pasal 5 aturan Nomor 684/PMK.03/2033 tentang peraturan perpajakan tentang PPh bagi pelaku usaha skala mikro?",
+  "text": "Berapa batas omzet bruto tahun buku agar Wajib Pajak dapat memilih Pajak Penghasilan atas basis omzet dalam Pasal 5 aturan Nomor 684/PMK.03/2033 tentang peraturan perpajakan tentang PPh bagi pelaku usaha skala mikro?",
   "paraphrases": [
-   "Pasal 5 regulasi Nomor 684/PMK.03/2033 perihal pengaturan pemungutan pendapatan wajib pajak dari usaha berskala kecil menetapkan ambang batas berapa?",
-   "Berapa nilai ambang batas menurut Pasal 5 ketentuan Nomor 684/PMK.03/2033 tentang kewajiban pelaporan dan pemenuhan kewajiban perpajakan UMKM?",
-   "Menurut Pasal 5 peraturan Nomor 684/PMK.03/2033 perihal peraturan perpajakan tentang PPh bagi pelaku usaha skala mikro, ambang batasnya berapa?"
+   "Pasal 5 regulasi Nomor 684/PMK.03/2033 perihal pengaturan pemungutan pendapatan wajib pajak dari usaha berskala kecil menetapkan batas omzet bruto tahun buku agar Wajib Pajak dapat memilih Pajak Penghasilan atas basis omzet sebesar berapa?",
+   "Berapa batas omzet bruto tahun buku agar Wajib Pajak dapat memilih Pajak Penghasilan atas basis omzet menurut Pasal 5 ketentuan Nomor 684/PMK.03/2033 tentang kewajiban pelaporan dan pemenuhan kewajiban perpajakan UMKM?",
+   "Menurut Pasal 5 peraturan Nomor 684/PMK.03/2033 perihal peraturan perpajakan tentang PPh bagi pelaku usaha skala mikro, berapa batas omzet bruto tahun buku agar Wajib Pajak dapat memilih Pajak Penghasilan atas basis omzet?"
   ],
   "answer": "Rp 300 juta",
   "number": "684/PMK.03/2033",
@@ -8333,11 +8263,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "tarif penjaminan pemerintah",
-  "text": "Unit mana yang ditunjuk dalam Pasal 11 ketentuan Nomor 883/PMK.08/2034 soal besaran iuran jaminan pemerintah?",
+  "text": "Menurut Pasal 11 ketentuan Nomor 883/PMK.08/2034 soal besaran iuran jaminan pemerintah, kepada unit mana Unit Penjaminan menyampaikan laporan rekapitulasi penjaminan?",
   "paraphrases": [
-   "Pasal 11 peraturan Nomor 883/PMK.08/2034 mengenai tarif jaminan Negara untuk layanan simpanan menunjuk unit yang mana?",
-   "Unit apa yang ditunjuk menurut Pasal 11 aturan Nomor 883/PMK.08/2034 perihal biaya penjaminan simpanan oleh lembaga Negara?",
-   "Menurut Pasal 11 regulasi Nomor 883/PMK.08/2034 tentang besaran iuran jaminan pemerintah, unit manakah yang ditunjuk?"
+   "Pasal 11 peraturan Nomor 883/PMK.08/2034 mengenai tarif jaminan Negara menetapkan bahwa laporan rekapitulasi penjaminan dari Unit Penjaminan disampaikan kepada unit yang mana?",
+   "Unit apa yang menerima laporan rekapitulasi penjaminan dari Unit Penjaminan menurut Pasal 11 aturan Nomor 883/PMK.08/2034 perihal biaya penjaminan oleh lembaga Negara?",
+   "Menurut Pasal 11 regulasi Nomor 883/PMK.08/2034 tentang besaran iuran jaminan pemerintah, laporan rekapitulasi penjaminan disampaikan oleh Unit Penjaminan kepada unit manakah?"
   ],
   "answer": "Direktorat Surat Utang Negara",
   "number": "883/PMK.08/2034",
@@ -8355,11 +8285,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "pengawasan pelaporan oleh penerbit efek",
-  "text": "Berapa tarif yang ditetapkan dalam Pasal 3 peraturan Nomor 992/PBP.01/2034 perihal kewajiban pemberi efek dalam menyampaikan informasi periodik kepada regulator?",
+  "text": "Berapa tingkat akurasi penyusunan data minimal yang ditetapkan dalam Pasal 3 peraturan Nomor 992/PBP.01/2034 perihal kewajiban pemberi efek dalam menyampaikan informasi periodik kepada regulator?",
   "paraphrases": [
-   "Pasal 3 aturan Nomor 992/PBP.01/2034 soal pemantauan keterbukaan data perusahaan tercatat di bursa menetapkan tarif sebesar berapa?",
-   "Berapa besar tarif menurut Pasal 3 regulasi Nomor 992/PBP.01/2034 mengenai pengendalian penyampaian dokumen keuangan emiten kepada otoritas pasar modal?",
-   "Menurut Pasal 3 ketentuan Nomor 992/PBP.01/2034 soal kewajiban pemberi efek dalam menyampaikan informasi periodik kepada regulator, tarifnya berapa?"
+   "Pasal 3 aturan Nomor 992/PBP.01/2034 soal pemantauan keterbukaan data perusahaan tercatat di bursa menetapkan tingkat akurasi penyusunan data minimal sebesar berapa?",
+   "Berapa besar tingkat akurasi penyusunan data minimal menurut Pasal 3 regulasi Nomor 992/PBP.01/2034 mengenai pengendalian penyampaian dokumen keuangan emiten kepada otoritas pasar modal?",
+   "Menurut Pasal 3 ketentuan Nomor 992/PBP.01/2034 soal kewajiban pemberi efek dalam menyampaikan informasi periodik kepada regulator, berapa tingkat akurasi penyusunan data minimal?"
   ],
   "answer": "14%",
   "number": "992/PBP.01/2034",
@@ -8421,11 +8351,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "administrasi penerbitan surat berharga negara",
-  "text": "Berapa tarif yang ditetapkan dalam Pasal 3 aturan Nomor 184/PMK.08/2031 mengenai pengelolaan penerbitan efek pemerintah?",
+  "text": "Berapa batas besaran efektif diskonto dan/atau kupon SBN jangka pendek yang ditetapkan dalam Pasal 3 aturan Nomor 184/PMK.08/2031 mengenai pengelolaan penerbitan efek pemerintah?",
   "paraphrases": [
-   "Pasal 3 regulasi Nomor 184/PMK.08/2031 soal tata kelola emisi obligasi negara menetapkan tarif sebesar berapa?",
-   "Berapa besar tarif menurut Pasal 3 ketentuan Nomor 184/PMK.08/2031 mengenai prosedur penerbitan instrumen keuangan negara?",
-   "Menurut Pasal 3 peraturan Nomor 184/PMK.08/2031 soal pengelolaan penerbitan efek pemerintah, tarifnya berapa?"
+   "Pasal 3 regulasi Nomor 184/PMK.08/2031 soal tata kelola emisi obligasi negara menetapkan batas besaran efektif diskonto dan/atau kupon SBN jangka pendek sebesar berapa?",
+   "Berapa besar batas besaran efektif diskonto dan/atau kupon SBN jangka pendek menurut Pasal 3 ketentuan Nomor 184/PMK.08/2031 mengenai prosedur penerbitan instrumen keuangan negara?",
+   "Menurut Pasal 3 peraturan Nomor 184/PMK.08/2031 soal pengelolaan penerbitan efek pemerintah, berapa batas besaran efektif diskonto dan/atau kupon SBN jangka pendek?"
   ],
   "answer": "13%",
   "number": "184/PMK.08/2031",
@@ -8443,16 +8373,16 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "administrasi belanja subsidi energi",
-  "text": "Unit mana yang ditunjuk dalam Pasal 11 regulasi Nomor 330/PMK.02/2031 perihal pengelolaan anggaran alokasi dana bantuan energi?",
+  "text": "Persetujuan unit mana yang diperlukan menurut Pasal 11 regulasi Nomor 330/PMK.02/2031 perihal pengelolaan anggaran alokasi dana bantuan energi sebelum keputusan Direktur Jenderal Anggaran ditetapkan?",
   "paraphrases": [
-   "Pasal 11 ketentuan Nomor 330/PMK.02/2031 tentang tata cara pembiayaan program penunjang BBM dan listrik menunjuk unit yang mana?",
-   "Unit apa yang ditunjuk menurut Pasal 11 peraturan Nomor 330/PMK.02/2031 perihal kawal tata usaha penggunaan dana penopang tenaga listrik?",
-   "Menurut Pasal 11 aturan Nomor 330/PMK.02/2031 soal pengelolaan anggaran alokasi dana bantuan energi, unit manakah yang ditunjuk?"
+   "Pasal 11 ketentuan Nomor 330/PMK.02/2031 tentang tata cara pembiayaan program penunjang BBM dan listrik mensyaratkan persetujuan unit yang mana sebelum keputusan Direktur Jenderal Anggaran?",
+   "Unit apa yang harus memberi persetujuan menurut Pasal 11 peraturan Nomor 330/PMK.02/2031 perihal kawal tata usaha penggunaan dana penopang tenaga listrik sebelum keputusan Direktur Jenderal Anggaran?",
+   "Menurut Pasal 11 aturan Nomor 330/PMK.02/2031 soal pengelolaan anggaran alokasi dana bantuan energi, persetujuan unit manakah yang diperlukan sebelum keputusan Direktur Jenderal Anggaran?"
   ],
   "answer": "Direktorat Harmonisasi Peraturan Penganggaran",
   "number": "330/PMK.02/2031",
   "world_versions": 2,
-  "evidence_passage": "adalah pejabat yang diberi kewenangan untuk mengelola dan menanggung jawab atas Belanja Subsidi Energi pada unit organisasi kementerian atau lembaga. Pasal 2 (1) Peraturan Menteri ini mengatur administrasi belanja subsidi energi yang meliputi: a. perencanaan dan penetapan plafon subsidi; b. prosedur penyaluran dan administrasi penerima manfaat; c. pembebanan anggaran dan verifikasi pembayaran; d. pelaporan, evaluasi, dan sanksi administratif. (2) Ketentuan lebih lanjut mengenai jenis energi yang mendapat perlakuan khusus diatur tersendiri oleh Direktorat Harmonisasi Peraturan Penganggaran. Pasal 3 (1) Setiap penyaluran Belanja Subsidi Energi oleh Instansi Pengelola Subsidi wajib memperhitungkan cadangan teknis sebesar 2% dari nilai kontrak penyaluran. (2) Cadangan teknis sebagaimana dimaksud pada ayat (1) dibukukan pada akun khusus dan hanya dapat dilepas setelah laporan penyaluran akhir disetujui oleh Pemegang Kuasa Anggaran. (3) Ketentuan lebih lanjut mengenai mekanisme cadangan teknis diatur oleh Menteri.",
+  "evidence_passage": "kelola. (3) Direktorat Jenderal Anggaran melakukan evaluasi atas laporan tersebut dan menyampaikan hasilnya kepada Menteri setiap akhir semester. Pasal 11 (1) Kebijakan teknis administrasi Belanja Subsidi Energi sebagaimana dimaksud dalam Peraturan Menteri ini dilaksanakan melalui keputusan Direktur Jenderal Anggaran setelah memperoleh persetujuan Direktorat Harmonisasi Peraturan Penganggaran. (2) Petunjuk teknis pelaksanaan penyaluran, verifikasi, dan pelaporan disusun secara bersama oleh Instansi Pengelola Subsidi dan unit kerja yang membidangi anggaran. Pasal 12 Dalam hal pada tanggal berlakunya Peraturan Menteri ini terdapat penyaluran subsidi yang telah dimulai sebelum berlakunya Peraturan Menteri ini, administrasi atas penyaluran tersebut mengikuti ketentuan Peraturan Menteri ini sampai dengan selesainya pertanggungjawaban penyaluran yang bersangkutan. BAB VI PENUTUP Pasal 13 Peraturan ini mulai berlaku pada tanggal diundangkan. Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan ini dengan penempatannya dalam Berita Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 5 September 2031 MENTERI KEUANGAN REPUBLIK INDONESIA, ttd.",
   "batch": 2
  },
  {
@@ -8599,7 +8529,7 @@
   "title": "tarif pagu indikatif",
   "text": "Berapa lama batas waktu dalam Pasal 7 peraturan Nomor 915/PMK.02/2034 perihal besaran plafon anggaran indikatif?",
   "paraphrases": [
-   "Pasal 7 aturan Nomor 915/PMK.02/2034 soal batas pagu belanja tahun berjalan memberi batas waktu berapa lama?",
+   "Pasal 7 aturan Nomor 915/PMK.02/2034 soal batas pagu belanja indikatif memberi batas waktu berapa lama?",
    "Berapa lama jangka waktu menurut Pasal 7 regulasi Nomor 915/PMK.02/2034 mengenai kuota alokasi dana indikatif?",
    "Menurut Pasal 7 ketentuan Nomor 915/PMK.02/2034 soal besaran plafon anggaran indikatif, batas waktunya berapa lama?"
   ],
@@ -8707,11 +8637,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "pengawasan pelaporan oleh penerbit efek",
-  "text": "Berapa denda administratif dalam Pasal 9 regulasi Nomor 644/PBP.01/2033 mengenai kewajiban pemberi efek dalam menyampaikan informasi periodik kepada regulator?",
+  "text": "Berapa sanksi bunga dalam Pasal 9 regulasi Nomor 644/PBP.01/2033 mengenai kewajiban pemberi efek dalam menyampaikan informasi periodik kepada regulator?",
   "paraphrases": [
-   "Pasal 9 ketentuan Nomor 644/PBP.01/2033 soal pemantauan keterbukaan data perusahaan tercatat di bursa menetapkan denda administratif sebesar berapa?",
-   "Berapa besar denda administratif menurut Pasal 9 peraturan Nomor 644/PBP.01/2033 mengenai pengendalian penyampaian dokumen keuangan emiten kepada otoritas pasar modal?",
-   "Menurut Pasal 9 aturan Nomor 644/PBP.01/2033 perihal kewajiban pemberi efek dalam menyampaikan informasi periodik kepada regulator, denda administratifnya berapa?"
+   "Pasal 9 ketentuan Nomor 644/PBP.01/2033 soal pemantauan keterbukaan data perusahaan tercatat di bursa menetapkan sanksi bunga sebesar berapa?",
+   "Berapa besar sanksi bunga menurut Pasal 9 peraturan Nomor 644/PBP.01/2033 mengenai pengendalian penyampaian dokumen keuangan emiten kepada otoritas pasar modal?",
+   "Menurut Pasal 9 aturan Nomor 644/PBP.01/2033 perihal kewajiban pemberi efek dalam menyampaikan informasi periodik kepada regulator, berapa sanksi bunga?"
   ],
   "answer": "0,5% per bulan",
   "number": "644/PBP.01/2033",
@@ -8751,13 +8681,13 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "administrasi perizinan lembaga pembiayaan",
-  "text": "Berapa lama batas waktu dalam Pasal 7 ketentuan Nomor 947/PBP.01/2034 soal proses pengurusan izin operasional bagi perusahaan pembiayaan?",
+  "text": "Berapa lama batas waktu penyelesaian evaluasi permohonan Izin Usaha dalam Pasal 7 ketentuan Nomor 947/PBP.01/2034 soal proses pengurusan izin operasional bagi perusahaan pembiayaan?",
   "paraphrases": [
-   "Pasal 7 peraturan Nomor 947/PBP.01/2034 mengenai tata kelola dokumen perizinan badan usaha di sektor jasa keuangan memberi batas waktu berapa lama?",
-   "Berapa lama jangka waktu menurut Pasal 7 aturan Nomor 947/PBP.01/2034 perihal kegiatan pemenuhan syarat legalitas untuk penyelenggaraan usaha pembiayaan?",
-   "Menurut Pasal 7 regulasi Nomor 947/PBP.01/2034 tentang proses pengurusan izin operasional bagi perusahaan pembiayaan, batas waktunya berapa lama?"
+   "Pasal 7 peraturan Nomor 947/PBP.01/2034 mengenai tata kelola dokumen perizinan badan usaha di sektor jasa keuangan memberi batas waktu penyelesaian evaluasi permohonan Izin Usaha berapa lama?",
+   "Berapa lama batas waktu penyelesaian evaluasi permohonan Izin Usaha menurut Pasal 7 aturan Nomor 947/PBP.01/2034 perihal kegiatan pemenuhan syarat legalitas untuk penyelenggaraan usaha pembiayaan?",
+   "Menurut Pasal 7 regulasi Nomor 947/PBP.01/2034 tentang proses pengurusan izin operasional bagi perusahaan pembiayaan, berapa lama batas waktu penyelesaian evaluasi permohonan Izin Usaha?"
   ],
-  "answer": "60 hari",
+  "answer": "60 hari kerja",
   "number": "947/PBP.01/2034",
   "world_versions": 2,
   "evidence_passage": "berdasarkan tinjauan sebagaimana dimaksud pada ayat (2) hanya berlaku bagi permohonan Izin Usaha yang diajukan setelah ketentuan baru mulai berlaku. Pasal 6 (1) Badan Pengatur Pasar wajib menyelesaikan evaluasi permohonan Izin Usaha secara berjenjang dan akuntabel. (2) Evaluasi dilakukan dalam tahapan: a. pemeriksaan kelengkapan administratif; b. penelaahan substansi; c. penerbitan, penolakan, atau permintaan perbaikan atas permohonan. (3) Hasil evaluasi disampaikan kepada pemohon melalui sistem perizinan terintegrasi sebagaimana dimaksud dalam Pasal 4 ayat (2). Pasal 7 (1) Badan Pengatur Pasar menyelesaikan evaluasi permohonan Izin Usaha selambat-lambatnya 60 hari kerja terhitung sejak permohonan lengkap diterima. (2) Dalam hal terdapat permintaan perbaikan atau keterangan tambahan, tenggat sebagaimana dimaksud pada ayat (1) ditangguhkan sampai pemohon menyampaikan perbaikan atau keterangan dimaksud. (3) Penangguhan sebagaimana dimaksud pada ayat (2) paling lama berlaku 30 hari kerja; apabila perbaikan tidak disampaikan sampai tenggat tersebut, permohonan dinyatakan ditarik.",
@@ -8773,11 +8703,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "pengawasan pelaporan oleh penerbit efek",
-  "text": "Berapa tarif yang ditetapkan dalam Pasal 3 peraturan Nomor 238/PBP.01/2031 mengenai kewajiban pemberi efek dalam menyampaikan informasi periodik kepada regulator?",
+  "text": "Berapa denda keterlambatan penyampaian Laporan Berkala yang ditetapkan dalam Pasal 3 peraturan Nomor 238/PBP.01/2031 mengenai kewajiban penerbit efek dalam menyampaikan informasi periodik kepada regulator?",
   "paraphrases": [
-   "Pasal 3 aturan Nomor 238/PBP.01/2031 perihal pemantauan keterbukaan data perusahaan tercatat di bursa menetapkan tarif sebesar berapa?",
-   "Berapa besar tarif menurut Pasal 3 regulasi Nomor 238/PBP.01/2031 tentang pengendalian penyampaian dokumen keuangan emiten kepada otoritas pasar modal?",
-   "Menurut Pasal 3 ketentuan Nomor 238/PBP.01/2031 perihal kewajiban pemberi efek dalam menyampaikan informasi periodik kepada regulator, tarifnya berapa?"
+   "Pasal 3 aturan Nomor 238/PBP.01/2031 perihal pemantauan keterbukaan data perusahaan tercatat di bursa menetapkan denda keterlambatan penyampaian Laporan Berkala sebesar berapa?",
+   "Berapa besar denda keterlambatan penyampaian Laporan Berkala menurut Pasal 3 regulasi Nomor 238/PBP.01/2031 tentang pengendalian penyampaian dokumen keuangan emiten kepada otoritas pasar modal?",
+   "Menurut Pasal 3 ketentuan Nomor 238/PBP.01/2031 perihal kewajiban penerbit efek dalam menyampaikan informasi periodik kepada regulator, berapa denda keterlambatan penyampaian Laporan Berkala?"
   ],
   "answer": "3%",
   "number": "238/PBP.01/2031",
@@ -8861,11 +8791,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "pengawasan dana alokasi khusus fisik",
-  "text": "Berapa denda administratif dalam Pasal 9 regulasi Nomor 889/PMK.07/2034 tentang pengawasan penggunaan anggaran pemerintah untuk pembangunan fisik?",
+  "text": "Berapa denda yang dikenakan kepada Pemerintah Daerah dalam Pasal 9 regulasi Nomor 889/PMK.07/2034 tentang pengawasan penggunaan anggaran pemerintah untuk pembangunan fisik?",
   "paraphrases": [
-   "Pasal 9 ketentuan Nomor 889/PMK.07/2034 perihal mekanisme kontrol penyaluran dana kegiatan konstruksi daerah menetapkan denda administratif sebesar berapa?",
-   "Berapa besar denda administratif menurut Pasal 9 peraturan Nomor 889/PMK.07/2034 tentang pemantauan belanja negara bidang infrastruktur oleh aparat pengawasan?",
-   "Menurut Pasal 9 aturan Nomor 889/PMK.07/2034 mengenai pengawasan penggunaan anggaran pemerintah untuk pembangunan fisik, denda administratifnya berapa?"
+   "Pasal 9 ketentuan Nomor 889/PMK.07/2034 perihal mekanisme kontrol penyaluran dana kegiatan konstruksi daerah menetapkan denda yang dikenakan kepada Pemerintah Daerah sebesar berapa?",
+   "Berapa besar denda yang dikenakan kepada Pemerintah Daerah menurut Pasal 9 peraturan Nomor 889/PMK.07/2034 tentang pemantauan belanja negara bidang infrastruktur oleh aparat pengawasan?",
+   "Menurut Pasal 9 aturan Nomor 889/PMK.07/2034 mengenai pengawasan penggunaan anggaran pemerintah untuk pembangunan fisik, berapa denda yang dikenakan kepada Pemerintah Daerah?"
   ],
   "answer": "1,5% per bulan",
   "number": "889/PMK.07/2034",
@@ -8927,11 +8857,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "pengawasan tambahan anggaran dari penerimaan negara bukan pajak",
-  "text": "Berapa tarif yang ditetapkan dalam Pasal 3 aturan Nomor 295/PMK.02/2031 soal supervisi dana ekstra yang berasal dari PNBP?",
+  "text": "Berapa batas maksimal estimasi PNBP yang ditetapkan dalam Pasal 3 aturan Nomor 295/PMK.02/2031 soal supervisi dana ekstra yang berasal dari PNBP?",
   "paraphrases": [
-   "Pasal 3 regulasi Nomor 295/PMK.02/2031 mengenai pemantauan belanja tambahan pemerintah yang dipungut dari nonpajak menetapkan tarif sebesar berapa?",
-   "Berapa besar tarif menurut Pasal 3 ketentuan Nomor 295/PMK.02/2031 soal kontrol atas alokasi uang ekstra sumber nonpajak negara?",
-   "Menurut Pasal 3 peraturan Nomor 295/PMK.02/2031 mengenai supervisi dana ekstra yang berasal dari PNBP, tarifnya berapa?"
+   "Pasal 3 regulasi Nomor 295/PMK.02/2031 mengenai pemantauan belanja tambahan pemerintah yang dipungut dari nonpajak menetapkan batas maksimal estimasi PNBP sebesar berapa?",
+   "Berapa besar batas maksimal estimasi PNBP menurut Pasal 3 ketentuan Nomor 295/PMK.02/2031 soal kontrol atas alokasi uang ekstra sumber nonpajak negara?",
+   "Menurut Pasal 3 peraturan Nomor 295/PMK.02/2031 mengenai supervisi dana ekstra yang berasal dari PNBP, berapa batas maksimal estimasi PNBP?"
   ],
   "answer": "7%",
   "number": "295/PMK.02/2031",
@@ -9784,7 +9714,7 @@
   "title": "tarif pagu indikatif",
   "text": "Berapa ambang batas dalam Pasal 5 peraturan Nomor 915/PMK.02/2034 perihal besaran plafon anggaran indikatif?",
   "paraphrases": [
-   "Pasal 5 aturan Nomor 915/PMK.02/2034 soal batas pagu belanja tahun berjalan menetapkan ambang batas berapa?",
+   "Pasal 5 aturan Nomor 915/PMK.02/2034 soal batas pagu belanja indikatif menetapkan ambang batas berapa?",
    "Berapa nilai ambang batas menurut Pasal 5 regulasi Nomor 915/PMK.02/2034 mengenai kuota alokasi dana indikatif?",
    "Menurut Pasal 5 ketentuan Nomor 915/PMK.02/2034 soal besaran plafon anggaran indikatif, ambang batasnya berapa?"
   ],
@@ -9840,11 +9770,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "pengawasan penyusunan rencana kerja dan anggaran",
-  "text": "Berapa tarif yang ditetapkan dalam Pasal 3 peraturan Nomor 558/PMK.02/2032 perihal pemeriksaan atas proses pembuatan dokumen perencanaan dan anggaran?",
+  "text": "Berapa persentase alokasi awal plafon anggaran yang ditetapkan dalam Pasal 3 peraturan Nomor 558/PMK.02/2032 perihal pemeriksaan atas proses pembuatan dokumen perencanaan dan anggaran?",
   "paraphrases": [
-   "Pasal 3 aturan Nomor 558/PMK.02/2032 soal kegiatan pengawasan terhadap penyusunan anggaran serta rencana kerja instansi menetapkan tarif sebesar berapa?",
-   "Berapa besar tarif menurut Pasal 3 regulasi Nomor 558/PMK.02/2032 mengenai mengawasi penyusunan program kerja dan rencana anggaran tahunan?",
-   "Menurut Pasal 3 ketentuan Nomor 558/PMK.02/2032 soal pemeriksaan atas proses pembuatan dokumen perencanaan dan anggaran, tarifnya berapa?"
+   "Pasal 3 aturan Nomor 558/PMK.02/2032 soal kegiatan pengawasan terhadap penyusunan anggaran serta rencana kerja instansi menetapkan persentase alokasi awal plafon anggaran sebesar berapa?",
+   "Berapa besar persentase alokasi awal plafon anggaran menurut Pasal 3 regulasi Nomor 558/PMK.02/2032 mengenai mengawasi penyusunan program kerja dan rencana anggaran tahunan?",
+   "Menurut Pasal 3 ketentuan Nomor 558/PMK.02/2032 soal pemeriksaan atas proses pembuatan dokumen perencanaan dan anggaran, berapa persentase alokasi awal plafon anggaran?"
   ],
   "answer_a": "13%",
   "answer_b": "9%",
@@ -10014,11 +9944,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "administrasi penyaluran dana alokasi umum",
-  "text": "Berapa tarif yang ditetapkan dalam Pasal 3 peraturan Nomor 209/PMK.07/2031 soal pengelolaan distribusi dana DAU oleh pemerintah daerah?",
+  "text": "Berapa alokasi pembayaran dan penyaluran dana yang ditetapkan dalam Pasal 3 peraturan Nomor 209/PMK.07/2031 soal pengelolaan distribusi dana DAU oleh pemerintah daerah?",
   "paraphrases": [
-   "Pasal 3 aturan Nomor 209/PMK.07/2031 tentang tata kelola alokasi dana umum untuk wilayah menetapkan tarif sebesar berapa?",
-   "Berapa besar tarif menurut Pasal 3 regulasi Nomor 209/PMK.07/2031 perihal prosedur penyaluran DAU dalam sistem pemerintahan?",
-   "Menurut Pasal 3 ketentuan Nomor 209/PMK.07/2031 tentang pengelolaan distribusi dana DAU oleh pemerintah daerah, tarifnya berapa?"
+   "Pasal 3 aturan Nomor 209/PMK.07/2031 tentang tata kelola alokasi dana umum untuk wilayah menetapkan alokasi pembayaran dan penyaluran dana sebesar berapa?",
+   "Berapa besar alokasi pembayaran dan penyaluran dana menurut Pasal 3 regulasi Nomor 209/PMK.07/2031 perihal prosedur penyaluran DAU dalam sistem pemerintahan?",
+   "Menurut Pasal 3 ketentuan Nomor 209/PMK.07/2031 tentang pengelolaan distribusi dana DAU oleh pemerintah daerah, berapa alokasi pembayaran dan penyaluran dana?"
   ],
   "answer_a": "7%",
   "answer_b": "4%",
@@ -10133,7 +10063,7 @@
   "text": "Unit mana yang ditunjuk dalam Pasal 11 ketentuan Nomor 838/PMK.08/2034 perihal biaya jasa perbankan syariah untuk pembiayaan?",
   "paraphrases": [
    "Pasal 11 peraturan Nomor 838/PMK.08/2034 tentang struktur ongkos pembiayaan sesuai prinsip Islam menunjuk unit yang mana?",
-   "Unit apa yang ditunjuk menurut Pasal 11 aturan Nomor 838/PMK.08/2034 mengenai skema biaya dana bergulir lembaga keuangan syariah?",
+   "Unit apa yang ditunjuk menurut Pasal 11 aturan Nomor 838/PMK.08/2034 mengenai skema biaya jasa pembiayaan lembaga keuangan syariah?",
    "Menurut Pasal 11 regulasi Nomor 838/PMK.08/2034 soal biaya jasa perbankan syariah untuk pembiayaan, unit manakah yang ditunjuk?"
   ],
   "answer_a": "Direktorat Surat Utang Negara",
@@ -10510,11 +10440,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "tata cara penyusunan rencana kerja dan anggaran",
-  "text": "Berapa lama batas waktu dalam Pasal 7 aturan Nomor 570/PMK.02/2032 mengenai pedoman pembuatan anggaran dan rencana kegiatan?",
+  "text": "Berapa lama batas waktu verifikasi dokumen RKA dalam Pasal 7 aturan Nomor 570/PMK.02/2032 mengenai pedoman pembuatan anggaran dan rencana kegiatan?",
   "paraphrases": [
-   "Pasal 7 regulasi Nomor 570/PMK.02/2032 soal prosedur menyusun dokumen anggaran tahunan memberi batas waktu berapa lama?",
-   "Berapa lama jangka waktu menurut Pasal 7 ketentuan Nomor 570/PMK.02/2032 mengenai langkah menetapkan program kerja beserta pagu anggarannya?",
-   "Menurut Pasal 7 peraturan Nomor 570/PMK.02/2032 soal pedoman pembuatan anggaran dan rencana kegiatan, batas waktunya berapa lama?"
+   "Pasal 7 regulasi Nomor 570/PMK.02/2032 soal prosedur menyusun dokumen anggaran tahunan memberi batas waktu verifikasi dokumen RKA berapa lama?",
+   "Berapa lama batas waktu verifikasi dokumen RKA menurut Pasal 7 ketentuan Nomor 570/PMK.02/2032 mengenai langkah menetapkan program kerja beserta pagu anggarannya?",
+   "Menurut Pasal 7 peraturan Nomor 570/PMK.02/2032 soal pedoman pembuatan anggaran dan rencana kegiatan, berapa lama batas waktu verifikasi dokumen RKA?"
   ],
   "answer": "90 hari",
   "number": "570/PMK.02/2032",
@@ -10925,11 +10855,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "Penyelarasan kebijakan penyerapan anggaran triwulan akhir",
-  "text": "Apa rekomendasi yang ditekankan dalam kajian soal harmonisasi regulasi penggunaan dana pada kuartal terakhir?",
+  "text": "Apa rekomendasi yang ditekankan dari temuan korelasi antara keterlambatan lelang dan penumpukan Desember dalam kajian soal harmonisasi regulasi penggunaan dana pada kuartal terakhir?",
   "paraphrases": [
-   "Apa saran yang diberi penekanan dalam naskah tentang konsistensi arah pembelanjaan alokasi fiskal dalam periode tiga bulan penutup?",
-   "Rekomendasi apa yang ditonjolkan dalam telaah mengenai sinkronisasi strategi realisasi belanja negara menjelang tutup tahun anggaran?",
-   "Dalam analisis perihal harmonisasi regulasi penggunaan dana pada kuartal terakhir, rekomendasi apa yang dipentingkan?"
+   "Apa saran yang diberi penekanan dari temuan korelasi keterlambatan lelang dengan penumpukan Desember dalam naskah tentang konsistensi arah pembelanjaan alokasi fiskal dalam periode tiga bulan penutup?",
+   "Rekomendasi apa yang ditonjolkan dari temuan korelasi antara keterlambatan lelang dan penumpukan Desember dalam telaah mengenai sinkronisasi strategi realisasi belanja negara menjelang tutup tahun anggaran?",
+   "Dalam analisis perihal harmonisasi regulasi penggunaan dana pada kuartal terakhir, rekomendasi apa yang dipentingkan dari temuan korelasi keterlambatan lelang dan penumpukan Desember?"
   ],
   "answer": "perlunya percepatan dokumen sejak kuartal kedua",
   "world_versions": 2,
@@ -11240,11 +11170,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "Kajian dampak fiskal pajak karbon pada pembangkit listrik",
-  "text": "Berapa kompensasi ARD di Rimba Utara menurut laporan soal tinjauan pengaruh kebijakan pajak emisi terhadap sektor pembangkitan listrik?",
+  "text": "Berapa kompensasi ARD di Rimba Utara yang dicatat Badan Statistik Arunika menurut laporan soal tinjauan pengaruh kebijakan pajak emisi terhadap sektor pembangkitan listrik?",
   "paraphrases": [
-   "Menurut dokumen mengenai analisis efek pungutan karbon terhadap industri penghasil tenaga listrik, berapa besar kompensasi ARD di kawasan Rimba Utara?",
-   "Berapa jumlah kompensasi ARD di Rimba Utara yang tercantum dalam kajian perihal studi konsekuensi keuangan negara dari pungutan atas emisi pembangkit energi?",
-   "Berdasarkan naskah soal tinjauan pengaruh kebijakan pajak emisi terhadap sektor pembangkitan listrik, berapakah kompensasi ARD di Rimba Utara?"
+   "Menurut dokumen mengenai analisis efek pungutan karbon terhadap industri penghasil tenaga listrik, berapa besar kompensasi ARD di kawasan Rimba Utara yang dicatat Badan Statistik Arunika?",
+   "Berapa jumlah kompensasi ARD di Rimba Utara yang dicatat Badan Statistik Arunika dalam kajian perihal studi konsekuensi keuangan negara dari pungutan atas emisi pembangkit energi?",
+   "Berdasarkan naskah soal tinjauan pengaruh kebijakan pajak emisi terhadap sektor pembangkitan listrik, berapakah kompensasi ARD di Rimba Utara menurut catatan Badan Statistik Arunika?"
   ],
   "answer": "2,3 triliun ARD",
   "world_versions": 1,
@@ -11851,8 +11781,8 @@
   "title": "Opsi pembiayaan untuk belanja pendidikan dasar di daerah",
   "text": "Menurut kajian mengenai cara mendanai pengeluaran sekolah di tingkat wilayah, apa dampak realisasi belanja pegawai pendidikan terhadap ruang fiskal daerah?",
   "paraphrases": [
-   "Berdasarkan naskah perihal skema sumber dana pendidikan anak usia muda dalam sebuah kota, bagaimana pengaruh realisasi belanja pegawai pendidikan terhadap ruang fiskal daerah?",
-   "Apa efek realisasi belanja pegawai pendidikan pada ruang fiskal daerah menurut telaah soal pilihan alokasi anggaran pembelajaran jenjang awal di tiap provinsi?",
+   "Berdasarkan naskah perihal skema sumber dana pendidikan dasar milik daerah, bagaimana pengaruh realisasi belanja pegawai pendidikan terhadap ruang fiskal daerah?",
+   "Apa efek realisasi belanja pegawai pendidikan pada ruang fiskal daerah menurut telaah soal pilihan alokasi anggaran pendidikan dasar pada tiap daerah?",
    "Menurut analisis tentang cara mendanai pengeluaran sekolah di tingkat wilayah, bagaimana ruang fiskal daerah terdampak oleh realisasi belanja pegawai pendidikan?"
   ],
   "answer": "menyisakan ruang terbatas 9,6 triliun ARD untuk belanja modal",
@@ -12458,11 +12388,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "Penyederhanaan prosedur bantuan tunai bersyarat rumah tangga miskin",
-  "text": "Menurut naskah mengenai upaya penyederhanaan alur pemberian dana sosial bagi keluarga tidak mampu, berapa jumlah ARD per keluarga per bulan?",
+  "text": "Menurut naskah mengenai upaya penyederhanaan alur pemberian dana sosial bagi keluarga tidak mampu, berapa kebutuhan transfer tunai rata-rata per keluarga per bulan akibat inflasi pangan 2025?",
   "paraphrases": [
-   "Menurut telaah perihal percepatan tata cara distribusi uang bantuan untuk rumah tangga kurang mampu, berapa banyak ARD yang diterima setiap keluarga dalam sebulan?",
-   "Berdasarkan analisis soal kemudahan proses penyaluran subsidi tunai yang ditujukan kepada warga miskin, berapa jumlah ARD tiap keluarga per bulannya?",
-   "Sebagaimana dijelaskan dalam laporan tentang upaya penyederhanaan alur pemberian dana sosial bagi keluarga tidak mampu, berapakah angka ARD untuk setiap keluarga setiap bulan?"
+   "Menurut telaah perihal percepatan tata cara distribusi uang bantuan untuk rumah tangga kurang mampu, berapa kebutuhan transfer tunai rata-rata setiap keluarga dalam sebulan akibat inflasi pangan 2025?",
+   "Berdasarkan analisis soal kemudahan proses penyaluran subsidi tunai yang ditujukan kepada warga miskin, berapa kebutuhan transfer tunai rata-rata tiap keluarga per bulan setelah inflasi pangan 2025?",
+   "Sebagaimana dijelaskan dalam laporan tentang upaya penyederhanaan alur pemberian dana sosial bagi keluarga tidak mampu, berapakah kebutuhan transfer tunai rata-rata untuk setiap keluarga setiap bulan akibat inflasi pangan 2025?"
   ],
   "answer": "ARD 412 ribu",
   "world_versions": 1,
@@ -12479,11 +12409,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "Evaluasi efektivitas kepatuhan eksportir kecil dan menengah",
-  "text": "Menurut kajian perihal penilaian kinerja pemenuhan kewajiban ekspor bagi pelaku usaha skala kecil, apa yang dimaksud sebagai peringatan bagi pembaca dalam menafsirkan temuan?",
+  "text": "Menurut kajian perihal penilaian kinerja pemenuhan kewajiban ekspor bagi pelaku usaha kecil maupun menengah, catatan tentang keterbatasan kajian menjadi peringatan agar pembaca bersikap bagaimana terhadap temuan?",
   "paraphrases": [
-   "Berdasarkan naskah soal analisis efektivitas penerapan aturan ekspor pada usaha menengah, apa yang dimaksud dengan peringatan bagi pembaca ketika menafsirkan temuan?",
-   "Menurut telaah tentang ukuran keberhasilan pelaksanaan regulasi ekspor oleh eksportir berskala kecil, bagaimana definisi peringatan bagi pembaca dalam proses menafsirkan temuan?",
-   "Menurut analisis mengenai penilaian kinerja pemenuhan kewajiban ekspor bagi pelaku usaha skala kecil, apakah yang disebut sebagai peringatan bagi pembaca saat menafsirkan temuan?"
+   "Berdasarkan naskah soal analisis efektivitas penerapan aturan ekspor pada usaha kecil maupun menengah, catatan keterbatasan kajian memperingatkan pembaca untuk bersikap bagaimana terhadap temuan?",
+   "Menurut telaah tentang ukuran keberhasilan pelaksanaan regulasi ekspor oleh eksportir berskala kecil maupun menengah, bagaimana pembaca diingatkan untuk menyikapi temuan melalui catatan keterbatasan kajian?",
+   "Menurut analisis mengenai penilaian kinerja pemenuhan kewajiban ekspor bagi pelaku usaha kecil maupun menengah, catatan keterbatasan kajian menjadi peringatan agar pembaca memperlakukan temuan dengan cara apa?"
   ],
   "answer": "menafsirkan temuan dengan kehati-hatian yang proporsional",
   "world_versions": 1,
@@ -14607,11 +14537,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "Pemanfaatan data dalam asuransi risiko bencana aset negara",
-  "text": "Menurut telaah mengenai analisis informasi untuk pengelolaan proteksi kerugian bencana pada aset milik negara, berapa jumlah ARD tahun 2024 yang dikalahkan oleh angka tahun 2025 sebesar 2,14 triliun?",
+  "text": "Menurut telaah mengenai analisis informasi untuk pengelolaan proteksi kerugian bencana pada aset milik negara, berapa nilai adaptasi tahun 2024 yang diungguli oleh nilai adaptasi tahun 2025 sebesar 2,14 triliun ARD?",
   "paraphrases": [
-   "Berdasarkan analisis perihal penggunaan basis data untuk mendukung skema pertanggungan risiko bencana milik negara, berapa besar ARD tahun 2024 yang terlampaui oleh angka tahun 2025 senilai 2,14 triliun?",
-   "Menurut laporan soal peran pengolahan data dalam program perlindungan aset negara dari bencana, berapa nilai ARD tahun 2024 yang diungguli oleh jumlah tahun 2025 sebesar 2,14 triliun?",
-   "Sesuai dokumen mengenai analisis informasi untuk pengelolaan proteksi kerugian bencana pada aset milik negara, berapa jumlah ARD tahun 2024 yang melebihi dari angka tahun 2025 yaitu 2,14 triliun?"
+   "Berdasarkan analisis perihal penggunaan basis data untuk mendukung skema pertanggungan risiko bencana milik negara, berapa nilai adaptasi tahun 2024 yang terlampaui oleh nilai adaptasi tahun 2025 senilai 2,14 triliun ARD?",
+   "Menurut laporan soal peran pengolahan data dalam program perlindungan aset negara dari bencana, berapa nilai adaptasi tahun 2024 yang diungguli oleh nilai adaptasi tahun 2025 sebesar 2,14 triliun ARD?",
+   "Sesuai dokumen mengenai analisis informasi untuk pengelolaan proteksi kerugian bencana pada aset milik negara, berapa nilai adaptasi tahun 2024 yang dilampaui oleh nilai adaptasi tahun 2025 yaitu 2,14 triliun ARD?"
   ],
   "answer": "1,87 triliun ARD",
   "world_versions": 2,
@@ -15403,11 +15333,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "tata cara pinjaman luar negeri",
-  "text": "Berapa lama batas waktu dalam Pasal 7 aturan Nomor 857/PMK.08/2034 tentang prosedur pengajuan pembiayaan dari luar negeri?",
+  "text": "Berapa lama batas waktu penandatanganan perjanjian pinjaman dalam Pasal 7 aturan Nomor 857/PMK.08/2034 tentang prosedur pengajuan pembiayaan dari luar negeri?",
   "paraphrases": [
-   "Pasal 7 regulasi Nomor 857/PMK.08/2034 perihal ketentuan peminjaman dana asing bagi pemerintah memberi batas waktu berapa lama?",
-   "Berapa lama jangka waktu menurut Pasal 7 ketentuan Nomor 857/PMK.08/2034 tentang langkah-langkah memperoleh kredit dari negara lain?",
-   "Menurut Pasal 7 peraturan Nomor 857/PMK.08/2034 perihal prosedur pengajuan pembiayaan dari luar negeri, batas waktunya berapa lama?"
+   "Pasal 7 regulasi Nomor 857/PMK.08/2034 perihal ketentuan peminjaman dana asing bagi pemerintah memberi batas waktu penandatanganan perjanjian pinjaman berapa lama?",
+   "Berapa lama batas waktu penandatanganan perjanjian pinjaman menurut Pasal 7 ketentuan Nomor 857/PMK.08/2034 tentang langkah-langkah memperoleh kredit dari negara lain?",
+   "Menurut Pasal 7 peraturan Nomor 857/PMK.08/2034 perihal prosedur pengajuan pembiayaan dari luar negeri, berapa lama batas waktu penandatanganan perjanjian pinjaman?"
   ],
   "answer": "14 hari",
   "number": "857/PMK.08/2034",
@@ -15425,11 +15355,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "tata cara pajak penghasilan atas usaha kecil",
-  "text": "Berapa denda administratif dalam Pasal 9 regulasi Nomor 244/PMK.03/2031 perihal peraturan pajak penghasilan untuk pelaku usaha kecil?",
+  "text": "Berapa sanksi bunga dalam Pasal 9 regulasi Nomor 244/PMK.03/2031 perihal peraturan pajak penghasilan untuk pelaku usaha kecil?",
   "paraphrases": [
-   "Pasal 9 ketentuan Nomor 244/PMK.03/2031 tentang perhitungan pajak penghasilan badan usaha kecil menetapkan denda administratif sebesar berapa?",
-   "Berapa besar denda administratif menurut Pasal 9 peraturan Nomor 244/PMK.03/2031 perihal aturan perpajakan penghasilan bagi usaha kecil?",
-   "Menurut Pasal 9 aturan Nomor 244/PMK.03/2031 soal peraturan pajak penghasilan untuk pelaku usaha kecil, denda administratifnya berapa?"
+   "Pasal 9 ketentuan Nomor 244/PMK.03/2031 tentang perhitungan pajak penghasilan badan usaha kecil menetapkan sanksi bunga sebesar berapa?",
+   "Berapa besar sanksi bunga menurut Pasal 9 peraturan Nomor 244/PMK.03/2031 perihal aturan perpajakan penghasilan bagi usaha kecil?",
+   "Menurut Pasal 9 aturan Nomor 244/PMK.03/2031 soal peraturan pajak penghasilan untuk pelaku usaha kecil, berapa sanksi bunga?"
   ],
   "answer": "1,5% per bulan",
   "number": "244/PMK.03/2031",
@@ -15457,28 +15387,6 @@
   "number": "253/PMK.05/2031",
   "world_versions": 2,
   "evidence_passage": "pembayaran dari Penanggung Jawab; b. bukti pengeluaran secara nyata; c. laporan pertanggungjawaban yang disusun oleh Bendahara Uang Persediaan. (2) Dokumen sebagaimana dimaksud pada ayat (1) disimpan secara elektronik dalam aplikasi perbendaharaan dan laporan keuangan yang ditetapkan Menteri Keuangan. Pasal 7 (1) Penyampaian Laporan Pertanggungjawaban (SPJ) Uang Persediaan disampaikan oleh Penanggung Jawab kepada pejabat yang berwenang paling lambat 21 hari sejak tanggal berakhirnya penggunaan Uang Persediaan. (2) Apabila dalam jangka waktu sebagaimana dimaksud pada ayat (1) SPJ tidak disampaikan, kelebihan pengeluaran Uang Persediaan yang belum dipertanggungjawabkan ditetapkan sebagai tanda bukti pengeluaran langsung. BAB III PENGAWASAN, PEMANTAUAN, DAN ADMINISTRASI Pasal 8 (1) Pemantauan atas pengelolaan Uang Persediaan dilakukan secara berkala oleh Direktorat Jenderal DJPb melalui sistem informasi perbendaharaan. (2) Hasil pemantauan sebagaimana dimaksud pada ayat (1) disampaikan kepada Menteri Keuangan setiap akhir triwulan. Pasal 9",
-  "batch": 3
- },
- {
-  "id": "v1043",
-  "kind": "content",
-  "workflow": "regulation_single",
-  "state": "in_force",
-  "unit": "DJA",
-  "doc": "reg-0094/text",
-  "lang": "id",
-  "doc_lang": "id",
-  "title": "pengawasan belanja subsidi energi",
-  "text": "Berapa tarif yang ditetapkan dalam Pasal 3 ketentuan Nomor 384/PMK.02/2032 mengenai pemantauan pengeluaran dana subsidi energi oleh pemerintah?",
-  "paraphrases": [
-   "Pasal 3 peraturan Nomor 384/PMK.02/2032 soal kontrol atas anggaran alokasi subsidi bahan bakar dan listrik menetapkan tarif sebesar berapa?",
-   "Berapa besar tarif menurut Pasal 3 aturan Nomor 384/PMK.02/2032 tentang evaluasi realisasi belanja negara untuk program subsidi energi?",
-   "Menurut Pasal 3 regulasi Nomor 384/PMK.02/2032 perihal pemantauan pengeluaran dana subsidi energi oleh pemerintah, tarifnya berapa?"
-  ],
-  "answer": "15%",
-  "number": "384/PMK.02/2032",
-  "world_versions": 2,
-  "evidence_passage": "dimaksud pada ayat (1) tidak berlaku bagi subsidi energi yang bersumber dari dana lain yang sah. BAB II PERENCANAAN BELANJA SUBSIDI ENERGI Pasal 3 (1) Perencanaan Belanja Subsidi Energi ditetapkan oleh Menteri Keuangan dengan memperhatikan realisasi konsumsi energi pada tahun anggaran berjalan. (2) Dalam hal terjadi perubahan harga energi internasional sebesar lebih dari 15% dibandingkan harga asumsi yang digunakan dalam dokumen anggaran, Menteri Keuangan dapat mengusulkan revisi alokasi Belanja Subsidi Energi. (3) Usulan revisi sebagaimana dimaksud pada ayat (2) disampaikan kepada Menteri dengan koordinasi dan/atau Konsultasi Publik melalui mekanisme pergeseran anggaran sesuai ketentuan peraturan perundang-undangan. Pasal 4 (1) Kementerian dan/atau Lembaga yang menyalurkan Subsidi Energi wajib menyusun rencana penyaluran bulanan. (2) Rencana penyaluran sebagaimana dimaksud pada ayat (1) disampaikan kepada Direktorat Jenderal Anggaran paling lambat tanggal 20 pada setiap bulan sebelumnya. BAB III PENYALURAN DAN PENCATATAN",
   "batch": 3
  },
  {
@@ -15541,7 +15449,7 @@
    "Berapa lama jangka waktu menurut Pasal 7 regulasi Nomor 607/PMK.03/2033 mengenai mekanisme pengajuan keringanan potongan pajak untuk riset dan inovasi?",
    "Menurut Pasal 7 ketentuan Nomor 607/PMK.03/2033 soal ketentuan pemberian keringanan fiskal bagi kegiatan riset dan pengembangan, batas waktunya berapa lama?"
   ],
-  "answer": "14 hari",
+  "answer": "14 hari kerja",
   "number": "607/PMK.03/2033",
   "world_versions": 2,
   "evidence_passage": "untuk menyimpan bukti dan dokumentasi Kegiatan Penelitian dan Pengembangan selama sekurang-kurangnya 10 (sepuluh) tahun. BAB III TATA CARA PENGAJUAN Pasal 6 (1) Wajib Pajak yang akan memperoleh Insentif Pajak wajib menyampaikan pemberitahuan tertulis kepada Direktur Jenderal melalui sistem administrasi perpajakan. (2) Pemberitahuan sebagaimana dimaksud pada ayat (1) sekurang-kurangnya memuat: a. identitas dan Nomor Pokok Wajib Pajak; b. uraian rencana Kegiatan Penelitian dan Pengembangan; c. estimasi biaya dan jangka waktu pelaksanaan; d. dokumen pendukung. (3) Direktur Jenderal menetapkan penegasan penerimaan pemberitahuan sekurang-kurangnya 5 (lima) hari kerja setelah pemberitahuan diterima lengkap. Pasal 7 (1) Direktur Jenderal wajib memberikan tanggapan atas hasil verifikasi dokumen sebagaimana dimaksud dalam Pasal 6 paling lambat 14 hari kerja setelah seluruh dokumen diterima. (2) Apabila dalam jangka waktu sebagaimana dimaksud pada ayat (1) Direktur Jenderal tidak memberikan tanggapan, pemberitahuan Wajib Pajak dianggap diterima.",
@@ -15601,11 +15509,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "tata cara penerbitan surat berharga negara",
-  "text": "Berapa tarif yang ditetapkan dalam Pasal 3 aturan Nomor 981/PMK.08/2034 mengenai prosedur pengeluaran obligasi pemerintah?",
+  "text": "Berapa porsi minimal SBN untuk investor ritel yang ditetapkan dalam Pasal 3 aturan Nomor 981/PMK.08/2034 mengenai prosedur pengeluaran obligasi pemerintah?",
   "paraphrases": [
-   "Pasal 3 regulasi Nomor 981/PMK.08/2034 soal mekanisme penerbitan efek utang negara menetapkan tarif sebesar berapa?",
-   "Berapa besar tarif menurut Pasal 3 ketentuan Nomor 981/PMK.08/2034 mengenai langkah proses penerbitan instrumen utang negara?",
-   "Menurut Pasal 3 peraturan Nomor 981/PMK.08/2034 soal prosedur pengeluaran obligasi pemerintah, tarifnya berapa?"
+   "Pasal 3 regulasi Nomor 981/PMK.08/2034 soal mekanisme penerbitan efek utang negara menetapkan porsi minimal SBN untuk investor ritel sebesar berapa?",
+   "Berapa besar porsi minimal SBN untuk investor ritel menurut Pasal 3 ketentuan Nomor 981/PMK.08/2034 mengenai langkah proses penerbitan instrumen utang negara?",
+   "Menurut Pasal 3 peraturan Nomor 981/PMK.08/2034 soal prosedur pengeluaran obligasi pemerintah, berapa porsi minimal SBN untuk investor ritel?"
   ],
   "answer": "15%",
   "number": "981/PMK.08/2034",
@@ -15623,11 +15531,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "tata cara pengelolaan rekening pemerintah",
-  "text": "Unit mana yang ditunjuk dalam Pasal 11 peraturan Nomor 287/PMK.05/2031 tentang pedoman teknis administrasi rekening instansi pemerintah?",
+  "text": "Unit mana yang bertugas melakukan pembinaan, pemantauan, dan evaluasi menurut Pasal 11 peraturan Nomor 287/PMK.05/2031 tentang pedoman teknis administrasi rekening instansi pemerintah?",
   "paraphrases": [
-   "Pasal 11 aturan Nomor 287/PMK.05/2031 mengenai prosedur pengaturan dana pada rekening negara menunjuk unit yang mana?",
-   "Unit apa yang ditunjuk menurut Pasal 11 regulasi Nomor 287/PMK.05/2031 soal kebijakan penataan akun keuangan pemerintahan?",
-   "Menurut Pasal 11 ketentuan Nomor 287/PMK.05/2031 mengenai pedoman teknis administrasi rekening instansi pemerintah, unit manakah yang ditunjuk?"
+   "Pasal 11 aturan Nomor 287/PMK.05/2031 mengenai prosedur pengaturan dana pada rekening negara menugaskan unit yang mana untuk pembinaan, pemantauan, dan evaluasi?",
+   "Unit apa yang bertugas melakukan pembinaan, pemantauan, dan evaluasi menurut Pasal 11 regulasi Nomor 287/PMK.05/2031 soal kebijakan penataan akun keuangan pemerintahan?",
+   "Menurut Pasal 11 ketentuan Nomor 287/PMK.05/2031 mengenai pedoman teknis administrasi rekening instansi pemerintah, unit manakah yang bertugas melakukan pembinaan, pemantauan, dan evaluasi?"
   ],
   "answer": "Direktorat Pengelolaan Kas Negara",
   "number": "287/PMK.05/2031",
@@ -15667,11 +15575,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "tata cara pajak pertambahan nilai atas jasa digital",
-  "text": "Berapa lama batas waktu dalam Pasal 7 regulasi Nomor 603/PMK.03/2033 mengenai panduan pelaksanaan PPN untuk layanan elektronik?",
+  "text": "Berapa lama batas waktu penyampaian Surat Pemberitahuan Masa PPN dalam Pasal 7 regulasi Nomor 603/PMK.03/2033 mengenai panduan pelaksanaan PPN untuk layanan elektronik?",
   "paraphrases": [
-   "Pasal 7 ketentuan Nomor 603/PMK.03/2033 soal ketentuan pengenaan pajak terhadap produk digital lintas negara memberi batas waktu berapa lama?",
-   "Berapa lama jangka waktu menurut Pasal 7 peraturan Nomor 603/PMK.03/2033 mengenai sistem pemungutan PPN dari penyedia platform online?",
-   "Menurut Pasal 7 aturan Nomor 603/PMK.03/2033 perihal panduan pelaksanaan PPN untuk layanan elektronik, batas waktunya berapa lama?"
+   "Pasal 7 ketentuan Nomor 603/PMK.03/2033 soal ketentuan pengenaan pajak terhadap produk digital lintas negara memberi batas waktu penyampaian Surat Pemberitahuan Masa PPN berapa lama?",
+   "Berapa lama batas waktu penyampaian Surat Pemberitahuan Masa PPN menurut Pasal 7 peraturan Nomor 603/PMK.03/2033 mengenai sistem pemungutan PPN dari penyedia platform online?",
+   "Menurut Pasal 7 aturan Nomor 603/PMK.03/2033 perihal panduan pelaksanaan PPN untuk layanan elektronik, berapa lama batas waktu penyampaian Surat Pemberitahuan Masa PPN?"
   ],
   "answer": "60 hari",
   "number": "603/PMK.03/2033",
@@ -15711,11 +15619,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "tata cara dana bagi hasil",
-  "text": "Berapa tarif yang ditetapkan dalam Pasal 3 ketentuan Nomor 789/PMK.07/2033 mengenai mekanisme pembagian hasil pendapatan antara pemerintah pusat dan daerah?",
+  "text": "Berapa persentase Dana Bagi Hasil yang ditetapkan dalam Pasal 3 ketentuan Nomor 789/PMK.07/2033 mengenai mekanisme pembagian hasil pendapatan antara pemerintah pusat dan daerah?",
   "paraphrases": [
-   "Pasal 3 peraturan Nomor 789/PMK.07/2033 soal prosedur alokasi dana yang dibagikan kepada pemerintah daerah menetapkan tarif sebesar berapa?",
-   "Berapa besar tarif menurut Pasal 3 aturan Nomor 789/PMK.07/2033 tentang panduan teknis penyaluran keuangan hasil pajak untuk wilayah otonom?",
-   "Menurut Pasal 3 regulasi Nomor 789/PMK.07/2033 perihal mekanisme pembagian hasil pendapatan antara pemerintah pusat dan daerah, tarifnya berapa?"
+   "Pasal 3 peraturan Nomor 789/PMK.07/2033 soal prosedur alokasi dana yang dibagikan kepada pemerintah daerah menetapkan persentase Dana Bagi Hasil sebesar berapa?",
+   "Berapa besar persentase Dana Bagi Hasil menurut Pasal 3 aturan Nomor 789/PMK.07/2033 tentang panduan teknis penyaluran keuangan hasil pajak untuk wilayah otonom?",
+   "Menurut Pasal 3 regulasi Nomor 789/PMK.07/2033 perihal mekanisme pembagian hasil pendapatan antara pemerintah pusat dan daerah, berapa persentase Dana Bagi Hasil?"
   ],
   "answer": "3%",
   "number": "789/PMK.07/2033",
@@ -15733,11 +15641,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "tarif penjaminan pemerintah",
-  "text": "Berapa ambang batas dalam Pasal 5 ketentuan Nomor 831/PMK.08/2034 perihal besaran iuran jaminan pemerintah?",
+  "text": "Berapa biaya administrasi penerbitan Instrumen Penjaminan dalam Pasal 5 ketentuan Nomor 831/PMK.08/2034 perihal besaran iuran jaminan pemerintah?",
   "paraphrases": [
-   "Pasal 5 peraturan Nomor 831/PMK.08/2034 tentang tarif jaminan Negara untuk layanan simpanan menetapkan ambang batas berapa?",
-   "Berapa nilai ambang batas menurut Pasal 5 aturan Nomor 831/PMK.08/2034 mengenai biaya penjaminan simpanan oleh lembaga Negara?",
-   "Menurut Pasal 5 regulasi Nomor 831/PMK.08/2034 soal besaran iuran jaminan pemerintah, ambang batasnya berapa?"
+   "Pasal 5 peraturan Nomor 831/PMK.08/2034 tentang tarif jaminan Negara menetapkan biaya administrasi penerbitan Instrumen Penjaminan sebesar berapa?",
+   "Berapa biaya administrasi penerbitan Instrumen Penjaminan menurut Pasal 5 aturan Nomor 831/PMK.08/2034 mengenai biaya penjaminan oleh lembaga Negara?",
+   "Menurut Pasal 5 regulasi Nomor 831/PMK.08/2034 soal besaran iuran jaminan pemerintah, berapa biaya administrasi penerbitan Instrumen Penjaminan?"
   ],
   "answer": "Rp 900 juta",
   "number": "831/PMK.08/2034",
@@ -15777,11 +15685,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "tata cara penyaluran dana alokasi umum",
-  "text": "Berapa tarif yang ditetapkan dalam Pasal 3 ketentuan Nomor 316/PMK.07/2031 mengenai prosedur distribusi dana DAU kepada pemerintah daerah?",
+  "text": "Berapa bobot pemerataan fiskal yang ditetapkan dalam Pasal 3 ketentuan Nomor 316/PMK.07/2031 mengenai prosedur distribusi dana DAU kepada pemerintah daerah?",
   "paraphrases": [
-   "Pasal 3 peraturan Nomor 316/PMK.07/2031 soal mekanisme pencairan alokasi umum bagi daerah otonom menetapkan tarif sebesar berapa?",
-   "Berapa besar tarif menurut Pasal 3 aturan Nomor 316/PMK.07/2031 tentang panduan teknis pemberian dana umum untuk daerah?",
-   "Menurut Pasal 3 regulasi Nomor 316/PMK.07/2031 perihal prosedur distribusi dana DAU kepada pemerintah daerah, tarifnya berapa?"
+   "Pasal 3 peraturan Nomor 316/PMK.07/2031 soal mekanisme pencairan alokasi umum bagi daerah otonom menetapkan bobot pemerataan fiskal sebesar berapa?",
+   "Berapa besar bobot pemerataan fiskal menurut Pasal 3 aturan Nomor 316/PMK.07/2031 tentang panduan teknis pemberian dana umum untuk daerah?",
+   "Menurut Pasal 3 regulasi Nomor 316/PMK.07/2031 perihal prosedur distribusi dana DAU kepada pemerintah daerah, berapa bobot pemerataan fiskal?"
   ],
   "answer": "3%",
   "number": "316/PMK.07/2031",
@@ -15887,11 +15795,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "pengawasan pemanfaatan barang milik negara",
-  "text": "Berapa denda administratif dalam Pasal 9 aturan Nomor 719/PMK.06/2033 soal upaya mengawasi pemanfaatan aset milik pemerintah?",
+  "text": "Berapa sanksi pembatasan anggaran dalam Pasal 9 aturan Nomor 719/PMK.06/2033 soal upaya mengawasi pemanfaatan aset milik pemerintah?",
   "paraphrases": [
-   "Pasal 9 regulasi Nomor 719/PMK.06/2033 mengenai pemantauan penggunaan harta kekayaan negara menetapkan denda administratif sebesar berapa?",
-   "Berapa besar denda administratif menurut Pasal 9 ketentuan Nomor 719/PMK.06/2033 soal kontrol atas pemanfaatan aset kepunyaan negara?",
-   "Menurut Pasal 9 peraturan Nomor 719/PMK.06/2033 mengenai upaya mengawasi pemanfaatan aset milik pemerintah, denda administratifnya berapa?"
+   "Pasal 9 regulasi Nomor 719/PMK.06/2033 mengenai pemantauan penggunaan harta kekayaan negara menetapkan sanksi pembatasan anggaran sebesar berapa?",
+   "Berapa besar sanksi pembatasan anggaran menurut Pasal 9 ketentuan Nomor 719/PMK.06/2033 soal kontrol atas pemanfaatan aset kepunyaan negara?",
+   "Menurut Pasal 9 peraturan Nomor 719/PMK.06/2033 mengenai upaya mengawasi pemanfaatan aset milik pemerintah, berapa sanksi pembatasan anggaran?"
   ],
   "answer": "0,5% per bulan",
   "number": "719/PMK.06/2033",
@@ -15911,7 +15819,7 @@
   "title": "administrasi pinjaman daerah",
   "text": "Berapa tarif yang ditetapkan dalam Pasal 3 ketentuan Nomor 962/PMK.07/2034 soal pengelolaan pembiayaan kredit pemerintah kabupaten?",
   "paraphrases": [
-   "Pasal 3 peraturan Nomor 962/PMK.07/2034 mengenai tata kelola utang wilayah provinsi menetapkan tarif sebesar berapa?",
+   "Pasal 3 peraturan Nomor 962/PMK.07/2034 mengenai tata kelola utang pemerintah kabupaten menetapkan tarif sebesar berapa?",
    "Berapa besar tarif menurut Pasal 3 aturan Nomor 962/PMK.07/2034 perihal sistem penyaluran dana pinjaman bagi daerah?",
    "Menurut Pasal 3 regulasi Nomor 962/PMK.07/2034 tentang pengelolaan pembiayaan kredit pemerintah kabupaten, tarifnya berapa?"
   ],
@@ -16041,11 +15949,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "administrasi perlindungan konsumen jasa keuangan",
-  "text": "Berapa tarif yang ditetapkan dalam Pasal 3 aturan Nomor 702/PBP.01/2033 soal pengelolaan pengamanan hak nasabah di sektor layanan finansial?",
+  "text": "Berapa persen dari batas waktu penyelesaian yang menjadi batas waktu tanggapan atas Pengaduan menurut Pasal 3 aturan Nomor 702/PBP.01/2033 soal pengelolaan pengamanan hak nasabah di sektor layanan finansial?",
   "paraphrases": [
-   "Pasal 3 regulasi Nomor 702/PBP.01/2033 mengenai tata kerja penjagaan kepentingan pelanggan lembaga keuangan menetapkan tarif sebesar berapa?",
-   "Berapa besar tarif menurut Pasal 3 ketentuan Nomor 702/PBP.01/2033 soal sistem pengaturan pemeliharaan hak-hak pengguna produk finansial?",
-   "Menurut Pasal 3 peraturan Nomor 702/PBP.01/2033 mengenai pengelolaan pengamanan hak nasabah di sektor layanan finansial, tarifnya berapa?"
+   "Pasal 3 regulasi Nomor 702/PBP.01/2033 mengenai tata kerja penjagaan kepentingan pelanggan lembaga keuangan menetapkan persentase batas waktu tanggapan atas Pengaduan terhadap batas waktu penyelesaian sebesar berapa?",
+   "Berapa besar persentase batas waktu tanggapan atas Pengaduan terhadap batas waktu penyelesaian menurut Pasal 3 ketentuan Nomor 702/PBP.01/2033 soal sistem pengaturan pemeliharaan hak-hak pengguna produk finansial?",
+   "Menurut Pasal 3 peraturan Nomor 702/PBP.01/2033 mengenai pengelolaan pengamanan hak nasabah di sektor layanan finansial, berapa persentase batas waktu tanggapan atas Pengaduan terhadap batas waktu penyelesaian?"
   ],
   "answer": "8%",
   "number": "702/PBP.01/2033",
@@ -16063,11 +15971,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "pengawasan pengelolaan uang persediaan",
-  "text": "Berapa tarif yang ditetapkan dalam Pasal 3 regulasi Nomor 740/PMK.05/2033 perihal pemantauan administrasi kas kecil yang dilakukan oleh unit kerja?",
+  "text": "Berapa batas maksimum perputaran uang persediaan yang ditetapkan dalam Pasal 3 regulasi Nomor 740/PMK.05/2033 perihal pemantauan administrasi kas kecil yang dilakukan oleh unit kerja?",
   "paraphrases": [
-   "Pasal 3 ketentuan Nomor 740/PMK.05/2033 tentang kontrol atas penggunaan dana tunai operasional harian menetapkan tarif sebesar berapa?",
-   "Berapa besar tarif menurut Pasal 3 peraturan Nomor 740/PMK.05/2033 perihal pemeriksaan tata kelola dana tunai yang dimiliki negara?",
-   "Menurut Pasal 3 aturan Nomor 740/PMK.05/2033 soal pemantauan administrasi kas kecil yang dilakukan oleh unit kerja, tarifnya berapa?"
+   "Pasal 3 ketentuan Nomor 740/PMK.05/2033 tentang kontrol atas penggunaan dana tunai operasional harian menetapkan batas maksimum perputaran uang persediaan sebesar berapa?",
+   "Berapa besar batas maksimum perputaran uang persediaan menurut Pasal 3 peraturan Nomor 740/PMK.05/2033 perihal pemeriksaan tata kelola dana tunai yang dimiliki negara?",
+   "Menurut Pasal 3 aturan Nomor 740/PMK.05/2033 soal pemantauan administrasi kas kecil yang dilakukan oleh unit kerja, berapa batas maksimum perputaran uang persediaan?"
   ],
   "answer": "3%",
   "number": "740/PMK.05/2033",
@@ -16085,11 +15993,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "administrasi pengelolaan risiko fiskal",
-  "text": "Berapa tarif yang ditetapkan dalam Pasal 3 regulasi Nomor 832/PMK.08/2034 mengenai tata kelola keuangan negara untuk mengendalikan potensi risiko?",
+  "text": "Berapa batas minimal dampak risiko fiskal untuk kategori risiko prioritas yang ditetapkan dalam Pasal 3 regulasi Nomor 832/PMK.08/2034 mengenai tata kelola keuangan negara untuk mengendalikan potensi risiko?",
   "paraphrases": [
-   "Pasal 3 ketentuan Nomor 832/PMK.08/2034 soal sistem pengurangan ancaman fiskal dalam birokrasi pemerintahan menetapkan tarif sebesar berapa?",
-   "Berapa besar tarif menurut Pasal 3 peraturan Nomor 832/PMK.08/2034 mengenai kebijakan pengamanan anggaran negara dari ketidakpastian fiskal?",
-   "Menurut Pasal 3 aturan Nomor 832/PMK.08/2034 perihal tata kelola keuangan negara untuk mengendalikan potensi risiko, tarifnya berapa?"
+   "Pasal 3 ketentuan Nomor 832/PMK.08/2034 soal sistem pengurangan ancaman fiskal dalam birokrasi pemerintahan menetapkan batas minimal dampak risiko fiskal untuk kategori risiko prioritas sebesar berapa?",
+   "Berapa besar batas minimal dampak risiko fiskal untuk kategori risiko prioritas menurut Pasal 3 peraturan Nomor 832/PMK.08/2034 mengenai kebijakan pengamanan anggaran negara dari ketidakpastian fiskal?",
+   "Menurut Pasal 3 aturan Nomor 832/PMK.08/2034 perihal tata kelola keuangan negara untuk mengendalikan potensi risiko, berapa batas minimal dampak risiko fiskal untuk kategori risiko prioritas?"
   ],
   "answer": "7%",
   "number": "832/PMK.08/2034",
@@ -16117,28 +16025,6 @@
   "number": "853/PMK.03/2034",
   "world_versions": 1,
   "evidence_passage": "Pajak Kurang Bayar yang telah diketahui oleh Wajib Pajak Penerima Insentif dan tidak diajukan keberatan dianggap sepenuhnya disetujui. BAB V SANKSI Pasal 9 (1) Dalam hal Wajib Pajak Penerima Insentif tidak menyampaikan Laporan Kegiatan sebagaimana dimaksud dalam Pasal 5 secara tepat waktu, dikenakan sanksi administratif berupa denda sebesar 2,5% per bulan dari jumlah Insentif Pajak yang dinikmati, dihitung dari tanggal jatuh tempo penyampaian Laporan Kegiatan sampai dengan tanggal Laporan Kegiatan disampaikan. (2) Denda sebagaimana dimaksud pada ayat (1) dibayar paling lambat 15 (lima belas) hari sejak diterbitkannya Surat Ketetapan Denda Administratif. (3) Sanksi administratif sebagaimana dimaksud pada ayat (1) tidak menggugurkan penerapan sanksi administratif lain berdasarkan ketentuan peraturan perundang-undangan di bidang perpajakan.",
-  "batch": 3
- },
- {
-  "id": "v1158",
-  "kind": "content",
-  "workflow": "regulation_single",
-  "state": "working_draft",
-  "unit": "DJPb",
-  "doc": "reg-0264/text",
-  "lang": "id",
-  "doc_lang": "id",
-  "title": "tata cara pengelolaan rekening pemerintah",
-  "text": "Berapa ambang batas dalam Pasal 5 ketentuan Nomor 893/PMK.05/2034 soal pedoman teknis administrasi rekening instansi pemerintah?",
-  "paraphrases": [
-   "Pasal 5 peraturan Nomor 893/PMK.05/2034 mengenai prosedur pengaturan dana pada rekening negara menetapkan ambang batas berapa?",
-   "Berapa nilai ambang batas menurut Pasal 5 aturan Nomor 893/PMK.05/2034 perihal kebijakan penataan akun keuangan pemerintahan?",
-   "Menurut Pasal 5 regulasi Nomor 893/PMK.05/2034 tentang pedoman teknis administrasi rekening instansi pemerintah, ambang batasnya berapa?"
-  ],
-  "answer": "Rp 650 juta",
-  "number": "893/PMK.05/2034",
-  "world_versions": 3,
-  "evidence_passage": "Pemerintah yang dibuka tanpa izin sebagaimana dimaksud dalam ayat (2) dinyatakan tidak sah dan wajib ditutup. BAB III PENGGUNAAN DAN PEMELIHARAAN Pasal 5 (1) Saldo minimum pada setiap Rekening Tingkat Pengguna yang tidak digunakan untuk operasional harian dalam jangka waktu lebih dari 30 (tiga puluh) hari dan bernilai melebihi Rp 650 juta wajib dipindahkan ke Rekening Sendiri di bank sentral. (2) Pemindahan sebagaimana dimaksud dalam ayat (1) dilakukan paling lambat pada hari kerja kelima dalam bulan berikutnya. (3) Satuan kerja yang melanggar ketentuan ayat (1) dikenakan evaluasi kinerja pengelolaan kas dan pembatasan fasilitas Rekening Pemerintah. Pasal 6 (1) Penggunaan Rekening Pemerintah hanya dapat dilakukan untuk: a. penerimaan dan pengeluaran keuangan negara sesuai dengan anggaran yang berlaku; b. pemindahbukuan antar Rekening Pemerintah dalam rangka Manajemen Kas; c. tujuan lain yang ditetapkan oleh Menteri. (2) Setiap transaksi pada Rekening Pemerintah wajib disertai dokumen pendukung yang disimpan minimal 10 (sepuluh) tahun. (3) Dilarang menggunakan Rekening Pemerintah untuk transaksi yang tidak berkaitan dengan pelaksanaan tugas penyelenggara negara.",
   "batch": 3
  },
  {
@@ -16503,11 +16389,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "pengawasan pagu indikatif",
-  "text": "Berapa tarif yang ditetapkan dalam Pasal 3 ketentuan Nomor 304/PMK.02/2031 tentang pemantauan anggaran indikatif oleh pemerintah daerah?",
+  "text": "Berapa koreksi penurunan Pagu Indikatif minimal yang ditetapkan dalam Pasal 3 ketentuan Nomor 304/PMK.02/2031 tentang pemantauan pagu indikatif kementerian/lembaga?",
   "paraphrases": [
-   "Pasal 3 peraturan Nomor 304/PMK.02/2031 perihal proses kontrol batas belanja yang ditetapkan secara indikatif menetapkan tarif sebesar berapa?",
-   "Berapa besar tarif menurut Pasal 3 aturan Nomor 304/PMK.02/2031 soal kegiatan evaluasi plafon alokasi dana awal tahun anggaran?",
-   "Menurut Pasal 3 regulasi Nomor 304/PMK.02/2031 mengenai pemantauan anggaran indikatif oleh pemerintah daerah, tarifnya berapa?"
+   "Pasal 3 peraturan Nomor 304/PMK.02/2031 perihal proses kontrol batas belanja yang ditetapkan secara indikatif menetapkan koreksi penurunan Pagu Indikatif minimal sebesar berapa?",
+   "Berapa besar koreksi penurunan Pagu Indikatif minimal menurut Pasal 3 aturan Nomor 304/PMK.02/2031 soal kegiatan evaluasi plafon alokasi dana awal tahun anggaran?",
+   "Menurut Pasal 3 regulasi Nomor 304/PMK.02/2031 mengenai pemantauan pagu indikatif kementerian/lembaga, berapa koreksi penurunan Pagu Indikatif minimal?"
   ],
   "answer_a": "3%",
   "answer_b": "11%",
@@ -16590,11 +16476,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "tata cara pajak penghasilan atas usaha kecil",
-  "text": "Berapa denda administratif dalam Pasal 9 regulasi Nomor 244/PMK.03/2031 perihal peraturan pajak penghasilan untuk pelaku usaha kecil?",
+  "text": "Berapa sanksi bunga dalam Pasal 9 regulasi Nomor 244/PMK.03/2031 perihal peraturan pajak penghasilan untuk pelaku usaha kecil?",
   "paraphrases": [
-   "Pasal 9 ketentuan Nomor 244/PMK.03/2031 tentang perhitungan pajak penghasilan badan usaha kecil menetapkan denda administratif sebesar berapa?",
-   "Berapa besar denda administratif menurut Pasal 9 peraturan Nomor 244/PMK.03/2031 perihal aturan perpajakan penghasilan bagi usaha kecil?",
-   "Menurut Pasal 9 aturan Nomor 244/PMK.03/2031 soal peraturan pajak penghasilan untuk pelaku usaha kecil, denda administratifnya berapa?"
+   "Pasal 9 ketentuan Nomor 244/PMK.03/2031 tentang perhitungan pajak penghasilan badan usaha kecil menetapkan sanksi bunga sebesar berapa?",
+   "Berapa besar sanksi bunga menurut Pasal 9 peraturan Nomor 244/PMK.03/2031 perihal aturan perpajakan penghasilan bagi usaha kecil?",
+   "Menurut Pasal 9 aturan Nomor 244/PMK.03/2031 soal peraturan pajak penghasilan untuk pelaku usaha kecil, berapa sanksi bunga?"
   ],
   "answer_a": "0,5% per bulan",
   "answer_b": "1,5% per bulan",
@@ -16639,35 +16525,6 @@
   "batch": 3
  },
  {
-  "id": "v1276",
-  "kind": "version",
-  "workflow": "regulation_single",
-  "state": "in_force",
-  "unit": "BPP",
-  "doc": "reg-0297/text",
-  "lang": "id",
-  "doc_lang": "id",
-  "title": "pengawasan pelaporan oleh penerbit efek",
-  "text": "Unit mana yang ditunjuk dalam Pasal 11 peraturan Nomor 992/PBP.01/2034 perihal kewajiban pemberi efek dalam menyampaikan informasi periodik kepada regulator?",
-  "paraphrases": [
-   "Pasal 11 aturan Nomor 992/PBP.01/2034 soal pemantauan keterbukaan data perusahaan tercatat di bursa menunjuk unit yang mana?",
-   "Unit apa yang ditunjuk menurut Pasal 11 regulasi Nomor 992/PBP.01/2034 mengenai pengendalian penyampaian dokumen keuangan emiten kepada otoritas pasar modal?",
-   "Menurut Pasal 11 ketentuan Nomor 992/PBP.01/2034 soal kewajiban pemberi efek dalam menyampaikan informasi periodik kepada regulator, unit manakah yang ditunjuk?"
-  ],
-  "answer_a": "Departemen Perizinan",
-  "answer_b": "Departemen Pengawasan Pasar",
-  "pair": {
-   "a": 1,
-   "b": 2,
-   "sent_a": "PERATURAN BADAN PENGATUR PASAR NOMOR 992/PBP.01/2034 TENTANG PENGAWASAN PELAPORAN OLEH PENERBIT EFEK.\n\nBAB I\nKETENTUAN UMUM Pasal 1\nDalam Peraturan ini yang dimaksud dengan:\n1. Badan adalah Badan Pengatur Pasar.\n2. Penerbit Efek adalah badan usaha yang menerbitkan efek bersifat utang, sukuk, dan/atau instrumen keuangan struktural untuk dijual kepada masyarakat melalui penawaran umum.\n3. Pelaporan adalah penyerahan informasi, data, dan/atau dokumen oleh Penerbit Efek kepada Badan secara tertulis dan/atau elektronik dalam bentuk dan batas waktu tertentu sebagaimana diatur dalam Peraturan ini.\n4. Laporan Berkala adalah laporan keuangan, laporan atas fakta yang diwajibkan untuk diungkapkan, dan/atau laporan lainnya yang wajib disampaikan secara periodik oleh Penerbit Efek.\n5. Departemen Perizinan adalah unit kerja di lingkungan Badan yang bertugas memberikan izin usaha dan melaksanakan pengawasan kepatuhan pelaporan Penerbit Efek.",
-   "sent_b": "PERATURAN BADAN PENGATUR PASAR NOMOR 992/PBP.01/2034 TENTANG PENGAWASAN PELAPORAN OLEH PENERBIT EFEK.\n\nBAB I\nKETENTUAN UMUM Pasal 1\nDalam Peraturan ini yang dimaksud dengan:\n1. Badan adalah Badan Pengatur Pasar.\n2. Penerbit Efek adalah badan usaha yang menerbitkan efek bersifat utang, sukuk, dan/atau instrumen keuangan struktural untuk dijual kepada masyarakat melalui penawaran umum.\n3. Pelaporan adalah penyerahan informasi, data, dan/atau dokumen oleh Penerbit Efek kepada Badan secara tertulis dan/atau elektronik dalam bentuk dan batas waktu tertentu sebagaimana diatur dalam Peraturan ini.\n4. Laporan Berkala adalah laporan keuangan, laporan atas fakta yang diwajibkan untuk diungkapkan, dan/atau laporan lainnya yang wajib disampaikan secara periodik oleh Penerbit Efek.\n5. Departemen Pengawasan Pasar adalah unit kerja di lingkungan Badan yang bertugas memberikan izin usaha dan melaksanakan pengawasan kepatuhan pelaporan Penerbit Efek."
-  },
-  "number": "992/PBP.01/2034",
-  "world_versions": 2,
-  "evidence_passage": null,
-  "batch": 3
- },
- {
   "id": "v1279",
   "kind": "version",
   "workflow": "regulation_single",
@@ -16706,11 +16563,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "pengawasan penilaian aset negara",
-  "text": "Berapa tarif yang ditetapkan dalam Pasal 3 aturan Nomor 407/PMK.06/2032 perihal pengendalian evaluasi harta milik negara?",
+  "text": "Berapa selisih nilai tukar di atas kurs acuan yang ditetapkan dalam Pasal 3 aturan Nomor 407/PMK.06/2032 perihal pengendalian evaluasi harta milik negara?",
   "paraphrases": [
-   "Pasal 3 regulasi Nomor 407/PMK.06/2032 tentang pemantauan proses penaksiran kekayaan pemerintah menetapkan tarif sebesar berapa?",
-   "Berapa besar tarif menurut Pasal 3 ketentuan Nomor 407/PMK.06/2032 perihal pengawalan kegiatan penetapan nilai barang milik negara?",
-   "Menurut Pasal 3 peraturan Nomor 407/PMK.06/2032 tentang pengendalian evaluasi harta milik negara, tarifnya berapa?"
+   "Pasal 3 regulasi Nomor 407/PMK.06/2032 tentang pemantauan proses penaksiran kekayaan pemerintah menetapkan selisih nilai tukar di atas kurs acuan sebesar berapa?",
+   "Berapa besar selisih nilai tukar di atas kurs acuan menurut Pasal 3 ketentuan Nomor 407/PMK.06/2032 perihal pengawalan kegiatan penetapan nilai barang milik negara?",
+   "Menurut Pasal 3 peraturan Nomor 407/PMK.06/2032 tentang pengendalian evaluasi harta milik negara, berapa selisih nilai tukar di atas kurs acuan?"
   ],
   "answer_a": "11%",
   "answer_b": "3%",
@@ -16764,11 +16621,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "administrasi perizinan lembaga pembiayaan",
-  "text": "Berapa ambang batas dalam Pasal 5 regulasi Nomor 802/PBP.01/2033 soal proses pengurusan izin operasional bagi perusahaan pembiayaan?",
+  "text": "Berapa biaya pendaftaran pembukaan kantor cabang dalam Pasal 5 regulasi Nomor 802/PBP.01/2033 soal proses pengurusan izin operasional bagi perusahaan pembiayaan?",
   "paraphrases": [
-   "Pasal 5 ketentuan Nomor 802/PBP.01/2033 mengenai tata kelola dokumen perizinan badan usaha di sektor jasa keuangan menetapkan ambang batas berapa?",
-   "Berapa nilai ambang batas menurut Pasal 5 peraturan Nomor 802/PBP.01/2033 soal kegiatan pemenuhan syarat legalitas untuk penyelenggaraan usaha pembiayaan?",
-   "Menurut Pasal 5 aturan Nomor 802/PBP.01/2033 tentang proses pengurusan izin operasional bagi perusahaan pembiayaan, ambang batasnya berapa?"
+   "Pasal 5 ketentuan Nomor 802/PBP.01/2033 mengenai tata kelola dokumen perizinan badan usaha di sektor jasa keuangan menetapkan biaya pendaftaran pembukaan kantor cabang sebesar berapa?",
+   "Berapa biaya pendaftaran pembukaan kantor cabang menurut Pasal 5 peraturan Nomor 802/PBP.01/2033 soal kegiatan pemenuhan syarat legalitas untuk penyelenggaraan usaha pembiayaan?",
+   "Menurut Pasal 5 aturan Nomor 802/PBP.01/2033 tentang proses pengurusan izin operasional bagi perusahaan pembiayaan, berapa biaya pendaftaran pembukaan kantor cabang?"
   ],
   "answer_a": "Rp 50 juta",
   "answer_b": "Rp 875 juta",
@@ -17176,7 +17033,7 @@
   "paraphrases": [
    "Menurut kajian soal dampak skema perlindungan keuangan bagi tenaga kerja yang menganggur, berapa persentase target indikator keberhasilan penempatan kerja dalam kurun waktu 6 bulan tersebut?",
    "Berdasarkan naskah tentang analisis keberhasilan sistem santunan tunai untuk para pekerja yang tidak bekerja, persentase berapa yang menjadi target indikator keberhasilan penempatan kerja dalam periode 6 bulan itu?",
-   "Menurut telaah mengenai penilaian manfaat program jaminan bagi pencari kerja yang kehilangan pekerjaan, target indikator keberhasilan penempatan kerja dalam 6 bulan itu tercapai berapa persen?"
+   "Menurut telaah mengenai penilaian manfaat program jaminan bagi pencari kerja yang kehilangan pekerjaan, berapa persen target indikator keberhasilan penempatan kerja dalam 6 bulan itu?"
   ],
   "answer": "62,5%",
   "world_versions": 1,
@@ -17235,11 +17092,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "pengawasan pengelolaan badan layanan umum",
-  "text": "Berapa denda administratif dalam Pasal 9 regulasi Nomor 646/PMK.05/2033 mengenai pemantauan tata kelola unit pelayanan publik?",
+  "text": "Berapa sanksi kenaikan tarif layanan dalam Pasal 9 regulasi Nomor 646/PMK.05/2033 mengenai pemantauan tata kelola unit pelayanan publik?",
   "paraphrases": [
-   "Pasal 9 ketentuan Nomor 646/PMK.05/2033 soal kendali atas manajemen instansi layanan masyarakat menetapkan denda administratif sebesar berapa?",
-   "Berapa besar denda administratif menurut Pasal 9 peraturan Nomor 646/PMK.05/2033 mengenai pengendalian administrasi organisasi pelayanan umum?",
-   "Menurut Pasal 9 aturan Nomor 646/PMK.05/2033 perihal pemantauan tata kelola unit pelayanan publik, denda administratifnya berapa?"
+   "Pasal 9 ketentuan Nomor 646/PMK.05/2033 soal kendali atas manajemen instansi layanan masyarakat menetapkan sanksi kenaikan tarif layanan sebesar berapa?",
+   "Berapa besar sanksi kenaikan tarif layanan menurut Pasal 9 peraturan Nomor 646/PMK.05/2033 mengenai pengendalian administrasi organisasi pelayanan umum?",
+   "Menurut Pasal 9 aturan Nomor 646/PMK.05/2033 perihal pemantauan tata kelola unit pelayanan publik, berapa sanksi kenaikan tarif layanan?"
   ],
   "answer": "1,0% per bulan",
   "number": "646/PMK.05/2033",
@@ -17257,11 +17114,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "pengawasan dana alokasi khusus fisik",
-  "text": "Berapa tarif yang ditetapkan dalam Pasal 3 peraturan Nomor 343/PMK.07/2032 tentang pengawasan penggunaan anggaran pemerintah untuk pembangunan fisik?",
+  "text": "Berapa bobot kebutuhan pembangunan infrastruktur dasar yang ditetapkan dalam Pasal 3 peraturan Nomor 343/PMK.07/2032 tentang pengawasan penggunaan anggaran pemerintah untuk pembangunan fisik?",
   "paraphrases": [
-   "Pasal 3 aturan Nomor 343/PMK.07/2032 mengenai mekanisme kontrol penyaluran dana kegiatan konstruksi daerah menetapkan tarif sebesar berapa?",
-   "Berapa besar tarif menurut Pasal 3 regulasi Nomor 343/PMK.07/2032 soal pemantauan belanja negara bidang infrastruktur oleh aparat pengawasan?",
-   "Menurut Pasal 3 ketentuan Nomor 343/PMK.07/2032 mengenai pengawasan penggunaan anggaran pemerintah untuk pembangunan fisik, tarifnya berapa?"
+   "Pasal 3 aturan Nomor 343/PMK.07/2032 mengenai mekanisme kontrol penyaluran dana kegiatan konstruksi daerah menetapkan bobot kebutuhan pembangunan infrastruktur dasar sebesar berapa?",
+   "Berapa besar bobot kebutuhan pembangunan infrastruktur dasar menurut Pasal 3 regulasi Nomor 343/PMK.07/2032 soal pemantauan belanja negara bidang infrastruktur oleh aparat pengawasan?",
+   "Menurut Pasal 3 ketentuan Nomor 343/PMK.07/2032 mengenai pengawasan penggunaan anggaran pemerintah untuk pembangunan fisik, berapa bobot kebutuhan pembangunan infrastruktur dasar?"
   ],
   "answer": "11%",
   "number": "343/PMK.07/2032",
@@ -17403,11 +17260,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "tata cara pajak penghasilan atas usaha kecil",
-  "text": "Berapa denda administratif dalam Pasal 9 ketentuan Nomor 953/PMK.03/2034 soal peraturan pajak penghasilan untuk pelaku usaha kecil?",
+  "text": "Berapa sanksi bunga dalam Pasal 9 ketentuan Nomor 953/PMK.03/2034 soal peraturan pajak penghasilan untuk pelaku usaha kecil?",
   "paraphrases": [
-   "Pasal 9 peraturan Nomor 953/PMK.03/2034 mengenai perhitungan pajak penghasilan badan usaha kecil menetapkan denda administratif sebesar berapa?",
-   "Berapa besar denda administratif menurut Pasal 9 aturan Nomor 953/PMK.03/2034 perihal aturan perpajakan penghasilan bagi usaha kecil?",
-   "Menurut Pasal 9 regulasi Nomor 953/PMK.03/2034 tentang peraturan pajak penghasilan untuk pelaku usaha kecil, denda administratifnya berapa?"
+   "Pasal 9 peraturan Nomor 953/PMK.03/2034 mengenai perhitungan pajak penghasilan badan usaha kecil menetapkan sanksi bunga sebesar berapa?",
+   "Berapa besar sanksi bunga menurut Pasal 9 aturan Nomor 953/PMK.03/2034 perihal aturan perpajakan penghasilan bagi usaha kecil?",
+   "Menurut Pasal 9 regulasi Nomor 953/PMK.03/2034 tentang peraturan pajak penghasilan untuk pelaku usaha kecil, berapa sanksi bunga?"
   ],
   "answer_a": "1,5% per bulan",
   "answer_b": "1,0% per bulan",
@@ -17754,7 +17611,7 @@
    "Berapa lama jangka waktu menurut Pasal 7 regulasi Nomor 303/PMK.02/2031 soal tata administrasi pemutakhiran pembiayaan lembaga negara?",
    "Menurut Pasal 7 ketentuan Nomor 303/PMK.02/2031 mengenai pengelolaan perubahan alokasi dana di instansi pemerintah, batas waktunya berapa lama?"
   ],
-  "answer": "14 hari",
+  "answer": "14 hari kerja",
   "number": "303/PMK.02/2031",
   "world_versions": 2,
   "evidence_passage": "sebagaimana dimaksud dalam ayat (1) dituangkan dalam nota dinas penelaahan yang disampaikan kepada pejabat yang berwenang memberikan persetujuan. Pasal 7 (1) Direktorat Jenderal Anggaran wajib menyelesaikan penelaahan atas pengajuan revisi anggaran selambat-lambatnya 14 hari kerja terhitung sejak dokumen pengajuan dinyatakan lengkap. (2) Apabila dalam jangka waktu sebagaimana dimaksud dalam ayat (1) pengajuan revisi tidak dapat diselesaikan, Direktorat Jenderal Anggaran wajib memberitahukan secara tertulis kepada kementerian dan lembaga yang bersangkutan beserta alasan keterlambatan tersebut. Pasal 8 (1) Persetujuan revisi anggaran diberikan oleh Menteri Keuangan atau pejabat yang diberi kuasa. (2) Kementerian dan lembaga wajib menyampaikan laporan hasil pelaksanaan revisi anggaran yang telah disetujui selambat-lambatnya 5 hari kerja setelah penetapan persetujuan sebagaimana dimaksud dalam ayat (1). BAB IV KETENTUAN ADMINISTRATIF",
@@ -17770,11 +17627,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "pengawasan pemeriksaan pajak",
-  "text": "Berapa tarif yang ditetapkan dalam Pasal 3 ketentuan Nomor 504/PMK.03/2032 mengenai supervisi proses verifikasi kewajiban perpajakan wajib?",
+  "text": "Berapa sasaran pemeriksaan pajak minimal yang ditetapkan dalam Pasal 3 ketentuan Nomor 504/PMK.03/2032 mengenai supervisi proses verifikasi kewajiban perpajakan wajib?",
   "paraphrases": [
-   "Pasal 3 peraturan Nomor 504/PMK.03/2032 soal kendali atas audit penentuan hak dan kewajiban fiskal menetapkan tarif sebesar berapa?",
-   "Berapa besar tarif menurut Pasal 3 aturan Nomor 504/PMK.03/2032 tentang monitoring aktivitas pengujian pelaporan perpajakan oleh otoritas?",
-   "Menurut Pasal 3 regulasi Nomor 504/PMK.03/2032 perihal supervisi proses verifikasi kewajiban perpajakan wajib, tarifnya berapa?"
+   "Pasal 3 peraturan Nomor 504/PMK.03/2032 soal kendali atas audit penentuan hak dan kewajiban fiskal menetapkan sasaran pemeriksaan pajak minimal sebesar berapa?",
+   "Berapa besar sasaran pemeriksaan pajak minimal menurut Pasal 3 aturan Nomor 504/PMK.03/2032 tentang monitoring aktivitas pengujian pelaporan perpajakan oleh otoritas?",
+   "Menurut Pasal 3 regulasi Nomor 504/PMK.03/2032 perihal supervisi proses verifikasi kewajiban perpajakan wajib, berapa sasaran pemeriksaan pajak minimal?"
   ],
   "answer": "5%",
   "number": "504/PMK.03/2032",
@@ -18203,7 +18060,7 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "Kajian dampak fiskal pemajakan ekonomi digital lintas batas",
-  "text": "Menurut laporan soal analisis efek penerimaan negara dari perpajakan atas transaksi digital yang melintasi yurisdiksi, apa yang dipicu kesenjangan omzet estimasi terhadap pelaporan pajak di Kirana Atas?",
+  "text": "Menurut laporan soal analisis efek penerimaan negara dari perpajakan atas transaksi digital yang melintasi yurisdiksi, apa yang memicu kesenjangan omzet estimasi terhadap pelaporan pajak di Kirana Atas?",
   "paraphrases": [
    "Berdasarkan dokumen mengenai tinjauan kebijakan pajak terhadap aktivitas bisnis daring lintas negara, apakah yang menjadi pemicu ketimpangan omzet estimasi terhadap pelaporan pajak di Kirana Atas?",
    "Menurut kajian perihal evaluasi kontribusi pungutan digital internasional terhadap pendapatan fiskal, faktor apa yang memicu perbedaan omzet estimasi terhadap pelaporan pajak di Kirana Atas?",
@@ -18354,7 +18211,7 @@
   "paraphrases": [
    "Sesuai laporan tentang perkuatan pengaturan keuangan dalam pendanaan upaya medis tingkat pertama, apa alasan rekomendasi dapat mempertimbangkan kendala operasional?",
    "Berdasarkan dokumen perihal perbaikan manajemen alokasi dana pada skema pelayanan medik masyarakat, kenapa kendala operasional bisa dipertimbangkan dalam rekomendasi?",
-   "Menurut kajian soal peningkatan sistem pengelolaan anggaran untuk layanan kesehatan dasar, bagaimana rekomendasi dapat mempertimbangkan kendala operasional?"
+   "Menurut kajian soal peningkatan sistem pengelolaan anggaran untuk layanan kesehatan dasar, mengapa rekomendasi dapat mempertimbangkan kendala operasional?"
   ],
   "answer": "Triangulasi memastikan rekomendasi peka terhadap kendala operasional",
   "world_versions": 3,
@@ -18784,11 +18641,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "Perluasan cakupan belanja pendidikan dasar di daerah",
-  "text": "Menurut analisis perihal perluasan manfaat dana untuk jenjang sekolah dasar daerah, mengapa pelaksanaan kebijakan disarankan secara bertahap?",
+  "text": "Menurut analisis perihal perluasan manfaat dana untuk jenjang sekolah dasar daerah, apa implikasi skema bertahap dengan jeda antar tahap 6 bulan?",
   "paraphrases": [
-   "Berdasarkan laporan soal peningkatan jangkauan pengeluaran sektor pendidikan tingkat kabupaten, apa alasan yang membuat pelaksanaan kebijakan tersebut dianjurkan dilakukan secara bertahap?",
-   "Menurut dokumen mengenai perluasan jangkauan biaya jenjang dasar di wilayah, apa sebabnya penerapan kebijakan itu direkomendasikan untuk dilakukan secara bertahap?",
-   "Sesuai kajian perihal perluasan manfaat dana untuk jenjang sekolah dasar daerah, kenapa kebijakan tersebut disarankan untuk diterapkan secara bertahap?"
+   "Berdasarkan laporan soal peningkatan jangkauan pengeluaran sektor pendidikan tingkat kabupaten, apa implikasi skema bertahap dengan jeda 6 bulan antar tahap?",
+   "Menurut dokumen mengenai perluasan jangkauan biaya jenjang dasar di wilayah, apa dampak yang ditimbulkan skema bertahap dengan jeda antar tahap 6 bulan?",
+   "Sesuai kajian perihal perluasan manfaat dana untuk jenjang sekolah dasar daerah, skema bertahap dengan jeda antar tahap 6 bulan berimplikasi pada apa?"
   ],
   "answer": "penurunan risiko penumpukan penyaluran pada akhir tahun anggaran",
   "world_versions": 1,
@@ -19017,27 +18874,6 @@
   "answer": "58 bulan",
   "world_versions": 2,
   "evidence_passage": "di Lintang Mas. Ketentuan ini berakhir otomatis setelah 58 bulan guna membuka evaluasi menyeluruh menjelang 2029. Sumber: BPPA, diolah. Latar Belakang Fragmentasi basis data menyebabkan pemborosan verifikasi dan keterlambatan penyaluran bantuan di Arunika. Operasionalisasi reformasi ditopang Program Pelita sebagai wahana konsolidasi 12 skema daerah di Sendang Hijau serta Rimba Utara periode 2022–2025. Kementerian Keuangan Arunika (KKA) mencatat duplikasi 11,2% per Mei 2025, melebar 1,4 poin persentase dari capaian Mei 2024 akibat definisi rumah tangga beragam. Harmonisasi formulir beserta interoperabilitas menjadi prasyarat belanja tepat sasaran. Sumber: KKA, diolah.",
-  "batch": 4
- },
- {
-  "id": "v0268",
-  "kind": "content",
-  "workflow": "card5_policy_analysis_sensitive",
-  "state": "group_head_review",
-  "unit": "U2",
-  "doc": "doc-19",
-  "lang": "id",
-  "doc_lang": "id",
-  "title": "Skema insentif fiskal bagi daerah dengan capaian layanan dasar",
-  "text": "Dalam dokumen perihal rencana pemberian dorongan keuangan untuk wilayah yang berhasil, berapa persen target yang dicapai dari 28 daerah yang mencapai target minimum layanan dasar dari 42 daerah yang diamati?",
-  "paraphrases": [
-   "Dari kajian soal kebijakan dukungan anggaran pemerintah pusat atas kinerja pelayanan publik, berapa persen target yang tercapai dari 28 daerah yang berhasil memenuhi target minimum layanan dasar dari total 42 daerah yang diamati?",
-   "Menurut naskah tentang program penghargaan finansial daerah berbasis mutu pelayanan dasar, seberapa besar persentase target yang dicapai oleh 28 daerah yang memenuhi target minimum layanan dasar, dari keseluruhan 42 daerah yang diamati?",
-   "Pada telaah mengenai rencana pemberian dorongan keuangan untuk wilayah yang berhasil, berapa persen target yang berhasil dicapai dari 28 daerah yang mampu memenuhi target minimum layanan dasar dibandingkan dengan 42 daerah yang diamati?"
-  ],
-  "answer": "80%",
-  "world_versions": 2,
-  "evidence_passage": "Dari 42 daerah diamati, 28 daerah (80% target) mencapai target minimum layanan dasar menurut Laporan Evaluasi Program Percontohan dari Kementerian Keuangan Arunika, melebihi baseline sebelumnya 26 daerah dalam analisis. Disparitas aksesibilitas layanan kesehatan antarwilayah tercermin 14 daerah (20%) masih di bawah target minimum, sebagian besar berlokasi wilayah perbatasan tantangan geografis demografi khusus. Analisis gap mengindikasikan 14 daerah tertinggal memerlukan intervensi insentif diperkuat melalui peningkatan persentase insentif dasar, technical assistance intensif, skema co-financing donor bilateral.",
   "batch": 4
  },
  {
@@ -19337,11 +19173,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "Opsi pembiayaan untuk tarif bea masuk produk pertanian",
-  "text": "Menurut kajian tentang berbagai pilihan pendanaan untuk biaya pungutan impor produk hasil pertanian, berapa nilai infrastruktur irigasi?",
+  "text": "Menurut kajian tentang berbagai pilihan pendanaan untuk biaya pungutan impor produk hasil pertanian, berapa nilai penguatan infrastruktur irigasi yang diminta peserta konsultasi?",
   "paraphrases": [
-   "Berapakah nilai dari infrastruktur irigasi menurut naskah mengenai skema dukungan dana bagi pembayaran cukai masuk barang komoditas agro?",
-   "Telaah perihal cara menyeimbangkan kas guna melunasi duti pabean atas tanaman impor menyebutkan berapa nilai infrastruktur irigasi?",
-   "Menurut analisis soal berbagai pilihan pendanaan untuk biaya pungutan impor produk hasil pertanian, nilai infrastruktur irigasi adalah berapa?"
+   "Berapakah nilai penguatan infrastruktur irigasi yang diminta peserta konsultasi menurut naskah mengenai skema dukungan dana bagi pembayaran cukai masuk barang komoditas agro?",
+   "Telaah perihal cara menyeimbangkan kas guna melunasi duti pabean atas tanaman impor menyebutkan berapa nilai penguatan infrastruktur irigasi yang diminta peserta konsultasi?",
+   "Menurut analisis soal berbagai pilihan pendanaan untuk biaya pungutan impor produk hasil pertanian, nilai penguatan infrastruktur irigasi yang diminta peserta konsultasi adalah berapa?"
   ],
   "answer": "ARD 2,4 triliun",
   "world_versions": 1,
@@ -20387,11 +20223,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "Evaluasi efektivitas penerbitan surat utang berkelanjutan",
-  "text": "Apa alasan tenggat yang tegas dianggap positif menurut kajian tentang penilaian keberhasilan program penerbitan instrumen utang berkelanjutan?",
+  "text": "Menurut kajian tentang penilaian keberhasilan program penerbitan instrumen utang berkelanjutan, apa alasan tenggat yang tegas bagi kewajiban laporan dampak tengah tahunan dan audit bebas dianggap positif?",
   "paraphrases": [
-   "Menurut naskah mengenai uji efektivitas kebijakan penerbitan surat hutang jangka panjang, apa penyebab tenggat yang ketat dipandang sebagai hal yang baik?",
-   "Mengapa tenggat yang tegas dianggap menguntungkan berdasarkan telaah perihal pengkajian dampak kelangsungan pengeluaran obligasi utang pemerintah?",
-   "Apa dasar di balik pandangan bahwa tenggat yang tegas bersifat positif dalam analisis soal penilaian keberhasilan program penerbitan instrumen utang berkelanjutan?"
+   "Menurut naskah mengenai uji efektivitas kebijakan penerbitan obligasi berkelanjutan, apa penyebab tenggat yang ketat bagi kewajiban laporan dampak tengah tahunan dan audit bebas dipandang sebagai hal yang baik?",
+   "Mengapa tenggat yang tegas bagi kewajiban laporan dampak tengah tahunan dan audit bebas dianggap menguntungkan berdasarkan telaah perihal pengkajian dampak kelangsungan pengeluaran obligasi utang pemerintah?",
+   "Apa dasar di balik pandangan bahwa tenggat yang tegas bagi kewajiban laporan dampak tengah tahunan dan audit bebas bersifat positif dalam analisis soal penilaian keberhasilan program penerbitan instrumen utang berkelanjutan?"
   ],
   "answer": "mendorong persiapan dini tanpa mengganggu jadwal lelang 2027",
   "world_versions": 1,
@@ -20429,11 +20265,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "Opsi pembiayaan untuk basis investor ritel surat berharga negara",
-  "text": "Menurut dokumen perihal alternatif dana dari pihak perorangan pemegang obligasi pemerintah, berapa anggaran belanja kesehatan yang disebutkan?",
+  "text": "Menurut dokumen perihal alternatif dana dari pihak perorangan pemegang obligasi pemerintah, berapa kebutuhan belanja kesehatan yang disebutkan?",
   "paraphrases": [
-   "Berapakah jumlah anggaran untuk belanja kesehatan yang disebutkan dalam kajian soal skema penggalangan modal bagi pengumpul dana retail atas SBN?",
-   "Dalam naskah tentang cara menghimpun uang investor kecil melalui efek utang negara, berapa anggaran belanja kesehatan yang disebutkan?",
-   "Anggaran belanja kesehatan yang disebutkan dalam telaah mengenai alternatif dana dari pihak perorangan pemegang obligasi pemerintah berapa jumlahnya?"
+   "Berapakah jumlah kebutuhan belanja kesehatan yang disebutkan dalam kajian soal skema penggalangan modal bagi pengumpul dana retail atas SBN?",
+   "Dalam naskah tentang cara menghimpun uang investor kecil melalui efek utang negara, berapa kebutuhan belanja kesehatan yang disebutkan?",
+   "Kebutuhan belanja kesehatan yang disebutkan dalam telaah mengenai alternatif dana dari pihak perorangan pemegang obligasi pemerintah berapa jumlahnya?"
   ],
   "answer": "14,2 triliun ARD",
   "world_versions": 1,
@@ -20624,7 +20460,7 @@
    "Menurut telaah tentang proyeksi penyelarasan sumber dana dalam periode menengah, apa pendorong peningkatan kebutuhan pembiayaan bruto Pemerintah Arunika pada triwulan III 2025?",
    "Dalam analisis mengenai perwujudan rentang garis waktu penyediaan dana, apa yang mendorong meningkatnya kebutuhan pembiayaan bruto Pemerintah Arunika pada triwulan III 2025?"
   ],
-  "answer": "belanja infrastruktur di Rimba Utara dan Surya Barat",
+  "answer": "belanja infrastruktur di Rimba Utara dan Surya Barat serta jatuh tempo Surat Berharga Arunika senilai 78,9 triliun ARD",
   "world_versions": 1,
   "evidence_passage": "(SUT). Sumber: Kementerian Keuangan Arunika, diolah. Mekanisme batas waktu ini memastikan akuntabilitas tanpa menimbulkan ketidakpastian lanjutan. Latar Belakang Kebutuhan pembiayaan bruto Pemerintah Arunika mencapai 214,6 triliun ARD pada 2025, tumbuh 4,8% (yoy) pada triwulan III 2025, lebih tinggi dari 4,3% pada periode yang sama tahun 2024. Peningkatan ini didorong belanja infrastruktur di Rimba Utara dan Surya Barat serta jatuh tempo Surat Berharga Arunika senilai 78,9 triliun ARD yang dikelola Kementerian Keuangan Arunika (KKA). Direktorat Strategi Fiskal mencatat porsi tenor menengah hanya 31,2% dari total penerbitan. Sumber: Badan Statistik Arunika (BSA), diolah. Kondisi tersebut menegaskan urgensi memperluas cakupan strategi agar struktur jatuh tempo lebih berimbang dan biaya risiko terkendali.",
   "batch": 4
@@ -20702,11 +20538,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "Perluasan cakupan dana alokasi umum bagi daerah kepulauan",
-  "text": "Menurut analisis soal usulan penambahan penerima manfaat DAU untuk wilayah kepulauan, mengapa pelaksanaan kebijakan disarankan dilakukan secara bertahap?",
+  "text": "Menurut analisis soal usulan penambahan penerima manfaat DAU untuk wilayah kepulauan, apa yang ingin dijaga melalui penahapan implementasi yang dievaluasi setiap semester oleh Direktorat Strategi Fiskal bersama OJKA?",
   "paraphrases": [
-   "Menurut laporan tentang pembahasan pengembangan skema alokasi dana umum di kawasan kepulauan, apa alasan penerapan kebijakan direkomendasikan dilakukan secara bertahap?",
-   "Berdasarkan dokumen perihal kajian perluasan manfaat transfer dana pemerintah pusat bagi pulau-pulau kecil, mengapa penerapan kebijakan disarankan untuk dijalankan secara bertahap?",
-   "Menurut kajian soal usulan penambahan penerima manfaat DAU untuk wilayah kepulauan, apa sebab pelaksanaan kebijakan dianjurkan dilaksanakan secara bertahap?"
+   "Menurut laporan tentang pembahasan pengembangan skema alokasi dana umum di kawasan kepulauan, hal apa yang hendak dijaga dengan penahapan implementasi yang dievaluasi tiap semester oleh Direktorat Strategi Fiskal bersama OJKA?",
+   "Berdasarkan dokumen perihal kajian perluasan manfaat transfer dana pemerintah pusat bagi pulau-pulau kecil, apa yang dijaga oleh penahapan implementasi dengan evaluasi semesteran oleh Direktorat Strategi Fiskal bersama OJKA?",
+   "Menurut kajian soal usulan penambahan penerima manfaat DAU untuk wilayah kepulauan, penahapan implementasi yang dievaluasi setiap semester oleh Direktorat Strategi Fiskal bersama OJKA dimaksudkan untuk menjaga apa?"
   ],
   "answer": "menjaga kesiapan administrasi dan stabilitas kas daerah",
   "world_versions": 1,
@@ -20756,27 +20592,6 @@
   "batch": 4
  },
  {
-  "id": "v0683",
-  "kind": "content",
-  "workflow": "knowledge_asset",
-  "state": "working",
-  "unit": "U2",
-  "doc": "doc-0410",
-  "lang": "id",
-  "doc_lang": "id",
-  "title": "Pemanfaatan data dalam dana alokasi umum bagi daerah kepulauan",
-  "text": "Berapa jumlah jiwa di empat belas kabupaten bahari menurut analisis soal penggunaan informasi data untuk mendukung pendistribusian dana umum wilayah kepulauan?",
-  "paraphrases": [
-   "Menurut laporan tentang aplikasi data dalam penganggaran dana umum untuk daerah kepulauan, berapa banyak jumlah penduduk di empat belas kabupaten bahari?",
-   "Seberapa besar jumlah jiwa pada empat belas kabupaten bahari berdasarkan dokumen perihal pengolahan data guna perencanaan alokasi dana umum wilayah kepulauan?",
-   "Berdasarkan kajian soal penggunaan informasi data untuk mendukung pendistribusian dana umum wilayah kepulauan, ada berapa penduduk di empat belas kabupaten bahari?"
-  ],
-  "answer": "8,42 juta",
-  "world_versions": 1,
-  "evidence_passage": "Data dan Metode Fondasi empiris memadukan administrasi transfer periode 2022 sampai 2025 dengan peta 1.284 pulau dan 312 trayek rakyat. Kementerian Keuangan Arunika (KKA) membukukan penyaluran Dana Alokasi Umum 1,84 triliun ARD tahun 2025, menguat 4,2 persen (yoy) dibanding 1,77 triliun ARD tahun 2024. Badan Statistik Arunika (BSA) menyuplai populasi 8,42 juta jiwa pada empat belas kabupaten bahari dengan kepadatan 112 jiwa per kilometer persegi. Perpaduan Bank Sentral Arunika (BSNA) dan Badan Perencanaan Pembangunan Arunika (BPPA) menjaga definisi konsisten bagi simulasi Direktorat Strategi Fiskal.",
-  "batch": 4
- },
- {
   "id": "v0685",
   "kind": "content",
   "workflow": "knowledge_asset",
@@ -20809,7 +20624,7 @@
   "title": "Kajian dampak fiskal kapasitas fiskal kabupaten tertinggal",
   "text": "Menurut kajian mengenai analisis pengaruh penerimaan daerah pada kabupaten yang tertinggal, apa yang menjadi prioritas untuk mengatasi rendahnya respons penerimaan terhadap pertumbuhan ekonomi daerah?",
   "paraphrases": [
-   "Menurut naskah perihal evaluasi belanja pemerintah terhadap kemampuan fiskal wilayah timur, prioritas apa yang ditetapkan untuk mengatasi rendahnya respons penerimaan terhadap pertumbuhan ekonomi daerah?",
+   "Menurut naskah perihal evaluasi belanja pemerintah terhadap kemampuan fiskal daerah kabupaten tertinggal, prioritas apa yang ditetapkan untuk mengatasi rendahnya respons penerimaan terhadap pertumbuhan ekonomi daerah?",
    "Berdasarkan telaah soal studi peran kesenjangan anggaran daerah dalam pembangunan kabupaten terbelakang, apa saja prioritas yang ditetapkan untuk mengatasi rendahnya respons penerimaan terhadap pertumbuhan ekonomi daerah?",
    "Menurut analisis tentang analisis pengaruh penerimaan daerah pada kabupaten yang tertinggal, apa yang diutamakan dalam mengatasi rendahnya respons penerimaan terhadap pertumbuhan ekonomi daerah?"
   ],
@@ -20828,13 +20643,13 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "Pemanfaatan data dalam dana bagi hasil sumber daya alam",
-  "text": "Menurut laporan perihal penggunaan informasi untuk pembagian keuangan sektor tambang dan migas, apa yang mendorong akselerasi penyaluran tersebut?",
+  "text": "Menurut laporan perihal penggunaan informasi untuk pembagian keuangan sektor tambang dan migas, apa yang mendorong percepatan penyaluran dari rata-rata 31 hari pada 2024 menjadi 22 hari pada 2025?",
   "paraphrases": [
-   "Berdasarkan dokumen tentang pengolahan informasi dalam penentuan alokasi dana provinsi penghasil migas, faktor apa yang mempercepat penyaluran itu?",
-   "Menurut kajian mengenai peran statistik pendapatan negara dari kekayaan alam untuk daerah, hal apa yang menyebabkan penyaluran tersebut semakin cepat?",
-   "Apa yang menjadi penyebab percepatan penyaluran ini, sesuai naskah perihal penggunaan informasi untuk pembagian keuangan sektor tambang dan migas?"
+   "Berdasarkan dokumen tentang pengolahan informasi dalam penentuan alokasi dana provinsi penghasil migas, faktor apa yang mempercepat penyaluran dari rata-rata 31 hari pada 2024 menjadi 22 hari pada 2025?",
+   "Menurut kajian mengenai peran statistik pendapatan negara dari kekayaan alam untuk daerah, hal apa yang menyebabkan penyaluran dari rata-rata 31 hari pada 2024 menjadi 22 hari pada 2025 semakin cepat?",
+   "Apa yang menjadi penyebab percepatan penyaluran dari rata-rata 31 hari pada 2024 menjadi 22 hari pada 2025, sesuai naskah perihal penggunaan informasi untuk pembagian keuangan sektor tambang dan migas?"
   ],
-  "answer": "pendampingan 48 analis di Cendana Raya dan Gita Kencana",
+  "answer": "sistem pembayaran KKA, kesiapan kas BSNA 15,6 triliun ARD, dan pendampingan 48 analis di Cendana Raya dan Gita Kencana",
   "world_versions": 1,
   "evidence_passage": "BPPA, BSA, diolah. Presisi ini menurunkan sengketa 28 kasus menjadi 14 kasus, memberi dasar kuat untuk perluasan ke sektor perikanan Tirta Selatan. Kecepatan penyaluran membaik dengan rata-rata 22 hari pada 2025 dibandingkan 31 hari pada 2024 untuk 112 surat ketetapan senilai 10,8 triliun ARD. Akselerasi didorong sistem pembayaran KKA, kesiapan kas BSNA 15,6 triliun ARD, dan pendampingan 48 analis di Cendana Raya dan Gita Kencana. Sumber: KKA, diolah. Percepatan memperbaiki likuiditas",
   "batch": 4
@@ -21380,7 +21195,7 @@
    "Menurut kajian perihal analisis hasil kontrol otoritas atas institusi finansial bukan bank, alasan apa yang membuat transisi dalam penetapan tarif pungutan pengawasan dianggap realistis dan tidak membebani intermediasi?",
    "Apa yang menjadikan transisi pemberlakuan tarif pungutan pengawasan dinilai realistis tanpa menghambat intermediasi menurut naskah soal penilaian kinerja pengawasan terhadap sektor jasa keuangan non perbankan?"
   ],
-  "answer": "Pelaksanaan kebijakan disarankan dilakukan secara bertahap selama dua tahun",
+  "answer": "Proyeksi setoran 412 miliar ARD ditambah jeda kesiapan sistem Bank Sentral Arunika",
   "world_versions": 2,
   "evidence_passage": "Arunika (KKA), sehingga ruang anggaran tetap aman bila eksekusi tertib dan rekonsiliasi triwulanan berjalan disiplin. Sumber: BSA, OJKA, diolah. Tarif pungutan pengawasan diusulkan 19,06% atas aset kelolaan dengan pemberlakuan 4 Agustus 2027 di Surya Barat plus Tirta Selatan. Pelaksanaan kebijakan disarankan dilakukan secara bertahap selama dua tahun agar 1.240 entitas jasa keuangan, pariwisata serta logistik mampu menyesuaikan arus kas di tengah ekspansi 5,1% (yoy). Proyeksi setoran 412 miliar ARD ditambah jeda kesiapan sistem Bank Sentral Arunika (BSNA) membuat transisi dinilai realistis tanpa menekan intermediasi. Legitimasi rancangan diperkuat lewat dialog bersama Forum Konsultasi Tamasya Surya yang merangkum 87 wakil industri, kampus dan pemda Lintang Mas maupun Cendana Raya. Penyaluran operasional memakai Program Lintang berpagu 128 miliar ARD tahun 2026 untuk 2.150 peserta di Rimba Utara serta Sendang Hijau. Ketentuan ini berakhir otomatis setelah 58 bulan dengan telaah paruh jalan bulan ke-30, sehingga kepastian hukum terjaga tanpa beban fiskal permanen.",
   "batch": 4
@@ -21458,13 +21273,13 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "Penyelarasan kebijakan pensiun sosial lanjut usia",
-  "text": "Menurut telaah tentang penyesuaian program jaminan hari tua bagi warga lanjut usia, mengapa eksekusi reformasi idealnya ditempuh secara bertahap selama dua tahun?",
+  "text": "Menurut telaah tentang penyesuaian program jaminan hari tua bagi warga lanjut usia, eksekusi reformasi secara bertahap selama dua tahun dimaksudkan untuk memberi ruang bagi apa?",
   "paraphrases": [
-   "Menurut analisis mengenai harmonisasi regulasi bantuan keuangan untuk penduduk menua, apa alasan pelaksanaan reformasi sebaiknya dilakukan secara bertahap dalam kurun waktu dua tahun?",
-   "Berdasarkan laporan perihal pembaruan kebijakan perlindungan sosial lansia, mengapa pelaksanaan reformasi sebaiknya dijalankan secara gradual sepanjang dua tahun?",
-   "Menurut dokumen tentang penyesuaian program jaminan hari tua bagi warga lanjut usia, apa sebabnya reformasi idealnya dilakukan secara bertahap dalam jangka waktu dua tahun?"
+   "Menurut analisis mengenai harmonisasi regulasi bantuan keuangan untuk penduduk menua, pelaksanaan reformasi secara bertahap dalam kurun waktu dua tahun dimaksudkan memberi ruang bagi apa?",
+   "Berdasarkan laporan perihal pembaruan kebijakan perlindungan sosial lansia, ruang untuk apa yang ingin diberikan dengan menjalankan reformasi secara gradual sepanjang dua tahun?",
+   "Menurut dokumen tentang penyesuaian program jaminan hari tua bagi warga lanjut usia, reformasi yang dilakukan bertahap dalam jangka waktu dua tahun bertujuan memberi ruang bagi apa?"
   ],
-  "answer": "untuk memberi ruang penyesuaian administrasi di Sendang Hijau",
+  "answer": "penyesuaian administrasi di Sendang Hijau",
   "world_versions": 1,
   "evidence_passage": "secara bertahap selama dua tahun dengan pemberlakuan efektif dijadwalkan tanggal 27 April 2028 guna meredam guncangan kas 42,8 triliun ARD. Dukungan pemangku kepentingan menguat dengan partisipasi 342 perwakilan pada Oktober 2025 dibanding 218 perwakilan pada Februari 2024. Proses dialog melibatkan Forum Konsultasi Mentari Wiyata bersama 184 kelompok lansia di Nirwana Dalam. Penyaluran kebijakan memanfaatkan Program Nirwana dengan masa berlaku ketentuan batas waktu selesai sesudah 28 bulan agar evaluasi dampak fiskal berjalan disiplin menurut Direktorat Strategi Fiskal. Latar Belakang Beban pensiun sosial tumbuh 11,4% (yoy) pada 2024 dibanding 8,9% pada 2023 karena populasi usia 65 tahun ke atas naik 5,6% di Tirta Selatan. Eksekusi reformasi idealnya ditempuh secara bertahap selama dua tahun untuk memberi ruang penyesuaian administrasi di Sendang Hijau. Analisis Badan Statistik Arunika (BSA) dan Badan Perencanaan Pembangunan Arunika (BPPA) menilai jeda pentahapan menahan lonjakan defisit sekaligus menjaga konsumsi 2,8 juta rumah tangga lansia.",
   "batch": 4
@@ -21784,7 +21599,7 @@
   "paraphrases": [
    "Menurut naskah soal perluasan pengetatan pengendalian terhadap kiriman impor, berapa persentase kontribusi sektor jasa keuangan serta logistik?",
    "Seberapa besar persentase sektor jasa keuangan serta logistik berdasarkan telaah tentang penambahan lingkup pengamanan atas barang kiriman dari luar negeri?",
-   "Menurut analisis mengenai pengawasan atas masuknya kiriman barang dari luar negeri yang diperluas, sektor jasa keuangan berkontribusi berapa persen?"
+   "Menurut analisis mengenai pengawasan atas masuknya kiriman barang dari luar negeri yang diperluas, sektor jasa keuangan serta logistik berkontribusi berapa persen?"
   ],
   "answer": "40,0%",
   "world_versions": 1,
@@ -21885,11 +21700,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "Perluasan cakupan bea keluar komoditas mineral",
-  "text": "Menurut kajian mengenai penetapan tarif ekspor mineral, berapa kontribusi Karang Biru?",
+  "text": "Menurut kajian mengenai penetapan tarif ekspor mineral, berapa kontribusi Karang Biru terhadap dampak fiskal tahunan?",
   "paraphrases": [
-   "Menurut naskah perihal pemberlakuan pajak ekspor atas mineral, seberapa besar peranan Karang Biru?",
-   "Berdasarkan telaah soal kewajiban bayar ekspor untuk komoditas tambang, berapa besarnya sumbangan Karang Biru?",
-   "Menurut analisis tentang penetapan tarif ekspor mineral, berapa besar porsi Karang Biru?"
+   "Menurut naskah perihal pemberlakuan pajak ekspor atas mineral, seberapa besar peranan Karang Biru dalam dampak fiskal tahunan?",
+   "Berdasarkan telaah soal kewajiban bayar ekspor untuk komoditas tambang, berapa besarnya sumbangan Karang Biru terhadap dampak fiskal tahunan?",
+   "Menurut analisis tentang penetapan tarif ekspor mineral, berapa besar porsi Karang Biru dalam dampak fiskal tahunan?"
   ],
   "answer": "412,8 miliar ARD",
   "world_versions": 1,
@@ -22096,11 +21911,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "pengawasan pemeriksaan pajak",
-  "text": "Berapa lama batas waktu dalam Pasal 7 regulasi Nomor 530/PMK.03/2032 tentang supervisi proses verifikasi kewajiban perpajakan wajib?",
+  "text": "Berapa lama batas waktu penyelesaian pemeriksaan pajak dalam Pasal 7 regulasi Nomor 530/PMK.03/2032 tentang supervisi proses verifikasi kewajiban perpajakan wajib?",
   "paraphrases": [
-   "Pasal 7 ketentuan Nomor 530/PMK.03/2032 perihal kendali atas audit penentuan hak dan kewajiban fiskal memberi batas waktu berapa lama?",
-   "Berapa lama jangka waktu menurut Pasal 7 peraturan Nomor 530/PMK.03/2032 tentang monitoring aktivitas pengujian pelaporan perpajakan oleh otoritas?",
-   "Menurut Pasal 7 aturan Nomor 530/PMK.03/2032 mengenai supervisi proses verifikasi kewajiban perpajakan wajib, batas waktunya berapa lama?"
+   "Pasal 7 ketentuan Nomor 530/PMK.03/2032 perihal kendali atas audit penentuan hak dan kewajiban fiskal memberi batas waktu penyelesaian pemeriksaan pajak berapa lama?",
+   "Berapa lama batas waktu penyelesaian pemeriksaan pajak menurut Pasal 7 peraturan Nomor 530/PMK.03/2032 tentang monitoring aktivitas pengujian pelaporan perpajakan oleh otoritas?",
+   "Menurut Pasal 7 aturan Nomor 530/PMK.03/2032 mengenai supervisi proses verifikasi kewajiban perpajakan wajib, berapa lama batas waktu penyelesaian pemeriksaan pajak?"
   ],
   "answer": "45 hari",
   "number": "530/PMK.03/2032",
@@ -22184,11 +21999,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "pengawasan pelaporan oleh penerbit efek",
-  "text": "Berapa tarif yang ditetapkan dalam Pasal 3 ketentuan Nomor 114/PBP.01/2031 soal kewajiban pemberi efek dalam menyampaikan informasi periodik kepada regulator?",
+  "text": "Berapa tingkat ketepatan waktu pengungkapan minimal yang ditetapkan dalam Pasal 3 ketentuan Nomor 114/PBP.01/2031 soal kewajiban pemberi efek dalam menyampaikan informasi periodik kepada regulator?",
   "paraphrases": [
-   "Pasal 3 peraturan Nomor 114/PBP.01/2031 mengenai pemantauan keterbukaan data perusahaan tercatat di bursa menetapkan tarif sebesar berapa?",
-   "Berapa besar tarif menurut Pasal 3 aturan Nomor 114/PBP.01/2031 perihal pengendalian penyampaian dokumen keuangan emiten kepada otoritas pasar modal?",
-   "Menurut Pasal 3 regulasi Nomor 114/PBP.01/2031 tentang kewajiban pemberi efek dalam menyampaikan informasi periodik kepada regulator, tarifnya berapa?"
+   "Pasal 3 peraturan Nomor 114/PBP.01/2031 mengenai pemantauan keterbukaan data perusahaan tercatat di bursa menetapkan tingkat ketepatan waktu pengungkapan minimal sebesar berapa?",
+   "Berapa besar tingkat ketepatan waktu pengungkapan minimal menurut Pasal 3 aturan Nomor 114/PBP.01/2031 perihal pengendalian penyampaian dokumen keuangan emiten kepada otoritas pasar modal?",
+   "Menurut Pasal 3 regulasi Nomor 114/PBP.01/2031 tentang kewajiban pemberi efek dalam menyampaikan informasi periodik kepada regulator, berapa tingkat ketepatan waktu pengungkapan minimal?"
   ],
   "answer": "11%",
   "number": "114/PBP.01/2031",
@@ -22272,11 +22087,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "tata cara pelaksanaan lelang",
-  "text": "Berapa lama batas waktu dalam Pasal 7 regulasi Nomor 380/PMK.06/2032 perihal prosedur teknis penyelenggaraan proses pelelangan barang?",
+  "text": "Berapa lama batas waktu penyampaian laporan hasil lelang dalam Pasal 7 regulasi Nomor 380/PMK.06/2032 perihal prosedur teknis penyelenggaraan proses pelelangan barang?",
   "paraphrases": [
-   "Pasal 7 ketentuan Nomor 380/PMK.06/2032 tentang panduan lengkap tahapan dan aturan dalam lelang memberi batas waktu berapa lama?",
-   "Berapa lama jangka waktu menurut Pasal 7 peraturan Nomor 380/PMK.06/2032 perihal mekanisme resmi yang harus diikuti saat pembukaan lelang?",
-   "Menurut Pasal 7 aturan Nomor 380/PMK.06/2032 soal prosedur teknis penyelenggaraan proses pelelangan barang, batas waktunya berapa lama?"
+   "Pasal 7 ketentuan Nomor 380/PMK.06/2032 tentang panduan lengkap tahapan dan aturan dalam lelang memberi batas waktu penyampaian laporan hasil lelang berapa lama?",
+   "Berapa lama batas waktu penyampaian laporan hasil lelang menurut Pasal 7 peraturan Nomor 380/PMK.06/2032 perihal mekanisme resmi yang harus diikuti saat pembukaan lelang?",
+   "Menurut Pasal 7 aturan Nomor 380/PMK.06/2032 soal prosedur teknis penyelenggaraan proses pelelangan barang, berapa lama batas waktu penyampaian laporan hasil lelang?"
   ],
   "answer": "30 hari",
   "number": "380/PMK.06/2032",
@@ -22382,11 +22197,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "tarif pinjaman luar negeri",
-  "text": "Berapa ambang batas dalam Pasal 5 ketentuan Nomor 179/PMK.08/2031 perihal suku bunga kredit dari luar negeri?",
+  "text": "Berapa biaya provisi Pinjaman Luar Negeri bersifat proyek dalam Pasal 5 ketentuan Nomor 179/PMK.08/2031 perihal suku bunga kredit dari luar negeri?",
   "paraphrases": [
-   "Pasal 5 peraturan Nomor 179/PMK.08/2031 tentang biaya utang yang berasal dari negara asing menetapkan ambang batas berapa?",
-   "Berapa nilai ambang batas menurut Pasal 5 aturan Nomor 179/PMK.08/2031 mengenai pengenaan beban atas pinjaman dari luar negeri?",
-   "Menurut Pasal 5 regulasi Nomor 179/PMK.08/2031 soal suku bunga kredit dari luar negeri, ambang batasnya berapa?"
+   "Pasal 5 peraturan Nomor 179/PMK.08/2031 tentang biaya utang yang berasal dari negara asing menetapkan biaya provisi Pinjaman Luar Negeri bersifat proyek sebesar berapa?",
+   "Berapa biaya provisi Pinjaman Luar Negeri bersifat proyek menurut Pasal 5 aturan Nomor 179/PMK.08/2031 mengenai pengenaan beban atas pinjaman dari luar negeri?",
+   "Menurut Pasal 5 regulasi Nomor 179/PMK.08/2031 soal suku bunga kredit dari luar negeri, berapa biaya provisi Pinjaman Luar Negeri bersifat proyek?"
   ],
   "answer": "Rp 275 juta",
   "number": "179/PMK.08/2031",
@@ -22470,11 +22285,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "administrasi perizinan lembaga pembiayaan",
-  "text": "Berapa ambang batas dalam Pasal 5 regulasi Nomor 802/PBP.01/2033 soal proses pengurusan izin operasional bagi perusahaan pembiayaan?",
+  "text": "Berapa biaya pendaftaran pembukaan kantor cabang dalam Pasal 5 regulasi Nomor 802/PBP.01/2033 soal proses pengurusan izin operasional bagi perusahaan pembiayaan?",
   "paraphrases": [
-   "Pasal 5 ketentuan Nomor 802/PBP.01/2033 mengenai tata kelola dokumen perizinan badan usaha di sektor jasa keuangan menetapkan ambang batas berapa?",
-   "Berapa nilai ambang batas menurut Pasal 5 peraturan Nomor 802/PBP.01/2033 soal kegiatan pemenuhan syarat legalitas untuk penyelenggaraan usaha pembiayaan?",
-   "Menurut Pasal 5 aturan Nomor 802/PBP.01/2033 tentang proses pengurusan izin operasional bagi perusahaan pembiayaan, ambang batasnya berapa?"
+   "Pasal 5 ketentuan Nomor 802/PBP.01/2033 mengenai tata kelola dokumen perizinan badan usaha di sektor jasa keuangan menetapkan biaya pendaftaran pembukaan kantor cabang sebesar berapa?",
+   "Berapa biaya pendaftaran pembukaan kantor cabang menurut Pasal 5 peraturan Nomor 802/PBP.01/2033 soal kegiatan pemenuhan syarat legalitas untuk penyelenggaraan usaha pembiayaan?",
+   "Menurut Pasal 5 aturan Nomor 802/PBP.01/2033 tentang proses pengurusan izin operasional bagi perusahaan pembiayaan, berapa biaya pendaftaran pembukaan kantor cabang?"
   ],
   "answer": "Rp 875 juta",
   "number": "802/PBP.01/2033",
@@ -22514,11 +22329,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "tarif pemanfaatan barang milik negara",
-  "text": "Berapa lama batas waktu dalam Pasal 7 aturan Nomor 232/PMK.06/2031 perihal ketentuan biaya penggunaan aset pemerintah?",
+  "text": "Berapa lama batas waktu dalam Pasal 7 aturan Nomor 232/PMK.06/2031 perihal ketentuan biaya pemanfaatan aset pemerintah?",
   "paraphrases": [
-   "Pasal 7 regulasi Nomor 232/PMK.06/2031 tentang daftar harga pelayanan atas penggunaan harta daerah memberi batas waktu berapa lama?",
+   "Pasal 7 regulasi Nomor 232/PMK.06/2031 tentang daftar harga pelayanan atas pemanfaatan BMN memberi batas waktu berapa lama?",
    "Berapa lama jangka waktu menurut Pasal 7 ketentuan Nomor 232/PMK.06/2031 perihal dasar penentuan uang sewa untuk pengelolaan BMN?",
-   "Menurut Pasal 7 peraturan Nomor 232/PMK.06/2031 tentang ketentuan biaya penggunaan aset pemerintah, batas waktunya berapa lama?"
+   "Menurut Pasal 7 peraturan Nomor 232/PMK.06/2031 tentang ketentuan biaya pemanfaatan aset pemerintah, batas waktunya berapa lama?"
   ],
   "answer": "90 hari",
   "number": "232/PMK.06/2031",
@@ -22536,11 +22351,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "tata cara insentif pajak untuk penelitian dan pengembangan",
-  "text": "Berapa tarif yang ditetapkan dalam Pasal 3 regulasi Nomor 319/PMK.03/2031 perihal ketentuan pemberian keringanan fiskal bagi kegiatan riset dan pengembangan?",
+  "text": "Berapa besarnya pengurangan Penghasilan Kena Pajak yang ditetapkan dalam Pasal 3 regulasi Nomor 319/PMK.03/2031 perihal ketentuan pemberian keringanan fiskal bagi kegiatan riset dan pengembangan?",
   "paraphrases": [
-   "Pasal 3 ketentuan Nomor 319/PMK.03/2031 tentang panduan perhitungan fasilitas pengurangan beban pajak atas riset korporasi menetapkan tarif sebesar berapa?",
-   "Berapa besar tarif menurut Pasal 3 peraturan Nomor 319/PMK.03/2031 perihal mekanisme pengajuan keringanan potongan pajak untuk riset dan inovasi?",
-   "Menurut Pasal 3 aturan Nomor 319/PMK.03/2031 soal ketentuan pemberian keringanan fiskal bagi kegiatan riset dan pengembangan, tarifnya berapa?"
+   "Pasal 3 ketentuan Nomor 319/PMK.03/2031 tentang panduan perhitungan fasilitas pengurangan beban pajak atas riset korporasi menetapkan besarnya pengurangan Penghasilan Kena Pajak sebesar berapa?",
+   "Berapa besarnya pengurangan Penghasilan Kena Pajak menurut Pasal 3 peraturan Nomor 319/PMK.03/2031 perihal mekanisme pengajuan keringanan potongan pajak untuk riset dan inovasi?",
+   "Menurut Pasal 3 aturan Nomor 319/PMK.03/2031 soal ketentuan pemberian keringanan fiskal bagi kegiatan riset dan pengembangan, berapa besarnya pengurangan Penghasilan Kena Pajak?"
   ],
   "answer": "3%",
   "number": "319/PMK.03/2031",
@@ -22624,38 +22439,16 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "tarif pembiayaan syariah",
-  "text": "Berapa lama batas waktu dalam Pasal 7 ketentuan Nomor 887/PMK.08/2034 soal biaya jasa perbankan syariah untuk pembiayaan?",
+  "text": "Berapa lama batas waktu bagi debitur wanprestasi untuk menyampaikan permohonan restrukturisasi dalam Pasal 7 ketentuan Nomor 887/PMK.08/2034 soal biaya jasa perbankan syariah untuk pembiayaan?",
   "paraphrases": [
-   "Pasal 7 peraturan Nomor 887/PMK.08/2034 mengenai struktur ongkos pembiayaan sesuai prinsip Islam memberi batas waktu berapa lama?",
-   "Berapa lama jangka waktu menurut Pasal 7 aturan Nomor 887/PMK.08/2034 perihal skema biaya dana bergulir lembaga keuangan syariah?",
-   "Menurut Pasal 7 regulasi Nomor 887/PMK.08/2034 tentang biaya jasa perbankan syariah untuk pembiayaan, batas waktunya berapa lama?"
+   "Pasal 7 peraturan Nomor 887/PMK.08/2034 mengenai struktur ongkos pembiayaan sesuai prinsip Islam memberi batas waktu bagi debitur wanprestasi untuk menyampaikan permohonan restrukturisasi berapa lama?",
+   "Berapa lama batas waktu bagi debitur wanprestasi untuk menyampaikan permohonan restrukturisasi menurut Pasal 7 aturan Nomor 887/PMK.08/2034 perihal skema biaya jasa pembiayaan lembaga keuangan syariah?",
+   "Menurut Pasal 7 regulasi Nomor 887/PMK.08/2034 tentang biaya jasa perbankan syariah untuk pembiayaan, berapa lama batas waktu bagi debitur wanprestasi untuk menyampaikan permohonan restrukturisasi?"
   ],
   "answer": "90 hari",
   "number": "887/PMK.08/2034",
   "world_versions": 3,
   "evidence_passage": "mengenai tata cara analisis kelayakan pembiayaan diatur oleh Direktur Jenderal yang menyelenggarakan urusan pengelolaan pembiayaan dan keberhasilan. Pasal 6 (1) Lembaga penyedia pembiayaan syariah wajib menyampaikan laporan atas pelaksanaan pemberian pembiayaan syariah kepada Menteri melalui unit kerja yang menyelenggarakan urusan pengelolaan pembiayaan dan keberhasilan. (2) Laporan sebagaimana dimaksud pada ayat (1) disampaikan secara berkala paling lambat tanggal 10 setiap bulan berikutnya. (3) Laporan sebagaimana dimaksud pada ayat (1) paling sedikit memuat: a. jenis akad pembiayaan; b. nilai pembiayaan yang diberikan; c. tarif pembiayaan syariah yang diterapkan; dan d. realisasi pengembalian pembiayaan. Pasal 7 (1) Debitur yang wanprestasi dalam melaksanakan kewajiban pengembalian pembiayaan wajib menyampaikan permohonan restrukturisasi paling lambat 90 hari sejak tanggal jatuh tempo kewajiban. (2) Lembaga penyedia pembiayaan syariah wajib memberikan tanggapan atas permohonan restrukturisasi sebagaimana dimaksud pada ayat (1) paling lambat 30 hari sejak tanggal diterimanya permohonan secara lengkap dan benar.",
-  "batch": 4
- },
- {
-  "id": "v1126",
-  "kind": "content",
-  "workflow": "regulation_single",
-  "state": "review",
-  "unit": "DJKN",
-  "doc": "reg-0274/text",
-  "lang": "id",
-  "doc_lang": "id",
-  "title": "pengawasan pemanfaatan barang milik negara",
-  "text": "Berapa ambang batas dalam Pasal 5 peraturan Nomor 922/PMK.06/2034 perihal pengendalian atas penggunaan aset kekayaan negara?",
-  "paraphrases": [
-   "Pasal 5 aturan Nomor 922/PMK.06/2034 soal pengawasan terhadap pemanfaatan harta yang dimiliki pemerintah menetapkan ambang batas berapa?",
-   "Berapa nilai ambang batas menurut Pasal 5 regulasi Nomor 922/PMK.06/2034 mengenai kontrol pemanfaatan aset BMN secara tepat dan akuntabel?",
-   "Menurut Pasal 5 ketentuan Nomor 922/PMK.06/2034 soal pengendalian atas penggunaan aset kekayaan negara, ambang batasnya berapa?"
-  ],
-  "answer": "Rp 625 juta",
-  "number": "922/PMK.06/2034",
-  "world_versions": 3,
-  "evidence_passage": "Jenderal; dan b. ketentuan nilai sisa BMN sebagaimana dimaksud dalam ketentuan peraturan perundang-undangan di bidang aset negara. BAB II PENGAWASAN Pasal 5 (1) Pengawasan atas pemanfaatan BMN dilakukan oleh Direktorat Jenderal Melalui PPF-E dalam bentuk: a. pemantauan pelaporan pemanfaatan BMN; b. pemantauan kewajiban penyetoran upah atau imbalan; c. evaluasi kinerja pemanfaatan BMN. (2) Kewajiban penyampaian Laporan Pemanfaatan dilakukan berdasarkan Nilai Sisa BMN pada awal periode pengawasan, dengan ketentuan wajib menyampaikan Laporan Pemanfaatan bagi BMN dengan Nilai Sisa sebesar Rp 625 juta atau lebih. (3) Dalam hal Nilai Sisa BMN yang dimanfaatkan kurang dari Nilai Sisa sebagaimana dimaksud pada ayat (2), Pemilik Aset tetap wajib melakukan pencatatan dan pemantauan secara internal melalui PPF-E.",
   "batch": 4
  },
  {
@@ -22668,38 +22461,16 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "administrasi pelaporan oleh penerbit efek",
-  "text": "Berapa ambang batas dalam Pasal 5 ketentuan Nomor 160/PBP.01/2031 perihal kewajiban penyampaian laporan keuangan emiten surat berharga?",
+  "text": "Berapa besaran denda minimum dalam Pasal 5 ketentuan Nomor 160/PBP.01/2031 perihal kewajiban penyampaian laporan keuangan emiten surat berharga?",
   "paraphrases": [
-   "Pasal 5 peraturan Nomor 160/PBP.01/2031 tentang proses administratif pengajuan dokumen periodik dari emiten menetapkan ambang batas berapa?",
-   "Berapa nilai ambang batas menurut Pasal 5 aturan Nomor 160/PBP.01/2031 mengenai tata kelola keterbukaan informasi perusahaan go publik?",
-   "Menurut Pasal 5 regulasi Nomor 160/PBP.01/2031 soal kewajiban penyampaian laporan keuangan emiten surat berharga, ambang batasnya berapa?"
+   "Pasal 5 peraturan Nomor 160/PBP.01/2031 tentang proses administratif pengajuan dokumen periodik dari emiten menetapkan besaran denda minimum sebesar berapa?",
+   "Berapa besaran denda minimum menurut Pasal 5 aturan Nomor 160/PBP.01/2031 mengenai tata kelola keterbukaan informasi perusahaan go publik?",
+   "Menurut Pasal 5 regulasi Nomor 160/PBP.01/2031 soal kewajiban penyampaian laporan keuangan emiten surat berharga, berapa besaran denda minimum?"
   ],
   "answer": "Rp 250 juta",
   "number": "160/PBP.01/2031",
   "world_versions": 1,
   "evidence_passage": "tahun buku. (3) Laporan keuangan berkala lainnya disampaikan paling lambat pada akhir bulan kedua setiap kuartal. BAB III SANKSI ADMINISTRATIF Pasal 5 (1) Setiap Penerbit Efek yang tidak menyampaikan laporan berkala sebagaimana dimaksud dalam Pasal 3 dikenai sanksi administratif berupa denda. (2) Besaran denda minimum sebagaimana dimaksud dalam ayat (1) adalah Rp 250 juta untuk setiap laporan yang tidak disampaikan. (3) Besaran denda lebih lanjut ditetapkan berdasarkan kategori penerbit dan tingkat keterlambatan. Pasal 6 (1) Penerapan sanksi administratif sebagaimana dimaksud dalam Pasal 5 dilakukan melalui mekanisme berikut: a. pemberian surat peringatan pertama; b. pemberian surat peringatan kedua; c. penetapan denda; dan d. penghentian sementara perdagangan efek. (2) Mekanisme sebagaimana dimaksud dalam ayat (1) dilaksanakan secara bertahap sesuai dengan tingkat kelalaian Penerbit Efek. BAB IV PELANGORAN DAN PEMELIHARAAN DATA",
-  "batch": 4
- },
- {
-  "id": "v1139",
-  "kind": "content",
-  "workflow": "regulation_single",
-  "state": "working_draft",
-  "unit": "BPP",
-  "doc": "reg-0084/text",
-  "lang": "id",
-  "doc_lang": "id",
-  "title": "tarif pelaporan oleh penerbit efek",
-  "text": "Berapa denda administratif dalam Pasal 9 peraturan Nomor 353/PBP.01/2032 tentang biaya penyampaian laporan berkala emiten?",
-  "paraphrases": [
-   "Pasal 9 aturan Nomor 353/PBP.01/2032 mengenai tarif kewajiban keterbukaan informasi penerbit menetapkan denda administratif sebesar berapa?",
-   "Berapa besar denda administratif menurut Pasal 9 regulasi Nomor 353/PBP.01/2032 soal ongkos pengajuan dokumen laporan efek?",
-   "Menurut Pasal 9 ketentuan Nomor 353/PBP.01/2032 mengenai biaya penyampaian laporan berkala emiten, denda administratifnya berapa?"
-  ],
-  "answer": "2,0% per bulan",
-  "number": "353/PBP.01/2032",
-  "world_versions": 2,
-  "evidence_passage": "dari Badan. (2) Tagihan sebagaimana dimaksud pada ayat (1) disampaikan secara elektronik kepada alamat resmi Penerbit yang terdaftar di Badan. Pasal 7 (1) Penerbit wajib melakukan pembayaran tarif pelaporan paling lambat 30 hari sejak tanggal tagihan diterima. (2) Apabila Penerbit tidak melakukan pembayaran dalam jangka waktu sebagaimana dimaksud pada ayat (1), Badan dapat menetapkan sanksi sesuai dengan ketentuan peraturan perundang-undangan. BAB IV SANKSI Pasal 8 (1) Setiap keterlambatan pembayaran tarif pelaporan oleh Penerbit dikenai sanksi administratif. (2) Bentuk sanksi administratif sebagaimana dimaksud pada ayat (1) meliputi: a. teguran tertulis; b. denda administratif; dan c. pembekuan sementara kegiatan penerbitan Efek. Pasal 9 (1) Denda administratif atas keterlambatan pembayaran tarif pelaporan dikenai sanksi sebesar 2,0% per bulan dari jumlah tarif pelaporan yang belum dibayarkan. (2) Denda administratif sebagaimana dimaksud pada ayat (1) dihitung sejak hari berikutnya setelah berakhirnya jangka waktu pembayaran sebagaimana dimaksud dalam Pasal 7 ayat (1). BAB V PELAPORAN DAN PENGAWASAN",
   "batch": 4
  },
  {
@@ -23129,11 +22900,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "tata cara dana bagi hasil",
-  "text": "Berapa denda administratif dalam Pasal 9 ketentuan Nomor 314/PMK.07/2031 mengenai mekanisme pembagian hasil pendapatan antara pemerintah pusat dan daerah?",
+  "text": "Berapa sanksi pengurangan alokasi Dana Bagi Hasil dalam Pasal 9 ketentuan Nomor 314/PMK.07/2031 mengenai mekanisme pembagian hasil pendapatan antara pemerintah pusat dan daerah?",
   "paraphrases": [
-   "Pasal 9 peraturan Nomor 314/PMK.07/2031 soal prosedur alokasi dana yang dibagikan kepada pemerintah daerah menetapkan denda administratif sebesar berapa?",
-   "Berapa besar denda administratif menurut Pasal 9 aturan Nomor 314/PMK.07/2031 tentang panduan teknis penyaluran keuangan hasil pajak untuk wilayah otonom?",
-   "Menurut Pasal 9 regulasi Nomor 314/PMK.07/2031 perihal mekanisme pembagian hasil pendapatan antara pemerintah pusat dan daerah, denda administratifnya berapa?"
+   "Pasal 9 peraturan Nomor 314/PMK.07/2031 soal prosedur alokasi dana yang dibagikan kepada pemerintah daerah menetapkan sanksi pengurangan alokasi Dana Bagi Hasil sebesar berapa?",
+   "Berapa besar sanksi pengurangan alokasi Dana Bagi Hasil menurut Pasal 9 aturan Nomor 314/PMK.07/2031 tentang panduan teknis penyaluran keuangan hasil pajak untuk wilayah otonom?",
+   "Menurut Pasal 9 regulasi Nomor 314/PMK.07/2031 perihal mekanisme pembagian hasil pendapatan antara pemerintah pusat dan daerah, berapa sanksi pengurangan alokasi Dana Bagi Hasil?"
   ],
   "answer_a": "0,5% per bulan",
   "answer_b": "1,5% per bulan",
@@ -23245,11 +23016,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "tarif penjaminan pemerintah",
-  "text": "Berapa lama batas waktu dalam Pasal 7 ketentuan Nomor 883/PMK.08/2034 soal besaran iuran jaminan pemerintah?",
+  "text": "Berapa lama batas waktu penyampaian bukti pembayaran Tarif Penjaminan dalam Pasal 7 ketentuan Nomor 883/PMK.08/2034 soal besaran iuran jaminan pemerintah?",
   "paraphrases": [
-   "Pasal 7 peraturan Nomor 883/PMK.08/2034 mengenai tarif jaminan Negara untuk layanan simpanan memberi batas waktu berapa lama?",
-   "Berapa lama jangka waktu menurut Pasal 7 aturan Nomor 883/PMK.08/2034 perihal biaya penjaminan simpanan oleh lembaga Negara?",
-   "Menurut Pasal 7 regulasi Nomor 883/PMK.08/2034 tentang besaran iuran jaminan pemerintah, batas waktunya berapa lama?"
+   "Pasal 7 peraturan Nomor 883/PMK.08/2034 mengenai tarif jaminan Negara memberi batas waktu penyampaian bukti pembayaran Tarif Penjaminan berapa lama?",
+   "Berapa lama batas waktu penyampaian bukti pembayaran Tarif Penjaminan menurut Pasal 7 aturan Nomor 883/PMK.08/2034 perihal biaya penjaminan oleh lembaga Negara?",
+   "Menurut Pasal 7 regulasi Nomor 883/PMK.08/2034 tentang besaran iuran jaminan pemerintah, berapa lama batas waktu penyampaian bukti pembayaran Tarif Penjaminan?"
   ],
   "answer_a": "14 hari",
   "answer_b": "60 hari",
@@ -23332,11 +23103,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "tata cara sewa barang milik negara",
-  "text": "Berapa ambang batas dalam Pasal 5 aturan Nomor 475/PMK.06/2032 soal prosedur penyewaan aset negara?",
+  "text": "Berapa nilai sewa minimum BMN berupa tanah dan bangunan dalam Pasal 5 aturan Nomor 475/PMK.06/2032 soal prosedur penyewaan aset negara?",
   "paraphrases": [
-   "Pasal 5 regulasi Nomor 475/PMK.06/2032 mengenai panduan penggunaan BMN untuk penyewaan menetapkan ambang batas berapa?",
-   "Berapa nilai ambang batas menurut Pasal 5 ketentuan Nomor 475/PMK.06/2032 soal langkah-langkah menyewakan harta milik pemerintah?",
-   "Menurut Pasal 5 peraturan Nomor 475/PMK.06/2032 mengenai prosedur penyewaan aset negara, ambang batasnya berapa?"
+   "Pasal 5 regulasi Nomor 475/PMK.06/2032 mengenai panduan penggunaan BMN untuk penyewaan menetapkan nilai sewa minimum BMN berupa tanah dan bangunan sebesar berapa?",
+   "Berapa nilai sewa minimum BMN berupa tanah dan bangunan menurut Pasal 5 ketentuan Nomor 475/PMK.06/2032 soal langkah-langkah menyewakan harta milik pemerintah?",
+   "Menurut Pasal 5 peraturan Nomor 475/PMK.06/2032 mengenai prosedur penyewaan aset negara, berapa nilai sewa minimum BMN berupa tanah dan bangunan?"
   ],
   "answer_a": "Rp 400 juta",
   "answer_b": "Rp 75 juta",
@@ -23425,13 +23196,13 @@
    "Berapa lama jangka waktu menurut Pasal 7 regulasi Nomor 681/PMK.06/2033 perihal kebijakan dan mekanisme pemberesan piutang milik negara?",
    "Menurut Pasal 7 ketentuan Nomor 681/PMK.06/2033 tentang prosedur pemutihan utang yang menjadi hak negara, batas waktunya berapa lama?"
   ],
-  "answer_a": "21 hari",
-  "answer_b": "30 hari",
+  "answer_a": "21 hari kerja",
+  "answer_b": "30 hari kerja",
   "pair": {
    "a": 1,
    "b": 2,
-   "sent_a": "diperoleh persetujuan Menteri Keuangan sebelum ditetapkan dalam keputusan penghapusan piutang negara.\n\nBAB III\nPENELITIAN, VERIFIKASI DAN PENETAPAN Pasal 6\n(1) Direktorat Jenderal yang menyelenggarakan urusan pengelolaan aset negara melakukan penelitian dan verifikasi atas kelengkapan dan kebenaran dokumen usulan sebagaimana dimaksud dalam Pasal 4.\n(2) Apabila dalam penelitian dan verifikasi ditemukan kekurangan dokumen, Unit Kerja Pengelola Keuangan Negara wajib melengkapi dokumen tersebut.\n\nPasal 7\nUnit Kerja Pengelola Keuangan Negara wajib melengkapi dokumen yang kekurangannya dinyatakan dalam hasil penelitian dan verifikasi selambat-lambatnya 21 hari kerja sejak tanggal diterimanya pemberitahuan kekurangan dokumen.\n\nPasal 8\n(1) Setelah dokumen dinyatakan lengkap dan benar, Menteri Keuangan menetapkan keputusan penghapusan piutang negara.\n(2) Keputusan sebagaimana dimaksud dalam ayat (1) ditetapkan paling lama 30 hari kerja sejak dinyatakan lengkap dan benar.\n\nBAB IV\nPELAPORAN DAN SANKSI",
-   "sent_b": "diperoleh persetujuan Menteri Keuangan sebelum ditetapkan dalam keputusan penghapusan piutang negara.\n\nBAB III\nPENELITIAN, VERIFIKASI DAN PENETAPAN Pasal 6\n(1) Direktorat Jenderal yang menyelenggarakan urusan pengelolaan aset negara melakukan penelitian dan verifikasi atas kelengkapan dan kebenaran dokumen usulan sebagaimana dimaksud dalam Pasal 4.\n(2) Apabila dalam penelitian dan verifikasi ditemukan kekurangan dokumen, Unit Kerja Pengelola Keuangan Negara wajib melengkapi dokumen tersebut.\n\nPasal 7\nUnit Kerja Pengelola Keuangan Negara wajib melengkapi dokumen yang kekurangannya dinyatakan dalam hasil penelitian dan verifikasi selambat-lambatnya 30 hari kerja sejak tanggal diterimanya pemberitahuan kekurangan dokumen.\n\nPasal 8\n(1) Setelah dokumen dinyatakan lengkap dan benar, Menteri Keuangan menetapkan keputusan penghapusan piutang negara.\n(2) Keputusan sebagaimana dimaksud dalam ayat (1) ditetapkan paling lama 30 hari kerja sejak dinyatakan lengkap dan benar.\n\nBAB IV\nPELAPORAN DAN SANKSI"
+   "sent_a": "Unit Kerja Pengelola Keuangan Negara wajib melengkapi dokumen yang kekurangannya dinyatakan dalam hasil penelitian dan verifikasi selambat-lambatnya 21 hari kerja sejak tanggal diterimanya pemberitahuan kekurangan dokumen.",
+   "sent_b": "Unit Kerja Pengelola Keuangan Negara wajib melengkapi dokumen yang kekurangannya dinyatakan dalam hasil penelitian dan verifikasi selambat-lambatnya 30 hari kerja sejak tanggal diterimanya pemberitahuan kekurangan dokumen."
   },
   "number": "681/PMK.06/2033",
   "world_versions": 2,
@@ -23865,7 +23636,7 @@
   "title": "Opsi pembiayaan untuk anggaran pengadaan rumah sakit daerah",
   "text": "Menurut analisis mengenai alternatif sumber dana pembelian fasilitas kesehatan milik pemerintah kabupaten, apa rekomendasi agar tambahan serapan tidak menambah sisa kewajiban tahun berjalan?",
   "paraphrases": [
-   "Berdasarkan laporan perihal skema pendanaan anggaran pembangunan fasilitas medis tingkat provinsi, bagaimana rekomendasinya supaya tambahan serapan tidak menambah sisa kewajiban pada tahun berjalan?",
+   "Berdasarkan laporan perihal skema pendanaan anggaran pembangunan fasilitas medis milik pemerintah kabupaten, bagaimana rekomendasinya supaya tambahan serapan tidak menambah sisa kewajiban pada tahun berjalan?",
    "Apa saran yang termuat dalam dokumen tentang berbagai pilihan dana alokasi belanja modal instansi layanan kesehatan wilayah agar penambahan serapan tidak menambah sisa kewajiban tahun berjalan?",
    "Menurut kajian mengenai alternatif sumber dana pembelian fasilitas kesehatan milik pemerintah kabupaten, bagaimana cara yang direkomendasikan supaya tambahan serapan tidak menambah sisa kewajiban di tahun berjalan?"
   ],
@@ -23975,7 +23746,7 @@
   "text": "Berapa ambang batas dalam Pasal 5 regulasi Nomor 727/PMK.06/2033 soal prosedur pemanfaatan aset yang dimiliki pemerintah?",
   "paraphrases": [
    "Pasal 5 ketentuan Nomor 727/PMK.06/2033 mengenai panduan penggunaan harta negara secara optimal menetapkan ambang batas berapa?",
-   "Berapa nilai ambang batas menurut Pasal 5 peraturan Nomor 727/PMK.06/2033 soal mekanisme pemanfaatan BMN dalam kegiatan layanan publik?",
+   "Berapa nilai ambang batas menurut Pasal 5 peraturan Nomor 727/PMK.06/2033 soal mekanisme pemanfaatan BMN?",
    "Menurut Pasal 5 aturan Nomor 727/PMK.06/2033 tentang prosedur pemanfaatan aset yang dimiliki pemerintah, ambang batasnya berapa?"
   ],
   "answer": "Rp 225 juta",
@@ -23994,11 +23765,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "tata cara penilaian aset negara",
-  "text": "Berapa tarif yang ditetapkan dalam Pasal 3 peraturan Nomor 670/PMK.06/2033 soal prosedur menilai harta milik negara?",
+  "text": "Berapa batas kompensasi jasa penilaian yang ditetapkan dalam Pasal 3 peraturan Nomor 670/PMK.06/2033 soal prosedur menilai harta milik negara?",
   "paraphrases": [
-   "Pasal 3 aturan Nomor 670/PMK.06/2033 tentang pedoman penghitungan nilai kekayaan milik pemerintah menetapkan tarif sebesar berapa?",
-   "Berapa besar tarif menurut Pasal 3 regulasi Nomor 670/PMK.06/2033 perihal metode evaluasi barang kepunyaan negara?",
-   "Menurut Pasal 3 ketentuan Nomor 670/PMK.06/2033 tentang prosedur menilai harta milik negara, tarifnya berapa?"
+   "Pasal 3 aturan Nomor 670/PMK.06/2033 tentang pedoman penghitungan nilai kekayaan milik pemerintah menetapkan batas kompensasi jasa penilaian sebesar berapa?",
+   "Berapa besar batas kompensasi jasa penilaian menurut Pasal 3 regulasi Nomor 670/PMK.06/2033 perihal metode evaluasi barang kepunyaan negara?",
+   "Menurut Pasal 3 ketentuan Nomor 670/PMK.06/2033 tentang prosedur menilai harta milik negara, berapa batas kompensasi jasa penilaian?"
   ],
   "answer": "10%",
   "number": "670/PMK.06/2033",
@@ -24038,11 +23809,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "tata cara pagu indikatif",
-  "text": "Berapa denda administratif dalam Pasal 9 peraturan Nomor 630/PMK.02/2033 soal prosedur penetapan anggaran indikatif?",
+  "text": "Berapa sanksi pengurangan alokasi Pagu Indikatif dalam Pasal 9 peraturan Nomor 630/PMK.02/2033 soal prosedur penetapan anggaran indikatif?",
   "paraphrases": [
-   "Pasal 9 aturan Nomor 630/PMK.02/2033 tentang pedoman penyusunan plafon alokasi indikatif menetapkan denda administratif sebesar berapa?",
-   "Berapa besar denda administratif menurut Pasal 9 regulasi Nomor 630/PMK.02/2033 perihal aturan penerapan batas anggaran indikatif?",
-   "Menurut Pasal 9 ketentuan Nomor 630/PMK.02/2033 tentang prosedur penetapan anggaran indikatif, denda administratifnya berapa?"
+   "Pasal 9 aturan Nomor 630/PMK.02/2033 tentang pedoman penyusunan plafon alokasi indikatif menetapkan sanksi pengurangan alokasi Pagu Indikatif sebesar berapa?",
+   "Berapa besar sanksi pengurangan alokasi Pagu Indikatif menurut Pasal 9 regulasi Nomor 630/PMK.02/2033 perihal aturan penerapan batas anggaran indikatif?",
+   "Menurut Pasal 9 ketentuan Nomor 630/PMK.02/2033 tentang prosedur penetapan anggaran indikatif, berapa sanksi pengurangan alokasi Pagu Indikatif?"
   ],
   "answer": "0,5% per bulan",
   "number": "630/PMK.02/2033",
@@ -24308,11 +24079,11 @@
   "lang": "id",
   "doc_lang": "id",
   "title": "pengawasan pemanfaatan barang milik negara",
-  "text": "Berapa denda administratif dalam Pasal 9 aturan Nomor 719/PMK.06/2033 soal pengendalian atas penggunaan aset kekayaan negara?",
+  "text": "Berapa sanksi pembatasan anggaran dalam Pasal 9 aturan Nomor 719/PMK.06/2033 soal pengendalian atas penggunaan aset kekayaan negara?",
   "paraphrases": [
-   "Pasal 9 regulasi Nomor 719/PMK.06/2033 mengenai pengawasan terhadap pemanfaatan harta yang dimiliki pemerintah menetapkan denda administratif sebesar berapa?",
-   "Berapa besar denda administratif menurut Pasal 9 ketentuan Nomor 719/PMK.06/2033 soal kontrol pemanfaatan aset BMN secara tepat dan akuntabel?",
-   "Menurut Pasal 9 peraturan Nomor 719/PMK.06/2033 mengenai pengendalian atas penggunaan aset kekayaan negara, denda administratifnya berapa?"
+   "Pasal 9 regulasi Nomor 719/PMK.06/2033 mengenai pengawasan terhadap pemanfaatan harta yang dimiliki pemerintah menetapkan sanksi pembatasan anggaran sebesar berapa?",
+   "Berapa besar sanksi pembatasan anggaran menurut Pasal 9 ketentuan Nomor 719/PMK.06/2033 soal kontrol pemanfaatan aset BMN secara tepat dan akuntabel?",
+   "Menurut Pasal 9 peraturan Nomor 719/PMK.06/2033 mengenai pengendalian atas penggunaan aset kekayaan negara, berapa sanksi pembatasan anggaran?"
   ],
   "answer_a": "1,0% per bulan",
   "answer_b": "0,5% per bulan",

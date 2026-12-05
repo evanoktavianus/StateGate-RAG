@@ -52,9 +52,20 @@ def token(doc: str, version: int) -> str:
     return "tok" + re.sub(r"[^0-9a-z]", "", doc.lower()) + "v" + str(version)
 
 
+def text(doc: str, version: int) -> str:
+    """The text of a version in a scenario: its token, the document and the number."""
+    return f"{token(doc, version)} text of {doc} version {version}"
+
+
 class Runner:
-    def __init__(self, scenario: dict, workflows_dir: Path, repository=None) -> None:
-        """With a `repository`, the world writes through to it after every accepted step; the text of each version is its token."""
+    def __init__(self, scenario: dict, workflows_dir: Path, repository=None, *, release_by=None, approve_by=None,
+                 released_by: str | None = None, approved_by: str | None = None) -> None:
+        """With a `repository`, the world writes through to it after every accepted step; the text of each version is its token. Then the
+        caller names the two rights of the world (`release_by`, `approve_by`: who may release and who may approve, as in
+        `world.set_release_rights`) and the two people who make and approve the first release of each workflow (`released_by`,
+        `approved_by`, people of the scenario); all four are required. Without a repository they are ignored."""
+        if repository is not None and None in (release_by, approve_by, released_by, approved_by):
+            raise ValueError("a Runner with a repository needs release_by, approve_by, released_by and approved_by")
         self.s = scenario
         names = scenario["workflows"]
         store = None
@@ -62,9 +73,10 @@ class Runner:
             from ..stores.repository import PassageIn
             from ..stores.world_store import WriteThrough
 
-            store = WriteThrough(repository, {n: Path(workflows_dir) / f"{n}.yml" for n in names},
-                                 lambda doc, version: [PassageIn(0, (0, 0), "", f"{token(doc, version)} text of {doc} version {version}")])
+            store = WriteThrough(repository,
+                                 lambda doc, version: [PassageIn(0, (0, 0), "", text(doc, version))])
         self.world = World({n: Machine.load(workflows_dir / f"{n}.yml") for n in names}, store)
+        self.world.texts = lambda doc, version: [text(doc, version)] if doc in self.world.documents and version <= self.world.documents[doc].timeline.version else None
         self.corpus = Corpus([])
         self.gw = DocumentService(self.world, self.corpus)
         self.result = Result(scenario.get("name", "scenario"))
@@ -74,6 +86,11 @@ class Runner:
             self.world.add_user(pid, p.get("org"), p.get("groups", ()), p.get("org_admin", False), p.get("unit"), p.get("positions", ()), p.get("attrs"))
         for wid, w in scenario.get("workspaces", {}).items():
             self.world.add_workspace(wid, w.get("org"), w.get("members"), w.get("group_roles"))
+        if repository is not None:  # a world written to a repository runs a workflow only after its first release is approved
+            from ..stores.world_store import release_all_first_versions
+
+            self.world.set_release_rights(release_by=release_by, approve_by=approve_by)  # after the people were added
+            release_all_first_versions(self.world, by=released_by, approved_by=approved_by)
 
     def _sync(self) -> None:
         for doc in self.world.documents:
@@ -81,7 +98,7 @@ class Runner:
             top = d.timeline.version
             for v in range(1, top + 1):
                 if (doc, v) not in self.corpus.by_version:
-                    self.corpus.add(doc, v, [f"{token(doc, v)} text of {doc} version {v}"])
+                    self.corpus.add(doc, v, [text(doc, v)])
 
     # ── steps ──
     def do(self, step: dict) -> None:

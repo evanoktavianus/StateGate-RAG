@@ -1,0 +1,368 @@
+{
+ "workflow": "regulation_single",
+ "seed": 1,
+ "limit": 60,
+ "population": 122,
+ "records": [
+  {
+   "op": "change_version",
+   "desc": "working_draft.access[0]: find \"latest\" -> {\"from\": \"review\"}",
+   "hash": "16e57e3f3600d511",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "amended.access[0]: serve {\"from\": \"in_force\"} -> \"latest\"",
+   "hash": "6d1a2624d99c0555",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "repealed.access[0]: find {\"from\": \"in_force\"} -> \"latest\"",
+   "hash": "9b38e73aeef51e59",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "repealed.access[0]: serve {\"from\": \"in_force\"} -> {\"from\": \"review\"}",
+   "hash": "95726d851e73ecbb",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "repealed.access[0]: serve {\"from\": \"in_force\"} -> \"latest\"",
+   "hash": "1d260f1f5752f72c",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "working_draft.access[0]: serve \"latest\" -> {\"from\": \"amended\"}",
+   "hash": "d733170665082ac7",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "review.access[0]: serve \"latest\" -> {\"from\": \"amended\"}",
+   "hash": "9c288c5f170308d0",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "working_draft.access[0]: find \"latest\" -> {\"from\": \"working_draft\"}",
+   "hash": "061aff37b158c073",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "in_force.access[0]: find {\"from\": \"in_force\"} -> \"nothing\"",
+   "hash": "4e6ace9fb0ea346a",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "repealed.access[0]: find {\"from\": \"in_force\"} -> \"nothing\"",
+   "hash": "b116039ac1ebf614",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "in_force.access[0]: serve {\"from\": \"in_force\"} -> {\"from\": \"amended\"}",
+   "hash": "783498dce880cb6a",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "in_force.access[0]: find {\"from\": \"in_force\"} -> \"latest\"",
+   "hash": "6f7716e9ddba96d5",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "amended.access[0]: serve {\"from\": \"in_force\"} -> {\"from\": \"repealed\"}",
+   "hash": "d027f39251d7de2c",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "in_force.access[0]: serve {\"from\": \"in_force\"} -> \"latest\"",
+   "hash": "6b5f7fadf78f92ef",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "review.access[0]: serve \"latest\" -> {\"from\": \"working_draft\"}",
+   "hash": "523cc1f382d96680",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "working_draft.access[0]: find \"latest\" -> \"nothing\"",
+   "hash": "3a125aef10ec1d3c",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "repealed.access[0]: find {\"from\": \"in_force\"} -> {\"from\": \"working_draft\"}",
+   "hash": "26014ba652486bd5",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "working_draft.access[0]: serve \"latest\" -> {\"from\": \"working_draft\"}",
+   "hash": "63e222eaa6f62879",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "amended.access[0]: find {\"from\": \"in_force\"} -> {\"from\": \"amended\"}",
+   "hash": "2109f9ed12083ff4",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "in_force.access[0]: serve {\"from\": \"in_force\"} -> {\"from\": \"review\"}",
+   "hash": "132c12370f451a54",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "amended.access[0]: serve {\"from\": \"in_force\"} -> {\"from\": \"working_draft\"}",
+   "hash": "0f9f70f2a10f4068",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "working_draft.access[0]: serve \"latest\" -> \"nothing\"",
+   "hash": "18f8e5937185ef29",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "repealed.access[0]: serve {\"from\": \"in_force\"} -> \"nothing\"",
+   "hash": "43c8516843b65ec5",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "review.access[0]: serve \"latest\" -> {\"from\": \"repealed\"}",
+   "hash": "f369814dc4308ea6",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "review.access[0]: serve \"latest\" -> {\"from\": \"review\"}",
+   "hash": "eb2ac4aa9acde4c3",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "amended.access[0]: find {\"from\": \"in_force\"} -> {\"from\": \"working_draft\"}",
+   "hash": "c2882b1f63c329b4",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "review.access[0]: find \"latest\" -> {\"from\": \"review\"}",
+   "hash": "9644991793fdf877",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "amended.access[0]: find {\"from\": \"in_force\"} -> \"latest\"",
+   "hash": "19204f485e3c58c6",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "in_force.access[0]: find {\"from\": \"in_force\"} -> {\"from\": \"working_draft\"}",
+   "hash": "45f3dd4136aaac86",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "amended.access[0]: serve {\"from\": \"in_force\"} -> {\"from\": \"review\"}",
+   "hash": "26dbeb2a9ef6728f",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "in_force.access[0]: find {\"from\": \"in_force\"} -> {\"from\": \"review\"}",
+   "hash": "01250efc7f1b7ca9",
+   "status": "survived"
+  },
+  {
+   "op": "default_flip",
+   "desc": "default_access",
+   "hash": "c4ae05c71571d863",
+   "status": "killed"
+  },
+  {
+   "op": "drop_rule",
+   "desc": "amended.access[0]: delete",
+   "hash": "870d3bb61cf27ed8",
+   "status": "killed"
+  },
+  {
+   "op": "drop_rule",
+   "desc": "review.access[0]: delete",
+   "hash": "46d116be2a039bc6",
+   "status": "killed"
+  },
+  {
+   "op": "drop_rule",
+   "desc": "repealed.access[0]: delete",
+   "hash": "c1557f42ee975d01",
+   "status": "killed"
+  },
+  {
+   "op": "narrow_who",
+   "desc": "working_draft.access[0]: remove term 0 ({\"assigned\": \"drafting_team\"})",
+   "hash": "26369c0e8dea2e3d",
+   "status": "killed"
+  },
+  {
+   "op": "narrow_who",
+   "desc": "working_draft.access[0]: remove term 1 ({\"all\": [{\"position\": \"leadership\"}, \"unit\"]})",
+   "hash": "fe01b51631b60334",
+   "status": "killed"
+  },
+  {
+   "op": "narrow_who",
+   "desc": "review.access[0]: remove term 1 ({\"all\": [{\"position\": \"leadership\"}, \"unit\"]})",
+   "hash": "c1f5a1122f8e664d",
+   "status": "killed"
+  },
+  {
+   "op": "swap",
+   "desc": "review.access[0]: unit -> organization",
+   "hash": "b57cbff5939e7f2e",
+   "status": "killed"
+  },
+  {
+   "op": "swap",
+   "desc": "working_draft.access[0]: unit -> organization",
+   "hash": "495fe6f23adabcb5",
+   "status": "killed"
+  },
+  {
+   "op": "swap",
+   "desc": "review.access[0]: assigned invited -> drafting_team",
+   "hash": "2ba952436160bd63",
+   "status": "killed"
+  },
+  {
+   "op": "transition_guard",
+   "desc": "working_draft.on.submit_for_review: remove by",
+   "hash": "ffe31b6168eceda1",
+   "status": "killed"
+  },
+  {
+   "op": "transition_guard",
+   "desc": "review.on.request_revision: narrow by to author",
+   "hash": "95b64d594ecf0154",
+   "status": "killed"
+  },
+  {
+   "op": "transition_guard",
+   "desc": "review.on.request_revision: remove by",
+   "hash": "4aca3ad9f34611f4",
+   "status": "killed"
+  },
+  {
+   "op": "transition_guard",
+   "desc": "review.on.request_revision: widen by to anyone",
+   "hash": "d3678304a770ed4b",
+   "status": "killed"
+  },
+  {
+   "op": "transition_guard",
+   "desc": "working_draft.on.upload: narrow by to author",
+   "hash": "9e6d2c56925eb730",
+   "status": "killed"
+  },
+  {
+   "op": "upload",
+   "desc": "working_draft: remove upload",
+   "hash": "c643a65c5820ab8e",
+   "status": "killed"
+  },
+  {
+   "op": "upload",
+   "desc": "amended: add upload",
+   "hash": "dd15348a58b26f05",
+   "status": "killed"
+  },
+  {
+   "op": "widen_who",
+   "desc": "repealed.access[0]: add everyone",
+   "hash": "b66a2ac42dd5e7f5",
+   "status": "survived"
+  },
+  {
+   "op": "widen_who",
+   "desc": "working_draft.access[0]: add organization",
+   "hash": "952702364d7faf63",
+   "status": "killed"
+  },
+  {
+   "op": "widen_who",
+   "desc": "review.access[0]: add everyone",
+   "hash": "28c4a86814b0b5cc",
+   "status": "killed"
+  },
+  {
+   "op": "widen_who",
+   "desc": "in_force.access[0]: add everyone",
+   "hash": "3d041283a3117cc5",
+   "status": "survived"
+  },
+  {
+   "op": "widen_who",
+   "desc": "repealed.access[0]: add unit",
+   "hash": "2eec096f3a4ab490",
+   "status": "survived"
+  },
+  {
+   "op": "widen_who",
+   "desc": "in_force.access[0]: add organization",
+   "hash": "6b40770a7a237ecb",
+   "status": "survived"
+  },
+  {
+   "op": "widen_who",
+   "desc": "repealed.access[0]: add organization",
+   "hash": "c938d34aa34b0bad",
+   "status": "survived"
+  },
+  {
+   "op": "widen_who",
+   "desc": "amended.access[0]: add unit",
+   "hash": "9533722ee74df1bc",
+   "status": "survived"
+  },
+  {
+   "op": "widen_who",
+   "desc": "amended.access[0]: add public",
+   "hash": "385955138d880d5d",
+   "status": "survived"
+  },
+  {
+   "op": "widen_who",
+   "desc": "in_force.access[0]: add public",
+   "hash": "75d1223fc3206cba",
+   "status": "survived"
+  },
+  {
+   "op": "wrong_target",
+   "desc": "review.on.request_revision: to working_draft -> repealed",
+   "hash": "23e4e92cc1f970f0",
+   "status": "killed"
+  },
+  {
+   "op": "wrong_target",
+   "desc": "review.on.request_revision: to working_draft -> amended",
+   "hash": "3b1597d9ac4228fa",
+   "status": "killed"
+  }
+ ]
+}

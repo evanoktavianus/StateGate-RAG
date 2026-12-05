@@ -29,7 +29,7 @@ DOCS += [{"doc": "reg-1/records", "kind": "records", "version": 1}]  # not part 
 
 @pytest.fixture(scope="module")
 def world():
-    return R.build_world({"regulation_single": Machine.load(WORKFLOWS / "regulation_single.yml")}, PLAN, DOCS)
+    return R.build_world({"regulation_single": Machine.load(WORKFLOWS / "regulation_single.yml")}, PLAN, DOCS, release_by="anyone", approve_by="anyone")
 
 
 def test_every_regulation_ends_in_the_state_the_plan_gives(world):

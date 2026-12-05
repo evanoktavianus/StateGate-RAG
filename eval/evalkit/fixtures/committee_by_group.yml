@@ -1,0 +1,23 @@
+# An evaluation fixture, not one of the paper's workflows: the actions that count people name them by a group, so a person who leaves the
+# group during a round changes who is asked (in the 8 workflows those actions name assigned people, whom no move changes).
+name: Committee by group
+initial: review
+default_access: deny
+
+states:
+  review:
+    access:
+      - { who: [author, { group: committee }], serve: latest }
+    on:
+      approve: { to: board, by: { group: committee }, requires: { type: approval, pass: all } }
+
+  board:
+    access:
+      - { who: [author, { group: committee }], serve: latest }
+    on:
+      decide: { to: done, by: { group: committee }, requires: { type: approval, pass: majority } }
+
+  done:
+    access:
+      - { who: author, serve: latest }
+    on: {}

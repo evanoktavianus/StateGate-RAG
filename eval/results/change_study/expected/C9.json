@@ -1,0 +1,2 @@
+[{"state":"under_approval","if":["pending:approve=0"],"persons":["ASSIGNED:approvers"],"what":"action:approve","before":"pending|giv:approve={person}","after":"to:approved|"},
+ {"state":"under_approval","if":["pending:approve=1","self_pending:approve"],"persons":["ASSIGNED:approvers"],"what":"action:approve","before":"refused:already_given","after":"to:approved|"}]

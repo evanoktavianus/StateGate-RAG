@@ -1,0 +1,12 @@
+{
+ "files": {
+  "docs.jsonl": "3c1891fbd7342f9b5b18fbb477aad295a94a1e906b9d44672f04be8a44b70446",
+  "chunks.jsonl.gz": "8228e559730b88ee88af38f29de56fc1156f716ae4455b2e0777ae0857b57a98",
+  "embeddings.f32": "c33d48040df2699f95ec755b215d3e0f0f60f18e1916637a6e9e32b536142224"
+ },
+ "model": "openai/gpt-oss-20b",
+ "embedding_model": "openai/text-embedding-3-small",
+ "dims": 1536,
+ "k_max": 10,
+ "best_try_flagged_documents": 504
+}

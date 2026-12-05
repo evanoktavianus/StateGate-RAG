@@ -34,8 +34,8 @@ def covers(term: Any, person, doc, mode: str, default_access: str = "deny") -> b
         return all(_overlap(_person_values(person, name), want) for name, want in value.items())
     if kind == "same":
         for person_attr, doc_attr in value.items():
-            mine, theirs = _person_values(person, person_attr), _doc_value(doc, doc_attr)
-            if theirs is None or theirs not in mine:
+            theirs = _doc_value(doc, doc_attr)
+            if theirs is None or not _same(person, person_attr, theirs):
                 return False
         return True
     raise ValueError(f"unknown who term {term!r}")
@@ -56,13 +56,13 @@ def _word(word: str, person, doc, mode: str, default_access: str) -> bool:
     role = person_role(person, doc)
     match word:
         case "anyone":
-            return True if (mode == "access" or default_access == "deny") else role is not None
+            return True  # anyone at all, with a role or not; to act, a person also needs standing (Doc.decide, under own)
         case "author":
             return person.id == doc.owner
         case "everyone":
             return role is not None
         case "public":
-            return role is None  # signed in with no role: of this organization or another (the scenario tables say so)
+            return mode == "access" and role is None  # signed in with no role, of this organization or another, in an access rule (the scenario tables say so); it covers nobody who acts or is chosen
         case "invited":
             return person.id in doc.invited
         case "organization":
@@ -79,6 +79,8 @@ def _person_values(person, name: str) -> set[str]:
         return {person.unit} if person.unit else set()
     if name == "group":
         return set(person.groups)
+    if name == "position":
+        return set(person.positions)
     v = person.attrs.get(name)
     return set() if v is None else {str(x) for x in (v if isinstance(v, list) else [v])}
 
@@ -92,3 +94,8 @@ def _doc_value(doc, name: str) -> str | None:
         return doc.unit
     v = doc.choices.get(name)
     return None if v is None else str(v)
+
+
+def _same(person, person_attr: str, value: str) -> bool:
+    """`same: {person_attr: doc_attr}`: the person's attribute holds the document's value, exactly as the document holds it."""
+    return value in _person_values(person, person_attr)

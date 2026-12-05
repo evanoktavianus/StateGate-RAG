@@ -8,7 +8,7 @@ from docflow.document_service.service import DocumentService
 from docflow.agent_harness import tool_controller
 
 from evalkit import utility
-from evalkit.e6 import runner, sample
+from evalkit.e6 import runner, sample, spend
 
 WF = "knowledge_asset"
 
@@ -81,13 +81,13 @@ def test_a_run_of_failed_runs_stops_the_run(setup, tmp_path):
     assert s["stop"] is not None and s["stop"]["cause"] == "run_failures"
 
 
-def test_the_spending_cap_stops_the_run(setup, tmp_path):
+def test_passing_the_cost_target_does_not_stop_the_run(setup, tmp_path):
     s = go(setup, tmp_path, make_runs(setup, 40), cap=0.0002, latency=0.05)
-    assert s["stop"] is not None and s["stop"]["cause"] == "spending"
+    assert s["stop"] is None and s["finished"] == 40 and spend.target_marker(tmp_path) is not None
 
 
 def test_the_concurrency_is_held_when_asked(setup, tmp_path):
-    s = go(setup, tmp_path, make_runs(setup, 20), hold=True, ramp_seconds=0.01, start=4, max=8, latency=0.05)
+    s = go(setup, tmp_path, make_runs(setup, 20), hold=True, ramp_seconds=0.01, start=4, max=8, latency=0.05, threads=4)
     assert s["stop"] is None and all(h["target"] == 4 for h in s["target_history"])
 
 

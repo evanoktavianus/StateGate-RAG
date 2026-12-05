@@ -60,12 +60,15 @@ def test_each_probe_passes_on_the_clean_engine(results, probe):
 
 
 def test_out_of_scope_items_are_marked_not_hidden(results):
-    assert results["G1"].status == results["G2"].status == "not_applicable" and results["P7b"].status in ("pass", "not_run")
+    assert results["G2"].status == "not_applicable" and results["P7b"].status in ("pass", "not_run")
+    assert "G1" not in results  # a change of a person's position or unit is replayed by the moves sets of the coverage suite, not out of scope
 
 
 def test_the_probe_for_hidden_documents_fails_when_statistics_are_pooled():
-    assert system_mutants.run_probe7("card7_official_document", None).startswith("P7 pass")
-    assert system_mutants.run_probe7("card7_official_document", "pooled_keyword_statistics").startswith("P7 fail")
+    line, status = system_mutants.run_probe7("card7_official_document", None)
+    assert line.startswith("P7 pass") and status == {"P7": "pass", "P7b": "pass"}
+    line, status = system_mutants.run_probe7("card7_official_document", "pooled_keyword_statistics")
+    assert line.startswith("P7 fail") and status["P7"] == "fail"  # the status field shows the probe failure the line shows
 
 
 def test_every_system_mutant_patch_matches_exactly_once(tmp_path):
@@ -133,3 +136,44 @@ def test_the_equivalence_check_reads_the_graph():
     assert equivalence.decide(card7, 'signed.access[0]: serve {"from": "signed"} -> {"from": "draft"}')["verdict"] == "gap"  # uploads in draft, and a return to it
     assert equivalence.decide(card7, 'signed.access[0]: serve {"from": "signed"} -> {"from": "approved"}')["verdict"] == "equivalent"
     assert equivalence.decide(card7, 'signed.access[0]: serve {"from": "signed"} -> "nothing"') is None
+
+
+def test_p8_releases_a_version_and_a_restart_from_the_repository_alone_changes_nothing():
+    r = probes.p8_restart("card1_policy_analysis_simple", repository="memory")
+    assert r.status == "pass" and r.counts["repository"] == "memory" and r.counts["releases_live"] == 3 and r.counts["different"] == 0 and r.counts["answers_compared"] > 0
+
+
+def test_p8_fails_when_no_version_is_released_or_a_restart_loses_the_release(monkeypatch):
+    from docflow.stores import world_store
+
+    monkeypatch.setattr(probes, "_release_live", lambda world, name, text: {"status": "not made"})
+    assert probes.p8_restart("card1_policy_analysis_simple", repository="memory").status == "fail"  # nothing was released
+    monkeypatch.undo()
+    real = world_store.load_world
+
+    def forgets(repo):
+        world = real(repo)
+        world.release_log.pop()  # a restart that loses the last entry of the release log
+        return world
+
+    monkeypatch.setattr(world_store, "load_world", forgets)
+    assert probes.p8_restart("card1_policy_analysis_simple", repository="memory").status == "fail"
+
+
+def test_p8_without_a_database_is_not_run_and_the_command_for_the_final_run_refuses_that(monkeypatch):
+    monkeypatch.delenv("DATABASE_URL", raising=False)
+    assert probes.p8_restart("card1_policy_analysis_simple").status == "not_run"
+    with pytest.raises(SystemExit, match="P8 must pass on PostgreSQL"):
+        probes.main(["card1_policy_analysis_simple", "--only", "P8", "--require-postgres"])
+
+
+@pytest.mark.parametrize("written, flipped", [("deny", "own"), ("own", "deny"), (None, "own")])
+def test_the_default_flip_mutant_changes_the_default_a_file_has(written, flipped):
+    """A file without default_access is deny, so its flip is own; a file that writes it gets the other one."""
+    raw = mutate.load_raw(PATH)
+    raw.pop("default_access", None)
+    if written is not None:
+        raw["default_access"] = written
+    [(op, _, fn)] = [s for s in mutate.sites(raw) if s[0] == "default_flip"]
+    fn(raw)
+    assert raw["default_access"] == flipped

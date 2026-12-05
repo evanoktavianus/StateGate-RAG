@@ -73,9 +73,11 @@ def text_id(reg: dict) -> str:
     return reg["id"] + "/text"
 
 
-def build_world(workflows, plan: dict, docs: list[dict]) -> World:
+def build_world(workflows, plan: dict, docs: list[dict], *, release_by, approve_by) -> World:
+    """`release_by` and `approve_by` are the two rights of the world (`world.set_release_rights`); the caller names them."""
     world = World(workflows)
     add_people(world, plan)
+    world.set_release_rights(release_by=release_by, approve_by=approve_by)  # after the people: a `user` term must name an existing person
     for org in ("O1", "O2"):
         world.add_workspace(f"ws-{org}", org)
     versions: dict[str, int] = {}

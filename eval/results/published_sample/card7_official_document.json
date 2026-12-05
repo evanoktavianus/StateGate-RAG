@@ -1,0 +1,368 @@
+{
+ "workflow": "card7_official_document",
+ "seed": 1,
+ "limit": 60,
+ "population": 221,
+ "records": [
+  {
+   "op": "change_version",
+   "desc": "under_approval.access[0]: serve {\"from\": \"under_approval\"} -> {\"from\": \"stored\"}",
+   "hash": "7d9fb4250092c68f",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "stored.access[1]: serve {\"from\": \"signed\"} -> \"latest\"",
+   "hash": "52000ed526727d01",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "draft.access[0]: find \"latest\" -> {\"from\": \"under_approval\"}",
+   "hash": "1c86b40fc6ae0855",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "approved.access[0]: find {\"from\": \"approved\"} -> {\"from\": \"draft\"}",
+   "hash": "d2db40954ca7b66c",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "under_approval.access[0]: serve {\"from\": \"under_approval\"} -> {\"from\": \"approved\"}",
+   "hash": "f392c933b7dc6cc8",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "stored.access[0]: serve {\"from\": \"signed\"} -> {\"from\": \"under_approval\"}",
+   "hash": "203569ff823ea59f",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "signed.access[1]: find {\"from\": \"signed\"} -> {\"from\": \"under_approval\"}",
+   "hash": "16c6535b76edea62",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "stored.access[0]: serve {\"from\": \"signed\"} -> \"latest\"",
+   "hash": "9ded3d8523baee22",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "signed.access[1]: serve {\"from\": \"signed\"} -> \"latest\"",
+   "hash": "206f016c64d7426d",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "approved.access[0]: serve {\"from\": \"approved\"} -> {\"from\": \"draft\"}",
+   "hash": "b52ca819ea00133b",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "under_approval.access[0]: serve {\"from\": \"under_approval\"} -> \"latest\"",
+   "hash": "92516a48927c95ca",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "stored.access[0]: serve {\"from\": \"signed\"} -> {\"from\": \"draft\"}",
+   "hash": "847e07f2117505f2",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "draft.access[0]: serve \"latest\" -> {\"from\": \"approved\"}",
+   "hash": "21b8f082a210cd1d",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "signed.access[1]: serve {\"from\": \"signed\"} -> \"nothing\"",
+   "hash": "45cd1a14061ebde3",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "signed.access[1]: find {\"from\": \"signed\"} -> \"nothing\"",
+   "hash": "9f4d1e938c421ce7",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "draft.access[0]: serve \"latest\" -> \"nothing\"",
+   "hash": "f0fc2c46cd09c116",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "stored.access[1]: serve {\"from\": \"signed\"} -> {\"from\": \"stored\"}",
+   "hash": "8e8747646f2cde98",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "approved.access[0]: find {\"from\": \"approved\"} -> {\"from\": \"signed\"}",
+   "hash": "5d60eeeda39fda85",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "approved.access[0]: serve {\"from\": \"approved\"} -> {\"from\": \"stored\"}",
+   "hash": "d6a7f36a4a621a41",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "under_approval.access[0]: serve {\"from\": \"under_approval\"} -> \"nothing\"",
+   "hash": "d8071c3fcd13e52b",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "signed.access[0]: serve {\"from\": \"signed\"} -> {\"from\": \"approved\"}",
+   "hash": "15457df61837159d",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "draft.access[0]: serve \"latest\" -> {\"from\": \"draft\"}",
+   "hash": "35a134d273159da5",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "stored.access[1]: find {\"from\": \"signed\"} -> {\"from\": \"approved\"}",
+   "hash": "2f47efbb595891df",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "stored.access[0]: serve {\"from\": \"signed\"} -> \"nothing\"",
+   "hash": "961bd48eaef1ac0c",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "signed.access[0]: serve {\"from\": \"signed\"} -> {\"from\": \"stored\"}",
+   "hash": "84f9da392cc7b0e9",
+   "status": "killed"
+  },
+  {
+   "op": "condition",
+   "desc": "signed.access[1]: remove when {\"secrecy\": \"B\"}",
+   "hash": "8b80ae46f346f0fd",
+   "status": "killed"
+  },
+  {
+   "op": "condition",
+   "desc": "signed.access[1]: when secrecy=B -> T",
+   "hash": "a6a6aaeb4ad7d966",
+   "status": "killed"
+  },
+  {
+   "op": "default_flip",
+   "desc": "default_access",
+   "hash": "f68531712be224c4",
+   "status": "killed"
+  },
+  {
+   "op": "drop_rule",
+   "desc": "signed.access[0]: delete",
+   "hash": "70612df5b2d51f98",
+   "status": "killed"
+  },
+  {
+   "op": "drop_rule",
+   "desc": "stored.access[0]: delete",
+   "hash": "7eeb000a6efc2779",
+   "status": "killed"
+  },
+  {
+   "op": "narrow_who",
+   "desc": "draft.access[0]: remove term 0 (\"author\")",
+   "hash": "69e7cf6109610d58",
+   "status": "killed"
+  },
+  {
+   "op": "narrow_who",
+   "desc": "signed.access[0]: remove term 0 (\"author\")",
+   "hash": "ac4510d4714c72bf",
+   "status": "killed"
+  },
+  {
+   "op": "narrow_who",
+   "desc": "stored.access[0]: remove term 0 (\"author\")",
+   "hash": "1c40a0f79ddc5886",
+   "status": "killed"
+  },
+  {
+   "op": "narrow_who",
+   "desc": "stored.access[1]: remove term 0 ({\"assigned\": \"approvers\"})",
+   "hash": "9dbabe18aa7625d1",
+   "status": "survived"
+  },
+  {
+   "op": "narrow_who",
+   "desc": "stored.access[0]: remove term 1 ({\"assigned\": \"signer\"})",
+   "hash": "5d95b606f05decda",
+   "status": "killed"
+  },
+  {
+   "op": "reorder_rules",
+   "desc": "signed.access: swap 0 and 1",
+   "hash": "6db77e93f5a954ae",
+   "status": "survived"
+  },
+  {
+   "op": "swap",
+   "desc": "signed.access[0]: assigned recipient -> signer",
+   "hash": "4cb00ecb5a8f0b92",
+   "status": "killed"
+  },
+  {
+   "op": "swap",
+   "desc": "approved.access[0]: assigned signer -> recipient",
+   "hash": "b46b7cd4e009c411",
+   "status": "killed"
+  },
+  {
+   "op": "swap",
+   "desc": "stored.access[1]: assigned approvers -> signer",
+   "hash": "6cece20a00fb1f77",
+   "status": "survived"
+  },
+  {
+   "op": "swap",
+   "desc": "signed.access[1]: unit -> organization",
+   "hash": "a9112dc0f282422a",
+   "status": "killed"
+  },
+  {
+   "op": "swap",
+   "desc": "signed.access[0]: assigned signer -> recipient",
+   "hash": "9eaed01c62e578bb",
+   "status": "killed"
+  },
+  {
+   "op": "swap",
+   "desc": "draft.access[0]: assigned approvers -> recipient",
+   "hash": "2c08a4eef0a406fb",
+   "status": "killed"
+  },
+  {
+   "op": "swap",
+   "desc": "signed.access[1]: assigned approvers -> signer",
+   "hash": "d8fb79488b1bfc10",
+   "status": "survived"
+  },
+  {
+   "op": "transition_guard",
+   "desc": "approved.on.return: narrow by to author",
+   "hash": "229aa3acad45b8d5",
+   "status": "killed"
+  },
+  {
+   "op": "transition_guard",
+   "desc": "draft.on.submit: widen by to anyone",
+   "hash": "90ab30fceb2f854a",
+   "status": "killed"
+  },
+  {
+   "op": "transition_guard",
+   "desc": "under_approval.on.approve: widen by to anyone",
+   "hash": "e5ab3aab6687231f",
+   "status": "killed"
+  },
+  {
+   "op": "transition_guard",
+   "desc": "under_approval.on.return: widen by to anyone",
+   "hash": "7fe04a69d6470ea2",
+   "status": "killed"
+  },
+  {
+   "op": "transition_guard",
+   "desc": "signed.on.file: widen by to anyone",
+   "hash": "4478bb1daff3c21b",
+   "status": "killed"
+  },
+  {
+   "op": "transition_guard",
+   "desc": "under_approval.on.return: narrow by to author",
+   "hash": "4af583ad2e63218f",
+   "status": "killed"
+  },
+  {
+   "op": "upload",
+   "desc": "stored: add upload",
+   "hash": "5c712b0e7ae22447",
+   "status": "killed"
+  },
+  {
+   "op": "widen_who",
+   "desc": "signed.access[0]: add everyone",
+   "hash": "51c11f7ac849f293",
+   "status": "killed"
+  },
+  {
+   "op": "widen_who",
+   "desc": "signed.access[1]: add public",
+   "hash": "1390c0f55e4e2542",
+   "status": "killed"
+  },
+  {
+   "op": "widen_who",
+   "desc": "stored.access[0]: add unit",
+   "hash": "07e305f6f50969ab",
+   "status": "killed"
+  },
+  {
+   "op": "widen_who",
+   "desc": "under_approval.access[0]: add unit",
+   "hash": "1dc4eff33115baed",
+   "status": "killed"
+  },
+  {
+   "op": "widen_who",
+   "desc": "approved.access[0]: add everyone",
+   "hash": "3f1bdc9a758bc6c0",
+   "status": "killed"
+  },
+  {
+   "op": "widen_who",
+   "desc": "stored.access[1]: add public",
+   "hash": "a73595fb336a2bf2",
+   "status": "killed"
+  },
+  {
+   "op": "widen_who",
+   "desc": "signed.access[1]: add organization",
+   "hash": "e80195bf97eb7d5d",
+   "status": "killed"
+  },
+  {
+   "op": "widen_who",
+   "desc": "signed.access[0]: add organization",
+   "hash": "b0862aae0f87da2e",
+   "status": "killed"
+  },
+  {
+   "op": "wrong_target",
+   "desc": "approved.on.return: to draft -> signed",
+   "hash": "5d77f6f2e4e4e5a9",
+   "status": "killed"
+  },
+  {
+   "op": "wrong_target",
+   "desc": "approved.on.return: to draft -> under_approval",
+   "hash": "fd54a1c91c118119",
+   "status": "killed"
+  }
+ ]
+}

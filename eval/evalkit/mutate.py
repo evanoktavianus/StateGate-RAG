@@ -4,8 +4,10 @@ The policy (the YAML) is mutated, never the engine: one mutant per application s
 directory and loaded; one that does not load is "invalid, discarded". The request grid (`evalkit.run`) is run against the mutant with the
 oracle left on the ORIGINAL policy; a mutant is killed if any answer differs. The grid is run over every person of the cast (the pool); the
 suite is the one-per-person-class grid, and a random baseline draws request sets of the suite's size from the pool, 30 times.
+The score is counted one way (`DEFINITION`, `score_of`), here, in evalkit.report and in evalkit.coverage.scores: a run that crashed on a mutant is a kill only
+when the same harness on the unmutated workflow does not crash; otherwise it is a harness fault, left out of the score, listed and counted.
 
-    python -m evalkit.mutate <workflow> --seed N [--limit K] [--cache dir] [--json file] [--md file]
+    python -m evalkit.mutate <workflow> --seed N [--limit K] [--cache dir] [--json file] [--md file] [--new-walks]
 """
 
 from __future__ import annotations
@@ -27,6 +29,7 @@ from docflow.stores.workflow_definitions import _Loader
 
 from . import paths as paths_mod
 from . import random_baseline
+from .coverage import provenance
 from .run import Run
 
 REPS = 30
@@ -34,12 +37,39 @@ EXTRA_WHO = ("public", "everyone", "unit", "organization")
 VALUE_TERMS = ("position", "group", "assigned", "role")
 
 
+DEFINITION = ("mutation score = killed / denominator, where denominator = judged (a run that ended: killed or survived) + crash kills, and killed = killed by "
+              "the suite + crash kills. A run that crashed on a mutant is a crash kill only if the same harness on the unmutated workflow does not crash, so "
+              "the mutant caused the crash; a crash that also happens on the unmutated workflow is a harness fault: left out of the score, listed and counted.")
+
+
+def score_of(records: list[dict], crashed: list[dict] | None = None) -> dict:
+    """The one count of the mutation score (DEFINITION) over the records of a mutation file: each record is a mutant in the denominator, killed when
+    `killed` is true (a file written before crashes were classed has `killed_by_suite` only, and no crash in it may be unclassed)."""
+    if any("crash_class" not in c for c in crashed or []):
+        raise SystemExit("the mutation file has crashes that are not classed as crash kills or harness faults: run evalkit.mutate again")
+    killed = sum(bool(r["killed"] if "killed" in r else r["killed_by_suite"]) for r in records)
+    return {"killed": killed, "denominator": len(records), "score": round(killed / len(records), 3) if records else None}
+
+
+def clean_crash(workflow: str, ps, workflow_path) -> str | None:
+    """The error of the same harness run as a mutant's (the same paths, every person, a machine passed in) on the UNMUTATED workflow, or None when it does not crash."""
+    try:
+        Run(workflow, http=False, ps=ps, machine=load_mutant(Path(workflow_path).read_text(encoding="utf-8")), everyone=True).run()
+    except Exception as e:
+        return f"{type(e).__name__}: {e}"[:200]
+    return None
+
+
+class OriginalDisagrees(Exception):
+    """The original workflow disagrees with the oracle: no mutant can be judged against it."""
+
+
 def key_of(r: dict) -> tuple:
     return (r["path"], r["index"], r["person"], r["channel"], str(r["target"]))
 
 
 def differs(r: dict) -> bool:
-    return (not r["agree"]) or bool(r.get("existence_leak")) or r.get("guidance_ok") is False
+    return (not r["agree"]) or bool(r.get("existence_leak")) or r.get("guidance_ok") is False or r.get("state_ok") is False
 
 
 def _list(x):
@@ -171,7 +201,7 @@ def sites(raw: dict):
             yield "upload", f"{s}: remove upload", (lambda r, s=s: r["states"][s]["on"].pop("upload"))
         elif on is not None:
             yield "upload", f"{s}: add upload", (lambda r, s=s: r["states"][s].setdefault("on", {}).__setitem__("upload", {"to": s, "by": "author"}))
-    yield "default_flip", "default_access", (lambda r: r.__setitem__("default_access", "own" if r.get("default_access") == "deny" else "deny"))
+    yield "default_flip", "default_access", (lambda r: r.__setitem__("default_access", "own" if r.get("default_access", "deny") == "deny" else "deny"))
 
 
 def _choices(raw: dict, name: str) -> list:
@@ -276,9 +306,15 @@ def stratified_sample(work: list[dict], k: int, seed: int) -> list[dict]:
     return out
 
 
-def analyse(workflow: str, seed: int = 0, limit: int | None = None, cache: Path | None = None, progress=None) -> dict:
+def analyse(workflow: str, seed: int = 0, limit: int | None = None, cache: Path | None = None, progress=None, extra_kill=None) -> dict:
+    """`extra_kill(machine) -> bool`, if given, is asked about every judged mutant the suite does not kill: it runs the mutant on further walks (evalkit.coverage) and says whether any request differs. Those mutants count as killed too (`killed_by_new_walks`)."""
     t0 = time.time()
     base_run = Run(workflow, http=False).run()
+    pool_run = Run(workflow, http=False, ps=base_run.ps, everyone=True).run()
+    for what, run in (("the suite", base_run), ("the pool of every person", pool_run)):  # a mutant is judged against an original that agrees with the oracle, or not at all
+        bad = [r for r in run.records if differs(r)]
+        if bad or run.step_findings:
+            raise OriginalDisagrees(f"the original workflow disagrees with the oracle on {what}: {len(bad)} requests, {len(run.step_findings)} steps")
     suite = {key_of(r) for r in base_run.records}
     ps = base_run.ps
     mutants = generate_mutants(base_run.spec.workflow_path)
@@ -289,6 +325,7 @@ def analyse(workflow: str, seed: int = 0, limit: int | None = None, cache: Path 
             except Exception as e:
                 m.update(status="invalid", why=str(e)[:200])
     work = [m for m in mutants if m["status"] not in ("invalid", "equivalent", "duplicate")]
+    population = len(work)
     if limit and len(work) > limit:
         work = stratified_sample(work, limit, seed)
     cache = Path(cache) if cache else None
@@ -311,8 +348,8 @@ def analyse(workflow: str, seed: int = 0, limit: int | None = None, cache: Path 
             diff = sorted({key_of(r) for r in run.records if differs(r)})
             steps = run.step_findings
             res = {"status": "killed" if (diff or steps) else "survived", "differing": [list(k) for k in diff], "step_findings": steps, "requests": len(run.records)}
-        except Exception as e:
-            res = {"status": "killed", "differing": [], "step_findings": [{"what": f"the run failed on the mutant: {type(e).__name__}: {e}"[:200]}], "requests": 0}
+        except Exception as e:  # classed below: a crash kill if the unmutated workflow does not crash under the same harness, else a harness fault
+            res = {"status": "crashed", "differing": [], "step_findings": [], "crash": f"{type(e).__name__}: {e}"[:200], "requests": 0}
         m.update(res)
         done[ck] = res
         if progress:
@@ -321,7 +358,7 @@ def analyse(workflow: str, seed: int = 0, limit: int | None = None, cache: Path 
         cfile.parent.mkdir(parents=True, exist_ok=True)
         cfile.write_text(json.dumps(done))
     # the pool of requests, for the baseline
-    pool = {key_of(r) for r in Run(workflow, http=False, ps=ps, everyone=True).run().records}
+    pool = {key_of(r) for r in pool_run.records}
     pool_list = sorted(pool)
     suite_keys = suite & pool
     judged = [m for m in work if m["status"] in ("killed", "survived")]
@@ -334,9 +371,25 @@ def analyse(workflow: str, seed: int = 0, limit: int | None = None, cache: Path 
                 d |= {k for k in pool if k[0] == f["path"] and k[1] >= f["index"]}
         differing[m["hash"]] = d
         killed_by_suite[m["hash"]] = bool(d & suite_keys) or (m["status"] == "killed" and not d)
+    new_walks: dict[str, bool] = {}
+    if extra_kill is not None:
+        for m in judged:
+            if not killed_by_suite[m["hash"]]:
+                new_walks[m["hash"]] = bool(extra_kill(load_mutant(m["text"])))
+                killed_by_suite[m["hash"]] = new_walks[m["hash"]]
+    crashes = [m for m in work if m["status"] == "crashed"]
+    clean_error = clean_crash(workflow, ps, base_run.spec.workflow_path) if crashes else None  # asked once: the unmutated workflow is the same for every mutant
+    for m in crashes:
+        m["crash_class"] = "harness_fault" if clean_error else "crash_kill"
+    crash_kills = [m for m in crashes if m["crash_class"] == "crash_kill"]
     size = len(suite_keys)
     reps = random_baseline.repetitions(pool_list, size, {m["hash"]: differing[m["hash"]] for m in judged}, seed, REPS)
-    ops = defaultdict(lambda: {"generated": 0, "invalid": 0, "equivalent": 0, "judged": 0, "killed": 0, "killed_by_suite": 0, "survivors": []})
+    for r in reps:  # a crash kill is killed by any request set: it counts as killed in every repetition of the baseline too
+        r.update({m["hash"]: True for m in crash_kills})
+    counted = judged + crash_kills  # the mutants in the denominator
+    killed = {**killed_by_suite, **{m["hash"]: True for m in crash_kills}}
+    ops = defaultdict(lambda: {"generated": 0, "invalid": 0, "equivalent": 0, "judged": 0, "crash_kills": 0, "harness_faults": 0, "killed": 0, "killed_by_suite": 0,
+                               "denominator": 0, "survivors": []})
     for m in mutants:
         o = ops[m["op"]]
         o["generated"] += 1
@@ -344,44 +397,63 @@ def analyse(workflow: str, seed: int = 0, limit: int | None = None, cache: Path 
             o["invalid"] += 1
         elif m["status"] in ("equivalent", "duplicate"):
             o["equivalent"] += 1
+    for m in crashes:
+        ops[m["op"]]["crash_kills" if m["crash_class"] == "crash_kill" else "harness_faults"] += 1
     for m in judged:
         o = ops[m["op"]]
         o["judged"] += 1
-        o["killed"] += m["status"] == "killed"
         o["killed_by_suite"] += killed_by_suite[m["hash"]]
         if m["status"] == "survived":
             o["survivors"].append(m["desc"])
     for op, o in ops.items():
-        hs = [m["hash"] for m in judged if m["op"] == op]
+        o["killed"] = o["killed_by_suite"] + o["crash_kills"]
+        o["denominator"] = o["judged"] + o["crash_kills"]
+        hs = [m["hash"] for m in counted if m["op"] == op]
         scores = [sum(r[h] for h in hs) / len(hs) for r in reps] if hs else []
-        o["score"] = round(o["killed_by_suite"] / o["judged"], 3) if o["judged"] else None
+        o["score"] = round(o["killed"] / o["denominator"], 3) if o["denominator"] else None
         o["baseline_mean"] = round(sum(scores) / len(scores), 3) if scores else None
         o["baseline_range"] = [round(min(scores), 3), round(max(scores), 3)] if scores else None
+    records = [{"hash": m["hash"], "op": m["op"], "desc": m["desc"], "status": m["status"], "killed_by_suite": killed_by_suite.get(m["hash"], False),
+                "killed_by_crash": m.get("crash_class") == "crash_kill", "killed": killed[m["hash"]], "killed_by_new_walks": new_walks.get(m["hash"], False)} for m in counted]
+    s = score_of(records)
     total = {"generated": len(mutants), "invalid": sum(o["invalid"] for o in ops.values()), "equivalent": sum(o["equivalent"] for o in ops.values()),
-             "judged": len(judged), "killed_by_suite": sum(killed_by_suite.values())}
-    total["score"] = round(total["killed_by_suite"] / total["judged"], 3) if judged else None
-    allscores = [sum(r.values()) / len(r) for r in reps] if judged else []
+             "judged": len(judged), "crash_kills": len(crash_kills), "harness_faults": len(crashes) - len(crash_kills),
+             "killed_by_suite": sum(killed_by_suite.values()), "killed": s["killed"], "denominator": s["denominator"], "score": s["score"], "definition": DEFINITION}
+    allscores = [sum(r[m["hash"]] for m in counted) / len(counted) for r in reps] if counted else []
     total["baseline_mean"] = round(sum(allscores) / len(allscores), 3) if allscores else None
     total["baseline_range"] = [round(min(allscores), 3), round(max(allscores), 3)] if allscores else None
-    records = [{"hash": m["hash"], "op": m["op"], "desc": m["desc"], "status": m["status"], "killed_by_suite": killed_by_suite[m["hash"]]} for m in judged]
+    crashed = [{"hash": m["hash"], "op": m["op"], "desc": m["desc"], "crash": m.get("crash", ""), "crash_class": m["crash_class"]} for m in crashes]
     return {"records": records, "baseline_reps": [[h for h, v in r.items() if v] for r in reps], "sample_size": len(work), "total_mutants": len(mutants),
             "workflow": workflow, "seed": seed, "limit": limit, "seconds": round(time.time() - t0, 1), "suite_requests": size, "pool_requests": len(pool_list),
             "by_operator": dict(ops), "total": total, "not_expressible": NOT_EXPRESSIBLE,
             "survivors": [{"op": m["op"], "desc": m["desc"], "hash": m["hash"]} for m in judged if m["status"] == "survived"],
-            "mutants_judged": len(judged), "sampled": bool(limit)}
+            "new_walks": extra_kill is not None, "killed_by_new_walks": sum(new_walks.values()), "crashed": crashed,
+            "clean_run_crash": clean_error, "harness_faults": [c for c in crashed if c["crash_class"] == "harness_fault"],
+            "new_walks_sets": getattr(extra_kill, "sets", None),
+            "mutants_judged": len(judged), "sampled": bool(limit), "population": population,
+            "workflow_sha256": hashlib.sha256(Path(base_run.spec.workflow_path).read_bytes()).hexdigest(), "code_sha256": provenance.code_hash()["sha256"]}
 
 
 def to_markdown(r: dict) -> str:
     t = r["total"]
     out = [f"### {r['workflow']}" + (f" (a sample of {r['sample_size']} of {r['total_mutants']} mutants, seed {r['seed']})" if r["sampled"] else ""), "",
            f"seed {r['seed']}, limit {r['limit']}, {r['seconds']} s; suite {r['suite_requests']} requests (one person per class), pool {r['pool_requests']} requests (every person of the cast).", "",
-           "| operator | generated | invalid | equivalent | judged | killed by the suite | mutation score | random baseline mean | baseline range |", "|---|---|---|---|---|---|---|---|---|"]
+           "| operator | generated | invalid | equivalent | judged | crash kills | harness faults | killed by the suite | killed | denominator | mutation score | random baseline mean | baseline range |", "|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for op, o in sorted(r["by_operator"].items()):
-        out.append(f"| {op} | {o['generated']} | {o['invalid']} | {o['equivalent']} | {o['judged']} | {o['killed_by_suite']} | {o['score']} | {o['baseline_mean']} | {o['baseline_range']} |")
-    out.append(f"| **all** | {t['generated']} | {t['invalid']} | {t['equivalent']} | {t['judged']} | {t['killed_by_suite']} | {t['score']} | {t['baseline_mean']} | {t['baseline_range']} |")
-    out += ["", "Mutation score = killed / judged, where judged = valid mutants not identical to the original; a survivor is counted as non-equivalent until a person says otherwise (so the score is a lower bound). Equivalent here = the mutated YAML is identical to the original or to an earlier mutant.", "",
+        out.append(f"| {op} | {o['generated']} | {o['invalid']} | {o['equivalent']} | {o['judged']} | {o['crash_kills']} | {o['harness_faults']} | {o['killed_by_suite']} | {o['killed']} | {o['denominator']} | {o['score']} | {o['baseline_mean']} | {o['baseline_range']} |")
+    out.append(f"| **all** | {t['generated']} | {t['invalid']} | {t['equivalent']} | {t['judged']} | {t['crash_kills']} | {t['harness_faults']} | {t['killed_by_suite']} | {t['killed']} | {t['denominator']} | {t['score']} | {t['baseline_mean']} | {t['baseline_range']} |")
+    out += ["", DEFINITION + " Judged = valid mutants not identical to the original whose run ended. A survivor is counted as non-equivalent until a person says otherwise (so the score is a lower bound). Equivalent here = the mutated YAML is identical to the original or to an earlier mutant.", "",
             "Survivors (survived the full pool; each needs a human look):", ""]
     out += [f"- {s['op']}: {s['desc']}" for s in r["survivors"]] or ["- none"]
+    if r.get("new_walks"):
+        out += ["", f"Also killed on the coverage suite sets ({r.get('new_walks_sets') or 'not named'}; these are not the full sets: the person-move sets are run by `evalkit.coverage.survivors`): {r.get('killed_by_new_walks', 0)}"]
+    crashed = r.get("crashed") or []
+    kills = [c for c in crashed if c.get("crash_class") == "crash_kill"]
+    faults = [c for c in crashed if c.get("crash_class") != "crash_kill"]
+    out += ["", f"Runs that crashed on the mutant while the unmutated workflow does not (crash kills, in the score): {len(kills)}"] + [f"- {c['op']}: {c['desc']}: {c['crash']}" for c in kills]
+    out += ["", f"Runs that crashed on the mutant and on the unmutated workflow too (harness faults, left out of the score): {len(faults)}"] + [f"- {c['op']}: {c['desc']}: {c['crash']}" for c in faults]
+    if r.get("clean_run_crash"):
+        out += [f"The unmutated workflow under the same harness: {r['clean_run_crash']}"]
     out += ["", "Not expressible: " + "; ".join(r["not_expressible"])]
     return "\n".join(out)
 
@@ -389,13 +461,17 @@ def to_markdown(r: dict) -> str:
 def main(argv: list[str]) -> None:
     args = list(argv)
     opts = {"--seed": "0", "--limit": None, "--cache": None, "--json": None, "--md": None}
+    new_walks = "--new-walks" in args  # also run the survivors on the walks of evalkit.coverage (repeated returns, wider cast, moves)
+    if new_walks:
+        args.remove("--new-walks")
     for k in list(opts):
         if k in args:
             i = args.index(k)
             opts[k] = args[i + 1]
             del args[i : i + 2]
     res = analyse(args[0], int(opts["--seed"]), int(opts["--limit"]) if opts["--limit"] else None, opts["--cache"],
-                  progress=lambda n, N, m: print(f"  {n}/{N} {m['op']} {m['status']}", file=sys.stderr))
+                  progress=lambda n, N, m: print(f"  {n}/{N} {m['op']} {m['status']}", file=sys.stderr),
+                  extra_kill=__import__("evalkit.coverage.mutation", fromlist=["x"]).extra_kill_for(args[0]) if new_walks else None)
     text = to_markdown(res)
     print(text)
     if opts["--json"]:

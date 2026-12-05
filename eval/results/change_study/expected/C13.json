@@ -1,0 +1,2 @@
+[{"state":"under_approval","persons":["ASSIGNED:signer&!AUTHOR&!ASSIGNED:approvers"],"what":"open","before":"none","after":"latest"},
+ {"state":"under_approval","persons":["ASSIGNED:signer&!AUTHOR&!ASSIGNED:approvers"],"what":"find","before":"none","after":"latest"}]

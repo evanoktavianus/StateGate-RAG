@@ -1,0 +1,3732 @@
+{
+  "study": "planted faults",
+  "configurations": [
+    {
+      "list": "workflow_decisions",
+      "faults": 9,
+      "workflows": 8,
+      "store": "in-memory",
+      "caught_by": "request grid; release check; probes P7 and P7b",
+      "tool": "evalkit.system_mutants"
+    },
+    {
+      "list": "agent_search",
+      "faults": 4,
+      "workflows": 8,
+      "store": "in-memory",
+      "caught_by": "request grid through the agent tools; release check; probes P7 and P7b",
+      "tool": "evalkit.system_mutants --agent-tools"
+    },
+    {
+      "list": "pool_enforcement_terms_service_auth",
+      "faults": 11,
+      "workflows": 8,
+      "store": "tests on in-memory, PostgreSQL and PostgreSQL with a read pool (DATABASE_URL set); grid in memory",
+      "caught_by": "targeted tests; request grid where the fault can act",
+      "tool": "evalkit.system_mutants_rc"
+    },
+    {
+      "list": "approval_and_specification",
+      "faults": 12,
+      "store": "tests on in-memory, PostgreSQL and PostgreSQL with a read pool (DATABASE_URL set)",
+      "caught_by": "163 tests of three test files",
+      "tool": "evalkit.system_mutants_bundle"
+    },
+    {
+      "list": "release_listing_search_attempts",
+      "faults": 28,
+      "workflows": 8,
+      "store": "in-memory; PostgreSQL; PostgreSQL with a read pool of 4",
+      "caught_by": "release attempts of the kinds each fault is there to make differ",
+      "tool": "evalkit.release_attempts on a copy with the fault (as evalkit.system_mutants_added plants it)"
+    },
+    {
+      "list": "release_listing_search",
+      "faults": 34,
+      "workflows": 8,
+      "store": "in-memory; the PostgreSQL-only fault (postgres_keyword_statistics_count_hidden_passages) on PostgreSQL",
+      "caught_by": "request grid; release check; probes P7 and P7b; release attempts; units asked; visible-set oracle; round moves",
+      "tool": "evalkit.system_mutants_added"
+    },
+    {
+      "list": "http_host",
+      "faults": 27,
+      "workflows": 8,
+      "store": "replay in memory; API tests with DATABASE_URL set",
+      "caught_by": "API tests (run twice); HTTP replay of the request grid, 30 paths per workflow",
+      "tool": "evalkit.planted_faults; evalkit.merge_faults"
+    }
+  ],
+  "results": {
+    "workflow_decisions": {
+      "stale_decision_cache": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_where_P7_does_not_apply": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "release_leaves_existing_documents_on_old_version": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_where_P7_does_not_apply": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "release_check_differing_answers": {
+          "unit": "count",
+          "value": 7452
+        },
+        "release_check_differing_situations": {
+          "unit": "count",
+          "value": 453,
+          "of": 453
+        },
+        "refusals_rules_diverged": {
+          "unit": "count",
+          "value": 1359,
+          "of": 1359
+        }
+      },
+      "skip_who_and_requirement_check": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 1
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_where_P7_does_not_apply": {
+          "unit": "count",
+          "value": 7,
+          "of": 8
+        }
+      },
+      "accept_action_from_any_state": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_where_P7_does_not_apply": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "serve_latest_not_version_as_of_state": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 8
+        },
+        "workflows_caught_names": {
+          "unit": "names",
+          "value": "knowledge_asset"
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 1,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 1,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_where_P7_does_not_apply": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "action_guard_ignored": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 4,
+          "of": 8
+        },
+        "workflows_caught_names": {
+          "unit": "names",
+          "value": "card2_policy_analysis_individual; card5_policy_analysis_sensitive; policy_analysis_other_unit_single; policy_analysis_team_single"
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 4,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 4,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_where_P7_does_not_apply": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "majority_met_by_one_approval": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 8
+        },
+        "workflows_caught_names": {
+          "unit": "names",
+          "value": "knowledge_asset"
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 1,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 1,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_where_P7_does_not_apply": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "guidance_kept_with_the_decision": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_where_P7_does_not_apply": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "pooled_keyword_statistics": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_where_P7_does_not_apply": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "faults": {
+        "unit": "count",
+        "value": 9
+      },
+      "faults_caught": {
+        "unit": "count",
+        "value": 9,
+        "of": 9
+      },
+      "fault_workflow_cells_caught": {
+        "unit": "count",
+        "value": 54,
+        "of": 72
+      },
+      "clean_copy_workflows_with_a_difference": {
+        "unit": "count",
+        "value": 0,
+        "of": 8
+      }
+    },
+    "agent_search": {
+      "agent_semantic_unfiltered": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_where_P7_does_not_apply": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "agent_semantic_old_version": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_where_P7_does_not_apply": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "agent_hybrid_unfiltered": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_where_P7_does_not_apply": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "agent_hybrid_old_version": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_where_P7_does_not_apply": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "faults": {
+        "unit": "count",
+        "value": 4
+      },
+      "faults_caught": {
+        "unit": "count",
+        "value": 4,
+        "of": 4
+      },
+      "fault_workflow_cells_caught": {
+        "unit": "count",
+        "value": 32,
+        "of": 32
+      },
+      "clean_copy_workflows_with_a_difference": {
+        "unit": "count",
+        "value": 0,
+        "of": 8
+      }
+    },
+    "pool_enforcement_terms_service_auth": {
+      "pool_reads_drop_the_visible_filter": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 8,
+          "of": 249
+        }
+      },
+      "pool_read_inside_transaction_misses_own_writes": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 33,
+          "of": 249
+        }
+      },
+      "revoked_person_token_still_accepted": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 1,
+          "of": 37
+        }
+      },
+      "host_token_accepted_on_a_person_route": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 1,
+          "of": 37
+        }
+      },
+      "open_ignores_the_version_asked": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 1,
+          "of": 22
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "listing_ignores_the_workspace": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 1,
+          "of": 22
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "unit_term_matches_any_unit": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 6,
+          "of": 75
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "public_term_covers_people_acting": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 1,
+          "of": 75
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "assigned_term_keeps_former_holders": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 1,
+          "of": 75
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "search_finds_the_newest_version": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 3,
+          "of": 22
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 1,
+          "of": 8
+        }
+      },
+      "get_returns_the_newest_text": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 1,
+          "of": 22
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 1,
+          "of": 8
+        }
+      },
+      "faults": {
+        "unit": "count",
+        "value": 11
+      },
+      "faults_caught": {
+        "unit": "count",
+        "value": 11,
+        "of": 11
+      },
+      "clean_copy_grid_workflows_with_a_difference": {
+        "unit": "count",
+        "value": 0,
+        "of": 8
+      },
+      "clean_copy_tests_failing": {
+        "unit": "count",
+        "value": 0,
+        "of": 383
+      }
+    },
+    "approval_and_specification": {
+      "asked_from_covered_now_only": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 32,
+          "of": 163
+        }
+      },
+      "all_met_by_no_part": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 20,
+          "of": 163
+        }
+      },
+      "repeated_vote_accepted_once_met": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 7,
+          "of": 163
+        }
+      },
+      "completion_recorded_without_voters": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 40,
+          "of": 163
+        }
+      },
+      "completion_stamped_as_event": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 15,
+          "of": 163
+        }
+      },
+      "staff_change_not_noticed": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 49,
+          "of": 163
+        }
+      },
+      "approval_count_kept_for_the_round": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 24,
+          "of": 163
+        }
+      },
+      "met_with_nobody_covered": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 26,
+          "of": 163
+        }
+      },
+      "rule_without_serve_loads": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 4,
+          "of": 163
+        }
+      },
+      "undeclared_input_accepted": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 4,
+          "of": 163
+        }
+      },
+      "release_of_version_in_force_accepted": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 3,
+          "of": 163
+        }
+      },
+      "access_rule_without_who_loads": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 3,
+          "of": 163
+        }
+      },
+      "faults": {
+        "unit": "count",
+        "value": 12
+      },
+      "faults_caught": {
+        "unit": "count",
+        "value": 12,
+        "of": 12
+      },
+      "clean_copy_tests_failing": {
+        "unit": "count",
+        "value": 0,
+        "of": 163
+      }
+    },
+    "release_listing_search_attempts/memory": {
+      "approval_by_the_releaser_accepted": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "approval_digest_checked_for_form_only": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "approval_without_digest_accepted": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "approve_right_not_rechecked_at_commit": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "approved_release_does_not_replace_pending": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "approved_release_not_settled": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "comments_only_release_does_not_replace_pending": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "dry_run_release_is_made": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "first_release_taken_as_on_record": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "identical_pending_release_allowed": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "missing_documents_skipped_at_approval": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "missing_documents_skipped_at_release": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "outside_event_takes_a_persons_action": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "pending_ttl_read_as_milliseconds": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "release_check_not_made_again_at_approval_commit": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "release_check_not_made_again_at_release_commit": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "release_compatibility_check_skipped": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "release_rights_not_checked": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "releaser_right_to_release_not_rechecked": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "reload_runs_last_kept_version": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "rollback_by_hash_ignored": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "rules_changed_ignores_access_rules": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "rules_changed_ignores_attributes": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "rules_changed_ignores_create": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "rules_changed_ignores_default_access": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "rules_changed_ignores_guidance": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "rules_changed_ignores_initial": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 7,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts_names": {
+          "unit": "names",
+          "value": "card2_policy_analysis_individual; card5_policy_analysis_sensitive; card7_official_document; knowledge_asset; policy_analysis_other_unit_single; policy_analysis_team_single; regulation_single"
+        }
+      },
+      "rules_changed_ignores_transitions": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 7,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts_names": {
+          "unit": "names",
+          "value": "card2_policy_analysis_individual; card5_policy_analysis_sensitive; card7_official_document; knowledge_asset; policy_analysis_other_unit_single; policy_analysis_team_single; regulation_single"
+        }
+      },
+      "faults": {
+        "unit": "count",
+        "value": 28
+      },
+      "faults_caught": {
+        "unit": "count",
+        "value": 28,
+        "of": 28
+      },
+      "fault_workflow_cells_caught": {
+        "unit": "count",
+        "value": 222,
+        "of": 224
+      },
+      "clean_copy_disagreements": {
+        "unit": "count",
+        "value": 0,
+        "of": 31683
+      }
+    },
+    "release_listing_search_attempts/postgres": {
+      "approval_by_the_releaser_accepted": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "approval_digest_checked_for_form_only": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "approval_without_digest_accepted": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "approve_right_not_rechecked_at_commit": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "approved_release_does_not_replace_pending": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "approved_release_not_settled": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "comments_only_release_does_not_replace_pending": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "dry_run_release_is_made": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "first_release_taken_as_on_record": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "identical_pending_release_allowed": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "missing_documents_skipped_at_approval": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "missing_documents_skipped_at_release": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "outside_event_takes_a_persons_action": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "pending_ttl_read_as_milliseconds": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "release_check_not_made_again_at_approval_commit": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "release_check_not_made_again_at_release_commit": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "release_compatibility_check_skipped": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "release_rights_not_checked": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "releaser_right_to_release_not_rechecked": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "reload_runs_last_kept_version": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "rollback_by_hash_ignored": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "rules_changed_ignores_access_rules": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "rules_changed_ignores_attributes": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "rules_changed_ignores_create": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "rules_changed_ignores_default_access": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "rules_changed_ignores_guidance": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "rules_changed_ignores_initial": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 7,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts_names": {
+          "unit": "names",
+          "value": "card2_policy_analysis_individual; card5_policy_analysis_sensitive; card7_official_document; knowledge_asset; policy_analysis_other_unit_single; policy_analysis_team_single; regulation_single"
+        }
+      },
+      "rules_changed_ignores_transitions": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 7,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts_names": {
+          "unit": "names",
+          "value": "card2_policy_analysis_individual; card5_policy_analysis_sensitive; card7_official_document; knowledge_asset; policy_analysis_other_unit_single; policy_analysis_team_single; regulation_single"
+        }
+      },
+      "faults": {
+        "unit": "count",
+        "value": 28
+      },
+      "faults_caught": {
+        "unit": "count",
+        "value": 28,
+        "of": 28
+      },
+      "fault_workflow_cells_caught": {
+        "unit": "count",
+        "value": 222,
+        "of": 224
+      },
+      "clean_copy_disagreements": {
+        "unit": "count",
+        "value": 0,
+        "of": 31683
+      }
+    },
+    "release_listing_search_attempts/pool4": {
+      "approval_by_the_releaser_accepted": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "approval_digest_checked_for_form_only": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "approval_without_digest_accepted": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "approve_right_not_rechecked_at_commit": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "approved_release_does_not_replace_pending": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "approved_release_not_settled": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "comments_only_release_does_not_replace_pending": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "dry_run_release_is_made": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "first_release_taken_as_on_record": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "identical_pending_release_allowed": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "missing_documents_skipped_at_approval": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "missing_documents_skipped_at_release": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "outside_event_takes_a_persons_action": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "pending_ttl_read_as_milliseconds": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "release_check_not_made_again_at_approval_commit": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "release_check_not_made_again_at_release_commit": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "release_compatibility_check_skipped": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "release_rights_not_checked": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "releaser_right_to_release_not_rechecked": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "reload_runs_last_kept_version": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "rollback_by_hash_ignored": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "rules_changed_ignores_access_rules": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "rules_changed_ignores_attributes": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "rules_changed_ignores_create": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "rules_changed_ignores_default_access": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "rules_changed_ignores_guidance": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "rules_changed_ignores_initial": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 7,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts_names": {
+          "unit": "names",
+          "value": "card2_policy_analysis_individual; card5_policy_analysis_sensitive; card7_official_document; knowledge_asset; policy_analysis_other_unit_single; policy_analysis_team_single; regulation_single"
+        }
+      },
+      "rules_changed_ignores_transitions": {
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 7,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts_names": {
+          "unit": "names",
+          "value": "card2_policy_analysis_individual; card5_policy_analysis_sensitive; card7_official_document; knowledge_asset; policy_analysis_other_unit_single; policy_analysis_team_single; regulation_single"
+        }
+      },
+      "faults": {
+        "unit": "count",
+        "value": 28
+      },
+      "faults_caught": {
+        "unit": "count",
+        "value": 28,
+        "of": 28
+      },
+      "fault_workflow_cells_caught": {
+        "unit": "count",
+        "value": 222,
+        "of": 224
+      },
+      "clean_copy_disagreements": {
+        "unit": "count",
+        "value": 0,
+        "of": 31683
+      }
+    },
+    "http_host": {
+      "m1": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 19
+        },
+        "workflows_caught_by_replay": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_where_replay_does_not_apply": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "m2": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 10
+        },
+        "workflows_caught_by_replay": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "workflows_caught_by_replay_names": {
+          "unit": "names",
+          "value": "knowledge_asset"
+        },
+        "workflows_where_replay_does_not_apply": {
+          "unit": "count",
+          "value": 7,
+          "of": 8
+        }
+      },
+      "m3": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 20
+        },
+        "workflows_caught_by_replay": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_where_replay_does_not_apply": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "m4": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 18
+        },
+        "workflows_caught_by_replay": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_where_replay_does_not_apply": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "m5": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 4
+        },
+        "workflows_caught_by_replay": {
+          "unit": "count",
+          "value": 2,
+          "of": 2
+        },
+        "workflows_caught_by_replay_names": {
+          "unit": "names",
+          "value": "card1_policy_analysis_simple; knowledge_asset"
+        },
+        "workflows_where_replay_does_not_apply": {
+          "unit": "count",
+          "value": 6,
+          "of": 8
+        }
+      },
+      "m6": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 8
+        },
+        "workflows_caught_by_replay": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_where_replay_does_not_apply": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "m7": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 12
+        },
+        "workflows_caught_by_replay": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_where_replay_does_not_apply": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "m8": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 230
+        },
+        "workflows_caught_by_replay": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_where_replay_does_not_apply": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "m9": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 2
+        },
+        "workflows_where_replay_does_not_apply": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "m10": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 2
+        },
+        "workflows_where_replay_does_not_apply": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "m11": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 4
+        },
+        "workflows_where_replay_does_not_apply": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "m12": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 4
+        },
+        "workflows_where_replay_does_not_apply": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "m14": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 1
+        },
+        "workflows_where_replay_does_not_apply": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "m15": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 1
+        },
+        "workflows_where_replay_does_not_apply": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "m17": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 4
+        },
+        "workflows_where_replay_does_not_apply": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "m18": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 2
+        },
+        "workflows_where_replay_does_not_apply": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "m19": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 1
+        },
+        "workflows_where_replay_does_not_apply": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "m20": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 2
+        },
+        "workflows_where_replay_does_not_apply": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "m23": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 9
+        },
+        "workflows_where_replay_does_not_apply": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "m24": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 1
+        },
+        "workflows_where_replay_does_not_apply": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "m26": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 1
+        },
+        "workflows_where_replay_does_not_apply": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "m27": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 2
+        },
+        "workflows_where_replay_does_not_apply": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "m29": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 1
+        },
+        "workflows_where_replay_does_not_apply": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "m30": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 1
+        },
+        "workflows_where_replay_does_not_apply": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "m31": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 1
+        },
+        "workflows_where_replay_does_not_apply": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "m32": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 3
+        },
+        "workflows_where_replay_does_not_apply": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "m34": {
+        "caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "tests_failing": {
+          "unit": "count",
+          "value": 1
+        },
+        "workflows_caught_by_replay": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "workflows_caught_by_replay_names": {
+          "unit": "names",
+          "value": "knowledge_asset"
+        },
+        "workflows_where_replay_does_not_apply": {
+          "unit": "count",
+          "value": 7,
+          "of": 8
+        }
+      },
+      "faults": {
+        "unit": "count",
+        "value": 27
+      },
+      "faults_caught": {
+        "unit": "count",
+        "value": 27,
+        "of": 27
+      },
+      "control_runs_with_a_failing_test": {
+        "unit": "count",
+        "value": 0,
+        "of": 7
+      },
+      "control_replay_disagreements": {
+        "unit": "count",
+        "value": 0
+      }
+    },
+    "release_listing_search": {
+      "one_vote_per_round_not_enforced": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 2,
+          "of": 8
+        },
+        "workflows_caught_names": {
+          "unit": "names",
+          "value": "card7_official_document; knowledge_asset"
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 2,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_units_asked": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_visible_oracle": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_round_moves": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "signature_not_bound_to_the_digest": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 1,
+          "of": 8
+        },
+        "workflows_caught_names": {
+          "unit": "names",
+          "value": "card7_official_document"
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 1,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_units_asked": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_visible_oracle": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_round_moves": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "search_asks_every_unit": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_units_asked": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_visible_oracle": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_round_moves": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "planned_default_deny_ignored": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 7,
+          "of": 8
+        },
+        "workflows_caught_names": {
+          "unit": "names",
+          "value": "card1_policy_analysis_simple; card2_policy_analysis_individual; card5_policy_analysis_sensitive; card7_official_document; policy_analysis_other_unit_single; policy_analysis_team_single; regulation_single"
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 7,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 7,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_units_asked": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_visible_oracle": {
+          "unit": "count",
+          "value": 7,
+          "of": 8
+        },
+        "workflows_caught_by_round_moves": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "planned_cache_ignores_state": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 1,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_units_asked": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_visible_oracle": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_round_moves": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "approval_by_the_releaser_accepted": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_units_asked": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_visible_oracle": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_round_moves": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "approval_digest_checked_for_form_only": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_units_asked": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_visible_oracle": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_round_moves": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "approval_without_digest_accepted": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_units_asked": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_visible_oracle": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_round_moves": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "approve_right_not_rechecked_at_commit": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_units_asked": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_visible_oracle": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_round_moves": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "approved_release_does_not_replace_pending": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_units_asked": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_visible_oracle": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_round_moves": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "approved_release_not_settled": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_units_asked": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_visible_oracle": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_round_moves": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "comments_only_release_does_not_replace_pending": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_units_asked": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_visible_oracle": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_round_moves": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "dry_run_release_is_made": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_units_asked": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_visible_oracle": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_round_moves": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "first_release_taken_as_on_record": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_units_asked": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_visible_oracle": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_round_moves": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "identical_pending_release_allowed": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_units_asked": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_visible_oracle": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_round_moves": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "missing_documents_skipped_at_approval": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_units_asked": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_visible_oracle": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_round_moves": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "missing_documents_skipped_at_release": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_units_asked": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_visible_oracle": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_round_moves": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "outside_event_takes_a_persons_action": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_units_asked": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_visible_oracle": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_round_moves": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "pending_ttl_read_as_milliseconds": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_units_asked": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_visible_oracle": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_round_moves": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "release_check_not_made_again_at_approval_commit": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_units_asked": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_visible_oracle": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_round_moves": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "release_check_not_made_again_at_release_commit": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_units_asked": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_visible_oracle": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_round_moves": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "release_compatibility_check_skipped": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_units_asked": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_visible_oracle": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_round_moves": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "release_rights_not_checked": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_units_asked": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_visible_oracle": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_round_moves": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "releaser_right_to_release_not_rechecked": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_units_asked": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_visible_oracle": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_round_moves": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "reload_runs_last_kept_version": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_units_asked": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_visible_oracle": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_round_moves": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "rollback_by_hash_ignored": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_units_asked": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_visible_oracle": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_round_moves": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "rules_changed_ignores_access_rules": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_units_asked": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_visible_oracle": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_round_moves": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "rules_changed_ignores_attributes": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_units_asked": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_visible_oracle": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_round_moves": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "rules_changed_ignores_create": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_units_asked": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_visible_oracle": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_round_moves": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "rules_changed_ignores_default_access": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_units_asked": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_visible_oracle": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_round_moves": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "rules_changed_ignores_guidance": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_units_asked": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_visible_oracle": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_round_moves": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "rules_changed_ignores_initial": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 7,
+          "of": 8
+        },
+        "workflows_caught_names": {
+          "unit": "names",
+          "value": "card2_policy_analysis_individual; card5_policy_analysis_sensitive; card7_official_document; knowledge_asset; policy_analysis_other_unit_single; policy_analysis_team_single; regulation_single"
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 7,
+          "of": 8
+        },
+        "workflows_caught_by_units_asked": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_visible_oracle": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_round_moves": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "rules_changed_ignores_transitions": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 7,
+          "of": 8
+        },
+        "workflows_caught_names": {
+          "unit": "names",
+          "value": "card2_policy_analysis_individual; card5_policy_analysis_sensitive; card7_official_document; knowledge_asset; policy_analysis_other_unit_single; policy_analysis_team_single; regulation_single"
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 7,
+          "of": 8
+        },
+        "workflows_caught_by_units_asked": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_visible_oracle": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_round_moves": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "postgres_keyword_statistics_count_hidden_passages": {
+        "workflows_caught": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_grid": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_release_check": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_P7b": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "workflows_caught_by_release_attempts": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_units_asked": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_visible_oracle": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "workflows_caught_by_round_moves": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "faults": {
+        "unit": "count",
+        "value": 34
+      },
+      "faults_caught": {
+        "unit": "count",
+        "value": 34,
+        "of": 34
+      },
+      "fault_workflow_cells_caught": {
+        "unit": "count",
+        "value": 256,
+        "of": 272
+      },
+      "clean_copy_workflows_with_a_difference": {
+        "unit": "count",
+        "value": 0,
+        "of": 8
+      }
+    },
+    "engine_faults": {
+      "faults": {
+        "unit": "count",
+        "value": 66
+      },
+      "faults_caught": {
+        "unit": "count",
+        "value": 66,
+        "of": 66
+      },
+      "lists": {
+        "unit": "names",
+        "value": "workflow_decisions; release_listing_search; approval_and_specification; pool_enforcement_terms_service_auth"
+      }
+    }
+  }
+}

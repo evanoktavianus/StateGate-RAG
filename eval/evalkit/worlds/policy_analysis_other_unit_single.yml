@@ -1,3 +1,22 @@
 workflow: policy_analysis_other_unit_single
 scenario: scenarios/policy_analysis_other_unit_single.yml
-document: { id: d, owner: an, creator: lead, assign: { team: [an] }, attrs: { group: [g1, g2], requesting_unit: [REQ, OTHERREQ] } }
+document: { id: d, owner: an, creator: lead, assign: { team: [an] }, attrs: { group: [g1, g2, none], requesting_unit: [REQ, OTHERREQ] } }
+
+coverage:
+  people: { au: { org: O1, unit: U1 } }
+  variants:
+    author_apart: { owner: au, assign: { team: [an] } }
+    added_checks:                                            # a creation the original refuses: a team member of another unit
+      in_blind_sample: false
+      checks:
+        - { create: member_of_other_unit, by: lead, assign: { team: [z_same_org_other_unit] } }
+  moves:
+    - { name: member_leaves,         person: an,                          unit: ZU }
+    - { name: leader_leaves,         person: lead,                        unit: ZU }
+    - { name: leader_arrives,        person: z_pos_leadership_other_unit, unit: U1 }
+    - { name: promoted,              person: staff,                       positions: [group_head], groups: [g1] }
+    - { name: group_head_demoted,    person: gh,                          positions: [] }
+    - { name: requester_arrives,     person: req2,                        unit: REQ }     # a person of another requesting unit moves into the requesting unit
+    - { name: requester_leaves,      person: req,                         unit: OTHERREQ }
+    - { name: member_leaves_apart,   person: an,                          unit: ZU, variant: author_apart }
+    - { name: author_leaves_apart,   person: au,                          unit: ZU, variant: author_apart }

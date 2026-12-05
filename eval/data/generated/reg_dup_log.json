@@ -1,0 +1,41 @@
+{
+ "scales": {
+  "strong_scale": 0.35,
+  "medium_scale": 1.5,
+  "drop_every": 8
+ },
+ "build_log": {
+  "medium": 23593,
+  "strong": 2380,
+  "no_master": 191,
+  "collision_altered": 13991,
+  "collision_withheld": 2191,
+  "embedded_passages": 23782
+ },
+ "gate": {
+  "regulations_gated": 2623,
+  "failures_after": {
+   "sentence share with the seed above the corpus regulation sibling maximum": 75,
+   "0.750 of its passages at >= 0.95 to another regulation (corpus per-regulation p99 0.467)": 2,
+   "0.600 of its passages at >= 0.95 to another regulation (corpus per-regulation p99 0.467)": 3,
+   "0.867 of its passages at >= 0.95 to another regulation (corpus per-regulation p99 0.467)": 1,
+   "passage cosine to the seed above the corpus regulation sibling maximum": 3,
+   "identical text with another regulation": 6,
+   "0.810 of its passages at >= 0.95 to another regulation (corpus per-regulation p99 0.467)": 1,
+   "0.778 of its passages at >= 0.95 to another regulation (corpus per-regulation p99 0.467)": 3,
+   "0.933 of its passages at >= 0.95 to another regulation (corpus per-regulation p99 0.467)": 2,
+   "0.818 of its passages at >= 0.95 to another regulation (corpus per-regulation p99 0.467)": 1,
+   "1.000 of its passages at >= 0.95 to another regulation (corpus per-regulation p99 0.467)": 3,
+   "0.643 of its passages at >= 0.95 to another regulation (corpus per-regulation p99 0.467)": 1,
+   "0.800 of its passages at >= 0.95 to another regulation (corpus per-regulation p99 0.467)": 2,
+   "0.667 of its passages at >= 0.95 to another regulation (corpus per-regulation p99 0.467)": 1,
+   "0.625 of its passages at >= 0.95 to another regulation (corpus per-regulation p99 0.467)": 2,
+   "0.556 of its passages at >= 0.95 to another regulation (corpus per-regulation p99 0.467)": 1,
+   "0.606 of its passages at >= 0.95 to another regulation (corpus per-regulation p99 0.467)": 1,
+   "0.875 of its passages at >= 0.95 to another regulation (corpus per-regulation p99 0.467)": 1,
+   "0.471 of its passages at >= 0.95 to another regulation (corpus per-regulation p99 0.467)": 1
+  },
+  "passages_reverted": 626
+ },
+ "changed_passages": 23156
+}

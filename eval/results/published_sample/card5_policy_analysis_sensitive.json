@@ -1,0 +1,368 @@
+{
+ "workflow": "card5_policy_analysis_sensitive",
+ "seed": 1,
+ "limit": 60,
+ "population": 261,
+ "records": [
+  {
+   "op": "change_version",
+   "desc": "group_head_review.access[1]: find {\"from\": \"group_head_review\"} -> {\"from\": \"decision_taken\"}",
+   "hash": "4b861fa3fedec55d",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "group_head_review.access[0]: serve {\"from\": \"group_head_review\"} -> {\"from\": \"decision_taken\"}",
+   "hash": "e5dd2df9f97392ef",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "submitted.access[2]: serve {\"from\": \"submitted\"} -> {\"from\": \"released_to_unit\"}",
+   "hash": "b809b066f95631fb",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "group_head_review.access[1]: find {\"from\": \"group_head_review\"} -> \"latest\"",
+   "hash": "9e3e1290bfce2a56",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "released_to_unit.access[1]: find {\"from\": \"released_to_unit\"} -> \"latest\"",
+   "hash": "3a25e209b9f907d2",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "decision_taken.access[2]: serve {\"from\": \"decision_taken\"} -> \"nothing\"",
+   "hash": "51972e2f387821c6",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "submitted.access[1]: find {\"from\": \"submitted\"} -> {\"from\": \"group_head_review\"}",
+   "hash": "1efdb239746a2f9a",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "submitted.access[2]: serve {\"from\": \"submitted\"} -> \"latest\"",
+   "hash": "396704669c5d5cc8",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "decision_taken.access[0]: find {\"from\": \"decision_taken\"} -> {\"from\": \"released_to_unit\"}",
+   "hash": "821c45ab8a8115e0",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "submitted.access[1]: serve {\"from\": \"submitted\"} -> \"latest\"",
+   "hash": "a7a6dff360b82c15",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "decision_taken.access[2]: serve {\"from\": \"decision_taken\"} -> {\"from\": \"submitted\"}",
+   "hash": "cd65248a32017ef6",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "group_head_review.access[1]: serve {\"from\": \"group_head_review\"} -> {\"from\": \"working_document\"}",
+   "hash": "ceef7d33f4575559",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "group_head_review.access[0]: serve {\"from\": \"group_head_review\"} -> \"latest\"",
+   "hash": "b1f5789da9cabd9e",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "submitted.access[2]: serve {\"from\": \"submitted\"} -> {\"from\": \"working_document\"}",
+   "hash": "9f70505e260eb112",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "working_document.access[0]: serve \"latest\" -> {\"from\": \"submitted\"}",
+   "hash": "bb68f09abb1f4f2f",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "released_to_unit.access[0]: find {\"from\": \"released_to_unit\"} -> \"latest\"",
+   "hash": "088723bb0f4caf3b",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "decision_taken.access[2]: find {\"from\": \"decision_taken\"} -> {\"from\": \"submitted\"}",
+   "hash": "69aa23724fd6f70a",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "submitted.access[1]: serve {\"from\": \"submitted\"} -> \"nothing\"",
+   "hash": "0a943c9abe412d7a",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "submitted.access[1]: find {\"from\": \"submitted\"} -> \"nothing\"",
+   "hash": "e9d1d22caff7df29",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "decision_taken.access[0]: serve {\"from\": \"decision_taken\"} -> {\"from\": \"released_to_unit\"}",
+   "hash": "768f1b6ac8c6414e",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "released_to_unit.access[1]: find {\"from\": \"released_to_unit\"} -> \"nothing\"",
+   "hash": "6e40289ee8c52a78",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "decision_taken.access[2]: serve {\"from\": \"decision_taken\"} -> {\"from\": \"working_document\"}",
+   "hash": "faa45a49ad63c355",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "working_document.access[0]: serve \"latest\" -> \"nothing\"",
+   "hash": "cebfbdf9f77fd200",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "decision_taken.access[1]: serve {\"from\": \"decision_taken\"} -> {\"from\": \"released_to_unit\"}",
+   "hash": "1713a8fcd4faa47a",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "released_to_unit.access[1]: serve {\"from\": \"released_to_unit\"} -> {\"from\": \"decision_taken\"}",
+   "hash": "67e5d924d309e10e",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "released_to_unit.access[1]: find {\"from\": \"released_to_unit\"} -> {\"from\": \"decision_taken\"}",
+   "hash": "f6fd1598e4d83821",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "decision_taken.access[1]: find {\"from\": \"decision_taken\"} -> {\"from\": \"working_document\"}",
+   "hash": "46942fcfe546b8b1",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "decision_taken.access[2]: find {\"from\": \"decision_taken\"} -> \"latest\"",
+   "hash": "7263132e73b06d1a",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "group_head_review.access[1]: serve {\"from\": \"group_head_review\"} -> {\"from\": \"released_to_unit\"}",
+   "hash": "9cdc3fe3341fb060",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "decision_taken.access[0]: serve {\"from\": \"decision_taken\"} -> {\"from\": \"group_head_review\"}",
+   "hash": "21a9f92464839348",
+   "status": "survived"
+  },
+  {
+   "op": "change_version",
+   "desc": "group_head_review.access[0]: serve {\"from\": \"group_head_review\"} -> \"nothing\"",
+   "hash": "cca88ee0287e1835",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "submitted.access[0]: serve {\"from\": \"submitted\"} -> {\"from\": \"decision_taken\"}",
+   "hash": "f867e13ffd1012f1",
+   "status": "killed"
+  },
+  {
+   "op": "change_version",
+   "desc": "released_to_unit.access[0]: find {\"from\": \"released_to_unit\"} -> {\"from\": \"group_head_review\"}",
+   "hash": "32a18f9632f03764",
+   "status": "survived"
+  },
+  {
+   "op": "default_flip",
+   "desc": "default_access",
+   "hash": "680e25edcfdd9ed4",
+   "status": "killed"
+  },
+  {
+   "op": "drop_rule",
+   "desc": "working_document.access[0]: delete",
+   "hash": "3b768793028b2894",
+   "status": "killed"
+  },
+  {
+   "op": "drop_rule",
+   "desc": "decision_taken.access[2]: delete",
+   "hash": "22db40c9f111563a",
+   "status": "killed"
+  },
+  {
+   "op": "drop_rule",
+   "desc": "released_to_unit.access[1]: delete",
+   "hash": "5f8c549fd2b80fd7",
+   "status": "killed"
+  },
+  {
+   "op": "reorder_rules",
+   "desc": "decision_taken.access: swap 0 and 1",
+   "hash": "f7e843b300cfd12b",
+   "status": "survived"
+  },
+  {
+   "op": "swap",
+   "desc": "decision_taken.access[2]: position filing -> group_head",
+   "hash": "e8d10a7deb83538f",
+   "status": "killed"
+  },
+  {
+   "op": "swap",
+   "desc": "submitted.access[1]: position group_head -> leadership",
+   "hash": "9bc7ce6210830045",
+   "status": "killed"
+  },
+  {
+   "op": "swap",
+   "desc": "submitted.access[2]: unit -> organization",
+   "hash": "1ad8a5b18858bcbb",
+   "status": "killed"
+  },
+  {
+   "op": "transition_guard",
+   "desc": "working_document.on.upload: remove by",
+   "hash": "276587ea0fcf01cf",
+   "status": "killed"
+  },
+  {
+   "op": "transition_guard",
+   "desc": "submitted.on.decide: widen by to anyone",
+   "hash": "a7689f997270ba0f",
+   "status": "killed"
+  },
+  {
+   "op": "transition_guard",
+   "desc": "group_head_review.on.request_revision: widen by to anyone",
+   "hash": "5b23af251f855242",
+   "status": "killed"
+  },
+  {
+   "op": "transition_guard",
+   "desc": "submitted.on.return: narrow by to author",
+   "hash": "628422d00780727b",
+   "status": "killed"
+  },
+  {
+   "op": "transition_guard",
+   "desc": "submitted.on.decide: remove by",
+   "hash": "bf40ef5370821d3b",
+   "status": "killed"
+  },
+  {
+   "op": "upload",
+   "desc": "released_to_unit: add upload",
+   "hash": "189e93e141ba8e28",
+   "status": "killed"
+  },
+  {
+   "op": "widen_who",
+   "desc": "submitted.access[0]: add unit",
+   "hash": "98b1ec9678f382c3",
+   "status": "killed"
+  },
+  {
+   "op": "widen_who",
+   "desc": "submitted.access[2]: add unit",
+   "hash": "aace7bc4619395fc",
+   "status": "killed"
+  },
+  {
+   "op": "widen_who",
+   "desc": "released_to_unit.access[1]: add organization",
+   "hash": "fc0c62fd239acc05",
+   "status": "killed"
+  },
+  {
+   "op": "widen_who",
+   "desc": "released_to_unit.access[1]: add public",
+   "hash": "8eed78f83e0acfa8",
+   "status": "killed"
+  },
+  {
+   "op": "widen_who",
+   "desc": "decision_taken.access[1]: add everyone",
+   "hash": "b96a7c0cc2c28614",
+   "status": "killed"
+  },
+  {
+   "op": "widen_who",
+   "desc": "submitted.access[1]: add unit",
+   "hash": "a2314eb706806603",
+   "status": "killed"
+  },
+  {
+   "op": "widen_who",
+   "desc": "working_document.access[0]: add everyone",
+   "hash": "ca24d5c13d2ec246",
+   "status": "killed"
+  },
+  {
+   "op": "widen_who",
+   "desc": "decision_taken.access[0]: add unit",
+   "hash": "c2f236ad481d843e",
+   "status": "killed"
+  },
+  {
+   "op": "widen_who",
+   "desc": "group_head_review.access[0]: add unit",
+   "hash": "f8fe8da18b833266",
+   "status": "killed"
+  },
+  {
+   "op": "widen_who",
+   "desc": "group_head_review.access[1]: add organization",
+   "hash": "480ff616e1e723d9",
+   "status": "killed"
+  },
+  {
+   "op": "widen_who",
+   "desc": "released_to_unit.access[0]: add everyone",
+   "hash": "0053a11439a88873",
+   "status": "killed"
+  },
+  {
+   "op": "wrong_target",
+   "desc": "group_head_review.on.request_revision: to working_document -> submitted",
+   "hash": "9d2f98ea50d6746b",
+   "status": "killed"
+  },
+  {
+   "op": "wrong_target",
+   "desc": "submitted.on.return: to working_document -> submitted",
+   "hash": "1bad0eed068e1195",
+   "status": "killed"
+  }
+ ]
+}

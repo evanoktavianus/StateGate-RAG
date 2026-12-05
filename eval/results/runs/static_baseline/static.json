@@ -1,233 +1,907 @@
 {
  "workflows": {
   "card1_policy_analysis_simple": {
-   "read_requests": 630,
+   "read_requests": 742,
    "classes": 7,
    "stategate": {
-    "requests": 630,
+    "requests": 742,
     "wrongful_allow": 0,
     "wrongful_denial": 0,
     "wrong_version": 0,
     "failed_requests": 0
    },
    "permissive": {
-    "requests": 630,
-    "wrongful_allow": 120,
+    "requests": 742,
+    "wrongful_allow": 144,
     "wrongful_denial": 0,
     "wrong_version": 0,
-    "failed_requests": 120,
+    "failed_requests": 144,
     "classes_allowed": 3
    },
    "restrictive": {
-    "requests": 630,
+    "requests": 742,
     "wrongful_allow": 0,
-    "wrongful_denial": 40,
+    "wrongful_denial": 48,
     "wrong_version": 0,
-    "failed_requests": 40,
+    "failed_requests": 48,
     "classes_allowed": 1
    },
-   "best static": {
-    "requests": 630,
+   "best state-blind (allow or deny only)": {
+    "requests": 742,
     "wrongful_allow": 0,
-    "wrongful_denial": 40,
+    "wrongful_denial": 48,
     "wrong_version": 0,
-    "failed_requests": 40,
+    "failed_requests": 48,
     "classes_allowed": 1
    },
+   "best state-blind": {
+    "requests": 742,
+    "wrongful_allow": 0,
+    "wrongful_denial": 48,
+    "wrong_version": 0,
+    "failed_requests": 48,
+    "classes_allowed": 1
+   },
+   "best_state_blind_choices": {
+    "author same-org owning-unit no-role": {
+     "outcome": "newest",
+     "failed_requests": 0,
+     "requests": 106,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org owning-unit no-role": {
+     "outcome": "refuse",
+     "failed_requests": 24,
+     "requests": 106,
+     "allow_or_deny_failed_requests": 24
+    },
+    "same-org other-unit no-role": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 106,
+     "allow_or_deny_failed_requests": 0
+    },
+    "no-org no-unit no-role": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 106,
+     "allow_or_deny_failed_requests": 0
+    },
+    "other-org other-unit no-role": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 106,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org owning-unit role:contributor": {
+     "outcome": "refuse",
+     "failed_requests": 24,
+     "requests": 106,
+     "allow_or_deny_failed_requests": 24
+    },
+    "same-org other-unit role:viewer": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 106,
+     "allow_or_deny_failed_requests": 0
+    }
+   },
+   "best_state_blind_choice_counts": {
+    "newest": 1,
+    "refuse": 6
+   },
+   "classes_better_than_allow_or_deny": {},
    "classes_whose_access_changes": 2,
    "classes_whose_access_or_version_changes": 3,
    "share_changes": 0.286,
    "share_changes_access_or_version": 0.429
   },
   "card2_policy_analysis_individual": {
-   "read_requests": 6880,
+   "read_requests": 10020,
    "classes": 17,
    "stategate": {
-    "requests": 6880,
+    "requests": 10020,
     "wrongful_allow": 0,
     "wrongful_denial": 0,
     "wrong_version": 0,
     "failed_requests": 0
    },
    "permissive": {
-    "requests": 6880,
-    "wrongful_allow": 1150,
+    "requests": 10020,
+    "wrongful_allow": 1656,
     "wrongful_denial": 0,
     "wrong_version": 0,
-    "failed_requests": 1150,
+    "failed_requests": 1656,
     "classes_allowed": 6
    },
    "restrictive": {
-    "requests": 6880,
+    "requests": 10020,
     "wrongful_allow": 0,
-    "wrongful_denial": 450,
+    "wrongful_denial": 624,
     "wrong_version": 0,
-    "failed_requests": 450,
+    "failed_requests": 624,
     "classes_allowed": 2
    },
-   "best static": {
-    "requests": 6880,
-    "wrongful_allow": 170,
-    "wrongful_denial": 220,
+   "best state-blind (allow or deny only)": {
+    "requests": 10020,
+    "wrongful_allow": 204,
+    "wrongful_denial": 348,
     "wrong_version": 0,
-    "failed_requests": 390,
+    "failed_requests": 552,
     "classes_allowed": 3
    },
+   "best state-blind": {
+    "requests": 10020,
+    "wrongful_allow": 204,
+    "wrongful_denial": 348,
+    "wrong_version": 0,
+    "failed_requests": 552,
+    "classes_allowed": 3
+   },
+   "best_state_blind_choices": {
+    "same-org owning-unit no-role pos:leadership same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 204,
+     "requests": 634,
+     "allow_or_deny_failed_requests": 204
+    },
+    "author same-org owning-unit no-role assigned:analyst same[group=group]:yes": {
+     "outcome": "newest",
+     "failed_requests": 0,
+     "requests": 462,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org owning-unit no-role pos:group_head same[group=group]:yes": {
+     "outcome": "newest",
+     "failed_requests": 204,
+     "requests": 510,
+     "allow_or_deny_failed_requests": 204
+    },
+    "same-org owning-unit no-role pos:group_head same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 634,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org owning-unit no-role pos:filing same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 72,
+     "requests": 634,
+     "allow_or_deny_failed_requests": 72
+    },
+    "same-org owning-unit no-role same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 634,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org other-unit no-role same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 634,
+     "allow_or_deny_failed_requests": 0
+    },
+    "other-org other-unit no-role same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 634,
+     "allow_or_deny_failed_requests": 0
+    },
+    "no-org no-unit no-role same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 634,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org owning-unit role:contributor same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 634,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org other-unit role:viewer same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 634,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org other-unit no-role pos:filing same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 634,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org other-unit no-role pos:group_head same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 634,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org other-unit no-role pos:leadership same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 634,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org other-unit no-role group:group same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 634,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org owning-unit role:viewer pos:filing same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 72,
+     "requests": 634,
+     "allow_or_deny_failed_requests": 72
+    },
+    "author same-org owning-unit no-role assigned:analyst same[group=group]:no": {
+     "outcome": "newest",
+     "failed_requests": 0,
+     "requests": 172,
+     "allow_or_deny_failed_requests": 0
+    }
+   },
+   "best_state_blind_choice_counts": {
+    "newest": 3,
+    "refuse": 14
+   },
+   "classes_better_than_allow_or_deny": {},
    "classes_whose_access_changes": 4,
-   "classes_whose_access_or_version_changes": 5,
+   "classes_whose_access_or_version_changes": 6,
    "share_changes": 0.235,
-   "share_changes_access_or_version": 0.294
+   "share_changes_access_or_version": 0.353
   },
   "policy_analysis_team_single": {
-   "read_requests": 7310,
+   "read_requests": 10654,
    "classes": 19,
    "stategate": {
-    "requests": 7310,
+    "requests": 10654,
     "wrongful_allow": 0,
     "wrongful_denial": 0,
     "wrong_version": 0,
     "failed_requests": 0
    },
    "permissive": {
-    "requests": 7310,
-    "wrongful_allow": 1150,
+    "requests": 10654,
+    "wrongful_allow": 1656,
     "wrongful_denial": 0,
     "wrong_version": 0,
-    "failed_requests": 1150,
+    "failed_requests": 1656,
     "classes_allowed": 8
    },
    "restrictive": {
-    "requests": 7310,
+    "requests": 10654,
     "wrongful_allow": 0,
-    "wrongful_denial": 450,
+    "wrongful_denial": 624,
     "wrong_version": 0,
-    "failed_requests": 450,
+    "failed_requests": 624,
     "classes_allowed": 4
    },
-   "best static": {
-    "requests": 7310,
-    "wrongful_allow": 170,
-    "wrongful_denial": 220,
+   "best state-blind (allow or deny only)": {
+    "requests": 10654,
+    "wrongful_allow": 204,
+    "wrongful_denial": 348,
     "wrong_version": 0,
-    "failed_requests": 390,
+    "failed_requests": 552,
     "classes_allowed": 5
    },
+   "best state-blind": {
+    "requests": 10654,
+    "wrongful_allow": 204,
+    "wrongful_denial": 348,
+    "wrong_version": 0,
+    "failed_requests": 552,
+    "classes_allowed": 5
+   },
+   "best_state_blind_choices": {
+    "same-org owning-unit no-role pos:leadership same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 204,
+     "requests": 634,
+     "allow_or_deny_failed_requests": 204
+    },
+    "author same-org owning-unit no-role assigned:chair same[group=group]:yes": {
+     "outcome": "newest",
+     "failed_requests": 0,
+     "requests": 462,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org owning-unit no-role assigned:team same[group=group]:yes": {
+     "outcome": "newest",
+     "failed_requests": 0,
+     "requests": 462,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org owning-unit no-role pos:group_head same[group=group]:yes": {
+     "outcome": "newest",
+     "failed_requests": 204,
+     "requests": 510,
+     "allow_or_deny_failed_requests": 204
+    },
+    "same-org owning-unit no-role pos:filing same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 72,
+     "requests": 634,
+     "allow_or_deny_failed_requests": 72
+    },
+    "same-org owning-unit no-role same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 634,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org other-unit no-role same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 634,
+     "allow_or_deny_failed_requests": 0
+    },
+    "other-org other-unit no-role same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 634,
+     "allow_or_deny_failed_requests": 0
+    },
+    "no-org no-unit no-role same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 634,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org owning-unit role:contributor same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 634,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org other-unit role:viewer same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 634,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org other-unit no-role pos:filing same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 634,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org owning-unit no-role pos:group_head same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 634,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org other-unit no-role pos:group_head same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 634,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org other-unit no-role pos:leadership same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 634,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org other-unit no-role group:group same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 634,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org owning-unit role:viewer pos:filing same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 72,
+     "requests": 634,
+     "allow_or_deny_failed_requests": 72
+    },
+    "author same-org owning-unit no-role assigned:chair same[group=group]:no": {
+     "outcome": "newest",
+     "failed_requests": 0,
+     "requests": 172,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org owning-unit no-role assigned:team same[group=group]:no": {
+     "outcome": "newest",
+     "failed_requests": 0,
+     "requests": 172,
+     "allow_or_deny_failed_requests": 0
+    }
+   },
+   "best_state_blind_choice_counts": {
+    "newest": 5,
+    "refuse": 14
+   },
+   "classes_better_than_allow_or_deny": {},
    "classes_whose_access_changes": 4,
-   "classes_whose_access_or_version_changes": 6,
+   "classes_whose_access_or_version_changes": 8,
    "share_changes": 0.211,
-   "share_changes_access_or_version": 0.316
+   "share_changes_access_or_version": 0.421
   },
   "policy_analysis_other_unit_single": {
-   "read_requests": 9112,
-   "classes": 18,
+   "read_requests": 13760,
+   "classes": 20,
    "stategate": {
-    "requests": 9112,
+    "requests": 13760,
     "wrongful_allow": 0,
     "wrongful_denial": 0,
     "wrong_version": 0,
     "failed_requests": 0
    },
    "permissive": {
-    "requests": 9112,
-    "wrongful_allow": 1680,
+    "requests": 13760,
+    "wrongful_allow": 2364,
     "wrongful_denial": 0,
     "wrong_version": 0,
-    "failed_requests": 1680,
+    "failed_requests": 2364,
     "classes_allowed": 7
    },
    "restrictive": {
-    "requests": 9112,
+    "requests": 13760,
     "wrongful_allow": 0,
-    "wrongful_denial": 820,
+    "wrongful_denial": 1104,
     "wrong_version": 0,
-    "failed_requests": 820,
+    "failed_requests": 1104,
     "classes_allowed": 2
    },
-   "best static": {
-    "requests": 9112,
-    "wrongful_allow": 180,
-    "wrongful_denial": 500,
+   "best state-blind (allow or deny only)": {
+    "requests": 13760,
+    "wrongful_allow": 216,
+    "wrongful_denial": 720,
     "wrong_version": 0,
-    "failed_requests": 680,
+    "failed_requests": 936,
     "classes_allowed": 3
    },
+   "best state-blind": {
+    "requests": 13760,
+    "wrongful_allow": 322,
+    "wrongful_denial": 600,
+    "wrong_version": 0,
+    "failed_requests": 922,
+    "classes_allowed": 4
+   },
+   "best_state_blind_choices": {
+    "same-org owning-unit no-role pos:leadership same[group=group]:no same[unit=requesting_unit]:no": {
+     "outcome": "version 2",
+     "failed_requests": 298,
+     "requests": 772,
+     "allow_or_deny_failed_requests": 312
+    },
+    "author same-org owning-unit no-role assigned:team same[group=group]:yes same[unit=requesting_unit]:no": {
+     "outcome": "newest",
+     "failed_requests": 0,
+     "requests": 576,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org owning-unit no-role pos:group_head same[group=group]:yes same[unit=requesting_unit]:no": {
+     "outcome": "newest",
+     "failed_requests": 216,
+     "requests": 636,
+     "allow_or_deny_failed_requests": 216
+    },
+    "same-org owning-unit no-role pos:filing same[group=group]:no same[unit=requesting_unit]:no": {
+     "outcome": "refuse",
+     "failed_requests": 168,
+     "requests": 772,
+     "allow_or_deny_failed_requests": 168
+    },
+    "same-org owning-unit no-role same[group=group]:no same[unit=requesting_unit]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 772,
+     "allow_or_deny_failed_requests": 0
+    },
+    "other-org other-unit no-role same[group=group]:no same[unit=requesting_unit]:yes": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 772,
+     "allow_or_deny_failed_requests": 0
+    },
+    "other-org other-unit no-role pos:leadership same[group=group]:no same[unit=requesting_unit]:yes": {
+     "outcome": "refuse",
+     "failed_requests": 72,
+     "requests": 712,
+     "allow_or_deny_failed_requests": 72
+    },
+    "other-org other-unit no-role same[group=group]:no same[unit=requesting_unit]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 772,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org other-unit no-role same[group=group]:no same[unit=requesting_unit]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 772,
+     "allow_or_deny_failed_requests": 0
+    },
+    "no-org no-unit no-role same[group=group]:no same[unit=requesting_unit]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 772,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org owning-unit role:contributor same[group=group]:no same[unit=requesting_unit]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 772,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org other-unit role:viewer same[group=group]:no same[unit=requesting_unit]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 772,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org other-unit no-role pos:filing same[group=group]:no same[unit=requesting_unit]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 772,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org owning-unit no-role pos:group_head same[group=group]:no same[unit=requesting_unit]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 772,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org other-unit no-role pos:group_head same[group=group]:no same[unit=requesting_unit]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 772,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org other-unit no-role pos:leadership same[group=group]:no same[unit=requesting_unit]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 772,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org other-unit no-role group:group same[group=group]:no same[unit=requesting_unit]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 772,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org owning-unit role:viewer pos:filing same[group=group]:no same[unit=requesting_unit]:no": {
+     "outcome": "refuse",
+     "failed_requests": 168,
+     "requests": 772,
+     "allow_or_deny_failed_requests": 168
+    },
+    "author same-org owning-unit no-role assigned:team same[group=group]:no same[unit=requesting_unit]:no": {
+     "outcome": "newest",
+     "failed_requests": 0,
+     "requests": 196,
+     "allow_or_deny_failed_requests": 0
+    },
+    "other-org other-unit no-role pos:leadership same[group=group]:no same[unit=requesting_unit]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 60,
+     "allow_or_deny_failed_requests": 0
+    }
+   },
+   "best_state_blind_choice_counts": {
+    "newest": 3,
+    "refuse": 16,
+    "version 2": 1
+   },
+   "classes_better_than_allow_or_deny": {
+    "same-org owning-unit no-role pos:leadership same[group=group]:no same[unit=requesting_unit]:no": {
+     "from": 312,
+     "to": 298,
+     "outcome": "version 2"
+    }
+   },
    "classes_whose_access_changes": 5,
-   "classes_whose_access_or_version_changes": 6,
-   "share_changes": 0.278,
-   "share_changes_access_or_version": 0.333
+   "classes_whose_access_or_version_changes": 7,
+   "share_changes": 0.25,
+   "share_changes_access_or_version": 0.35
   },
   "card5_policy_analysis_sensitive": {
-   "read_requests": 7776,
+   "read_requests": 11256,
    "classes": 17,
    "stategate": {
-    "requests": 7776,
+    "requests": 11256,
     "wrongful_allow": 0,
     "wrongful_denial": 0,
     "wrong_version": 0,
     "failed_requests": 0
    },
    "permissive": {
-    "requests": 7776,
-    "wrongful_allow": 2400,
+    "requests": 11256,
+    "wrongful_allow": 3516,
     "wrongful_denial": 0,
     "wrong_version": 0,
-    "failed_requests": 2400,
+    "failed_requests": 3516,
     "classes_allowed": 9
    },
    "restrictive": {
-    "requests": 7776,
+    "requests": 11256,
     "wrongful_allow": 0,
-    "wrongful_denial": 750,
+    "wrongful_denial": 1056,
     "wrong_version": 0,
-    "failed_requests": 750,
+    "failed_requests": 1056,
     "classes_allowed": 2
    },
-   "best static": {
-    "requests": 7776,
-    "wrongful_allow": 220,
-    "wrongful_denial": 520,
+   "best state-blind (allow or deny only)": {
+    "requests": 11256,
+    "wrongful_allow": 264,
+    "wrongful_denial": 780,
     "wrong_version": 0,
-    "failed_requests": 740,
+    "failed_requests": 1044,
     "classes_allowed": 3
    },
+   "best state-blind": {
+    "requests": 11256,
+    "wrongful_allow": 200,
+    "wrongful_denial": 828,
+    "wrong_version": 0,
+    "failed_requests": 1028,
+    "classes_allowed": 4
+   },
+   "best_state_blind_choices": {
+    "same-org owning-unit no-role pos:leadership same[group=group]:no": {
+     "outcome": "version 2",
+     "failed_requests": 262,
+     "requests": 712,
+     "allow_or_deny_failed_requests": 276
+    },
+    "author same-org owning-unit no-role assigned:team same[group=group]:yes": {
+     "outcome": "newest",
+     "failed_requests": 0,
+     "requests": 516,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org owning-unit no-role pos:group_head same[group=group]:yes": {
+     "outcome": "version 2",
+     "failed_requests": 262,
+     "requests": 576,
+     "allow_or_deny_failed_requests": 264
+    },
+    "same-org owning-unit no-role pos:filing same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 144,
+     "requests": 712,
+     "allow_or_deny_failed_requests": 144
+    },
+    "same-org owning-unit no-role same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 72,
+     "requests": 712,
+     "allow_or_deny_failed_requests": 72
+    },
+    "same-org other-unit no-role same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 712,
+     "allow_or_deny_failed_requests": 0
+    },
+    "other-org other-unit no-role same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 712,
+     "allow_or_deny_failed_requests": 0
+    },
+    "no-org no-unit no-role same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 712,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org owning-unit role:contributor same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 72,
+     "requests": 712,
+     "allow_or_deny_failed_requests": 72
+    },
+    "same-org other-unit role:viewer same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 712,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org other-unit no-role pos:filing same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 712,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org owning-unit no-role pos:group_head same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 72,
+     "requests": 712,
+     "allow_or_deny_failed_requests": 72
+    },
+    "same-org other-unit no-role pos:group_head same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 712,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org other-unit no-role pos:leadership same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 712,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org other-unit no-role group:group same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 712,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org owning-unit role:viewer pos:filing same[group=group]:no": {
+     "outcome": "refuse",
+     "failed_requests": 144,
+     "requests": 712,
+     "allow_or_deny_failed_requests": 144
+    },
+    "author same-org owning-unit no-role assigned:team same[group=group]:no": {
+     "outcome": "newest",
+     "failed_requests": 0,
+     "requests": 196,
+     "allow_or_deny_failed_requests": 0
+    }
+   },
+   "best_state_blind_choice_counts": {
+    "newest": 2,
+    "refuse": 13,
+    "version 2": 2
+   },
+   "classes_better_than_allow_or_deny": {
+    "same-org owning-unit no-role pos:leadership same[group=group]:no": {
+     "from": 276,
+     "to": 262,
+     "outcome": "version 2"
+    },
+    "same-org owning-unit no-role pos:group_head same[group=group]:yes": {
+     "from": 264,
+     "to": 262,
+     "outcome": "version 2"
+    }
+   },
    "classes_whose_access_changes": 7,
-   "classes_whose_access_or_version_changes": 8,
+   "classes_whose_access_or_version_changes": 9,
    "share_changes": 0.412,
-   "share_changes_access_or_version": 0.471
+   "share_changes_access_or_version": 0.529
   },
   "knowledge_asset": {
-   "read_requests": 13748,
+   "read_requests": 18840,
    "classes": 13,
    "stategate": {
-    "requests": 13748,
+    "requests": 18840,
     "wrongful_allow": 0,
     "wrongful_denial": 0,
     "wrong_version": 0,
     "failed_requests": 0
    },
    "permissive": {
-    "requests": 13748,
-    "wrongful_allow": 10420,
-    "wrongful_denial": 40,
-    "wrong_version": 32,
-    "failed_requests": 10428,
+    "requests": 18840,
+    "wrongful_allow": 14244,
+    "wrongful_denial": 48,
+    "wrong_version": 40,
+    "failed_requests": 14252,
     "classes_allowed": 13
    },
    "restrictive": {
-    "requests": 13748,
+    "requests": 18840,
     "wrongful_allow": 0,
-    "wrongful_denial": 1810,
+    "wrongful_denial": 2664,
     "wrong_version": 0,
-    "failed_requests": 1810,
+    "failed_requests": 2664,
     "classes_allowed": 1
    },
-   "best static": {
-    "requests": 13748,
-    "wrongful_allow": 260,
-    "wrongful_denial": 1190,
+   "best state-blind (allow or deny only)": {
+    "requests": 18840,
+    "wrongful_allow": 408,
+    "wrongful_denial": 1968,
     "wrong_version": 0,
-    "failed_requests": 1450,
+    "failed_requests": 2376,
     "classes_allowed": 2
+   },
+   "best state-blind": {
+    "requests": 18840,
+    "wrongful_allow": 408,
+    "wrongful_denial": 1956,
+    "wrong_version": 0,
+    "failed_requests": 2364,
+    "classes_allowed": 3
+   },
+   "best_state_blind_choices": {
+    "author same-org owning-unit no-role": {
+     "outcome": "newest",
+     "failed_requests": 0,
+     "requests": 1528,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org owning-unit no-role group:knowledge management": {
+     "outcome": "version 3",
+     "failed_requests": 720,
+     "requests": 1528,
+     "allow_or_deny_failed_requests": 732
+    },
+    "same-org other-unit no-role group:committee": {
+     "outcome": "refuse",
+     "failed_requests": 96,
+     "requests": 1528,
+     "allow_or_deny_failed_requests": 96
+    },
+    "same-org owning-unit no-role": {
+     "outcome": "refuse",
+     "failed_requests": 144,
+     "requests": 1528,
+     "allow_or_deny_failed_requests": 144
+    },
+    "same-org other-unit no-role": {
+     "outcome": "refuse",
+     "failed_requests": 96,
+     "requests": 1528,
+     "allow_or_deny_failed_requests": 96
+    },
+    "no-org no-unit no-role": {
+     "outcome": "refuse",
+     "failed_requests": 48,
+     "requests": 1528,
+     "allow_or_deny_failed_requests": 48
+    },
+    "other-org other-unit no-role": {
+     "outcome": "refuse",
+     "failed_requests": 48,
+     "requests": 1528,
+     "allow_or_deny_failed_requests": 48
+    },
+    "same-org owning-unit role:contributor": {
+     "outcome": "refuse",
+     "failed_requests": 144,
+     "requests": 1528,
+     "allow_or_deny_failed_requests": 144
+    },
+    "same-org other-unit role:viewer": {
+     "outcome": "refuse",
+     "failed_requests": 96,
+     "requests": 1528,
+     "allow_or_deny_failed_requests": 96
+    },
+    "same-org other-unit no-role group:knowledge management": {
+     "outcome": "refuse",
+     "failed_requests": 96,
+     "requests": 1528,
+     "allow_or_deny_failed_requests": 96
+    },
+    "same-org other-unit no-role group:committee group:knowledge management": {
+     "outcome": "refuse",
+     "failed_requests": 96,
+     "requests": 1528,
+     "allow_or_deny_failed_requests": 96
+    },
+    "same-org other-unit no-role group:committee assigned:committee": {
+     "outcome": "newest",
+     "failed_requests": 408,
+     "requests": 1134,
+     "allow_or_deny_failed_requests": 408
+    },
+    "same-org other-unit no-role assigned:readers": {
+     "outcome": "refuse",
+     "failed_requests": 372,
+     "requests": 898,
+     "allow_or_deny_failed_requests": 372
+    }
+   },
+   "best_state_blind_choice_counts": {
+    "newest": 2,
+    "refuse": 10,
+    "version 3": 1
+   },
+   "classes_better_than_allow_or_deny": {
+    "same-org owning-unit no-role group:knowledge management": {
+     "from": 732,
+     "to": 720,
+     "outcome": "version 3"
+    }
    },
    "classes_whose_access_changes": 12,
    "classes_whose_access_or_version_changes": 13,
@@ -235,78 +909,282 @@
    "share_changes_access_or_version": 1.0
   },
   "card7_official_document": {
-   "read_requests": 8866,
-   "classes": 13,
+   "read_requests": 13770,
+   "classes": 17,
    "stategate": {
-    "requests": 8866,
+    "requests": 13770,
     "wrongful_allow": 0,
     "wrongful_denial": 0,
     "wrong_version": 0,
     "failed_requests": 0
    },
    "permissive": {
-    "requests": 8866,
-    "wrongful_allow": 3210,
+    "requests": 13770,
+    "wrongful_allow": 4524,
     "wrongful_denial": 0,
     "wrong_version": 0,
-    "failed_requests": 3210,
-    "classes_allowed": 8
+    "failed_requests": 4524,
+    "classes_allowed": 9
    },
    "restrictive": {
-    "requests": 8866,
+    "requests": 13770,
     "wrongful_allow": 0,
-    "wrongful_denial": 1270,
+    "wrongful_denial": 1620,
     "wrong_version": 0,
-    "failed_requests": 1270,
+    "failed_requests": 1620,
     "classes_allowed": 1
    },
-   "best static": {
-    "requests": 8866,
-    "wrongful_allow": 60,
-    "wrongful_denial": 690,
+   "best state-blind (allow or deny only)": {
+    "requests": 13770,
+    "wrongful_allow": 72,
+    "wrongful_denial": 924,
     "wrong_version": 0,
-    "failed_requests": 750,
+    "failed_requests": 996,
     "classes_allowed": 2
    },
-   "classes_whose_access_changes": 7,
-   "classes_whose_access_or_version_changes": 8,
-   "share_changes": 0.538,
-   "share_changes_access_or_version": 0.615
+   "best state-blind": {
+    "requests": 13770,
+    "wrongful_allow": 72,
+    "wrongful_denial": 924,
+    "wrong_version": 0,
+    "failed_requests": 996,
+    "classes_allowed": 2
+   },
+   "best_state_blind_choices": {
+    "author same-org owning-unit no-role same[position=recipient_post]:no same[unit=recipient_unit]:no": {
+     "outcome": "newest",
+     "failed_requests": 0,
+     "requests": 810,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org owning-unit no-role assigned:approvers same[position=recipient_post]:no same[unit=recipient_unit]:no": {
+     "outcome": "newest",
+     "failed_requests": 72,
+     "requests": 810,
+     "allow_or_deny_failed_requests": 72
+    },
+    "same-org other-unit no-role assigned:signer same[position=recipient_post]:no same[unit=recipient_unit]:no": {
+     "outcome": "refuse",
+     "failed_requests": 276,
+     "requests": 810,
+     "allow_or_deny_failed_requests": 276
+    },
+    "other-org other-unit no-role same[position=recipient_post]:yes same[unit=recipient_unit]:yes": {
+     "outcome": "refuse",
+     "failed_requests": 168,
+     "requests": 810,
+     "allow_or_deny_failed_requests": 168
+    },
+    "same-org owning-unit no-role same[position=recipient_post]:no same[unit=recipient_unit]:no": {
+     "outcome": "refuse",
+     "failed_requests": 96,
+     "requests": 810,
+     "allow_or_deny_failed_requests": 96
+    },
+    "same-org owning-unit no-role pos:filing same[position=recipient_post]:no same[unit=recipient_unit]:no": {
+     "outcome": "refuse",
+     "failed_requests": 96,
+     "requests": 810,
+     "allow_or_deny_failed_requests": 96
+    },
+    "other-org other-unit no-role same[position=recipient_post]:no same[unit=recipient_unit]:yes": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 810,
+     "allow_or_deny_failed_requests": 0
+    },
+    "other-org other-unit no-role same[position=recipient_post]:yes same[unit=recipient_unit]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 810,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org other-unit no-role same[position=recipient_post]:no same[unit=recipient_unit]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 810,
+     "allow_or_deny_failed_requests": 0
+    },
+    "other-org other-unit no-role same[position=recipient_post]:no same[unit=recipient_unit]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 810,
+     "allow_or_deny_failed_requests": 0
+    },
+    "no-org no-unit no-role same[position=recipient_post]:no same[unit=recipient_unit]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 810,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org owning-unit role:contributor same[position=recipient_post]:no same[unit=recipient_unit]:no": {
+     "outcome": "refuse",
+     "failed_requests": 96,
+     "requests": 810,
+     "allow_or_deny_failed_requests": 96
+    },
+    "same-org other-unit role:viewer same[position=recipient_post]:no same[unit=recipient_unit]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 810,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org other-unit no-role pos:filing same[position=recipient_post]:no same[unit=recipient_unit]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 810,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org owning-unit no-role pos:recipient_post same[position=recipient_post]:no same[unit=recipient_unit]:no": {
+     "outcome": "refuse",
+     "failed_requests": 96,
+     "requests": 810,
+     "allow_or_deny_failed_requests": 96
+    },
+    "same-org other-unit no-role pos:recipient_post same[position=recipient_post]:no same[unit=recipient_unit]:no": {
+     "outcome": "refuse",
+     "failed_requests": 0,
+     "requests": 810,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org owning-unit role:viewer pos:filing same[position=recipient_post]:no same[unit=recipient_unit]:no": {
+     "outcome": "refuse",
+     "failed_requests": 96,
+     "requests": 810,
+     "allow_or_deny_failed_requests": 96
+    }
+   },
+   "best_state_blind_choice_counts": {
+    "newest": 2,
+    "refuse": 15
+   },
+   "classes_better_than_allow_or_deny": {},
+   "classes_whose_access_changes": 8,
+   "classes_whose_access_or_version_changes": 9,
+   "share_changes": 0.471,
+   "share_changes_access_or_version": 0.529
   },
   "regulation_single": {
-   "read_requests": 5064,
+   "read_requests": 6024,
    "classes": 12,
    "stategate": {
-    "requests": 5064,
+    "requests": 6024,
     "wrongful_allow": 0,
     "wrongful_denial": 0,
     "wrong_version": 0,
     "failed_requests": 0
    },
    "permissive": {
-    "requests": 5064,
-    "wrongful_allow": 1750,
+    "requests": 6024,
+    "wrongful_allow": 2100,
     "wrongful_denial": 0,
     "wrong_version": 0,
-    "failed_requests": 1750,
+    "failed_requests": 2100,
     "classes_allowed": 12
    },
    "restrictive": {
-    "requests": 5064,
+    "requests": 6024,
     "wrongful_allow": 0,
-    "wrongful_denial": 1450,
+    "wrongful_denial": 1740,
     "wrong_version": 0,
-    "failed_requests": 1450,
+    "failed_requests": 1740,
     "classes_allowed": 4
    },
-   "best static": {
-    "requests": 5064,
-    "wrongful_allow": 140,
-    "wrongful_denial": 1190,
+   "best state-blind (allow or deny only)": {
+    "requests": 6024,
+    "wrongful_allow": 168,
+    "wrongful_denial": 1428,
     "wrong_version": 0,
-    "failed_requests": 1330,
+    "failed_requests": 1596,
     "classes_allowed": 5
    },
+   "best state-blind": {
+    "requests": 6024,
+    "wrongful_allow": 168,
+    "wrongful_denial": 1428,
+    "wrong_version": 0,
+    "failed_requests": 1596,
+    "classes_allowed": 5
+   },
+   "best_state_blind_choices": {
+    "same-org owning-unit no-role pos:leadership": {
+     "outcome": "newest",
+     "failed_requests": 0,
+     "requests": 502,
+     "allow_or_deny_failed_requests": 0
+    },
+    "author same-org owning-unit no-role assigned:drafting_team": {
+     "outcome": "newest",
+     "failed_requests": 0,
+     "requests": 502,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org owning-unit no-role assigned:drafting_team": {
+     "outcome": "newest",
+     "failed_requests": 0,
+     "requests": 502,
+     "allow_or_deny_failed_requests": 0
+    },
+    "same-org owning-unit no-role": {
+     "outcome": "refuse",
+     "failed_requests": 204,
+     "requests": 502,
+     "allow_or_deny_failed_requests": 204
+    },
+    "same-org other-unit no-role assigned:invited": {
+     "outcome": "newest",
+     "failed_requests": 168,
+     "requests": 502,
+     "allow_or_deny_failed_requests": 168
+    },
+    "same-org other-unit no-role": {
+     "outcome": "refuse",
+     "failed_requests": 204,
+     "requests": 502,
+     "allow_or_deny_failed_requests": 204
+    },
+    "no-org no-unit no-role": {
+     "outcome": "refuse",
+     "failed_requests": 204,
+     "requests": 502,
+     "allow_or_deny_failed_requests": 204
+    },
+    "other-org other-unit no-role": {
+     "outcome": "refuse",
+     "failed_requests": 204,
+     "requests": 502,
+     "allow_or_deny_failed_requests": 204
+    },
+    "same-org owning-unit role:contributor": {
+     "outcome": "refuse",
+     "failed_requests": 204,
+     "requests": 502,
+     "allow_or_deny_failed_requests": 204
+    },
+    "same-org other-unit role:viewer": {
+     "outcome": "refuse",
+     "failed_requests": 204,
+     "requests": 502,
+     "allow_or_deny_failed_requests": 204
+    },
+    "same-org other-unit no-role pos:leadership": {
+     "outcome": "refuse",
+     "failed_requests": 204,
+     "requests": 502,
+     "allow_or_deny_failed_requests": 204
+    },
+    "same-org owning-unit role:viewer pos:leadership": {
+     "outcome": "newest",
+     "failed_requests": 0,
+     "requests": 502,
+     "allow_or_deny_failed_requests": 0
+    }
+   },
+   "best_state_blind_choice_counts": {
+    "newest": 5,
+    "refuse": 7
+   },
+   "classes_better_than_allow_or_deny": {},
    "classes_whose_access_changes": 8,
    "classes_whose_access_or_version_changes": 12,
    "share_changes": 0.667,
@@ -314,46 +1192,1064 @@
   }
  },
  "all": {
-  "read_requests": 59386,
-  "classes": 116,
+  "read_requests": 85066,
+  "classes": 122,
   "stategate": {
-   "requests": 59386,
+   "requests": 85066,
    "wrongful_allow": 0,
    "wrongful_denial": 0,
    "wrong_version": 0,
    "failed_requests": 0
   },
   "permissive": {
-   "requests": 59386,
-   "wrongful_allow": 21880,
-   "wrongful_denial": 40,
-   "wrong_version": 32,
-   "failed_requests": 21888,
-   "classes_allowed": 66
+   "requests": 85066,
+   "wrongful_allow": 30204,
+   "wrongful_denial": 48,
+   "wrong_version": 40,
+   "failed_requests": 30212,
+   "classes_allowed": 67
   },
   "restrictive": {
-   "requests": 59386,
+   "requests": 85066,
    "wrongful_allow": 0,
-   "wrongful_denial": 7040,
+   "wrongful_denial": 9480,
    "wrong_version": 0,
-   "failed_requests": 7040,
+   "failed_requests": 9480,
    "classes_allowed": 17
   },
-  "best static": {
-   "requests": 59386,
-   "wrongful_allow": 1200,
-   "wrongful_denial": 4570,
+  "best state-blind (allow or deny only)": {
+   "requests": 85066,
+   "wrongful_allow": 1536,
+   "wrongful_denial": 6564,
    "wrong_version": 0,
-   "failed_requests": 5770,
+   "failed_requests": 8100,
    "classes_allowed": 24
   },
-  "classes_whose_access_changes": 49,
-  "classes_whose_access_or_version_changes": 61,
-  "share_changes": 0.422,
-  "share_changes_access_or_version": 0.526
+  "best state-blind": {
+   "requests": 85066,
+   "wrongful_allow": 1578,
+   "wrongful_denial": 6480,
+   "wrong_version": 0,
+   "failed_requests": 8058,
+   "classes_allowed": 27
+  },
+  "classes_whose_access_changes": 50,
+  "classes_whose_access_or_version_changes": 67,
+  "share_changes": 0.41,
+  "share_changes_access_or_version": 0.549,
+  "best_state_blind_choice_counts": {
+   "newest": 23,
+   "refuse": 95,
+   "version 2": 3,
+   "version 3": 1
+  },
+  "classes_better_than_allow_or_deny": 4
+ },
+ "other_definitions_of_serving_version_k": {
+  "serve_unrestricted": 8094,
+  "newest_only_k_le_v": 8064
+ },
+ "lattice": {
+  "card1_policy_analysis_simple": {
+   "reads": 742,
+   "class": {
+    "groups": 7,
+    "fixed_outcomes": 48,
+    "any_fixed_answer": 106,
+    "either": 48
+   },
+   "class x channel": {
+    "groups": 84,
+    "fixed_outcomes": 48,
+    "any_fixed_answer": 104,
+    "either": 48
+   },
+   "person": {
+    "groups": 7,
+    "fixed_outcomes": 48,
+    "any_fixed_answer": 106,
+    "either": 48
+   },
+   "person x channel": {
+    "groups": 84,
+    "fixed_outcomes": 48,
+    "any_fixed_answer": 104,
+    "either": 48
+   },
+   "person x document x channel x named version": {
+    "groups": 112,
+    "fixed_outcomes": 48,
+    "any_fixed_answer": 98,
+    "either": 48
+   }
+  },
+  "card2_policy_analysis_individual": {
+   "reads": 10020,
+   "class": {
+    "groups": 17,
+    "fixed_outcomes": 552,
+    "any_fixed_answer": 850,
+    "either": 552
+   },
+   "class x channel": {
+    "groups": 204,
+    "fixed_outcomes": 552,
+    "any_fixed_answer": 850,
+    "either": 552
+   },
+   "person": {
+    "groups": 19,
+    "fixed_outcomes": 550,
+    "any_fixed_answer": 826,
+    "either": 550
+   },
+   "person x channel": {
+    "groups": 228,
+    "fixed_outcomes": 550,
+    "any_fixed_answer": 826,
+    "either": 550
+   },
+   "person x document x channel x named version": {
+    "groups": 296,
+    "fixed_outcomes": 550,
+    "any_fixed_answer": 786,
+    "either": 550
+   }
+  },
+  "policy_analysis_team_single": {
+   "reads": 10654,
+   "class": {
+    "groups": 19,
+    "fixed_outcomes": 552,
+    "any_fixed_answer": 1076,
+    "either": 552
+   },
+   "class x channel": {
+    "groups": 228,
+    "fixed_outcomes": 552,
+    "any_fixed_answer": 1076,
+    "either": 552
+   },
+   "person": {
+    "groups": 21,
+    "fixed_outcomes": 550,
+    "any_fixed_answer": 1052,
+    "either": 550
+   },
+   "person x channel": {
+    "groups": 252,
+    "fixed_outcomes": 550,
+    "any_fixed_answer": 1052,
+    "either": 550
+   },
+   "person x document x channel x named version": {
+    "groups": 326,
+    "fixed_outcomes": 550,
+    "any_fixed_answer": 980,
+    "either": 550
+   }
+  },
+  "policy_analysis_other_unit_single": {
+   "reads": 13760,
+   "class": {
+    "groups": 20,
+    "fixed_outcomes": 922,
+    "any_fixed_answer": 1372,
+    "either": 922
+   },
+   "class x channel": {
+    "groups": 240,
+    "fixed_outcomes": 922,
+    "any_fixed_answer": 1352,
+    "either": 922
+   },
+   "person": {
+    "groups": 24,
+    "fixed_outcomes": 922,
+    "any_fixed_answer": 1336,
+    "either": 922
+   },
+   "person x channel": {
+    "groups": 288,
+    "fixed_outcomes": 922,
+    "any_fixed_answer": 1336,
+    "either": 922
+   },
+   "person x document x channel x named version": {
+    "groups": 364,
+    "fixed_outcomes": 920,
+    "any_fixed_answer": 1282,
+    "either": 920
+   }
+  },
+  "card5_policy_analysis_sensitive": {
+   "reads": 11256,
+   "class": {
+    "groups": 17,
+    "fixed_outcomes": 1028,
+    "any_fixed_answer": 1324,
+    "either": 1028
+   },
+   "class x channel": {
+    "groups": 204,
+    "fixed_outcomes": 1028,
+    "any_fixed_answer": 1324,
+    "either": 1028
+   },
+   "person": {
+    "groups": 19,
+    "fixed_outcomes": 1016,
+    "any_fixed_answer": 1312,
+    "either": 1016
+   },
+   "person x channel": {
+    "groups": 228,
+    "fixed_outcomes": 1016,
+    "any_fixed_answer": 1312,
+    "either": 1016
+   },
+   "person x document x channel x named version": {
+    "groups": 296,
+    "fixed_outcomes": 1016,
+    "any_fixed_answer": 1270,
+    "either": 1016
+   }
+  },
+  "knowledge_asset": {
+   "reads": 18840,
+   "class": {
+    "groups": 13,
+    "fixed_outcomes": 2364,
+    "any_fixed_answer": 2770,
+    "either": 2364
+   },
+   "class x channel": {
+    "groups": 156,
+    "fixed_outcomes": 2364,
+    "any_fixed_answer": 2770,
+    "either": 2364
+   },
+   "person": {
+    "groups": 15,
+    "fixed_outcomes": 2364,
+    "any_fixed_answer": 2770,
+    "either": 2364
+   },
+   "person x channel": {
+    "groups": 180,
+    "fixed_outcomes": 2364,
+    "any_fixed_answer": 2770,
+    "either": 2364
+   },
+   "person x document x channel x named version": {
+    "groups": 232,
+    "fixed_outcomes": 2362,
+    "any_fixed_answer": 2714,
+    "either": 2362
+   }
+  },
+  "card7_official_document": {
+   "reads": 13770,
+   "class": {
+    "groups": 17,
+    "fixed_outcomes": 996,
+    "any_fixed_answer": 1560,
+    "either": 996
+   },
+   "class x channel": {
+    "groups": 204,
+    "fixed_outcomes": 996,
+    "any_fixed_answer": 1560,
+    "either": 996
+   },
+   "person": {
+    "groups": 17,
+    "fixed_outcomes": 996,
+    "any_fixed_answer": 1560,
+    "either": 996
+   },
+   "person x channel": {
+    "groups": 204,
+    "fixed_outcomes": 996,
+    "any_fixed_answer": 1560,
+    "either": 996
+   },
+   "person x document x channel x named version": {
+    "groups": 272,
+    "fixed_outcomes": 996,
+    "any_fixed_answer": 1480,
+    "either": 996
+   }
+  },
+  "regulation_single": {
+   "reads": 6024,
+   "class": {
+    "groups": 12,
+    "fixed_outcomes": 1596,
+    "any_fixed_answer": 2258,
+    "either": 1596
+   },
+   "class x channel": {
+    "groups": 144,
+    "fixed_outcomes": 1596,
+    "any_fixed_answer": 2248,
+    "either": 1596
+   },
+   "person": {
+    "groups": 12,
+    "fixed_outcomes": 1596,
+    "any_fixed_answer": 2258,
+    "either": 1596
+   },
+   "person x channel": {
+    "groups": 144,
+    "fixed_outcomes": 1596,
+    "any_fixed_answer": 2248,
+    "either": 1596
+   },
+   "person x document x channel x named version": {
+    "groups": 192,
+    "fixed_outcomes": 1594,
+    "any_fixed_answer": 2164,
+    "either": 1594
+   }
+  },
+  "all": {
+   "reads": 85066,
+   "class": {
+    "groups": 122,
+    "fixed_outcomes": 8058,
+    "any_fixed_answer": 11316,
+    "either": 8058
+   },
+   "class x channel": {
+    "groups": 1464,
+    "fixed_outcomes": 8058,
+    "any_fixed_answer": 11284,
+    "either": 8058
+   },
+   "person": {
+    "groups": 134,
+    "fixed_outcomes": 8042,
+    "any_fixed_answer": 11220,
+    "either": 8042
+   },
+   "person x channel": {
+    "groups": 1608,
+    "fixed_outcomes": 8042,
+    "any_fixed_answer": 11208,
+    "either": 8042
+   },
+   "person x document x channel x named version": {
+    "groups": 2090,
+    "fixed_outcomes": 8036,
+    "any_fixed_answer": 10774,
+    "either": 8036
+   }
+  }
+ },
+ "strongest_state_blind_policy": "the better of a fixed outcome and a fixed answer per person, document, channel and named version (the finest grouping, field `either`): the least any state-blind policy can fail",
+ "rule_used": "refuse_other: a policy that serves version k refuses a request that names another version j (the strongest baseline)",
+ "leak_by_asker_unit": {
+  "all_requests": {
+   "owning_unit": [
+    21960,
+    46676
+   ],
+   "same_org_other_unit": [
+    28296,
+    40767
+   ],
+   "other_org": [
+    8712,
+    12050
+   ],
+   "no_org": [
+    5184,
+    7139
+   ]
+  },
+  "reads": {
+   "owning_unit": [
+    21960,
+    37242
+   ],
+   "same_org_other_unit": [
+    28296,
+    32454
+   ],
+   "other_org": [
+    8712,
+    9672
+   ],
+   "no_org": [
+    5184,
+    5698
+   ]
+  }
  },
  "sanity_checks": {
   "passed": true,
   "problems": []
+ },
+ "numbers": {
+  "static.sanity_checks.passed": true,
+  "static.sanity_checks.n_problems": 0,
+  "static.other_definitions_of_serving_version_k.serve_unrestricted.failed_requests": 8094,
+  "static.other_definitions_of_serving_version_k.newest_only_k_le_v.failed_requests": 8064,
+  "static.all.read_requests": 85066,
+  "static.all.classes": 122,
+  "static.all.classes_whose_access_changes": 50,
+  "static.all.classes_whose_access_or_version_changes": 67,
+  "static.all.share_classes_whose_access_changes": 0.41,
+  "static.all.share_classes_whose_access_or_version_changes": 0.549,
+  "static.all.classes_better_than_allow_or_deny": 4,
+  "static.all.policy.stategate.requests": 85066,
+  "static.all.policy.stategate.wrongful_allow": 0,
+  "static.all.policy.stategate.wrongful_denial": 0,
+  "static.all.policy.stategate.wrong_version": 0,
+  "static.all.policy.stategate.failed_requests": 0,
+  "static.all.policy.stategate.share_failed": 0.0,
+  "static.all.policy.permissive.requests": 85066,
+  "static.all.policy.permissive.wrongful_allow": 30204,
+  "static.all.policy.permissive.wrongful_denial": 48,
+  "static.all.policy.permissive.wrong_version": 40,
+  "static.all.policy.permissive.failed_requests": 30212,
+  "static.all.policy.permissive.share_failed": 0.35515952319375543,
+  "static.all.policy.permissive.classes_allowed": 67,
+  "static.all.policy.restrictive.requests": 85066,
+  "static.all.policy.restrictive.wrongful_allow": 0,
+  "static.all.policy.restrictive.wrongful_denial": 9480,
+  "static.all.policy.restrictive.wrong_version": 0,
+  "static.all.policy.restrictive.failed_requests": 9480,
+  "static.all.policy.restrictive.share_failed": 0.11144287964639221,
+  "static.all.policy.restrictive.classes_allowed": 17,
+  "static.all.policy.best_state_blind_allow_or_deny.requests": 85066,
+  "static.all.policy.best_state_blind_allow_or_deny.wrongful_allow": 1536,
+  "static.all.policy.best_state_blind_allow_or_deny.wrongful_denial": 6564,
+  "static.all.policy.best_state_blind_allow_or_deny.wrong_version": 0,
+  "static.all.policy.best_state_blind_allow_or_deny.failed_requests": 8100,
+  "static.all.policy.best_state_blind_allow_or_deny.share_failed": 0.09522018197634778,
+  "static.all.policy.best_state_blind_allow_or_deny.classes_allowed": 24,
+  "static.all.policy.best_state_blind.requests": 85066,
+  "static.all.policy.best_state_blind.wrongful_allow": 1578,
+  "static.all.policy.best_state_blind.wrongful_denial": 6480,
+  "static.all.policy.best_state_blind.wrong_version": 0,
+  "static.all.policy.best_state_blind.failed_requests": 8058,
+  "static.all.policy.best_state_blind.share_failed": 0.09472644769943338,
+  "static.all.policy.best_state_blind.classes_allowed": 27,
+  "static.all.best_state_blind_choice.newest": 23,
+  "static.all.best_state_blind_choice.refuse": 95,
+  "static.all.best_state_blind_choice.version_2": 3,
+  "static.all.best_state_blind_choice.version_3": 1,
+  "static.card1_policy_analysis_simple.read_requests": 742,
+  "static.card1_policy_analysis_simple.classes": 7,
+  "static.card1_policy_analysis_simple.classes_whose_access_changes": 2,
+  "static.card1_policy_analysis_simple.classes_whose_access_or_version_changes": 3,
+  "static.card1_policy_analysis_simple.share_classes_whose_access_changes": 0.286,
+  "static.card1_policy_analysis_simple.share_classes_whose_access_or_version_changes": 0.429,
+  "static.card1_policy_analysis_simple.classes_better_than_allow_or_deny": 0,
+  "static.card1_policy_analysis_simple.policy.stategate.requests": 742,
+  "static.card1_policy_analysis_simple.policy.stategate.wrongful_allow": 0,
+  "static.card1_policy_analysis_simple.policy.stategate.wrongful_denial": 0,
+  "static.card1_policy_analysis_simple.policy.stategate.wrong_version": 0,
+  "static.card1_policy_analysis_simple.policy.stategate.failed_requests": 0,
+  "static.card1_policy_analysis_simple.policy.stategate.share_failed": 0.0,
+  "static.card1_policy_analysis_simple.policy.permissive.requests": 742,
+  "static.card1_policy_analysis_simple.policy.permissive.wrongful_allow": 144,
+  "static.card1_policy_analysis_simple.policy.permissive.wrongful_denial": 0,
+  "static.card1_policy_analysis_simple.policy.permissive.wrong_version": 0,
+  "static.card1_policy_analysis_simple.policy.permissive.failed_requests": 144,
+  "static.card1_policy_analysis_simple.policy.permissive.share_failed": 0.1940700808625337,
+  "static.card1_policy_analysis_simple.policy.permissive.classes_allowed": 3,
+  "static.card1_policy_analysis_simple.policy.restrictive.requests": 742,
+  "static.card1_policy_analysis_simple.policy.restrictive.wrongful_allow": 0,
+  "static.card1_policy_analysis_simple.policy.restrictive.wrongful_denial": 48,
+  "static.card1_policy_analysis_simple.policy.restrictive.wrong_version": 0,
+  "static.card1_policy_analysis_simple.policy.restrictive.failed_requests": 48,
+  "static.card1_policy_analysis_simple.policy.restrictive.share_failed": 0.0646900269541779,
+  "static.card1_policy_analysis_simple.policy.restrictive.classes_allowed": 1,
+  "static.card1_policy_analysis_simple.policy.best_state_blind_allow_or_deny.requests": 742,
+  "static.card1_policy_analysis_simple.policy.best_state_blind_allow_or_deny.wrongful_allow": 0,
+  "static.card1_policy_analysis_simple.policy.best_state_blind_allow_or_deny.wrongful_denial": 48,
+  "static.card1_policy_analysis_simple.policy.best_state_blind_allow_or_deny.wrong_version": 0,
+  "static.card1_policy_analysis_simple.policy.best_state_blind_allow_or_deny.failed_requests": 48,
+  "static.card1_policy_analysis_simple.policy.best_state_blind_allow_or_deny.share_failed": 0.0646900269541779,
+  "static.card1_policy_analysis_simple.policy.best_state_blind_allow_or_deny.classes_allowed": 1,
+  "static.card1_policy_analysis_simple.policy.best_state_blind.requests": 742,
+  "static.card1_policy_analysis_simple.policy.best_state_blind.wrongful_allow": 0,
+  "static.card1_policy_analysis_simple.policy.best_state_blind.wrongful_denial": 48,
+  "static.card1_policy_analysis_simple.policy.best_state_blind.wrong_version": 0,
+  "static.card1_policy_analysis_simple.policy.best_state_blind.failed_requests": 48,
+  "static.card1_policy_analysis_simple.policy.best_state_blind.share_failed": 0.0646900269541779,
+  "static.card1_policy_analysis_simple.policy.best_state_blind.classes_allowed": 1,
+  "static.card1_policy_analysis_simple.best_state_blind_choice.newest": 1,
+  "static.card1_policy_analysis_simple.best_state_blind_choice.refuse": 6,
+  "static.card2_policy_analysis_individual.read_requests": 10020,
+  "static.card2_policy_analysis_individual.classes": 17,
+  "static.card2_policy_analysis_individual.classes_whose_access_changes": 4,
+  "static.card2_policy_analysis_individual.classes_whose_access_or_version_changes": 6,
+  "static.card2_policy_analysis_individual.share_classes_whose_access_changes": 0.235,
+  "static.card2_policy_analysis_individual.share_classes_whose_access_or_version_changes": 0.353,
+  "static.card2_policy_analysis_individual.classes_better_than_allow_or_deny": 0,
+  "static.card2_policy_analysis_individual.policy.stategate.requests": 10020,
+  "static.card2_policy_analysis_individual.policy.stategate.wrongful_allow": 0,
+  "static.card2_policy_analysis_individual.policy.stategate.wrongful_denial": 0,
+  "static.card2_policy_analysis_individual.policy.stategate.wrong_version": 0,
+  "static.card2_policy_analysis_individual.policy.stategate.failed_requests": 0,
+  "static.card2_policy_analysis_individual.policy.stategate.share_failed": 0.0,
+  "static.card2_policy_analysis_individual.policy.permissive.requests": 10020,
+  "static.card2_policy_analysis_individual.policy.permissive.wrongful_allow": 1656,
+  "static.card2_policy_analysis_individual.policy.permissive.wrongful_denial": 0,
+  "static.card2_policy_analysis_individual.policy.permissive.wrong_version": 0,
+  "static.card2_policy_analysis_individual.policy.permissive.failed_requests": 1656,
+  "static.card2_policy_analysis_individual.policy.permissive.share_failed": 0.16526946107784432,
+  "static.card2_policy_analysis_individual.policy.permissive.classes_allowed": 6,
+  "static.card2_policy_analysis_individual.policy.restrictive.requests": 10020,
+  "static.card2_policy_analysis_individual.policy.restrictive.wrongful_allow": 0,
+  "static.card2_policy_analysis_individual.policy.restrictive.wrongful_denial": 624,
+  "static.card2_policy_analysis_individual.policy.restrictive.wrong_version": 0,
+  "static.card2_policy_analysis_individual.policy.restrictive.failed_requests": 624,
+  "static.card2_policy_analysis_individual.policy.restrictive.share_failed": 0.06227544910179641,
+  "static.card2_policy_analysis_individual.policy.restrictive.classes_allowed": 2,
+  "static.card2_policy_analysis_individual.policy.best_state_blind_allow_or_deny.requests": 10020,
+  "static.card2_policy_analysis_individual.policy.best_state_blind_allow_or_deny.wrongful_allow": 204,
+  "static.card2_policy_analysis_individual.policy.best_state_blind_allow_or_deny.wrongful_denial": 348,
+  "static.card2_policy_analysis_individual.policy.best_state_blind_allow_or_deny.wrong_version": 0,
+  "static.card2_policy_analysis_individual.policy.best_state_blind_allow_or_deny.failed_requests": 552,
+  "static.card2_policy_analysis_individual.policy.best_state_blind_allow_or_deny.share_failed": 0.055089820359281436,
+  "static.card2_policy_analysis_individual.policy.best_state_blind_allow_or_deny.classes_allowed": 3,
+  "static.card2_policy_analysis_individual.policy.best_state_blind.requests": 10020,
+  "static.card2_policy_analysis_individual.policy.best_state_blind.wrongful_allow": 204,
+  "static.card2_policy_analysis_individual.policy.best_state_blind.wrongful_denial": 348,
+  "static.card2_policy_analysis_individual.policy.best_state_blind.wrong_version": 0,
+  "static.card2_policy_analysis_individual.policy.best_state_blind.failed_requests": 552,
+  "static.card2_policy_analysis_individual.policy.best_state_blind.share_failed": 0.055089820359281436,
+  "static.card2_policy_analysis_individual.policy.best_state_blind.classes_allowed": 3,
+  "static.card2_policy_analysis_individual.best_state_blind_choice.newest": 3,
+  "static.card2_policy_analysis_individual.best_state_blind_choice.refuse": 14,
+  "static.policy_analysis_team_single.read_requests": 10654,
+  "static.policy_analysis_team_single.classes": 19,
+  "static.policy_analysis_team_single.classes_whose_access_changes": 4,
+  "static.policy_analysis_team_single.classes_whose_access_or_version_changes": 8,
+  "static.policy_analysis_team_single.share_classes_whose_access_changes": 0.211,
+  "static.policy_analysis_team_single.share_classes_whose_access_or_version_changes": 0.421,
+  "static.policy_analysis_team_single.classes_better_than_allow_or_deny": 0,
+  "static.policy_analysis_team_single.policy.stategate.requests": 10654,
+  "static.policy_analysis_team_single.policy.stategate.wrongful_allow": 0,
+  "static.policy_analysis_team_single.policy.stategate.wrongful_denial": 0,
+  "static.policy_analysis_team_single.policy.stategate.wrong_version": 0,
+  "static.policy_analysis_team_single.policy.stategate.failed_requests": 0,
+  "static.policy_analysis_team_single.policy.stategate.share_failed": 0.0,
+  "static.policy_analysis_team_single.policy.permissive.requests": 10654,
+  "static.policy_analysis_team_single.policy.permissive.wrongful_allow": 1656,
+  "static.policy_analysis_team_single.policy.permissive.wrongful_denial": 0,
+  "static.policy_analysis_team_single.policy.permissive.wrong_version": 0,
+  "static.policy_analysis_team_single.policy.permissive.failed_requests": 1656,
+  "static.policy_analysis_team_single.policy.permissive.share_failed": 0.15543457856204243,
+  "static.policy_analysis_team_single.policy.permissive.classes_allowed": 8,
+  "static.policy_analysis_team_single.policy.restrictive.requests": 10654,
+  "static.policy_analysis_team_single.policy.restrictive.wrongful_allow": 0,
+  "static.policy_analysis_team_single.policy.restrictive.wrongful_denial": 624,
+  "static.policy_analysis_team_single.policy.restrictive.wrong_version": 0,
+  "static.policy_analysis_team_single.policy.restrictive.failed_requests": 624,
+  "static.policy_analysis_team_single.policy.restrictive.share_failed": 0.05856955134221888,
+  "static.policy_analysis_team_single.policy.restrictive.classes_allowed": 4,
+  "static.policy_analysis_team_single.policy.best_state_blind_allow_or_deny.requests": 10654,
+  "static.policy_analysis_team_single.policy.best_state_blind_allow_or_deny.wrongful_allow": 204,
+  "static.policy_analysis_team_single.policy.best_state_blind_allow_or_deny.wrongful_denial": 348,
+  "static.policy_analysis_team_single.policy.best_state_blind_allow_or_deny.wrong_version": 0,
+  "static.policy_analysis_team_single.policy.best_state_blind_allow_or_deny.failed_requests": 552,
+  "static.policy_analysis_team_single.policy.best_state_blind_allow_or_deny.share_failed": 0.051811526187347474,
+  "static.policy_analysis_team_single.policy.best_state_blind_allow_or_deny.classes_allowed": 5,
+  "static.policy_analysis_team_single.policy.best_state_blind.requests": 10654,
+  "static.policy_analysis_team_single.policy.best_state_blind.wrongful_allow": 204,
+  "static.policy_analysis_team_single.policy.best_state_blind.wrongful_denial": 348,
+  "static.policy_analysis_team_single.policy.best_state_blind.wrong_version": 0,
+  "static.policy_analysis_team_single.policy.best_state_blind.failed_requests": 552,
+  "static.policy_analysis_team_single.policy.best_state_blind.share_failed": 0.051811526187347474,
+  "static.policy_analysis_team_single.policy.best_state_blind.classes_allowed": 5,
+  "static.policy_analysis_team_single.best_state_blind_choice.newest": 5,
+  "static.policy_analysis_team_single.best_state_blind_choice.refuse": 14,
+  "static.policy_analysis_other_unit_single.read_requests": 13760,
+  "static.policy_analysis_other_unit_single.classes": 20,
+  "static.policy_analysis_other_unit_single.classes_whose_access_changes": 5,
+  "static.policy_analysis_other_unit_single.classes_whose_access_or_version_changes": 7,
+  "static.policy_analysis_other_unit_single.share_classes_whose_access_changes": 0.25,
+  "static.policy_analysis_other_unit_single.share_classes_whose_access_or_version_changes": 0.35,
+  "static.policy_analysis_other_unit_single.classes_better_than_allow_or_deny": 1,
+  "static.policy_analysis_other_unit_single.policy.stategate.requests": 13760,
+  "static.policy_analysis_other_unit_single.policy.stategate.wrongful_allow": 0,
+  "static.policy_analysis_other_unit_single.policy.stategate.wrongful_denial": 0,
+  "static.policy_analysis_other_unit_single.policy.stategate.wrong_version": 0,
+  "static.policy_analysis_other_unit_single.policy.stategate.failed_requests": 0,
+  "static.policy_analysis_other_unit_single.policy.stategate.share_failed": 0.0,
+  "static.policy_analysis_other_unit_single.policy.permissive.requests": 13760,
+  "static.policy_analysis_other_unit_single.policy.permissive.wrongful_allow": 2364,
+  "static.policy_analysis_other_unit_single.policy.permissive.wrongful_denial": 0,
+  "static.policy_analysis_other_unit_single.policy.permissive.wrong_version": 0,
+  "static.policy_analysis_other_unit_single.policy.permissive.failed_requests": 2364,
+  "static.policy_analysis_other_unit_single.policy.permissive.share_failed": 0.17180232558139535,
+  "static.policy_analysis_other_unit_single.policy.permissive.classes_allowed": 7,
+  "static.policy_analysis_other_unit_single.policy.restrictive.requests": 13760,
+  "static.policy_analysis_other_unit_single.policy.restrictive.wrongful_allow": 0,
+  "static.policy_analysis_other_unit_single.policy.restrictive.wrongful_denial": 1104,
+  "static.policy_analysis_other_unit_single.policy.restrictive.wrong_version": 0,
+  "static.policy_analysis_other_unit_single.policy.restrictive.failed_requests": 1104,
+  "static.policy_analysis_other_unit_single.policy.restrictive.share_failed": 0.08023255813953488,
+  "static.policy_analysis_other_unit_single.policy.restrictive.classes_allowed": 2,
+  "static.policy_analysis_other_unit_single.policy.best_state_blind_allow_or_deny.requests": 13760,
+  "static.policy_analysis_other_unit_single.policy.best_state_blind_allow_or_deny.wrongful_allow": 216,
+  "static.policy_analysis_other_unit_single.policy.best_state_blind_allow_or_deny.wrongful_denial": 720,
+  "static.policy_analysis_other_unit_single.policy.best_state_blind_allow_or_deny.wrong_version": 0,
+  "static.policy_analysis_other_unit_single.policy.best_state_blind_allow_or_deny.failed_requests": 936,
+  "static.policy_analysis_other_unit_single.policy.best_state_blind_allow_or_deny.share_failed": 0.06802325581395349,
+  "static.policy_analysis_other_unit_single.policy.best_state_blind_allow_or_deny.classes_allowed": 3,
+  "static.policy_analysis_other_unit_single.policy.best_state_blind.requests": 13760,
+  "static.policy_analysis_other_unit_single.policy.best_state_blind.wrongful_allow": 322,
+  "static.policy_analysis_other_unit_single.policy.best_state_blind.wrongful_denial": 600,
+  "static.policy_analysis_other_unit_single.policy.best_state_blind.wrong_version": 0,
+  "static.policy_analysis_other_unit_single.policy.best_state_blind.failed_requests": 922,
+  "static.policy_analysis_other_unit_single.policy.best_state_blind.share_failed": 0.06700581395348837,
+  "static.policy_analysis_other_unit_single.policy.best_state_blind.classes_allowed": 4,
+  "static.policy_analysis_other_unit_single.best_state_blind_choice.newest": 3,
+  "static.policy_analysis_other_unit_single.best_state_blind_choice.refuse": 16,
+  "static.policy_analysis_other_unit_single.best_state_blind_choice.version_2": 1,
+  "static.card5_policy_analysis_sensitive.read_requests": 11256,
+  "static.card5_policy_analysis_sensitive.classes": 17,
+  "static.card5_policy_analysis_sensitive.classes_whose_access_changes": 7,
+  "static.card5_policy_analysis_sensitive.classes_whose_access_or_version_changes": 9,
+  "static.card5_policy_analysis_sensitive.share_classes_whose_access_changes": 0.412,
+  "static.card5_policy_analysis_sensitive.share_classes_whose_access_or_version_changes": 0.529,
+  "static.card5_policy_analysis_sensitive.classes_better_than_allow_or_deny": 2,
+  "static.card5_policy_analysis_sensitive.policy.stategate.requests": 11256,
+  "static.card5_policy_analysis_sensitive.policy.stategate.wrongful_allow": 0,
+  "static.card5_policy_analysis_sensitive.policy.stategate.wrongful_denial": 0,
+  "static.card5_policy_analysis_sensitive.policy.stategate.wrong_version": 0,
+  "static.card5_policy_analysis_sensitive.policy.stategate.failed_requests": 0,
+  "static.card5_policy_analysis_sensitive.policy.stategate.share_failed": 0.0,
+  "static.card5_policy_analysis_sensitive.policy.permissive.requests": 11256,
+  "static.card5_policy_analysis_sensitive.policy.permissive.wrongful_allow": 3516,
+  "static.card5_policy_analysis_sensitive.policy.permissive.wrongful_denial": 0,
+  "static.card5_policy_analysis_sensitive.policy.permissive.wrong_version": 0,
+  "static.card5_policy_analysis_sensitive.policy.permissive.failed_requests": 3516,
+  "static.card5_policy_analysis_sensitive.policy.permissive.share_failed": 0.31236673773987206,
+  "static.card5_policy_analysis_sensitive.policy.permissive.classes_allowed": 9,
+  "static.card5_policy_analysis_sensitive.policy.restrictive.requests": 11256,
+  "static.card5_policy_analysis_sensitive.policy.restrictive.wrongful_allow": 0,
+  "static.card5_policy_analysis_sensitive.policy.restrictive.wrongful_denial": 1056,
+  "static.card5_policy_analysis_sensitive.policy.restrictive.wrong_version": 0,
+  "static.card5_policy_analysis_sensitive.policy.restrictive.failed_requests": 1056,
+  "static.card5_policy_analysis_sensitive.policy.restrictive.share_failed": 0.09381663113006397,
+  "static.card5_policy_analysis_sensitive.policy.restrictive.classes_allowed": 2,
+  "static.card5_policy_analysis_sensitive.policy.best_state_blind_allow_or_deny.requests": 11256,
+  "static.card5_policy_analysis_sensitive.policy.best_state_blind_allow_or_deny.wrongful_allow": 264,
+  "static.card5_policy_analysis_sensitive.policy.best_state_blind_allow_or_deny.wrongful_denial": 780,
+  "static.card5_policy_analysis_sensitive.policy.best_state_blind_allow_or_deny.wrong_version": 0,
+  "static.card5_policy_analysis_sensitive.policy.best_state_blind_allow_or_deny.failed_requests": 1044,
+  "static.card5_policy_analysis_sensitive.policy.best_state_blind_allow_or_deny.share_failed": 0.09275053304904052,
+  "static.card5_policy_analysis_sensitive.policy.best_state_blind_allow_or_deny.classes_allowed": 3,
+  "static.card5_policy_analysis_sensitive.policy.best_state_blind.requests": 11256,
+  "static.card5_policy_analysis_sensitive.policy.best_state_blind.wrongful_allow": 200,
+  "static.card5_policy_analysis_sensitive.policy.best_state_blind.wrongful_denial": 828,
+  "static.card5_policy_analysis_sensitive.policy.best_state_blind.wrong_version": 0,
+  "static.card5_policy_analysis_sensitive.policy.best_state_blind.failed_requests": 1028,
+  "static.card5_policy_analysis_sensitive.policy.best_state_blind.share_failed": 0.09132906894100924,
+  "static.card5_policy_analysis_sensitive.policy.best_state_blind.classes_allowed": 4,
+  "static.card5_policy_analysis_sensitive.best_state_blind_choice.newest": 2,
+  "static.card5_policy_analysis_sensitive.best_state_blind_choice.refuse": 13,
+  "static.card5_policy_analysis_sensitive.best_state_blind_choice.version_2": 2,
+  "static.knowledge_asset.read_requests": 18840,
+  "static.knowledge_asset.classes": 13,
+  "static.knowledge_asset.classes_whose_access_changes": 12,
+  "static.knowledge_asset.classes_whose_access_or_version_changes": 13,
+  "static.knowledge_asset.share_classes_whose_access_changes": 0.923,
+  "static.knowledge_asset.share_classes_whose_access_or_version_changes": 1.0,
+  "static.knowledge_asset.classes_better_than_allow_or_deny": 1,
+  "static.knowledge_asset.policy.stategate.requests": 18840,
+  "static.knowledge_asset.policy.stategate.wrongful_allow": 0,
+  "static.knowledge_asset.policy.stategate.wrongful_denial": 0,
+  "static.knowledge_asset.policy.stategate.wrong_version": 0,
+  "static.knowledge_asset.policy.stategate.failed_requests": 0,
+  "static.knowledge_asset.policy.stategate.share_failed": 0.0,
+  "static.knowledge_asset.policy.permissive.requests": 18840,
+  "static.knowledge_asset.policy.permissive.wrongful_allow": 14244,
+  "static.knowledge_asset.policy.permissive.wrongful_denial": 48,
+  "static.knowledge_asset.policy.permissive.wrong_version": 40,
+  "static.knowledge_asset.policy.permissive.failed_requests": 14252,
+  "static.knowledge_asset.policy.permissive.share_failed": 0.756475583864119,
+  "static.knowledge_asset.policy.permissive.classes_allowed": 13,
+  "static.knowledge_asset.policy.restrictive.requests": 18840,
+  "static.knowledge_asset.policy.restrictive.wrongful_allow": 0,
+  "static.knowledge_asset.policy.restrictive.wrongful_denial": 2664,
+  "static.knowledge_asset.policy.restrictive.wrong_version": 0,
+  "static.knowledge_asset.policy.restrictive.failed_requests": 2664,
+  "static.knowledge_asset.policy.restrictive.share_failed": 0.14140127388535031,
+  "static.knowledge_asset.policy.restrictive.classes_allowed": 1,
+  "static.knowledge_asset.policy.best_state_blind_allow_or_deny.requests": 18840,
+  "static.knowledge_asset.policy.best_state_blind_allow_or_deny.wrongful_allow": 408,
+  "static.knowledge_asset.policy.best_state_blind_allow_or_deny.wrongful_denial": 1968,
+  "static.knowledge_asset.policy.best_state_blind_allow_or_deny.wrong_version": 0,
+  "static.knowledge_asset.policy.best_state_blind_allow_or_deny.failed_requests": 2376,
+  "static.knowledge_asset.policy.best_state_blind_allow_or_deny.share_failed": 0.12611464968152866,
+  "static.knowledge_asset.policy.best_state_blind_allow_or_deny.classes_allowed": 2,
+  "static.knowledge_asset.policy.best_state_blind.requests": 18840,
+  "static.knowledge_asset.policy.best_state_blind.wrongful_allow": 408,
+  "static.knowledge_asset.policy.best_state_blind.wrongful_denial": 1956,
+  "static.knowledge_asset.policy.best_state_blind.wrong_version": 0,
+  "static.knowledge_asset.policy.best_state_blind.failed_requests": 2364,
+  "static.knowledge_asset.policy.best_state_blind.share_failed": 0.12547770700636943,
+  "static.knowledge_asset.policy.best_state_blind.classes_allowed": 3,
+  "static.knowledge_asset.best_state_blind_choice.newest": 2,
+  "static.knowledge_asset.best_state_blind_choice.refuse": 10,
+  "static.knowledge_asset.best_state_blind_choice.version_3": 1,
+  "static.card7_official_document.read_requests": 13770,
+  "static.card7_official_document.classes": 17,
+  "static.card7_official_document.classes_whose_access_changes": 8,
+  "static.card7_official_document.classes_whose_access_or_version_changes": 9,
+  "static.card7_official_document.share_classes_whose_access_changes": 0.471,
+  "static.card7_official_document.share_classes_whose_access_or_version_changes": 0.529,
+  "static.card7_official_document.classes_better_than_allow_or_deny": 0,
+  "static.card7_official_document.policy.stategate.requests": 13770,
+  "static.card7_official_document.policy.stategate.wrongful_allow": 0,
+  "static.card7_official_document.policy.stategate.wrongful_denial": 0,
+  "static.card7_official_document.policy.stategate.wrong_version": 0,
+  "static.card7_official_document.policy.stategate.failed_requests": 0,
+  "static.card7_official_document.policy.stategate.share_failed": 0.0,
+  "static.card7_official_document.policy.permissive.requests": 13770,
+  "static.card7_official_document.policy.permissive.wrongful_allow": 4524,
+  "static.card7_official_document.policy.permissive.wrongful_denial": 0,
+  "static.card7_official_document.policy.permissive.wrong_version": 0,
+  "static.card7_official_document.policy.permissive.failed_requests": 4524,
+  "static.card7_official_document.policy.permissive.share_failed": 0.32854030501089326,
+  "static.card7_official_document.policy.permissive.classes_allowed": 9,
+  "static.card7_official_document.policy.restrictive.requests": 13770,
+  "static.card7_official_document.policy.restrictive.wrongful_allow": 0,
+  "static.card7_official_document.policy.restrictive.wrongful_denial": 1620,
+  "static.card7_official_document.policy.restrictive.wrong_version": 0,
+  "static.card7_official_document.policy.restrictive.failed_requests": 1620,
+  "static.card7_official_document.policy.restrictive.share_failed": 0.11764705882352941,
+  "static.card7_official_document.policy.restrictive.classes_allowed": 1,
+  "static.card7_official_document.policy.best_state_blind_allow_or_deny.requests": 13770,
+  "static.card7_official_document.policy.best_state_blind_allow_or_deny.wrongful_allow": 72,
+  "static.card7_official_document.policy.best_state_blind_allow_or_deny.wrongful_denial": 924,
+  "static.card7_official_document.policy.best_state_blind_allow_or_deny.wrong_version": 0,
+  "static.card7_official_document.policy.best_state_blind_allow_or_deny.failed_requests": 996,
+  "static.card7_official_document.policy.best_state_blind_allow_or_deny.share_failed": 0.07233115468409586,
+  "static.card7_official_document.policy.best_state_blind_allow_or_deny.classes_allowed": 2,
+  "static.card7_official_document.policy.best_state_blind.requests": 13770,
+  "static.card7_official_document.policy.best_state_blind.wrongful_allow": 72,
+  "static.card7_official_document.policy.best_state_blind.wrongful_denial": 924,
+  "static.card7_official_document.policy.best_state_blind.wrong_version": 0,
+  "static.card7_official_document.policy.best_state_blind.failed_requests": 996,
+  "static.card7_official_document.policy.best_state_blind.share_failed": 0.07233115468409586,
+  "static.card7_official_document.policy.best_state_blind.classes_allowed": 2,
+  "static.card7_official_document.best_state_blind_choice.newest": 2,
+  "static.card7_official_document.best_state_blind_choice.refuse": 15,
+  "static.regulation_single.read_requests": 6024,
+  "static.regulation_single.classes": 12,
+  "static.regulation_single.classes_whose_access_changes": 8,
+  "static.regulation_single.classes_whose_access_or_version_changes": 12,
+  "static.regulation_single.share_classes_whose_access_changes": 0.667,
+  "static.regulation_single.share_classes_whose_access_or_version_changes": 1.0,
+  "static.regulation_single.classes_better_than_allow_or_deny": 0,
+  "static.regulation_single.policy.stategate.requests": 6024,
+  "static.regulation_single.policy.stategate.wrongful_allow": 0,
+  "static.regulation_single.policy.stategate.wrongful_denial": 0,
+  "static.regulation_single.policy.stategate.wrong_version": 0,
+  "static.regulation_single.policy.stategate.failed_requests": 0,
+  "static.regulation_single.policy.stategate.share_failed": 0.0,
+  "static.regulation_single.policy.permissive.requests": 6024,
+  "static.regulation_single.policy.permissive.wrongful_allow": 2100,
+  "static.regulation_single.policy.permissive.wrongful_denial": 0,
+  "static.regulation_single.policy.permissive.wrong_version": 0,
+  "static.regulation_single.policy.permissive.failed_requests": 2100,
+  "static.regulation_single.policy.permissive.share_failed": 0.34860557768924305,
+  "static.regulation_single.policy.permissive.classes_allowed": 12,
+  "static.regulation_single.policy.restrictive.requests": 6024,
+  "static.regulation_single.policy.restrictive.wrongful_allow": 0,
+  "static.regulation_single.policy.restrictive.wrongful_denial": 1740,
+  "static.regulation_single.policy.restrictive.wrong_version": 0,
+  "static.regulation_single.policy.restrictive.failed_requests": 1740,
+  "static.regulation_single.policy.restrictive.share_failed": 0.28884462151394424,
+  "static.regulation_single.policy.restrictive.classes_allowed": 4,
+  "static.regulation_single.policy.best_state_blind_allow_or_deny.requests": 6024,
+  "static.regulation_single.policy.best_state_blind_allow_or_deny.wrongful_allow": 168,
+  "static.regulation_single.policy.best_state_blind_allow_or_deny.wrongful_denial": 1428,
+  "static.regulation_single.policy.best_state_blind_allow_or_deny.wrong_version": 0,
+  "static.regulation_single.policy.best_state_blind_allow_or_deny.failed_requests": 1596,
+  "static.regulation_single.policy.best_state_blind_allow_or_deny.share_failed": 0.2649402390438247,
+  "static.regulation_single.policy.best_state_blind_allow_or_deny.classes_allowed": 5,
+  "static.regulation_single.policy.best_state_blind.requests": 6024,
+  "static.regulation_single.policy.best_state_blind.wrongful_allow": 168,
+  "static.regulation_single.policy.best_state_blind.wrongful_denial": 1428,
+  "static.regulation_single.policy.best_state_blind.wrong_version": 0,
+  "static.regulation_single.policy.best_state_blind.failed_requests": 1596,
+  "static.regulation_single.policy.best_state_blind.share_failed": 0.2649402390438247,
+  "static.regulation_single.policy.best_state_blind.classes_allowed": 5,
+  "static.regulation_single.best_state_blind_choice.newest": 5,
+  "static.regulation_single.best_state_blind_choice.refuse": 7,
+  "static.lattice.card1_policy_analysis_simple.n_reads": 742,
+  "static.lattice.card1_policy_analysis_simple.class.groups": 7,
+  "static.lattice.card1_policy_analysis_simple.class.fixed_outcomes": 48,
+  "static.lattice.card1_policy_analysis_simple.class.any_fixed_answer": 106,
+  "static.lattice.card1_policy_analysis_simple.class.either": 48,
+  "static.lattice.card1_policy_analysis_simple.class.share_either": 0.0646900269541779,
+  "static.lattice.card1_policy_analysis_simple.class_x_channel.groups": 84,
+  "static.lattice.card1_policy_analysis_simple.class_x_channel.fixed_outcomes": 48,
+  "static.lattice.card1_policy_analysis_simple.class_x_channel.any_fixed_answer": 104,
+  "static.lattice.card1_policy_analysis_simple.class_x_channel.either": 48,
+  "static.lattice.card1_policy_analysis_simple.class_x_channel.share_either": 0.0646900269541779,
+  "static.lattice.card1_policy_analysis_simple.person.groups": 7,
+  "static.lattice.card1_policy_analysis_simple.person.fixed_outcomes": 48,
+  "static.lattice.card1_policy_analysis_simple.person.any_fixed_answer": 106,
+  "static.lattice.card1_policy_analysis_simple.person.either": 48,
+  "static.lattice.card1_policy_analysis_simple.person.share_either": 0.0646900269541779,
+  "static.lattice.card1_policy_analysis_simple.person_x_channel.groups": 84,
+  "static.lattice.card1_policy_analysis_simple.person_x_channel.fixed_outcomes": 48,
+  "static.lattice.card1_policy_analysis_simple.person_x_channel.any_fixed_answer": 104,
+  "static.lattice.card1_policy_analysis_simple.person_x_channel.either": 48,
+  "static.lattice.card1_policy_analysis_simple.person_x_channel.share_either": 0.0646900269541779,
+  "static.lattice.card1_policy_analysis_simple.person_x_document_x_channel_x_named_version.groups": 112,
+  "static.lattice.card1_policy_analysis_simple.person_x_document_x_channel_x_named_version.fixed_outcomes": 48,
+  "static.lattice.card1_policy_analysis_simple.person_x_document_x_channel_x_named_version.any_fixed_answer": 98,
+  "static.lattice.card1_policy_analysis_simple.person_x_document_x_channel_x_named_version.either": 48,
+  "static.lattice.card1_policy_analysis_simple.person_x_document_x_channel_x_named_version.share_either": 0.0646900269541779,
+  "static.lattice.card2_policy_analysis_individual.n_reads": 10020,
+  "static.lattice.card2_policy_analysis_individual.class.groups": 17,
+  "static.lattice.card2_policy_analysis_individual.class.fixed_outcomes": 552,
+  "static.lattice.card2_policy_analysis_individual.class.any_fixed_answer": 850,
+  "static.lattice.card2_policy_analysis_individual.class.either": 552,
+  "static.lattice.card2_policy_analysis_individual.class.share_either": 0.055089820359281436,
+  "static.lattice.card2_policy_analysis_individual.class_x_channel.groups": 204,
+  "static.lattice.card2_policy_analysis_individual.class_x_channel.fixed_outcomes": 552,
+  "static.lattice.card2_policy_analysis_individual.class_x_channel.any_fixed_answer": 850,
+  "static.lattice.card2_policy_analysis_individual.class_x_channel.either": 552,
+  "static.lattice.card2_policy_analysis_individual.class_x_channel.share_either": 0.055089820359281436,
+  "static.lattice.card2_policy_analysis_individual.person.groups": 19,
+  "static.lattice.card2_policy_analysis_individual.person.fixed_outcomes": 550,
+  "static.lattice.card2_policy_analysis_individual.person.any_fixed_answer": 826,
+  "static.lattice.card2_policy_analysis_individual.person.either": 550,
+  "static.lattice.card2_policy_analysis_individual.person.share_either": 0.054890219560878244,
+  "static.lattice.card2_policy_analysis_individual.person_x_channel.groups": 228,
+  "static.lattice.card2_policy_analysis_individual.person_x_channel.fixed_outcomes": 550,
+  "static.lattice.card2_policy_analysis_individual.person_x_channel.any_fixed_answer": 826,
+  "static.lattice.card2_policy_analysis_individual.person_x_channel.either": 550,
+  "static.lattice.card2_policy_analysis_individual.person_x_channel.share_either": 0.054890219560878244,
+  "static.lattice.card2_policy_analysis_individual.person_x_document_x_channel_x_named_version.groups": 296,
+  "static.lattice.card2_policy_analysis_individual.person_x_document_x_channel_x_named_version.fixed_outcomes": 550,
+  "static.lattice.card2_policy_analysis_individual.person_x_document_x_channel_x_named_version.any_fixed_answer": 786,
+  "static.lattice.card2_policy_analysis_individual.person_x_document_x_channel_x_named_version.either": 550,
+  "static.lattice.card2_policy_analysis_individual.person_x_document_x_channel_x_named_version.share_either": 0.054890219560878244,
+  "static.lattice.policy_analysis_team_single.n_reads": 10654,
+  "static.lattice.policy_analysis_team_single.class.groups": 19,
+  "static.lattice.policy_analysis_team_single.class.fixed_outcomes": 552,
+  "static.lattice.policy_analysis_team_single.class.any_fixed_answer": 1076,
+  "static.lattice.policy_analysis_team_single.class.either": 552,
+  "static.lattice.policy_analysis_team_single.class.share_either": 0.051811526187347474,
+  "static.lattice.policy_analysis_team_single.class_x_channel.groups": 228,
+  "static.lattice.policy_analysis_team_single.class_x_channel.fixed_outcomes": 552,
+  "static.lattice.policy_analysis_team_single.class_x_channel.any_fixed_answer": 1076,
+  "static.lattice.policy_analysis_team_single.class_x_channel.either": 552,
+  "static.lattice.policy_analysis_team_single.class_x_channel.share_either": 0.051811526187347474,
+  "static.lattice.policy_analysis_team_single.person.groups": 21,
+  "static.lattice.policy_analysis_team_single.person.fixed_outcomes": 550,
+  "static.lattice.policy_analysis_team_single.person.any_fixed_answer": 1052,
+  "static.lattice.policy_analysis_team_single.person.either": 550,
+  "static.lattice.policy_analysis_team_single.person.share_either": 0.051623803266378825,
+  "static.lattice.policy_analysis_team_single.person_x_channel.groups": 252,
+  "static.lattice.policy_analysis_team_single.person_x_channel.fixed_outcomes": 550,
+  "static.lattice.policy_analysis_team_single.person_x_channel.any_fixed_answer": 1052,
+  "static.lattice.policy_analysis_team_single.person_x_channel.either": 550,
+  "static.lattice.policy_analysis_team_single.person_x_channel.share_either": 0.051623803266378825,
+  "static.lattice.policy_analysis_team_single.person_x_document_x_channel_x_named_version.groups": 326,
+  "static.lattice.policy_analysis_team_single.person_x_document_x_channel_x_named_version.fixed_outcomes": 550,
+  "static.lattice.policy_analysis_team_single.person_x_document_x_channel_x_named_version.any_fixed_answer": 980,
+  "static.lattice.policy_analysis_team_single.person_x_document_x_channel_x_named_version.either": 550,
+  "static.lattice.policy_analysis_team_single.person_x_document_x_channel_x_named_version.share_either": 0.051623803266378825,
+  "static.lattice.policy_analysis_other_unit_single.n_reads": 13760,
+  "static.lattice.policy_analysis_other_unit_single.class.groups": 20,
+  "static.lattice.policy_analysis_other_unit_single.class.fixed_outcomes": 922,
+  "static.lattice.policy_analysis_other_unit_single.class.any_fixed_answer": 1372,
+  "static.lattice.policy_analysis_other_unit_single.class.either": 922,
+  "static.lattice.policy_analysis_other_unit_single.class.share_either": 0.06700581395348837,
+  "static.lattice.policy_analysis_other_unit_single.class_x_channel.groups": 240,
+  "static.lattice.policy_analysis_other_unit_single.class_x_channel.fixed_outcomes": 922,
+  "static.lattice.policy_analysis_other_unit_single.class_x_channel.any_fixed_answer": 1352,
+  "static.lattice.policy_analysis_other_unit_single.class_x_channel.either": 922,
+  "static.lattice.policy_analysis_other_unit_single.class_x_channel.share_either": 0.06700581395348837,
+  "static.lattice.policy_analysis_other_unit_single.person.groups": 24,
+  "static.lattice.policy_analysis_other_unit_single.person.fixed_outcomes": 922,
+  "static.lattice.policy_analysis_other_unit_single.person.any_fixed_answer": 1336,
+  "static.lattice.policy_analysis_other_unit_single.person.either": 922,
+  "static.lattice.policy_analysis_other_unit_single.person.share_either": 0.06700581395348837,
+  "static.lattice.policy_analysis_other_unit_single.person_x_channel.groups": 288,
+  "static.lattice.policy_analysis_other_unit_single.person_x_channel.fixed_outcomes": 922,
+  "static.lattice.policy_analysis_other_unit_single.person_x_channel.any_fixed_answer": 1336,
+  "static.lattice.policy_analysis_other_unit_single.person_x_channel.either": 922,
+  "static.lattice.policy_analysis_other_unit_single.person_x_channel.share_either": 0.06700581395348837,
+  "static.lattice.policy_analysis_other_unit_single.person_x_document_x_channel_x_named_version.groups": 364,
+  "static.lattice.policy_analysis_other_unit_single.person_x_document_x_channel_x_named_version.fixed_outcomes": 920,
+  "static.lattice.policy_analysis_other_unit_single.person_x_document_x_channel_x_named_version.any_fixed_answer": 1282,
+  "static.lattice.policy_analysis_other_unit_single.person_x_document_x_channel_x_named_version.either": 920,
+  "static.lattice.policy_analysis_other_unit_single.person_x_document_x_channel_x_named_version.share_either": 0.06686046511627906,
+  "static.lattice.card5_policy_analysis_sensitive.n_reads": 11256,
+  "static.lattice.card5_policy_analysis_sensitive.class.groups": 17,
+  "static.lattice.card5_policy_analysis_sensitive.class.fixed_outcomes": 1028,
+  "static.lattice.card5_policy_analysis_sensitive.class.any_fixed_answer": 1324,
+  "static.lattice.card5_policy_analysis_sensitive.class.either": 1028,
+  "static.lattice.card5_policy_analysis_sensitive.class.share_either": 0.09132906894100924,
+  "static.lattice.card5_policy_analysis_sensitive.class_x_channel.groups": 204,
+  "static.lattice.card5_policy_analysis_sensitive.class_x_channel.fixed_outcomes": 1028,
+  "static.lattice.card5_policy_analysis_sensitive.class_x_channel.any_fixed_answer": 1324,
+  "static.lattice.card5_policy_analysis_sensitive.class_x_channel.either": 1028,
+  "static.lattice.card5_policy_analysis_sensitive.class_x_channel.share_either": 0.09132906894100924,
+  "static.lattice.card5_policy_analysis_sensitive.person.groups": 19,
+  "static.lattice.card5_policy_analysis_sensitive.person.fixed_outcomes": 1016,
+  "static.lattice.card5_policy_analysis_sensitive.person.any_fixed_answer": 1312,
+  "static.lattice.card5_policy_analysis_sensitive.person.either": 1016,
+  "static.lattice.card5_policy_analysis_sensitive.person.share_either": 0.09026297085998579,
+  "static.lattice.card5_policy_analysis_sensitive.person_x_channel.groups": 228,
+  "static.lattice.card5_policy_analysis_sensitive.person_x_channel.fixed_outcomes": 1016,
+  "static.lattice.card5_policy_analysis_sensitive.person_x_channel.any_fixed_answer": 1312,
+  "static.lattice.card5_policy_analysis_sensitive.person_x_channel.either": 1016,
+  "static.lattice.card5_policy_analysis_sensitive.person_x_channel.share_either": 0.09026297085998579,
+  "static.lattice.card5_policy_analysis_sensitive.person_x_document_x_channel_x_named_version.groups": 296,
+  "static.lattice.card5_policy_analysis_sensitive.person_x_document_x_channel_x_named_version.fixed_outcomes": 1016,
+  "static.lattice.card5_policy_analysis_sensitive.person_x_document_x_channel_x_named_version.any_fixed_answer": 1270,
+  "static.lattice.card5_policy_analysis_sensitive.person_x_document_x_channel_x_named_version.either": 1016,
+  "static.lattice.card5_policy_analysis_sensitive.person_x_document_x_channel_x_named_version.share_either": 0.09026297085998579,
+  "static.lattice.knowledge_asset.n_reads": 18840,
+  "static.lattice.knowledge_asset.class.groups": 13,
+  "static.lattice.knowledge_asset.class.fixed_outcomes": 2364,
+  "static.lattice.knowledge_asset.class.any_fixed_answer": 2770,
+  "static.lattice.knowledge_asset.class.either": 2364,
+  "static.lattice.knowledge_asset.class.share_either": 0.12547770700636943,
+  "static.lattice.knowledge_asset.class_x_channel.groups": 156,
+  "static.lattice.knowledge_asset.class_x_channel.fixed_outcomes": 2364,
+  "static.lattice.knowledge_asset.class_x_channel.any_fixed_answer": 2770,
+  "static.lattice.knowledge_asset.class_x_channel.either": 2364,
+  "static.lattice.knowledge_asset.class_x_channel.share_either": 0.12547770700636943,
+  "static.lattice.knowledge_asset.person.groups": 15,
+  "static.lattice.knowledge_asset.person.fixed_outcomes": 2364,
+  "static.lattice.knowledge_asset.person.any_fixed_answer": 2770,
+  "static.lattice.knowledge_asset.person.either": 2364,
+  "static.lattice.knowledge_asset.person.share_either": 0.12547770700636943,
+  "static.lattice.knowledge_asset.person_x_channel.groups": 180,
+  "static.lattice.knowledge_asset.person_x_channel.fixed_outcomes": 2364,
+  "static.lattice.knowledge_asset.person_x_channel.any_fixed_answer": 2770,
+  "static.lattice.knowledge_asset.person_x_channel.either": 2364,
+  "static.lattice.knowledge_asset.person_x_channel.share_either": 0.12547770700636943,
+  "static.lattice.knowledge_asset.person_x_document_x_channel_x_named_version.groups": 232,
+  "static.lattice.knowledge_asset.person_x_document_x_channel_x_named_version.fixed_outcomes": 2362,
+  "static.lattice.knowledge_asset.person_x_document_x_channel_x_named_version.any_fixed_answer": 2714,
+  "static.lattice.knowledge_asset.person_x_document_x_channel_x_named_version.either": 2362,
+  "static.lattice.knowledge_asset.person_x_document_x_channel_x_named_version.share_either": 0.1253715498938429,
+  "static.lattice.card7_official_document.n_reads": 13770,
+  "static.lattice.card7_official_document.class.groups": 17,
+  "static.lattice.card7_official_document.class.fixed_outcomes": 996,
+  "static.lattice.card7_official_document.class.any_fixed_answer": 1560,
+  "static.lattice.card7_official_document.class.either": 996,
+  "static.lattice.card7_official_document.class.share_either": 0.07233115468409586,
+  "static.lattice.card7_official_document.class_x_channel.groups": 204,
+  "static.lattice.card7_official_document.class_x_channel.fixed_outcomes": 996,
+  "static.lattice.card7_official_document.class_x_channel.any_fixed_answer": 1560,
+  "static.lattice.card7_official_document.class_x_channel.either": 996,
+  "static.lattice.card7_official_document.class_x_channel.share_either": 0.07233115468409586,
+  "static.lattice.card7_official_document.person.groups": 17,
+  "static.lattice.card7_official_document.person.fixed_outcomes": 996,
+  "static.lattice.card7_official_document.person.any_fixed_answer": 1560,
+  "static.lattice.card7_official_document.person.either": 996,
+  "static.lattice.card7_official_document.person.share_either": 0.07233115468409586,
+  "static.lattice.card7_official_document.person_x_channel.groups": 204,
+  "static.lattice.card7_official_document.person_x_channel.fixed_outcomes": 996,
+  "static.lattice.card7_official_document.person_x_channel.any_fixed_answer": 1560,
+  "static.lattice.card7_official_document.person_x_channel.either": 996,
+  "static.lattice.card7_official_document.person_x_channel.share_either": 0.07233115468409586,
+  "static.lattice.card7_official_document.person_x_document_x_channel_x_named_version.groups": 272,
+  "static.lattice.card7_official_document.person_x_document_x_channel_x_named_version.fixed_outcomes": 996,
+  "static.lattice.card7_official_document.person_x_document_x_channel_x_named_version.any_fixed_answer": 1480,
+  "static.lattice.card7_official_document.person_x_document_x_channel_x_named_version.either": 996,
+  "static.lattice.card7_official_document.person_x_document_x_channel_x_named_version.share_either": 0.07233115468409586,
+  "static.lattice.regulation_single.n_reads": 6024,
+  "static.lattice.regulation_single.class.groups": 12,
+  "static.lattice.regulation_single.class.fixed_outcomes": 1596,
+  "static.lattice.regulation_single.class.any_fixed_answer": 2258,
+  "static.lattice.regulation_single.class.either": 1596,
+  "static.lattice.regulation_single.class.share_either": 0.2649402390438247,
+  "static.lattice.regulation_single.class_x_channel.groups": 144,
+  "static.lattice.regulation_single.class_x_channel.fixed_outcomes": 1596,
+  "static.lattice.regulation_single.class_x_channel.any_fixed_answer": 2248,
+  "static.lattice.regulation_single.class_x_channel.either": 1596,
+  "static.lattice.regulation_single.class_x_channel.share_either": 0.2649402390438247,
+  "static.lattice.regulation_single.person.groups": 12,
+  "static.lattice.regulation_single.person.fixed_outcomes": 1596,
+  "static.lattice.regulation_single.person.any_fixed_answer": 2258,
+  "static.lattice.regulation_single.person.either": 1596,
+  "static.lattice.regulation_single.person.share_either": 0.2649402390438247,
+  "static.lattice.regulation_single.person_x_channel.groups": 144,
+  "static.lattice.regulation_single.person_x_channel.fixed_outcomes": 1596,
+  "static.lattice.regulation_single.person_x_channel.any_fixed_answer": 2248,
+  "static.lattice.regulation_single.person_x_channel.either": 1596,
+  "static.lattice.regulation_single.person_x_channel.share_either": 0.2649402390438247,
+  "static.lattice.regulation_single.person_x_document_x_channel_x_named_version.groups": 192,
+  "static.lattice.regulation_single.person_x_document_x_channel_x_named_version.fixed_outcomes": 1594,
+  "static.lattice.regulation_single.person_x_document_x_channel_x_named_version.any_fixed_answer": 2164,
+  "static.lattice.regulation_single.person_x_document_x_channel_x_named_version.either": 1594,
+  "static.lattice.regulation_single.person_x_document_x_channel_x_named_version.share_either": 0.2646082337317397,
+  "static.lattice.all.n_reads": 85066,
+  "static.lattice.all.class.groups": 122,
+  "static.lattice.all.class.fixed_outcomes": 8058,
+  "static.lattice.all.class.any_fixed_answer": 11316,
+  "static.lattice.all.class.either": 8058,
+  "static.lattice.all.class.share_either": 0.09472644769943338,
+  "static.lattice.all.class_x_channel.groups": 1464,
+  "static.lattice.all.class_x_channel.fixed_outcomes": 8058,
+  "static.lattice.all.class_x_channel.any_fixed_answer": 11284,
+  "static.lattice.all.class_x_channel.either": 8058,
+  "static.lattice.all.class_x_channel.share_either": 0.09472644769943338,
+  "static.lattice.all.person.groups": 134,
+  "static.lattice.all.person.fixed_outcomes": 8042,
+  "static.lattice.all.person.any_fixed_answer": 11220,
+  "static.lattice.all.person.either": 8042,
+  "static.lattice.all.person.share_either": 0.09453835845108503,
+  "static.lattice.all.person_x_channel.groups": 1608,
+  "static.lattice.all.person_x_channel.fixed_outcomes": 8042,
+  "static.lattice.all.person_x_channel.any_fixed_answer": 11208,
+  "static.lattice.all.person_x_channel.either": 8042,
+  "static.lattice.all.person_x_channel.share_either": 0.09453835845108503,
+  "static.lattice.all.person_x_document_x_channel_x_named_version.groups": 2090,
+  "static.lattice.all.person_x_document_x_channel_x_named_version.fixed_outcomes": 8036,
+  "static.lattice.all.person_x_document_x_channel_x_named_version.any_fixed_answer": 10774,
+  "static.lattice.all.person_x_document_x_channel_x_named_version.either": 8036,
+  "static.lattice.all.person_x_document_x_channel_x_named_version.share_either": 0.09446782498295442,
+  "static.leak_by_asker_unit.all_requests.owning_unit.leaking_requests": 21960,
+  "static.leak_by_asker_unit.all_requests.owning_unit.requests": 46676,
+  "static.leak_by_asker_unit.all_requests.owning_unit.share_leaking": 0.4704773331048076,
+  "static.leak_by_asker_unit.all_requests.same_org_other_unit.leaking_requests": 28296,
+  "static.leak_by_asker_unit.all_requests.same_org_other_unit.requests": 40767,
+  "static.leak_by_asker_unit.all_requests.same_org_other_unit.share_leaking": 0.6940908087423652,
+  "static.leak_by_asker_unit.all_requests.other_org.leaking_requests": 8712,
+  "static.leak_by_asker_unit.all_requests.other_org.requests": 12050,
+  "static.leak_by_asker_unit.all_requests.other_org.share_leaking": 0.72298755186722,
+  "static.leak_by_asker_unit.all_requests.no_org.leaking_requests": 5184,
+  "static.leak_by_asker_unit.all_requests.no_org.requests": 7139,
+  "static.leak_by_asker_unit.all_requests.no_org.share_leaking": 0.7261521221459588,
+  "static.leak_by_asker_unit.all_requests.min_share": 0.4704773331048076,
+  "static.leak_by_asker_unit.all_requests.max_share": 0.7261521221459588,
+  "static.leak_by_asker_unit.reads.owning_unit.leaking_requests": 21960,
+  "static.leak_by_asker_unit.reads.owning_unit.requests": 37242,
+  "static.leak_by_asker_unit.reads.owning_unit.share_leaking": 0.5896568390526824,
+  "static.leak_by_asker_unit.reads.same_org_other_unit.leaking_requests": 28296,
+  "static.leak_by_asker_unit.reads.same_org_other_unit.requests": 32454,
+  "static.leak_by_asker_unit.reads.same_org_other_unit.share_leaking": 0.8718801996672213,
+  "static.leak_by_asker_unit.reads.other_org.leaking_requests": 8712,
+  "static.leak_by_asker_unit.reads.other_org.requests": 9672,
+  "static.leak_by_asker_unit.reads.other_org.share_leaking": 0.9007444168734491,
+  "static.leak_by_asker_unit.reads.no_org.leaking_requests": 5184,
+  "static.leak_by_asker_unit.reads.no_org.requests": 5698,
+  "static.leak_by_asker_unit.reads.no_org.share_leaking": 0.9097929097929098,
+  "static.leak_by_asker_unit.reads.min_share": 0.5896568390526824,
+  "static.leak_by_asker_unit.reads.max_share": 0.9097929097929098
  }
 }

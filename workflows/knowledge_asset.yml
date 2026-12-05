@@ -1,8 +1,10 @@
 # A knowledge asset: written, quality-assured by a committee, disseminated at a level, updated.
 #
 #   working           author and knowledge-management actors write; only they open and find it
-#   quality_assurance a committee (odd, at least 3, all must approve) reads the submitted version
-#                     and sets the access level; a revision restarts the approvals
+#   awaiting_committee the author or a knowledge-management actor has submitted it; a knowledge-management actor of the Eselon I unit
+#                     forms the committee (PMK 226 Pasal 18(1)): odd, at least 3 (Pasal 18(3)), not the author or the invited
+#   quality_assurance the committee reads the submitted version and sets the access level; a majority of its members approves it
+#                     after deliberation (Pasal 18(5)-(6)); a revision restarts the approvals
 #   disseminated      open by level: named individuals / the producing unit / the whole
 #                     organization / the public. The released version is what they get. Only the
 #                     authors always read it; knowledge-management actors (of the unit) and the committee
@@ -49,9 +51,41 @@ states:
         serve: nothing
     on:
       upload: { to: working, by: [author, invited, { all: [{ group: knowledge management }, unit] }] }
-      submit:
+      submit: { to: awaiting_committee, by: [author, { all: [{ group: knowledge management }, unit] }] }
+
+  awaiting_committee:
+    guidance: "Unapproved working document; do not present it as a knowledge asset."
+    access:
+      - who: [author, invited, { all: [{ group: knowledge management }, unit] }]
+        serve: latest
+        find: latest
+      - when: { level: named }
+        who: { assigned: readers }
+        role: viewer
+        serve: { from: disseminated }
+        guidance: "Approved asset; mention its level ({level})."
+      - when: { level: unit }
+        who: unit
+        role: viewer
+        serve: { from: disseminated }
+        guidance: "Approved asset; mention its level ({level})."
+      - when: { level: organization }
+        who: [everyone, organization]
+        role: viewer
+        serve: { from: disseminated }
+        guidance: "Approved asset; mention its level ({level})."
+      - when: { level: public }
+        who: [everyone, public]
+        role: viewer
+        serve: { from: disseminated }
+        guidance: "Approved asset; mention its level ({level})."
+      - who: [everyone, public]
+        role: none
+        serve: nothing
+    on:
+      form_committee:
         to: quality_assurance
-        by: [author, { all: [{ group: knowledge management }, unit] }]
+        by: { all: [{ group: knowledge management }, unit] }
         assign:
           committee: { from: { group: committee }, min: 3, odd: true, except: [author, invited] }
 
@@ -94,8 +128,8 @@ states:
       approve:
         to: disseminated
         by: { assigned: committee }
-        requires: { type: approval, pass: all, choices: [level] }
-      request_changes: { to: working, by: { assigned: committee } }
+        requires: { type: approval, pass: majority, choices: [level] }
+      request_changes: { to: working, by: { assigned: committee }, requires: { type: approval, pass: majority } }
 
   disseminated:
     guidance: "Approved asset; mention its level ({level})."
@@ -124,10 +158,10 @@ states:
     on:
       # A new draft starts here: back to working, where versions are uploaded; the release stays what readers get.
       start_update: { to: working, by: [author, invited, { all: [{ group: knowledge management }, unit] }] }
-      # Knowledge-management actors can move the asset to another level.
+      # The committee that approved the asset can move it to another level (PMK 226/PMK.011/2019 Pasal 19 huruf b: the quality-assurance panel sets the access level).
       set_level:
         to: disseminated
-        by: { all: [{ group: knowledge management }, unit] }
+        by: { assigned: committee }
         choose: { level: [named, unit, organization, public] }
         assign:
           readers: { from: organization, min: 0 }

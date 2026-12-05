@@ -1,0 +1,3 @@
+workflow: meeting_minutes
+scenario: scenarios/meeting_minutes.yml
+document: { id: d, owner: chair, creator: chair, assign: { notetaker: [sec], participants: [p1, p2] } }

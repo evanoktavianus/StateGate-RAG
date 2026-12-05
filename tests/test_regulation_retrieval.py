@@ -32,7 +32,7 @@ pytestmark = pytest.mark.skipif(not (DATA / "questions.json").exists(), reason="
 @pytest.fixture(scope="module")
 def setup():
     plan, docs = R.load(DATA)
-    world = R.build_world({"regulation_single": Machine.load(WORKFLOWS / "regulation_single.yml")}, plan, docs)
+    world = R.build_world({"regulation_single": Machine.load(WORKFLOWS / "regulation_single.yml")}, plan, docs, release_by="anyone", approve_by="anyone")
     versions = {}
     for d in docs:
         if d["kind"] == "text":
@@ -123,6 +123,10 @@ def test_the_200_questions_leak_nothing_and_lose_nothing(setup):
 
 def test_the_vector_search_and_the_two_together_also_leak_nothing(setup):
     import array
+
+    missing = [name for name in ("embeddings.f32", "questions.f32") if not (DATA / name).exists()]
+    if missing:
+        pytest.skip(f"the vectors are not joined ({', '.join(missing)} missing in {DATA}): run `python3 scripts/join_vectors.py` first")
     plan, world, gw, expected, versions = setup
     gw = DocumentService(world, Corpus.load(DATA, embeddings=True))
     regs = {r["id"]: r for r in plan["regulations"]}

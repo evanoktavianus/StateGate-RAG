@@ -1,0 +1,18 @@
+workflow: card7_official_document
+scenario: scenario_card7_official_document.yml
+document: { id: d, owner: drafter, assign: { approvers: [ap1, ap2], signer: [signer], recipient: [recip] }, attrs: { secrecy: [B, SR, R, T] } }
+
+coverage:
+  people: { apx: { org: O1, unit: U3 } }
+  variants:
+    approver_other_unit: { assign: { approvers: [apx, ap2] } }   # one approver is of another unit than the author
+    approvers_swapped:   { assign: { approvers: [ap2, ap1] }, first: [ap2, ap1] }   # the other approver gives the first approval
+  moves:
+    - { name: approver_leaves,       person: ap1,                         unit: U3 }
+    - { name: staff_leaves,          person: staff,                       unit: U3 }      # secrecy B opens `signed` to the owning unit
+    - { name: outsider_arrives,      person: z_same_org_other_unit,       unit: U1 }
+    - { name: filer_leaves,          person: fil,                         unit: U3 }
+    - { name: filer_arrives,         person: z_pos_filing_other_unit,     unit: U1 }
+    - { name: promoted,              person: staff,                       positions: [filing] }
+    - { name: author_leaves,         person: drafter,                     unit: U3 }
+    - { name: approver_leaves_other, person: apx,                         unit: U1, variant: approver_other_unit }

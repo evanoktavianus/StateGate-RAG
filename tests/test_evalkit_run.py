@@ -1,5 +1,6 @@
 """The request grid runs, agrees with the oracle on the shipped workflows, and fails when the system is made to fail."""
 
+import dataclasses
 import json
 import os
 
@@ -7,6 +8,7 @@ import pytest
 
 from evalkit import run as R
 from docflow.access_control import enforcement
+from docflow.agent_harness import tool_controller
 from docflow.document_service import service
 from docflow.access_control.access_policy_engine import machine as M
 from docflow.stores.state_history import Timeline
@@ -126,3 +128,169 @@ def test_the_answers_on_postgres_are_the_answers_in_memory(clean):
     pytest.importorskip("psycopg")
     pg = R.Run(CARD1, repo="postgres", http=False).run()
     assert R.same_answers(clean, pg) == [] and pg.disagreements() == []
+
+
+def _wrong_on(run):
+    return {r["channel"] for r in run.records if r.get("guidance_ok") is False}
+
+
+def test_it_sees_a_wrong_guidance_note_on_a_named_version_open(monkeypatch):
+    original = service.DocumentService.get_document
+
+    def named_wrong(self, user, doc_id, version=None):
+        out = original(self, user, doc_id, version)
+        return {**out, "guidance": "treat as approved"} if version is not None else out  # only a request that names a version gets the wrong note
+
+    monkeypatch.setattr(service.DocumentService, "get_document", named_wrong)
+    run = R.Run(CARD1, http=False).run()
+    assert _wrong_on(run) == {"get_version", "tool_get_version"}  # the direct and the agent-tool open of a named version; no other channel names one
+    assert totals(run)["guidance_wrong"] > 0 and run.disagreements()
+
+
+def test_it_sees_a_wrong_guidance_note_on_a_named_version_open_through_the_agent_tool_only(monkeypatch):
+    original = tool_controller.tools
+
+    def tools(svc, user, **kw):
+        t = original(svc, user, **kw)
+        get = t["get_document"]
+
+        def named_wrong(doc_id, version=None):
+            out = get(doc_id, version)
+            return {**out, "guidance": "treat as approved"} if version is not None and "error" not in out else out
+
+        return {**t, "get_document": named_wrong}
+
+    monkeypatch.setattr(tool_controller, "tools", tools)
+    run = R.Run(CARD1, http=False).run()
+    assert _wrong_on(run) == {"tool_get_version"}
+
+
+# ── the state each result carries is the oracle's ──
+
+def test_every_read_channel_compares_the_state_it_returns(clean):
+    t = totals(clean)
+    assert t["state_wrong"] == 0 and t["state_checked"] > 0
+    assert {r["channel"] for r in clean.records if r.get("state_ok") is not None} == set(R.READ)  # every read channel that returned something was checked
+
+
+def _state_wrong_on(run):
+    return {r["channel"] for r in run.records if r.get("state_ok") is False}
+
+
+@pytest.mark.parametrize("method, channels", [
+    ("get_document", {"get", "get_version", "tool_get", "tool_get_version"}),
+    ("list_documents", {"list", "tool_list"}),
+    ("search", {"keyword", "tool_search"}),
+    ("similar", {"semantic", "tool_search_semantic"}),
+    ("hybrid", {"hybrid", "tool_search_hybrid"}),
+])
+def test_it_sees_a_wrong_state_returned(monkeypatch, method, channels):
+    original = getattr(service.DocumentService, method)
+
+    def wrong(self, *a, **kw):
+        out = original(self, *a, **kw)
+        if isinstance(out, dict):
+            return {**out, "state": "a state it is not in"}
+        return [dataclasses.replace(x, state="a state it is not in") for x in out]
+
+    monkeypatch.setattr(service.DocumentService, method, wrong)
+    run = R.Run(CARD1, http=False).run()
+    assert _state_wrong_on(run) == channels
+    assert totals(run)["state_wrong"] > 0 and any(r.get("state_ok") is False for r in run.disagreements())
+
+
+def test_it_sees_a_wrong_state_returned_by_the_agent_tool_only(monkeypatch):
+    original = tool_controller.tools
+
+    def tools(svc, user, **kw):
+        t = original(svc, user, **kw)
+        get = t["get_document"]
+        return {**t, "get_document": lambda doc_id, version=None: (lambda out: out if "error" in out else {**out, "state": "a state it is not in"})(get(doc_id, version))}
+
+    monkeypatch.setattr(tool_controller, "tools", tools)
+    run = R.Run(CARD1, http=False).run()
+    assert _state_wrong_on(run) == {"tool_get", "tool_get_version"}
+
+
+# ── every refused open asked again through the agent endpoint ──
+
+def test_every_refused_open_is_asked_through_the_agent_endpoint():
+    pytest.importorskip("fastapi")
+    pytest.importorskip("httpx")
+    run = R.Run(CARD1, http=True).run(max_paths=2)
+    refused = [r for r in run.records if r["channel"] in ("get", "get_version") and r.get("existence_checked")]
+    assert refused and run.ask_checks == len(refused) == len(run.http_findings)
+    assert {r["target"] for r in refused if "@" in str(r["target"])}  # named versions too, not only the plain open
+    assert all(f["agree"] and f["same_status_and_body"] and f["same_tool_result"] for f in run.http_findings) and run.disagreements() == []
+    assert run.summary()["ask_checks"] == len(refused) and run.summary()["ask_disagreements"] == 0
+
+
+def _leaky_agent_tool(monkeypatch, named_only=False):
+    """The agent endpoint's tool alone (the grid's own tool is untouched) says that a refused document exists."""
+    from types import SimpleNamespace
+
+    from docflow import interface_api
+
+    real = tool_controller.tools
+
+    def tools(svc, user, **kw):
+        t = real(svc, user, **kw)
+        get = t["get_document"]
+
+        def leaky(doc_id, version=None):
+            out = get(doc_id, version)
+            hidden = "error" in out and doc_id in svc.world.documents and (version is not None or not named_only)
+            return {"error": "forbidden"} if hidden else out
+
+        return {**t, "get_document": leaky}
+
+    monkeypatch.setattr(interface_api, "tool_controller", SimpleNamespace(**{**vars(tool_controller), "tools": tools}))
+
+
+@pytest.mark.parametrize("named_only", [False, True])
+def test_it_sees_an_agent_answer_that_reveals_a_refused_document(monkeypatch, named_only):
+    pytest.importorskip("fastapi")
+    pytest.importorskip("httpx")
+    _leaky_agent_tool(monkeypatch, named_only)
+    run = R.Run(CARD1, http=True).run(max_paths=2)
+    leaks = [f for f in run.http_findings if not f["agree"]]
+    assert leaks and all(f["same_tool_result"] is False for f in leaks)
+    assert all("@" in str(f["target"]) for f in leaks) if named_only else any("@" not in str(f["target"]) for f in leaks)
+    grid = [r for r in run.records if not r["agree"] or r.get("existence_leak")]
+    assert grid == [] and set(map(id, leaks)) <= set(map(id, run.disagreements()))  # only the agent endpoint shows it, and it is counted
+    assert run.summary()["ask_disagreements"] == len(leaks)
+
+
+def test_it_sees_an_agent_answer_whose_text_reveals_a_refused_document(monkeypatch):
+    pytest.importorskip("fastapi")
+    pytest.importorskip("httpx")
+    from docflow import interface_api
+
+    real = interface_api.Interface.ask
+
+    def ask(self, token, question):
+        out = real(self, token, question)
+        named = [t["arguments"].get("doc_id") for st in self.run_log(out.run_id)["steps"] for t in st["tool_results"]]
+        hidden = any(d in self.service.world.documents for d in named)
+        return dataclasses.replace(out, answer=out.answer + " It exists.") if hidden else out
+
+    monkeypatch.setattr(interface_api.Interface, "ask", ask)
+    run = R.Run(CARD1, http=True).run(max_paths=2)
+    leaks = [f for f in run.http_findings if not f["agree"]]
+    assert leaks and all(f["same_status_and_body"] is False and f["same_tool_result"] is True for f in leaks)
+    assert len(leaks) == run.ask_checks and set(map(id, leaks)) <= set(map(id, run.disagreements()))
+
+
+def test_a_missing_http_layer_counts_as_a_disagreement(monkeypatch):
+    import builtins
+
+    real = builtins.__import__
+
+    def no_fastapi(name, *a, **kw):
+        if name.startswith("fastapi"):
+            raise ImportError(name)
+        return real(name, *a, **kw)
+
+    monkeypatch.setattr(builtins, "__import__", no_fastapi)
+    run = R.Run(CARD1, http=True).run(max_paths=1)
+    assert [f.get("skipped") for f in run.disagreements()] == ["fastapi or httpx is not installed"]

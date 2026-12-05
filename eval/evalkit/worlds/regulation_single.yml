@@ -2,3 +2,18 @@
 workflow: regulation_single
 scenario: scenarios/regulation_single.yml
 document: { id: A-text, owner: t1, creator: lead, assign: { drafting_team: [t1, t2], invited: [inv] } }
+
+coverage:
+  variants:
+    added_checks:                                            # creations: a drafter of another unit is refused; nobody invited is accepted
+      in_blind_sample: false
+      checks:
+        - { create: drafter_of_other_unit, by: lead, assign: { drafting_team: [inv] } }
+        - { create: nobody_invited,        by: lead, assign: { invited: [] } }
+  moves:
+    - { name: leader_leaves,         person: lead,                        unit: FIN }
+    - { name: leader_arrives,        person: z_pos_leadership_other_unit, unit: LEG }
+    - { name: team_member_leaves,    person: t2,                          unit: FIN }
+    - { name: author_leaves,         person: t1,                          unit: FIN }
+    - { name: promoted,              person: staff,                       positions: [leadership] }
+    - { name: invited_arrives,       person: inv,                         unit: LEG }

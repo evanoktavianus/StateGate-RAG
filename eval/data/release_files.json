@@ -71,6 +71,23 @@
      "sha256": "518870face3c8bbeea0af17d999e8649acac0f35c814561673c7d0c9c7434faf"
     }
    ]
+  },
+  "eval/data/generated/embeddings.f32": {
+   "size": 2472837120,
+   "sha256": "c33d48040df2699f95ec755b215d3e0f0f60f18e1916637a6e9e32b536142224",
+   "download": "the two parts attached to release v1.2.0: https://github.com/evanoktavianus/StateGate-RAG/releases/download/v1.2.0/<part name>",
+   "parts": [
+    {
+     "name": "generated_embeddings.f32.part-01",
+     "size": 1236418560,
+     "sha256": "492a152f8c77f36b2f13c33588557ae77c218dcf9a3a0970e76be03d92c5d740"
+    },
+    {
+     "name": "generated_embeddings.f32.part-02",
+     "size": 1236418560,
+     "sha256": "50c3a1bc12f6e0363872064daf4e56c61a0d6f846b54fd5e1d5ed3a41e2385a2"
+    }
+   ]
   }
  }
 }

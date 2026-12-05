@@ -42,7 +42,7 @@ def test_passages_of_one_document_are_fused_apart():
     assert [(x.doc, x.seq) for _, x in fused] == [("A", 1), ("A", 0)]  # a1: 1/62 + 1/61; a0: 1/61
 
 
-def old_rrf(*lists, k=60):
+def reference_rrf(*lists, k=60):
     """A plain reciprocal-rank fusion, kept here as the reference for `retrieve.fuse`."""
     from collections import defaultdict
     score = defaultdict(float)
@@ -52,7 +52,7 @@ def old_rrf(*lists, k=60):
     return [key for key, _ in sorted(score.items(), key=lambda kv: -kv[1])]
 
 
-def test_it_orders_exactly_as_the_script_did():
+def test_it_orders_exactly_as_plain_reciprocal_rank_fusion():
     rng = random.Random(5)
     pool = [p(f"d{i}", s) for i in range(6) for s in range(3)]
     for _ in range(200):
@@ -60,5 +60,5 @@ def test_it_orders_exactly_as_the_script_did():
         meaning = [(1.0, x) for x in rng.sample(pool, rng.randint(0, 12))]
         key = lambda x: (x.doc, x.version, x.seq)
         look = {key(x): x for _, x in words + meaning}
-        expected = [look[k] for k in old_rrf([key(x) for _, x in words], [key(x) for _, x in meaning])]
+        expected = [look[k] for k in reference_rrf([key(x) for _, x in words], [key(x) for _, x in meaning])]
         assert [x for _, x in retrieve.fuse(words, meaning)] == expected

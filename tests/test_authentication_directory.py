@@ -69,3 +69,16 @@ def test_the_directory_hands_out_copies(world):
     person.unit = "U9"
     person.attrs["clearance"] = "high"
     assert world.users["ann"].unit == "U1" and world.users["ann"].attrs == {}
+
+
+def test_a_host_credential_is_not_a_person_token_and_a_person_token_is_not_a_host_credential(world):
+    directory = AuthenticationDirectory(world)
+    host, person = directory.issue_host("agent-1"), directory.issue("ann")
+    with pytest.raises(Unauthenticated):
+        directory.authenticate(host)  # a host's credential on a person's route: nobody
+    named = directory.issue_host("ann")  # a host system whose source name is also a person's id
+    with pytest.raises(Unauthenticated):
+        directory.authenticate(named)
+    with pytest.raises(Unauthenticated):
+        directory.authenticate_host(person)
+    assert directory.authenticate(person) == "ann" and directory.authenticate_host(host) == "agent-1"

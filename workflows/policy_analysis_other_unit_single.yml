@@ -1,4 +1,4 @@
-# Policy analysis C, task for another unit, as one document: the requesting unit sees the report once it is shared.
+# Policy analysis C, task for another unit, as one document: the leadership of the requesting unit (PMK 123/2018 Pasal 10(2)a names its Eselon I head) sees the report once it is shared; a document made without a group (group: none) skips the group head's review.
 # The single-document version of card4_policy_analysis_other_unit.yml (the one document is the report).
 # The requesting unit is named when the assignment is made, and asks from another unit.
 name: Policy analysis C, for another unit (single document)
@@ -6,7 +6,7 @@ initial: working_document
 default_access: deny
 
 attributes:
-  group: {}
+  group: {}   # the group of the document: its group head reviews it; the value `none`: made without a group, no review
   requesting_unit: {}
 
 create:
@@ -17,13 +17,16 @@ create:
 
 states:
   working_document:
+    guidance: "Working draft, not yet reviewed."
     access:
       - { who: { assigned: team }, serve: latest, find: latest }
     on:
       upload: { to: working_document, by: { assigned: team } }
-      submit_for_review: { to: group_head_review, by: { assigned: team } }                                        # 1
+      submit_for_review: { to: group_head_review, by: { assigned: team }, unless: { group: none } }                                        # 1
+      submit_without_group: { to: submitted, by: { assigned: team }, when: { group: none } }   # 1b a document made without a group (PMK 123/PMK.010/2018 Pasal 12(1) 'dapat') goes to leadership without the group head's review
 
   group_head_review:
+    guidance: "Draft under group-head review; not final."
     access:
       - { who: { assigned: team }, serve: { from: group_head_review }, find: { from: group_head_review } }
       - { who: { all: [{ position: group_head }, { same: { group: group } }] }, serve: { from: group_head_review }, find: { from: group_head_review } }
@@ -32,6 +35,7 @@ states:
       pass_to_leadership: { to: submitted, by: { all: [{ position: group_head }, { same: { group: group } }] } }        # 3
 
   submitted:
+    guidance: "Submitted to leadership; not yet handed over as final."
     access:
       - { who: { assigned: team }, serve: { from: submitted }, find: { from: submitted } }
       - { who: { all: [{ position: group_head }, { same: { group: group } }] }, serve: { from: submitted }, find: { from: submitted } }
@@ -55,5 +59,5 @@ states:
       - { who: { all: [{ position: group_head }, { same: { group: group } }] }, serve: { from: handed_over }, find: { from: handed_over } }
       - { who: { all: [{ position: leadership }, unit] }, serve: { from: handed_over }, find: { from: handed_over } }
       - { who: { all: [{ position: filing }, unit] }, serve: { from: handed_over }, find: { from: handed_over } }
-      - { who: { same: { unit: requesting_unit } }, serve: { from: handed_over }, find: { from: handed_over } }
+      - { who: { all: [{ position: leadership }, { same: { unit: requesting_unit } }] }, serve: { from: handed_over }, find: { from: handed_over } }
     on: {}

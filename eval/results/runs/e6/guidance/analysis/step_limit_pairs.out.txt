@@ -1,0 +1,12 @@
+GLM agent
+  all pairs pairs 1170 questions 892 state alone 285 guidance 39 diff 21.03 ci 18.43 23.62 only_first 261 only_second 15 mcnemar_exact_uncorrected 3.73e-59
+  without step-limit pairs pairs 1044 questions 860 state alone 236 guidance 21 diff 20.59 ci 17.91 23.27 only_first 221 only_second 6 mcnemar_exact_uncorrected 1.69e-57
+  removed 126 (limit run with state alone 95 , with state and guidance 85 , both 54 )
+   filtering status-note answers: limit runs 40 of 77 ; other 247 of 891
+   filtering_guidance status-note answers: limit runs 12 of 64 ; other 27 of 894
+DeepSeek agent
+  all pairs pairs 229 questions 170 state alone 23 guidance 4 diff 8.30 ci 3.96 12.89 only_first 22 only_second 3 mcnemar_exact_uncorrected 0.000157
+  without step-limit pairs pairs 163 questions 143 state alone 11 guidance 0 diff 6.75 ci 3.07 10.69 only_first 11 only_second 0 mcnemar_exact_uncorrected 0.000977
+  removed 66 (limit run with state alone 53 , with state and guidance 52 , both 39 )
+   filtering status-note answers: limit runs 10 of 36 ; other 13 of 147
+   filtering_guidance status-note answers: limit runs 3 of 36 ; other 1 of 149

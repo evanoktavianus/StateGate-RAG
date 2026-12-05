@@ -25,7 +25,7 @@ def docs_identity():
 @pytest.fixture(scope="module")
 def world(docs_identity):
     docs, identity = docs_identity
-    return build_world({"policy_analysis": Machine.load(FIXTURES / "policy_analysis.yml")}, docs, identity)
+    return build_world({"policy_analysis": Machine.load(FIXTURES / "policy_analysis.yml")}, docs, identity, release_by="anyone", approve_by="anyone")
 
 
 @pytest.fixture(scope="module")

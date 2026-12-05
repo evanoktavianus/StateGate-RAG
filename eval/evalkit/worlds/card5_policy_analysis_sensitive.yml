@@ -1,3 +1,21 @@
 workflow: card5_policy_analysis_sensitive
 scenario: scenarios/card5_policy_analysis_sensitive.yml
-document: { id: d, owner: t1, creator: lead, assign: { team: [t1] }, attrs: { group: [g1, g2] } }
+document: { id: d, owner: t1, creator: lead, assign: { team: [t1] }, attrs: { group: [g1, g2, none] } }
+
+coverage:
+  people: { au: { org: O1, unit: U1 } }
+  variants:
+    author_apart: { owner: au, assign: { team: [t1] } }
+    added_checks:                                            # a creation the original refuses: a team member of another unit
+      in_blind_sample: false
+      checks:
+        - { create: member_of_other_unit, by: lead, assign: { team: [other] } }
+  moves:
+    - { name: member_leaves,         person: t1,                          unit: ZU }
+    - { name: staff_leaves,          person: staff,                       unit: ZU }      # an unnamed member of the owning unit (released_to_unit reads `unit`)
+    - { name: staff_arrives,         person: z_same_org_other_unit,       unit: U1 }
+    - { name: leader_leaves,         person: lead,                        unit: ZU }
+    - { name: promoted,              person: staff,                       positions: [group_head], groups: [g1] }
+    - { name: group_head_demoted,    person: gh,                          positions: [] }
+    - { name: member_leaves_apart,   person: t1,                          unit: ZU, variant: author_apart }
+    - { name: author_leaves_apart,   person: au,                          unit: ZU, variant: author_apart }

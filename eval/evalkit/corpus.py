@@ -56,7 +56,7 @@ def unit_spec(spec: Spec, unit: str) -> Spec:
             umap[u] = foreign[j % len(foreign)]
             j += 1
     labels = {v for vals in spec.attrs.values() for v in vals} - set(umap)  # free labels such as a group g1
-    group_labels = {g for p in spec.people.values() for g in p.get("groups", ()) if g in labels}
+    group_labels = {g for p in spec.people.values() for g in p.get("groups", ()) if g in labels} - _guard_values(spec)
     pid = lambda x: f"{unit}.{x}"
     gname = lambda g: f"{g}-{unit.lower()}" if g in group_labels else g  # lower case: the system lower-cases a person's groups, not an attribute value
     people = {pid(k): {**v, "org": omap.get(v.get("org")), "unit": umap.get(v.get("unit")), "groups": [gname(g) for g in v.get("groups", ())]}
@@ -67,6 +67,20 @@ def unit_spec(spec: Spec, unit: str) -> Spec:
     return replace(spec, people=people, workspaces=workspaces, workspace=f"{unit}.{spec.workspace}", owner=pid(spec.owner),
                    creator=pid(spec.creator) if spec.creator else None, invited=[pid(x) for x in spec.invited],
                    assign={k: [pid(x) for x in v] for k, v in spec.assign.items()}, attrs=attrs)
+
+
+def _guard_values(spec: Spec) -> set[str]:
+    """The values the workflow's `when`/`unless` conditions name (`group: none`): they keep their name in every unit, so the condition still holds."""
+    from .oracle.policy import load_policy
+
+    policy = load_policy(spec.workflow_path)
+    out: set[str] = set()
+    for state in policy.states:
+        for t in policy.actions(state).values():
+            for key in ("when", "unless"):
+                for v in (t.get(key) or {}).values():
+                    out |= {str(x) for x in (v if isinstance(v, list) else [v])}
+    return out
 
 
 @dataclass
@@ -167,6 +181,7 @@ def build(docs: list[dict], corpus: Corpus, workflows: list[str] | None = None, 
             merged.people.update(specs[(w, u)].people)
             merged.workspaces.update(specs[(w, u)].workspaces)
         worlds[w] = build_cast(merged, sets[w].spec.machine())
+        worlds[w].texts = corpus.texts  # a version's text is the set's: what the corpus holds for it (a signature binds to it)
     assignment: list[dict] = []
     placed: dict[str, tuple] = {}
     if placement:
@@ -238,11 +253,15 @@ def _place_topics(worlds, specs, cells, topics: list[dict], sets: dict, assignme
         placed[d["id"]] = (specs[(w, u)], c)
 
 
-def rebind(inp: dict, doc_id: str, version: int) -> dict:
-    """A recorded input with its signature bound to this document's current version (the path was recorded on another document)."""
+def rebind(inp: dict, doc_id: str, version: int, texts) -> dict:
+    """A recorded input with its signature bound to this document's current version (the path was recorded on another document): the
+    digest of that version's text, as `texts` (the corpus) gives it."""
     if "signature" not in inp:
         return inp
-    return {**inp, "signature": {**inp["signature"], "digest": f"{doc_id}@{version}"}}
+    from docflow.stores.repository import version_digest
+
+    found = texts(doc_id, version)
+    return {**inp, "signature": {**inp["signature"], "digest": None if found is None else version_digest(found)}}
 
 
 def _place(world: World, spec: Spec, cell: Cell, doc: dict, assignment: list[dict]) -> None:
@@ -252,7 +271,7 @@ def _place(world: World, spec: Spec, cell: Cell, doc: dict, assignment: list[dic
             if world.fire_event(doc["id"], step.action, step.event) is None:
                 raise ValueError(f"{doc['id']}: the event {step.action} was rejected")
         else:
-            world.act(doc["id"], step.actor, step.action, input=rebind(step.input, doc["id"], world.documents[doc["id"]].timeline.version))
+            world.act(doc["id"], step.actor, step.action, input=rebind(step.input, doc["id"], world.documents[doc["id"]].timeline.version, world.texts))
     tl = world.documents[doc["id"]].timeline
     assert (tl.state, tl.version) == (cell.state, cell.version), (doc["id"], tl.state, tl.version, cell.state, cell.version)
     assignment.append({"doc": doc["id"], "workflow": cell.workflow, "unit": cell.unit, "organization": ORG_OF[cell.unit], "state": cell.state,

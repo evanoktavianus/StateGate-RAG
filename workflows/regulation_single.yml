@@ -52,7 +52,7 @@ states:
       repeal: { to: repealed, event: repeal_in_force }
 
   amended:
-    guidance: "This regulation has been amended; the rest is unchanged. Present both."
+    guidance: "This regulation has been amended. The text shown is the text as enacted; the amendment is its own document. Say that it has been amended; do not present the text as the current rule."
     access:
       - who: anyone
         serve: { from: in_force }      # the base text as enacted; each amendment's text is its own document

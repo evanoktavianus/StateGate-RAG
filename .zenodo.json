@@ -8,6 +8,7 @@
     {"name": "Eitiveni, Imairi", "affiliation": "Universitas Indonesia"}
   ],
   "license": "Apache-2.0",
+  "notes": "The data and results are under Creative Commons Attribution 4.0 International (LICENSE-DATA.txt).",
   "keywords": ["access control", "retrieval-augmented generation", "workflow", "state machine", "agentic AI", "synthetic data"],
   "language": "eng"
 }

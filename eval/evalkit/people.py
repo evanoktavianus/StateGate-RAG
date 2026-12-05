@@ -91,9 +91,10 @@ def extend(spec, terms: Terms) -> None:
     for p in sorted(terms.positions):
         add(f"z_pos_{p}", org=org, unit=unit, positions=[p])
         add(f"z_pos_{p}_other_unit", org=org, unit=other_unit, positions=[p])
-    for g in sorted(terms.groups):
+    groups = sorted(g for g in terms.groups if g.lower() != "none")  # `none` is the value of a document made without a group, not a group
+    for g in groups:
         add(f"z_group_{g.replace(' ', '_')}", org=org, unit=other_unit, groups=[g])
-    gs = sorted(terms.groups)
+    gs = groups
     if len(gs) >= 2:  # a member of two groups
         add("z_two_groups", org=org, unit=other_unit, groups=gs[:2])
     if terms.positions:  # holds a position and a role

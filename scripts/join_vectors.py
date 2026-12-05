@@ -1,9 +1,13 @@
-"""Joins the parts of the two vector files, and checks each part and the joined file against the sha256 in eval/data/release_files.json.
+"""Joins the parts of the vector files, and checks each part and the joined file against the sha256 in eval/data/release_files.json.
 
-    python3 scripts/join_vectors.py                       # both files (510 MB)
+    python3 scripts/join_vectors.py                       # the two vector files of the base data (510 MB)
     python3 scripts/join_vectors.py eval/data/documents/embeddings.f32
+    python3 scripts/join_vectors.py eval/data/generated/embeddings.f32   # the vectors of the generated documents (2.47 GB), from two parts attached to the release
 
-Each file is kept in the repository as parts of at most 48 MB beside the place it belongs (`embeddings.f32.part-01`, ...), because GitHub takes no file over 100 MB. A file already there with the right hash is left alone; a joined file is kept only if its hash matches.
+The two base files are kept in the repository as parts of at most 48 MB beside the place they belong (`embeddings.f32.part-01`, ...), because GitHub takes no file over 100 MB.
+A file whose entry names a `download` (the vectors of the generated documents) is not in the repository: its parts are downloaded into its folder first, and it is joined
+only when its path is given. Its two parts were cut by `split -b 1236418560 -d -a 2 --numeric-suffixes=1 embeddings.f32 generated_embeddings.f32.part-` (each 201,240 vectors,
+under GitHub's 2 GiB per release file), and its entry holds their sizes and sha256 (`sha256sum`) and the `download` note. A file already there with the right hash is left alone; a joined file is kept only if its hash matches.
 
     python3 scripts/join_vectors.py --split eval/data/documents/embeddings.f32   # cut a whole file into parts and write its entry to the manifest
 """
@@ -35,7 +39,7 @@ def manifest(text: str | None = None) -> dict[str, dict]:
 
 def join(paths: list[str], root: Path = ROOT, wanted: dict | None = None) -> int:
     wanted = wanted if wanted is not None else manifest()
-    chosen = paths or list(wanted)
+    chosen = paths or [p for p in wanted if not wanted[p].get("download")]
     unknown = [p for p in chosen if p not in wanted]
     if unknown:
         sys.exit(f"not in eval/data/release_files.json: {unknown}")
@@ -52,7 +56,7 @@ def join(paths: list[str], root: Path = ROOT, wanted: dict | None = None) -> int
             for part in entry["parts"]:
                 src = dest.with_name(part["name"])
                 if not src.exists():
-                    problem = f"part missing: {src.relative_to(root)}"
+                    problem = f"part missing: {src.relative_to(root)}" + (f" (download it: {entry['download']})" if entry.get("download") else "")
                     break
                 if sha256_of(src) != part["sha256"]:
                     problem = f"part differs from the manifest: {src.relative_to(root)}"

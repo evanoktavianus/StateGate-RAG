@@ -1,0 +1,3 @@
+[{"state":"working_document","persons":["ASSIGNED:analyst"],"what":"guidance","before":"none","after":"Working draft, not yet reviewed."},
+ {"state":"group_head_review","persons":["ASSIGNED:analyst","POS:group_head&GROUP:@group"],"what":"guidance","before":"none","after":"Draft under group-head review; not final."},
+ {"state":"submitted","persons":["ASSIGNED:analyst","POS:group_head&GROUP:@group","POS:leadership&UNIT:@doc"],"what":"guidance","before":"none","after":"Submitted to leadership; not yet handed over as final."}]

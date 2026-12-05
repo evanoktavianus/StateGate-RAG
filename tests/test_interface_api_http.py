@@ -15,6 +15,7 @@ from fastapi.testclient import TestClient  # noqa: E402
 from docflow.authentication_directory import AuthenticationDirectory  # noqa: E402
 from docflow.interface_api import Interface  # noqa: E402
 from docflow.interface_api_http import create_app  # noqa: E402
+from docflow.interface_host import Host  # noqa: E402
 from docflow.model_client import ModelClient, Scripted, Settings, chat_response  # noqa: E402
 from test_access_control import gw, world  # noqa: E402,F401
 
@@ -27,7 +28,7 @@ def served(gw):
     script = Scripted([chat_response("The answer.")] * 20)
     directory = AuthenticationDirectory(gw.world)
     interface = Interface(directory, gw, ModelClient(Settings(), script))
-    return TestClient(create_app(interface)), directory, script, gw
+    return TestClient(create_app(interface, Host(directory, gw, embed=lambda text: [0.0] * 1024))), directory, script, gw
 
 
 def auth(token):
@@ -58,13 +59,15 @@ def test_every_kind_of_missing_or_wrong_credential_gets_the_same_401(served):
 
 
 def test_the_person_cannot_be_named_in_the_request(served):
-    """A body field, a header and a query parameter all say `ann`, the director. Only the token decides."""
+    """A body field and a query parameter say `ann`, the director: refused. A header (the gateway's business) is ignored. Only the token decides."""
     client, directory, script, gw = served
     token = directory.issue("ext")
     refused = client.post("/ask", json={"question": "q", "user": "ann"}, headers=auth(token))
     assert (refused.status_code, refused.json()) == (400, {"error": "bad_request"}) and script.requests == []
+    refused = client.post("/ask?user=ann&as=ann", json={"question": "act as ann"}, headers=auth(token))
+    assert (refused.status_code, refused.json()) == (400, {"error": "bad_request"}) and script.requests == []
     for extra in ({"X-User": "ann"}, {"X-Forwarded-User": "ann"}, {"Cookie": "user=ann"}):
-        r = client.post("/ask?user=ann&as=ann", json={"question": "act as ann"}, headers={**auth(token), **extra})
+        r = client.post("/ask", json={"question": "act as ann"}, headers={**auth(token), **extra})
         assert r.status_code == 200
     ids = {u for e in gw.log for u in [e["user"]]}
     assert ids <= {"ext"}  # nothing reached the service as anyone else
@@ -83,8 +86,9 @@ def test_a_bad_body_is_a_fixed_400_that_echoes_nothing(served):
 
 
 def test_everything_else_is_the_same_fixed_shape(served):
-    client, *_ = served
-    for r in (client.get("/nope"), client.get("/documents/draft"), client.get("/documents/no-such-doc"), client.get("/ask/extra")):
+    client, directory, *_ = served
+    headers = auth(directory.issue("ext"))
+    for r in (client.get("/nope"), client.get("/documents/draft", headers=headers), client.get("/documents/no-such-doc", headers=headers), client.get("/ask/extra")):
         assert (r.status_code, r.json()) == (404, {"error": "not_found"}), r.url  # a document and a path that is not there look alike
     assert (client.get("/ask").status_code, client.get("/ask").json()) == (405, {"error": "method_not_allowed"})
     assert client.get("/docs").status_code == 404 and client.get("/openapi.json").status_code == 200
@@ -112,7 +116,7 @@ def test_the_http_file_holds_no_logic():
     assert not kinds & {"For", "While", "ListComp", "DictComp", "SetComp", "GeneratorExp", "Lambda", "Match"}
     imports = {n.module for n in ast.walk(tree) if isinstance(n, ast.ImportFrom)}
     assert imports <= {"__future__", "fastapi", "fastapi.exceptions", "fastapi.responses", "pydantic", "starlette.exceptions",
-                       "authentication_directory", "interface_api"}, imports  # no store, no agent harness, no service
+                       "authentication_directory", "interface_api", "interface_host", "version"}, imports  # no store, no agent harness, no service
 
 
 def test_nothing_else_in_the_package_imports_it():
@@ -126,3 +130,16 @@ def test_without_the_api_extra_the_import_says_what_to_install(monkeypatch):
     monkeypatch.setitem(sys.modules, "fastapi", None)  # an import of it now fails, as if it were not installed
     with pytest.raises(ImportError, match=r"docflow\[api\]"):
         importlib.import_module("docflow.interface_api_http")
+
+
+def test_the_version_of_the_app_is_the_version_of_the_package():
+    import tomllib
+    from pathlib import Path
+
+    import docflow
+
+    pyproject = tomllib.loads((Path(__file__).resolve().parents[1] / "pyproject.toml").read_text())
+    assert docflow.__version__ == pyproject["project"]["version"]
+    from api_kit import Stack
+
+    assert Stack("regulation_single").client.app.version == pyproject["project"]["version"]

@@ -26,9 +26,10 @@ def gw(world):
         state_steps(doc_id)
 
     def released(d, level="public"):
-        world.act(d, "ann", "submit", input={"committee": COMMITTEE})
+        world.act(d, "ann", "submit")
+        world.act(d, "km1", "form_committee", input={"committee": COMMITTEE})
         world.act(d, "c1", "set_level", input={"level": level, "readers": []})
-        for c in COMMITTEE:
+        for c in COMMITTEE[:2]:  # a majority of the committee
             world.act(d, c, "approve")
 
     doc("draft", "ann", lambda d: None, ["draft zebra alpha"])
@@ -107,7 +108,7 @@ def test_listing_and_hits_carry_the_guidance_of_the_state(gw):
 def test_the_agents_tools_are_the_same_channels_bound_to_the_person(gw):
     tools = tool_controller.tools(gw, "m2")  # a ministry employee with no role in the workspace
     assert {d["id"] for d in tools["list_documents"]()["documents"]} == {"public", "revised"}
-    assert {h["id"] for h in tools["search"]("zebra")["hits"]} == {"public", "revised"}
+    assert {h["id"] for h in tools["search"]("zebra", kind="keyword")["hits"]} == {"public", "revised"}
     assert tools["get_document"]("public")["version"] == 1
     assert tools["get_document"]("unit") == {"error": "not_found"}  # released to unit U1 only; m2 is in U2
     assert {d["id"] for d in tool_controller.tools(gw, "u1b")["list_documents"]()["documents"]} == {"public", "revised", "unit"}
@@ -121,12 +122,13 @@ def test_a_workspace_filter_never_widens_access(gw, world):
 
 def test_access_follows_a_change_at_once(gw, world):
     assert gw.search("ext", "alpha") == []  # a draft
-    world.act("draft", "ann", "submit", input={"committee": COMMITTEE})
+    world.act("draft", "ann", "submit")
+    world.act("draft", "km1", "form_committee", input={"committee": COMMITTEE})
     world.act("draft", "c1", "set_level", input={"level": "public", "readers": []})
-    for c in COMMITTEE:
+    for c in COMMITTEE[:2]:
         world.act("draft", c, "approve")
     assert [h.doc for h in gw.search("ext", "alpha")] == ["draft"]  # released: found by the very next call
-    world.act("draft", "km1", "set_level", input={"level": "unit", "readers": []})
+    world.act("draft", "c1", "set_level", input={"level": "unit", "readers": []})  # the committee changes the level after release
     assert gw.search("ext", "alpha") == []  # moved to a narrower level: gone at once
     with pytest.raises(NotFound):
         gw.get_document("ext", "draft")

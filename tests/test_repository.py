@@ -1,5 +1,5 @@
 """The repository service, on both implementations: the same tests run against the in-memory repository and, when DATABASE_URL
-is set, against PostgreSQL with pgvector (a namespace of its own for each test, dropped afterwards, and files in a temp folder).
+is set, against PostgreSQL with pgvector (with one connection, and with a pool of connections for reads) (a namespace of its own for each test, dropped afterwards, and files in a temp folder).
 
 Who may read what comes from the table in test_access_control.py and the workflows."""
 
@@ -54,7 +54,7 @@ class Harness:
         return (self.root / relative_path(unit, doc, version, ".txt")).exists()
 
 
-@pytest.fixture(params=["memory", "postgres"])
+@pytest.fixture(params=["memory", "postgres", "postgres_pool"])  # postgres_pool: the same repository with a pool of connections for reads
 def h(request, tmp_path):
     if request.param == "memory":
         yield Harness(InMemoryRepository(), tmp_path, "memory")
@@ -64,7 +64,12 @@ def h(request, tmp_path):
     pytest.importorskip("psycopg")
     from docflow.stores.postgres_repository import PostgresRepository
 
-    repo = PostgresRepository(DATABASE_URL, tmp_path / "files", namespace="t" + secrets.token_hex(4))
+    import psycopg
+
+    with psycopg.connect(DATABASE_URL, autocommit=True) as probe:
+        if probe.execute("SELECT 1 FROM pg_available_extensions WHERE name = 'vector'").fetchone() is None:
+            pytest.skip("the PostgreSQL server at DATABASE_URL has no pgvector extension: install pgvector (the repository stores passage vectors)")
+    repo = PostgresRepository(DATABASE_URL, tmp_path / "files", namespace="t" + secrets.token_hex(4), pool_size=4 if request.param == "postgres_pool" else None)
     try:
         yield Harness(repo, tmp_path / "files", "postgres")
     finally:
@@ -391,27 +396,28 @@ def test_a_version_without_vectors_is_not_found_by_meaning(h):
     assert {p.doc for _, p in h.repo.index("U1").search("has", visible, 10)} == {"A", "B"}  # words still find both
 
 
-def test_a_search_across_units_asks_each_unit_and_merges_by_rank(h):
-    """U1 holds a1 (`zebra` three times) and a2 (`zebra alpha`); U2 holds b1 (`zebra`). Each unit ranks its own: U1 [a1, a2], U2 [b1].
-    Merged with k=60: a1 1/61, b1 1/61, a2 1/62. a1 and b1 tie; the unit that sorts first (U1) goes first."""
+def test_a_search_across_units_ranks_as_one_search_over_the_visible_passages(h):
+    """U1 holds a1 (`zebra` three times) and a2 (`zebra alpha`); U2 holds b1 (`zebra`) and a long b9 that mentions it once.
+    Searching both units gives what one search over these four passages gives: the same documents, order and keyword scores
+    (and, by meaning, the same order). Reciprocal rank fusion of the units' lists would have put b1, first in U2, level with a1."""
     repo = h.repo
-    for unit, d, text, a in (("U1", "a1", "zebra zebra zebra", 0.1), ("U1", "a2", "zebra alpha", 0.5), ("U2", "b1", "zebra", 0.3)):
+    items = [("U1", "a1", "zebra zebra zebra", 0.1), ("U1", "a2", "zebra alpha", 0.5), ("U2", "b1", "zebra", 0.3),
+             ("U2", "b9", "zebra " + "other words in a long passage " * 6, 0.05)]
+    for unit, d, text, a in items:
         repo.put_unit(unit)
         repo.put_document(doc(unit, d))
         repo.ingest_version(unit, d, 1, text.encode(), [passage(0, text, a)])
     index = PartitionedIndex(repo)
-    both = {"a1": 1, "a2": 1, "b1": 1}
-    merged = index.search("zebra", both, 10)
-    assert [p.doc for _, p in merged] == ["a1", "b1", "a2"]
-    assert [s for s, _ in merged] == pytest.approx([1 / 61, 1 / 61, 1 / 62])
-    assert [p.doc for _, p in index.search("zebra", both, 2)] == ["a1", "b1"]
-    # by meaning: U1 [a1 (0.1), a2 (0.5)], U2 [b1 (0.3)]: the same shape, the same merge
-    assert [p.doc for _, p in index.similar(QUERY, both, 10)] == ["a1", "b1", "a2"]
-    # someone who reaches one unit only gets that unit's own ranking and scores, not rank scores
-    only_u1 = index.search("zebra", {"a1": 1, "a2": 1}, 10)
-    assert [p.doc for _, p in only_u1] == ["a1", "a2"] and only_u1[0][0] != pytest.approx(1 / 61)
-    assert [(p.doc, s) for s, p in only_u1] == [(p.doc, s) for s, p in repo.index("U1").search("zebra", {"a1": 1, "a2": 1}, 10)]
-    assert index.search("zebra", {}, 10) == []
+    for visible in ({"a1": 1, "a2": 1, "b1": 1, "b9": 1}, {"b9": 1, "a2": 1, "b1": 1, "a1": 1}, {"a1": 1, "b1": 1}, {"a2": 1, "b9": 1}):
+        one = reference([(d, 1, text, a) for unit, d, text, a in items if d in visible])
+        order = {d: i for i, d in enumerate(visible)}
+        for limit in (1, 2, 10):
+            want = sorted(one.search("zebra", visible, 10), key=lambda sp: (-sp[0], order[sp[1].doc]))[:limit]
+            assert [(p.doc, s) for s, p in index.search("zebra", visible, limit)] == [(p.doc, s) for s, p in want], (visible, limit)
+            near = [(p.doc, s) for s, p in index.similar(QUERY, visible, limit)]
+            assert [d for d, _ in near] == [p.doc for _, p in one.similar(QUERY, visible, limit)], (visible, limit)
+            assert [s for _, s in near] == pytest.approx([s for s, _ in one.similar(QUERY, visible, limit)], abs=1e-6)
+    assert index.search("zebra", {}, 10) == [] and index.similar(QUERY, {}, 10) == []
 
 
 def two_units(repo):
@@ -433,9 +439,8 @@ def test_a_hidden_document_in_one_unit_cannot_change_visible_results_in_another(
         return ([(p.doc, s) for s, p in index.search("zebra", visible, 10)], [(p.doc, s) for s, p in index.similar(QUERY, visible, 10)])
 
     before = results()
-    # U1 ranks [a1, a2], U2 ranks [b1, b2]; fused with k=60: a1 1/61, b1 1/61, a2 1/62, b2 1/62; U1 sorts first
-    assert [d for d, _ in before[0]] == ["a1", "b1", "a2", "b2"]
-    assert [s for _, s in before[0]] == pytest.approx([1 / 61, 1 / 61, 1 / 62, 1 / 62])
+    one = reference([("a1", 1, "zebra zebra zebra", 0.1), ("a2", 1, "zebra alpha", 0.5), ("b1", 1, "zebra", 0.3), ("b2", 1, "zebra beta", 0.6)])
+    assert before[0] == [(p.doc, s) for s, p in one.search("zebra", visible, 10)]  # one search over the four visible passages
     for unit in ("U2", "U1", "U2"):
         stuffed = f"H{unit}{len(h.repo.documents())}"
         h.repo.put_document(doc(unit, stuffed))
@@ -443,24 +448,69 @@ def test_a_hidden_document_in_one_unit_cannot_change_visible_results_in_another(
         assert results() == before, unit
 
 
-def test_keyword_statistics_are_per_unit_and_never_pooled(h):
-    """A keyword score is computed from the passages of one unit. Adding many documents to U2 that use the query word changes no score
-    in U1, and not the order of U1's documents among themselves in a merged result."""
+def test_keyword_statistics_come_from_every_visible_passage_and_no_hidden_one(h):
+    """A keyword score is computed from all the passages the person may read, in every unit, and from no others. Many visible
+    documents in U2 that use the query word make it common, so U1's scores fall exactly as in one search over all of them;
+    the same documents, hidden, change nothing."""
     two_units(h.repo)
     index = PartitionedIndex(h.repo)
-    alone = reference([("a1", 1, "zebra zebra zebra", 0.1), ("a2", 1, "zebra alpha", 0.5)]).search("zebra", {"a1": 1, "a2": 1}, 10)  # U1's passages and no others
-    in_u1 = lambda: [(p.doc, s) for s, p in h.repo.index("U1").search("zebra", {"a1": 1, "a2": 1}, 10)]
-    assert in_u1() == [(p.doc, s) for s, p in alone]
-    visible = {"a1": 1, "a2": 1, "b1": 1, "b2": 1}
-    for i in range(60):  # a crowd in U2, all visible, all full of the word: pooled statistics would move U1's scores
-        name = f"crowd{i}"
-        h.repo.put_document(doc("U2", name))
-        h.repo.ingest_version("U2", name, 1, b"x", [passage(0, "zebra zebra zebra zebra common words", 0.9)])
-        visible[name] = 1
-    assert in_u1() == [(p.doc, s) for s, p in alone]  # U1's own scores are exactly what U1's passages alone give
-    merged = [p.doc for _, p in index.search("zebra", visible, 100)]
-    assert [d for d in merged if d in ("a1", "a2")] == ["a1", "a2"]  # and U1's documents keep their order among themselves
-    assert merged[0] == "a1"  # rank 1 in U1 ties with rank 1 in U2 and U1 sorts first
+    base = {"a1": 1, "a2": 1, "b1": 1, "b2": 1}
+    items = [("a1", 1, "zebra zebra zebra", 0.1), ("a2", 1, "zebra alpha", 0.5), ("b1", 1, "zebra", 0.3), ("b2", 1, "zebra beta", 0.6)]
+    before = [(p.doc, s) for s, p in index.search("zebra", base, 100)]
+    crowd = "zebra zebra zebra zebra common words"
+    for i in range(60):
+        h.repo.put_document(doc("U2", f"crowd{i}"))
+        h.repo.ingest_version("U2", f"crowd{i}", 1, b"x", [passage(0, crowd, 0.9)])
+    assert [(p.doc, s) for s, p in index.search("zebra", base, 100)] == before  # hidden from this person: nothing moves
+    visible = {**base, **{f"crowd{i}": 1 for i in range(60)}}
+    one = reference(items + [(f"crowd{i}", 1, crowd, 0.9) for i in range(60)])
+    assert [(p.doc, s) for s, p in index.search("zebra", visible, 100)] == [(p.doc, s) for s, p in one.search("zebra", visible, 100)]
+
+
+class _Sees:
+    """What the hybrid search asks of the access layer for one person: their visible versions; no note and no state."""
+
+    def __init__(self, visible: dict[str, int]) -> None:
+        self._visible = visible
+
+    def visible(self, user: str, for_search: bool = True) -> dict[str, int]:
+        return dict(self._visible)
+
+    def guidance(self, doc: str, user: str) -> None:
+        return None
+
+    def state_of(self, doc: str) -> str:
+        return ""
+
+
+def test_a_hidden_newer_version_of_a_visible_document_changes_no_score_or_order(h):
+    """The workflow-state case: a person reads version 1 of A, the released one, while version 2, a new draft, is hidden from
+    them. Version 2, stuffed with the query words and given the query's own vector, is added to A's own unit. For this person keyword,
+    semantic and hybrid search give the same versions, order and scores as before, and as one search over the visible passages
+    alone; version 2 is never returned. A person who may read version 2 finds it first, so it is in the index."""
+    from docflow.document_service import retrieve
+
+    fill(h.repo, ITEMS[:3])
+    index = PartitionedIndex(h.repo)
+    visible = {"A": 1, "B": 1, "C": 1}
+
+    def results(seen):
+        return ([(p.doc, p.version, p.seq, s) for s, p in index.search("zebra alpha", seen, 10)],
+                [(p.doc, p.version, round(s, 9)) for s, p in index.similar(QUERY, seen, 10)],
+                [(x.doc, x.version, round(x.score, 9)) for x in retrieve.hybrid(_Sees(seen), index, "p", "zebra alpha", QUERY, 10)])
+
+    before = results(visible)
+    h.repo.ingest_version("U1", "A", 2, b"version 2", [passage(0, "zebra alpha " * 50, 0.0)])
+    after = results(visible)
+    assert after == before  # versions, order and scores, on every kind of search
+    assert all(v == 1 for kind in after for _, v, *_ in kind)
+    one = reference(ITEMS[:3])  # one search over the visible passages alone
+    assert [(d, s) for d, _, _, s in after[0]] == [(p.doc, s) for s, p in one.search("zebra alpha", visible, 10)]
+    assert [d for d, _, _ in after[1]] == [p.doc for _, p in one.similar(QUERY, visible, 10)]
+    assert [d for d, _, _ in after[2]] == [x.doc for x in retrieve.hybrid(_Sees(visible), one, "p", "zebra alpha", QUERY, 10)]
+    newer = {"A": 2, "B": 1, "C": 1}
+    kw, sem, hyb = results(newer)
+    assert (kw[0][:2], sem[0][:2], hyb[0][:2]) == (("A", 2), ("A", 2), ("A", 2))
 
 
 # ── A world saved to a repository and loaded back ──────────────────────
@@ -471,7 +521,7 @@ WORKFLOW_FILES = {n: WORKFLOWS / f"{n}.yml" for n in ("knowledge_asset",)}
 def test_the_ministry_world_gives_the_same_answers_from_the_repository(h, gw):
     """Save the world of test_access_control.py, load it back, and ask the service: every channel still says what the
     table says, and the history, states and guidance are the same."""
-    save_world(gw.world, h.repo, gw.corpus, WORKFLOW_FILES)
+    save_world(gw.world, h.repo, gw.corpus, released_by="ann", approved_by="bob")
     world2 = load_world(h.repo)
     service2 = DocumentService(world2, PartitionedIndex(h.repo))
     assert list(world2.documents) == list(gw.world.documents) and list(world2.users) == list(gw.world.users)
@@ -510,7 +560,9 @@ def test_every_scenario_world_survives_a_round_trip(h, path):
     runner = scenario.Runner(sc, ROOT / "workflows")
     assert runner.run().ok
     world, corpus = runner.world, runner.corpus
-    save_world(world, h.repo, corpus, {n: ROOT / "workflows" / f"{n}.yml" for n in sc["workflows"]})
+    world.set_release_rights(release_by="anyone", approve_by="anyone")  # saving makes and approves the first release of each workflow
+    by, approved_by = list(world.users)[:2]  # the first two people of the scenario
+    save_world(world, h.repo, corpus, released_by=by, approved_by=approved_by)
     world2 = load_world(h.repo)
     assert list(world2.documents) == list(world.documents)
     assert world2.orgs == world.orgs and world2.users == world.users and world2.workspaces == world.workspaces
@@ -531,15 +583,15 @@ def test_every_scenario_world_survives_a_round_trip(h, path):
 
 
 def test_saving_again_adds_only_what_is_new_and_refuses_a_history_that_differs(h, gw):
-    save_world(gw.world, h.repo, gw.corpus, WORKFLOW_FILES)
+    save_world(gw.world, h.repo, gw.corpus, released_by="ann", approved_by="bob")
     unit = "U1"
     assert len(h.repo.events(unit, "revised")) == len(gw.world.documents["revised"].timeline.entries)
-    save_world(gw.world, h.repo, gw.corpus, WORKFLOW_FILES)  # nothing new: nothing added
+    save_world(gw.world, h.repo, gw.corpus, released_by="ann", approved_by="bob")  # nothing new: nothing added
     assert len(h.repo.events(unit, "revised")) == len(gw.world.documents["revised"].timeline.entries)
     gw.world.act("shared", "ann", "upload")  # one new event on one document
     gw.corpus.add("shared", 2, ["shared zebra beta two"], [vec(0.7)])
     before = {d: len(h.repo.events(unit, d)) for d in ORACLE}
-    save_world(gw.world, h.repo, gw.corpus, WORKFLOW_FILES)
+    save_world(gw.world, h.repo, gw.corpus, released_by="ann", approved_by="bob")
     after = {d: len(h.repo.events(unit, d)) for d in ORACLE}
     assert {d: after[d] - before[d] for d in ORACLE} == {"draft": 0, "shared": 1, "public": 0, "unit": 0, "revised": 0}
     assert h.repo.read_version(unit, "shared", 2) == b"shared zebra beta two"
@@ -547,27 +599,111 @@ def test_saving_again_adds_only_what_is_new_and_refuses_a_history_that_differs(h
     doc = gw.world.documents["draft"]
     doc.timeline = Timeline(doc.timeline.machine, (("version", 7), *doc.timeline.entries[1:]))
     with pytest.raises(HistoryDiverged):
-        save_world(gw.world, h.repo, gw.corpus, WORKFLOW_FILES)
+        save_world(gw.world, h.repo, gw.corpus, released_by="ann", approved_by="bob")
 
 
 def test_keyword_search_loads_only_the_passages_of_the_visible_versions(pg, monkeypatch):
-    """The database hands the application the candidate passages of the visible versions and no others: a hidden document's text
-    is not even read out of the database for this search."""
+    """The database hands the application passages of the visible versions and no others: a hidden document's text is not even
+    read out of the database for this search, whether the search reads the kept word counts or splits every passage again."""
     from docflow.stores import postgres_repository
 
     fetched = []
-
-    class Spy(Corpus):
-        def __init__(self, passages, *a, **k):
-            fetched.append([(p.doc, p.version) for p in passages])
-            super().__init__(passages, *a, **k)
-
-    monkeypatch.setattr(postgres_repository, "Corpus", Spy)
+    real = postgres_repository._passage
+    monkeypatch.setattr(postgres_repository, "_passage", lambda r: fetched.append((r[0], r[1])) or real(r))
     fill(pg.repo, ITEMS[:3])
     pg.repo.put_document(doc("U1", "HIDDEN"))
     pg.repo.ingest_version("U1", "HIDDEN", 1, b"x", [passage(0, "zebra alpha " * 50, 0.0)])
     pg.repo.put_document(doc("U1", "A2"))
     pg.repo.ingest_version("U1", "A2", 1, b"x", [passage(0, "zebra other version", 0.0)])
     pg.repo.ingest_version("U1", "A", 2, b"x", [passage(0, "zebra a second version of A", 0.0)])
-    pg.repo.index("U1").search("zebra", {"A": 1, "B": 1}, 10)
-    assert fetched == [[("A", 1), ("B", 1)]]  # not HIDDEN, not A2, and not version 2 of A
+    index = pg.repo.index("U1")
+    assert index.search("zebra", {"A": 1, "B": 1}, 10)
+    assert fetched and set(fetched) <= {("A", 1), ("B", 1)}  # not HIDDEN, not A2, and not version 2 of A
+    fetched.clear()
+    index._search_every_passage("zebra", {"A": 1, "B": 1}, 10)
+    assert set(fetched) == {("A", 1), ("B", 1)}
+
+
+def test_keyword_search_from_kept_word_counts_ranks_as_reading_every_passage(pg, monkeypatch):
+    """The kept word counts give the same scores, in the same order, as splitting every visible passage at each query, including
+    for passages stored before the counts were kept (counted at their first search) and for ties."""
+    texts = ["zebra zebra alpha", "zebra beta gamma delta", "zebra epsilon", "unrelated words here", "zebra zebra zebra",
+             "zeta eta zebra", "Alpha, beta; ALPHA! zebra_x", "kata dan zebra dalam Bahasa", "zebra alpha", "zebra alpha"]
+    pg.repo.put_unit("U1")
+    for i, t in enumerate(texts):
+        pg.repo.put_document(doc("U1", f"d{i}"))
+        if i % 3 == 0:  # stored as before the counts existed
+            monkeypatch.setattr(pg.repo, "_has_chunk_words", lambda unit: False)
+        pg.repo.ingest_version("U1", f"d{i}", 1, t.encode(), [passage(0, t, 0.1), passage(1, t + " tambahan " + t.split()[0], 0.2, crumb="Bab " + str(i))])
+        monkeypatch.undo()
+        pg.repo.ingest_version("U1", f"d{i}", 2, b"v2", [passage(0, "version two " + t, 0.3)])
+    index = pg.repo.index("U1")
+    visibles = [{f"d{i}": 1 for i in range(10)}, {f"d{i}": 2 for i in range(10)}, {f"d{i}": 1 + i % 2 for i in reversed(range(10))},
+                {"d8": 1, "d9": 1, "d0": 1}, {"d3": 1}]
+    for query in ("zebra", "zebra alpha", "ALPHA beta", "bab", "version two zebra", "tambahan", "nothing matches", "", "dan zebra kata"):
+        for visible in visibles:
+            for limit in (1, 3, 10, 50):
+                assert index.search(query, visible, limit) == index._search_every_passage(query, visible, limit), (query, visible, limit)
+
+
+def test_with_the_visible_list_folded_away_a_person_s_visible_list_is_refused_not_searched_past(pg):
+    """Fail closed: while fold_visible_filter is set (a measurement), a search with a person's visible list is refused at the
+    repository and at the service layer, so a switch left on can never return passages the list does not allow."""
+    pg.repo.put_unit("U1")
+    pg.repo.put_document(doc("U1", "d1"))
+    pg.repo.ingest_version("U1", "d1", 1, b"v1", [passage(0, "zebra zebra zebra old", 0.9)])
+    pg.repo.ingest_version("U1", "d1", 2, b"v2", [passage(0, "zebra new", 0.1)])
+    index, visible, service = pg.repo.index("U1"), {"d1": 2}, PartitionedIndex(pg.repo)
+    assert {p.version for _, p in index.search("zebra", visible, 10)} == {2}
+    pg.repo.fold_visible_filter = True
+    try:
+        for call in (lambda: index.search("zebra", visible, 10), lambda: index.similar(vec(0.9), visible, 10),
+                     lambda: index.keyword_stats(["zebra"], visible), lambda: service.search("zebra", visible, 10),
+                     lambda: service.similar(vec(0.9), visible, 10)):
+            with pytest.raises(ValueError):
+                call()
+    finally:
+        pg.repo.fold_visible_filter = False
+    assert {p.version for _, p in service.search("zebra", visible, 10)} == {2}
+
+
+def test_units_searched_whole_give_what_a_search_over_every_document_gives(pg):
+    """With one version per document, every passage is visible, so searching the units whole (the reference of the filter-cost
+    study) must give the same passages, scores and order as the shipped search with every document listed, and count them all."""
+    pg.repo.put_unit("U1")
+    pg.repo.put_unit("U2")
+    texts = {"a": "zebra alpha", "b": "zebra zebra beta", "c": "gamma zebra delta epsilon", "d": "zebra"}
+    for i, (d, text) in enumerate(texts.items()):
+        unit = "U1" if i % 2 == 0 else "U2"
+        pg.repo.put_document(doc(unit, d))
+        pg.repo.ingest_version(unit, d, 1, text.encode(), [passage(0, text, 0.1 * (i + 1))])
+    idx, every = PartitionedIndex(pg.repo), {d: 1 for d in texts}
+    want_kw, want_sem = idx.search("zebra alpha", every, 10), idx.similar(vec(0.25), every, 10)
+    pg.repo.fold_visible_filter = True
+    try:
+        got_kw = idx.search("zebra alpha", {}, 10, units=["U1", "U2"])
+        assert idx.counted == len(texts)
+        got_sem = idx.similar(vec(0.25), {}, 10, units=["U1", "U2"])
+    finally:
+        pg.repo.fold_visible_filter = False
+    assert [(round(s, 9), p.doc) for s, p in got_kw] == [(round(s, 9), p.doc) for s, p in want_kw]
+    assert [(round(s, 9), p.doc) for s, p in got_sem] == [(round(s, 9), p.doc) for s, p in want_sem]
+
+
+def test_the_units_searched_whole_hold_every_stored_version_and_are_counted(pg):
+    """The filter-cost study's reference: PartitionedIndex searches named units whole, with no visible list, only while the
+    repository's fold_visible_filter is set; keyword search then counts every stored passage of those units."""
+    pg.repo.put_unit("U1")
+    pg.repo.put_document(doc("U1", "d1"))
+    pg.repo.ingest_version("U1", "d1", 1, b"v1", [passage(0, "zebra zebra zebra old", 0.9)])
+    pg.repo.ingest_version("U1", "d1", 2, b"v2", [passage(0, "zebra new", 0.1)])
+    idx = PartitionedIndex(pg.repo)
+    with pytest.raises(ValueError):
+        idx.search("zebra", {}, 10, units=["U1"])
+    pg.repo.fold_visible_filter = True
+    try:
+        assert {p.version for _, p in idx.search("zebra", {}, 10, units=["U1"])} == {1, 2} and idx.counted == 2
+        assert {p.version for _, p in idx.similar(vec(0.9), {}, 10, units=["U1"])} == {1, 2}
+    finally:
+        pg.repo.fold_visible_filter = False
+    assert {p.version for _, p in idx.search("zebra", {"d1": 2}, 10)} == {2}  # the shipped path, unchanged

@@ -1,0 +1,359 @@
+{
+ "_": "The study: the world of every state of each of the eight workflows at 3,016 people, at the host and HTTP levels (every label: the first state at the histories 4, 50, 500 and 2000 and each later state that hides something), with its controls same, ghost2 and twin; and the multistate world (card7) at its own cast of 20 people (`people_arg` 0), with its controls same and ghost2. Pairs per run and runs per case for both; each repeat is a process of its own. The merge checks the results against this file and nothing else: to drop a slice, delete its entry.",
+ "slices": [
+  {
+   "world": "states:card1_policy_analysis_simple",
+   "people_arg": 3016,
+   "level": "host",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:card1_policy_analysis_simple",
+   "people_arg": 3016,
+   "level": "http",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:card2_policy_analysis_individual",
+   "people_arg": 3016,
+   "level": "host",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:card2_policy_analysis_individual",
+   "people_arg": 3016,
+   "level": "http",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:card5_policy_analysis_sensitive",
+   "people_arg": 3016,
+   "level": "host",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:card5_policy_analysis_sensitive",
+   "people_arg": 3016,
+   "level": "http",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:card7_official_document",
+   "people_arg": 3016,
+   "level": "host",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:card7_official_document",
+   "people_arg": 3016,
+   "level": "http",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:knowledge_asset",
+   "people_arg": 3016,
+   "level": "host",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:knowledge_asset",
+   "people_arg": 3016,
+   "level": "http",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:policy_analysis_other_unit_single",
+   "people_arg": 3016,
+   "level": "host",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:policy_analysis_other_unit_single",
+   "people_arg": 3016,
+   "level": "http",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:policy_analysis_team_single",
+   "people_arg": 3016,
+   "level": "host",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:policy_analysis_team_single",
+   "people_arg": 3016,
+   "level": "http",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:regulation_single",
+   "people_arg": 3016,
+   "level": "host",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:regulation_single",
+   "people_arg": 3016,
+   "level": "http",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "multistate",
+   "people_arg": 0,
+   "level": "host",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "multistate",
+   "people_arg": 0,
+   "level": "http",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  }
+ ],
+ "controls": [
+  {
+   "world": "states:card1_policy_analysis_simple",
+   "people_arg": 3016,
+   "control": "same",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:card1_policy_analysis_simple",
+   "people_arg": 3016,
+   "control": "ghost2",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:card1_policy_analysis_simple",
+   "people_arg": 3016,
+   "control": "twin",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:card2_policy_analysis_individual",
+   "people_arg": 3016,
+   "control": "same",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:card2_policy_analysis_individual",
+   "people_arg": 3016,
+   "control": "ghost2",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:card2_policy_analysis_individual",
+   "people_arg": 3016,
+   "control": "twin",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:card5_policy_analysis_sensitive",
+   "people_arg": 3016,
+   "control": "same",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:card5_policy_analysis_sensitive",
+   "people_arg": 3016,
+   "control": "ghost2",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:card5_policy_analysis_sensitive",
+   "people_arg": 3016,
+   "control": "twin",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:card7_official_document",
+   "people_arg": 3016,
+   "control": "same",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:card7_official_document",
+   "people_arg": 3016,
+   "control": "ghost2",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:card7_official_document",
+   "people_arg": 3016,
+   "control": "twin",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:knowledge_asset",
+   "people_arg": 3016,
+   "control": "same",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:knowledge_asset",
+   "people_arg": 3016,
+   "control": "ghost2",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:knowledge_asset",
+   "people_arg": 3016,
+   "control": "twin",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:policy_analysis_other_unit_single",
+   "people_arg": 3016,
+   "control": "same",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:policy_analysis_other_unit_single",
+   "people_arg": 3016,
+   "control": "ghost2",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:policy_analysis_other_unit_single",
+   "people_arg": 3016,
+   "control": "twin",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:policy_analysis_team_single",
+   "people_arg": 3016,
+   "control": "same",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:policy_analysis_team_single",
+   "people_arg": 3016,
+   "control": "ghost2",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:policy_analysis_team_single",
+   "people_arg": 3016,
+   "control": "twin",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:regulation_single",
+   "people_arg": 3016,
+   "control": "same",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:regulation_single",
+   "people_arg": 3016,
+   "control": "ghost2",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "states:regulation_single",
+   "people_arg": 3016,
+   "control": "twin",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "multistate",
+   "people_arg": 0,
+   "control": "ghost2",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  },
+  {
+   "world": "multistate",
+   "people_arg": 0,
+   "control": "same",
+   "n_pairs": 300,
+   "repeats": 7,
+   "separate_processes": true
+  }
+ ]
+}

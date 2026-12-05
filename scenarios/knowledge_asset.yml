@@ -1,4 +1,4 @@
-# Card 6 (JSON is YAML).
+# Card 6 (JSON is YAML). The committee is formed by the knowledge-management actor of the unit after the submission (PMK 226/PMK.011/2019 Pasal 18(1)), odd and at least three (18(3)); it decides by majority, approving or sending back (18(5)-(6)).
 {
  "name": "Card 6, knowledge asset",
  "workflows": [
@@ -141,7 +141,69 @@
    "act": {
     "doc": "d-named",
     "by": "ann",
-    "action": "submit",
+    "action": "submit"
+   }
+  },
+  {
+   "expect_state": {
+    "doc": "d-named",
+    "state": "awaiting_committee"
+   }
+  },
+  {
+   "expect_refused": {
+    "step": {
+     "act": {
+      "doc": "d-named",
+      "by": "c1",
+      "action": "approve"
+     }
+    },
+    "reason": "not_accepted"
+   }
+  },
+  {
+   "expect_refused": {
+    "step": {
+     "act": {
+      "doc": "d-named",
+      "by": "ann",
+      "action": "form_committee",
+      "input": {
+       "committee": [
+        "c1",
+        "c2",
+        "c3"
+       ]
+      }
+     }
+    },
+    "reason": "not_permitted"
+   }
+  },
+  {
+   "expect_refused": {
+    "step": {
+     "act": {
+      "doc": "d-named",
+      "by": "km",
+      "action": "form_committee",
+      "input": {
+       "committee": [
+        "c1",
+        "c2"
+       ]
+      }
+     }
+    },
+    "reason": "assignment_needed"
+   }
+  },
+  {
+   "act": {
+    "doc": "d-named",
+    "by": "km",
+    "action": "form_committee",
     "input": {
      "committee": [
       "c1",
@@ -155,7 +217,14 @@
    "act": {
     "doc": "d-unit",
     "by": "ann",
-    "action": "submit",
+    "action": "submit"
+   }
+  },
+  {
+   "act": {
+    "doc": "d-unit",
+    "by": "km",
+    "action": "form_committee",
     "input": {
      "committee": [
       "c1",
@@ -169,7 +238,14 @@
    "act": {
     "doc": "d-organization",
     "by": "ann",
-    "action": "submit",
+    "action": "submit"
+   }
+  },
+  {
+   "act": {
+    "doc": "d-organization",
+    "by": "km",
+    "action": "form_committee",
     "input": {
      "committee": [
       "c1",
@@ -183,7 +259,14 @@
    "act": {
     "doc": "d-public",
     "by": "ann",
-    "action": "submit",
+    "action": "submit"
+   }
+  },
+  {
+   "act": {
+    "doc": "d-public",
+    "by": "km",
+    "action": "form_committee",
     "input": {
      "committee": [
       "c1",
@@ -254,16 +337,15 @@
    }
   },
   {
-   "act": {
+   "expect_state": {
     "doc": "d-named",
-    "by": "c2",
-    "action": "approve"
+    "state": "quality_assurance"
    }
   },
   {
    "act": {
     "doc": "d-named",
-    "by": "c3",
+    "by": "c2",
     "action": "approve"
    }
   },
@@ -286,16 +368,15 @@
    }
   },
   {
-   "act": {
+   "expect_state": {
     "doc": "d-unit",
-    "by": "c2",
-    "action": "approve"
+    "state": "quality_assurance"
    }
   },
   {
    "act": {
     "doc": "d-unit",
-    "by": "c3",
+    "by": "c2",
     "action": "approve"
    }
   },
@@ -318,16 +399,15 @@
    }
   },
   {
-   "act": {
+   "expect_state": {
     "doc": "d-organization",
-    "by": "c2",
-    "action": "approve"
+    "state": "quality_assurance"
    }
   },
   {
    "act": {
     "doc": "d-organization",
-    "by": "c3",
+    "by": "c2",
     "action": "approve"
    }
   },
@@ -350,16 +430,15 @@
    }
   },
   {
-   "act": {
+   "expect_state": {
     "doc": "d-public",
-    "by": "c2",
-    "action": "approve"
+    "state": "quality_assurance"
    }
   },
   {
    "act": {
     "doc": "d-public",
-    "by": "c3",
+    "by": "c2",
     "action": "approve"
    }
   },
@@ -600,7 +679,14 @@
    "act": {
     "doc": "d-unit",
     "by": "ann",
-    "action": "submit",
+    "action": "submit"
+   }
+  },
+  {
+   "act": {
+    "doc": "d-unit",
+    "by": "km",
+    "action": "form_committee",
     "input": {
      "committee": [
       "c1",
@@ -614,7 +700,14 @@
    "act": {
     "doc": "d-public",
     "by": "ann",
-    "action": "submit",
+    "action": "submit"
+   }
+  },
+  {
+   "act": {
+    "doc": "d-public",
+    "by": "km",
+    "action": "form_committee",
     "input": {
      "committee": [
       "c1",
@@ -724,6 +817,19 @@
   {
    "expect_state": {
     "doc": "d-unit",
+    "state": "quality_assurance"
+   }
+  },
+  {
+   "act": {
+    "doc": "d-unit",
+    "by": "c2",
+    "action": "request_changes"
+   }
+  },
+  {
+   "expect_state": {
+    "doc": "d-unit",
     "state": "working"
    }
   },
@@ -778,16 +884,15 @@
    }
   },
   {
-   "act": {
+   "expect_state": {
     "doc": "d-public",
-    "by": "c2",
-    "action": "approve"
+    "state": "quality_assurance"
    }
   },
   {
    "act": {
     "doc": "d-public",
-    "by": "c3",
+    "by": "c2",
     "action": "approve"
    }
   },
@@ -886,6 +991,191 @@
      "O": "Approved asset; mention its level (organization).",
      "N": "Approved asset; mention its level (named)."
     }
+   }
+  },
+  {
+   "expect_refused": {
+    "step": {
+     "act": {
+      "doc": "d-public",
+      "by": "km",
+      "action": "set_level",
+      "input": {
+       "level": "unit",
+       "readers": []
+      }
+     }
+    },
+    "reason": "not_permitted"
+   }
+  },
+  {
+   "expect_state": {
+    "doc": "d-public",
+    "state": "disseminated"
+   }
+  },
+  {
+   "expect_access": {
+    "docs": {
+     "P": "d-public"
+    },
+    "table": {
+     "ann": [
+      "P"
+     ],
+     "km": [
+      "P"
+     ],
+     "c1": [
+      "P"
+     ],
+     "c2": [
+      "P"
+     ],
+     "u1x": [
+      "P"
+     ],
+     "m2": [
+      "P"
+     ],
+     "ext": [
+      "P"
+     ]
+    },
+    "versions": {
+     "P": 2
+    }
+   }
+  },
+  {
+   "act": {
+    "doc": "d-public",
+    "by": "c1",
+    "action": "set_level",
+    "input": {
+     "level": "unit",
+     "readers": []
+    }
+   }
+  },
+  {
+   "expect_state": {
+    "doc": "d-public",
+    "state": "disseminated"
+   }
+  },
+  {
+   "expect_access": {
+    "docs": {
+     "P": "d-public"
+    },
+    "table": {
+     "ann": [
+      "P"
+     ],
+     "km": [
+      "P"
+     ],
+     "c1": [],
+     "c2": [],
+     "u1x": [
+      "P"
+     ],
+     "m2": [],
+     "ext": []
+    },
+    "versions": {
+     "P": 2
+    },
+    "guidance": {
+     "P": "Approved asset; mention its level (unit)."
+    }
+   }
+  },
+  {
+   "add_document": {
+    "id": "d-split",
+    "workspace": "w",
+    "owner": "ann",
+    "workflow": "knowledge_asset"
+   }
+  },
+  {
+   "act": {
+    "doc": "d-split",
+    "by": "ann",
+    "action": "submit"
+   }
+  },
+  {
+   "expect_refused": {
+    "step": {
+     "act": {
+      "doc": "d-split",
+      "by": "ann",
+      "action": "request_changes"
+     }
+    },
+    "reason": "not_accepted"
+   }
+  },
+  {
+   "act": {
+    "doc": "d-split",
+    "by": "km",
+    "action": "form_committee",
+    "input": {
+     "committee": [
+      "c1",
+      "c2",
+      "c3"
+     ]
+    }
+   }
+  },
+  {
+   "act": {
+    "doc": "d-split",
+    "by": "c1",
+    "action": "set_level",
+    "input": {
+     "level": "unit",
+     "readers": []
+    }
+   }
+  },
+  {
+   "act": {
+    "doc": "d-split",
+    "by": "c1",
+    "action": "approve"
+   }
+  },
+  {
+   "act": {
+    "doc": "d-split",
+    "by": "c2",
+    "action": "request_changes"
+   }
+  },
+  {
+   "expect_state": {
+    "doc": "d-split",
+    "state": "quality_assurance"
+   }
+  },
+  {
+   "act": {
+    "doc": "d-split",
+    "by": "c3",
+    "action": "approve"
+   }
+  },
+  {
+   "expect_state": {
+    "doc": "d-split",
+    "state": "disseminated"
    }
   }
  ]

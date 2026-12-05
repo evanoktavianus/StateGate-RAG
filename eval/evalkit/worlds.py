@@ -24,6 +24,14 @@ STANDARD_UNIT = "ZU"
 STANDARD_OTHER_ORG = {"org": "OZ", "unit": "ZO"}
 
 
+QUERY_WORDS = "evalkit"
+
+
+def text_of(doc: str, version: int) -> str:
+    """The text of a version in the evaluation worlds: the one passage the grid indexes for it, and what its signature binds to."""
+    return f"{QUERY_WORDS} text of {doc} version {version}"
+
+
 @dataclass
 class Spec:
     workflow: str
@@ -59,7 +67,8 @@ class Spec:
 def load_spec(name: str) -> Spec:
     path = WORLDS / f"{name}.yml"
     raw = yaml.load(path.read_text(encoding="utf-8"), Loader=_Loader)
-    scenario = yaml.load((ROOT / raw["scenario"]).read_text(encoding="utf-8"), Loader=_Loader)
+    beside = path.parent / raw["scenario"]  # a cast kept with its world file (the change study's frozen casts) names its scenario file next to it
+    scenario = yaml.load((beside if beside.is_file() else ROOT / raw["scenario"]).read_text(encoding="utf-8"), Loader=_Loader)
     people = {**scenario["people"], **raw.get("people", {})}
     workspaces = {**scenario.get("workspaces", {}), **raw.get("workspaces", {})}
     doc = raw["document"]
@@ -85,12 +94,19 @@ def load_spec(name: str) -> Spec:
 def build_cast(spec: Spec, machine: Machine | None = None, store=None) -> World:
     """A fresh world with the organizations, people and workspaces, and no document."""
     world = World({spec.workflow: machine or spec.machine()}, store)
+    world.texts = lambda doc, version: [text_of(doc, version)] if doc in world.documents and 1 <= version <= world.documents[doc].timeline.version else None
     for org in sorted({p.get("org") for p in spec.people.values() if p.get("org")}):
         world.add_org(org)
     for pid, p in spec.people.items():
         world.add_user(pid, p.get("org"), p.get("groups", ()), p.get("org_admin", False), p.get("unit"), p.get("positions", ()), p.get("attrs"))
     for wid, w in spec.workspaces.items():
         world.add_workspace(wid, w.get("org"), w.get("members"), w.get("group_roles"))
+    world.set_release_rights(release_by="anyone", approve_by="anyone")  # the harness names the two rights where it makes the world: nobody holds them by default
+    if store is not None:  # a world written to a repository runs a workflow only after its first release is approved
+        from docflow.stores.world_store import release_all_first_versions
+
+        by, approved_by = list(spec.people)[:2]  # the first two people of the cast in their declared order make and approve the first releases
+        release_all_first_versions(world, by=by, approved_by=approved_by)
     return world
 
 

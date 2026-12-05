@@ -1,0 +1,1550 @@
+{
+  "study": "scalability: release-approval hold times",
+  "setup": {
+    "people": 349,
+    "readers": "0; 8",
+    "repeats": 3,
+    "machine": "Hetzner ccx33, 8 AMD EPYC-Milan cores, 30.6 GiB",
+    "postgresql": "18.7"
+  },
+  "collections": [
+    {
+      "documents": 1280
+    },
+    {
+      "documents": 3840
+    },
+    {
+      "documents": 12800
+    }
+  ],
+  "results": {
+    "1280": {
+      "approvals, 8 readers": {
+        "approval request": {
+          "unit": "ms",
+          "n_events": 90,
+          "median": 313.15654,
+          "ci95": [
+            278.514028,
+            339.635985
+          ],
+          "p95": 605.925532,
+          "max": 650.386633
+        },
+        "approval writer lock wait": {
+          "unit": "ms",
+          "n_events": 90,
+          "median": 266.765094,
+          "ci95": [
+            234.739539,
+            295.542541
+          ],
+          "p95": 544.836767,
+          "max": 632.874286
+        },
+        "approval writer lock hold": {
+          "unit": "ms",
+          "n_events": 90,
+          "median": 4.948046,
+          "ci95": [
+            4.855565,
+            5.102916
+          ],
+          "p95": 5.82277,
+          "max": 6.617697
+        },
+        "approval server total": {
+          "unit": "ms",
+          "n_events": 90,
+          "median": 309.077057,
+          "ci95": [
+            277.943129,
+            337.552389
+          ],
+          "p95": 604.421046,
+          "max": 644.895012
+        },
+        "first read after": {
+          "unit": "ms",
+          "n_events": 408,
+          "median": 7.31563,
+          "ci95": [
+            6.996865,
+            7.727614
+          ],
+          "p95": 20.277966,
+          "max": 93.917553
+        },
+        "next read after": {
+          "unit": "ms",
+          "n_events": 408,
+          "median": 7.070216,
+          "ci95": [
+            6.746725,
+            7.411388
+          ],
+          "p95": 11.523841,
+          "max": 38.482903
+        },
+        "first minus next": {
+          "unit": "ms",
+          "n_events": 408,
+          "median": 0.281003,
+          "ci95": [
+            0.189271,
+            0.447589
+          ],
+          "p95": 12.163572,
+          "max": 85.477771
+        },
+        "approval: lock wait of the reads that asked for the lock during the write": {
+          "unit": "ms",
+          "n_events": 674,
+          "median": 99.906736,
+          "ci95": [
+            92.69331,
+            111.60388
+          ],
+          "p95": 309.01133,
+          "max": 559.943175
+        },
+        "reads beside no write: read request": {
+          "unit": "ms",
+          "n_requests": 4353,
+          "n_events": 120,
+          "median": 272.436017,
+          "ci95": [
+            268.851023,
+            276.58223
+          ],
+          "p95": 303.926861,
+          "max": 342.641496
+        },
+        "reads beside no write: reader lock wait": {
+          "unit": "ms",
+          "n_requests": 4353,
+          "n_events": 120,
+          "median": 0.003644,
+          "ci95": [
+            0.003595,
+            0.003675
+          ],
+          "p95": 0.003946,
+          "max": 0.0041
+        }
+      },
+      "approvals, 0 readers": {
+        "approval request": {
+          "unit": "ms",
+          "n_events": 90,
+          "median": 7.031213,
+          "ci95": [
+            6.875595,
+            7.113822
+          ],
+          "p95": 7.789446,
+          "max": 9.351522
+        },
+        "approval writer lock wait": {
+          "unit": "ms",
+          "n_events": 90,
+          "median": 0.001467,
+          "ci95": [
+            0.001442,
+            0.001487
+          ],
+          "p95": 0.001822,
+          "max": 0.002423
+        },
+        "approval writer lock hold": {
+          "unit": "ms",
+          "n_events": 90,
+          "median": 3.869728,
+          "ci95": [
+            3.831556,
+            3.900074
+          ],
+          "p95": 4.252452,
+          "max": 6.158654
+        },
+        "approval server total": {
+          "unit": "ms",
+          "n_events": 90,
+          "median": 6.235249,
+          "ci95": [
+            6.189857,
+            6.362344
+          ],
+          "p95": 6.858659,
+          "max": 8.559358
+        },
+        "first read after": {
+          "unit": "ms",
+          "n_events": 408,
+          "median": 6.150377,
+          "ci95": [
+            5.890753,
+            6.37015
+          ],
+          "p95": 8.112051,
+          "max": 11.448237
+        },
+        "next read after": {
+          "unit": "ms",
+          "n_events": 408,
+          "median": 5.931475,
+          "ci95": [
+            5.51548,
+            6.269716
+          ],
+          "p95": 7.023819,
+          "max": 32.876239
+        },
+        "first minus next": {
+          "unit": "ms",
+          "n_events": 408,
+          "median": 0.034864,
+          "ci95": [
+            0.024493,
+            0.050318
+          ],
+          "p95": 1.63008,
+          "max": 2.167272
+        }
+      },
+      "swaps, 8 readers": {
+        "release request": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 585.20121,
+          "ci95": [
+            520.947534,
+            682.057813
+          ],
+          "p95": 790.119697,
+          "max": 875.044015
+        },
+        "release copy under reader lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 2.587193,
+          "ci95": [
+            2.549065,
+            2.655016
+          ],
+          "p95": 3.204203,
+          "max": 37.450578
+        },
+        "release checks no lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 291.561688,
+          "ci95": [
+            233.95004,
+            446.994727
+          ],
+          "p95": 500.611859,
+          "max": 531.326225
+        },
+        "release checks wait for reader lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 0.005758,
+          "ci95": [
+            0.005557,
+            0.006033
+          ],
+          "p95": 0.008172,
+          "max": 0.012498
+        },
+        "release writer lock wait": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 217.684646,
+          "ci95": [
+            204.119086,
+            224.316465
+          ],
+          "p95": 324.27796,
+          "max": 413.766233
+        },
+        "release writer lock hold": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 10.705275,
+          "ci95": [
+            10.642763,
+            10.829991
+          ],
+          "p95": 13.002212,
+          "max": 55.136707
+        },
+        "approve request": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 390.982452,
+          "ci95": [
+            337.017188,
+            433.246011
+          ],
+          "p95": 689.535082,
+          "max": 878.627762
+        },
+        "approve copy under reader lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 2.198161,
+          "ci95": [
+            2.159092,
+            2.223256
+          ],
+          "p95": 2.860409,
+          "max": 35.534602
+        },
+        "approve checks no lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 33.398333,
+          "ci95": [
+            30.898055,
+            35.925859
+          ],
+          "p95": 446.330829,
+          "max": 611.615408
+        },
+        "approve checks wait for reader lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 0.005367,
+          "ci95": [
+            0.005218,
+            0.005578
+          ],
+          "p95": 409.262052,
+          "max": 546.027992
+        },
+        "swap writer lock wait": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 263.105405,
+          "ci95": [
+            220.466626,
+            296.429906
+          ],
+          "p95": 482.117364,
+          "max": 601.205821
+        },
+        "swap writer lock hold": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 17.458198,
+          "ci95": [
+            15.947943,
+            19.322834
+          ],
+          "p95": 44.056257,
+          "max": 51.91733
+        },
+        "approve: lock wait of the reads that asked for the lock during the write": {
+          "unit": "ms",
+          "n_events": 1823,
+          "median": 138.629701,
+          "ci95": [
+            114.897124,
+            158.559257
+          ],
+          "p95": 395.666694,
+          "max": 736.668423
+        },
+        "release: lock wait of the reads that asked for the lock during the write": {
+          "unit": "ms",
+          "n_events": 1920,
+          "median": 86.090711,
+          "ci95": [
+            77.433045,
+            99.14554
+          ],
+          "p95": 242.608098,
+          "max": 363.081703
+        },
+        "reads beside no write: read request": {
+          "unit": "ms",
+          "n_requests": 4353,
+          "n_events": 120,
+          "median": 272.436017,
+          "ci95": [
+            268.851023,
+            276.58223
+          ],
+          "p95": 303.926861,
+          "max": 342.641496
+        },
+        "reads beside no write: reader lock wait": {
+          "unit": "ms",
+          "n_requests": 4353,
+          "n_events": 120,
+          "median": 0.003644,
+          "ci95": [
+            0.003595,
+            0.003675
+          ],
+          "p95": 0.003946,
+          "max": 0.0041
+        }
+      },
+      "swaps, 0 readers": {
+        "release request": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 246.893757,
+          "ci95": [
+            198.596011,
+            394.287257
+          ],
+          "p95": 424.486032,
+          "max": 445.241447
+        },
+        "release copy under reader lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 2.235957,
+          "ci95": [
+            2.147055,
+            2.283818
+          ],
+          "p95": 2.458605,
+          "max": 29.141184
+        },
+        "release checks no lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 231.078349,
+          "ci95": [
+            184.464436,
+            378.426918
+          ],
+          "p95": 400.230426,
+          "max": 428.895939
+        },
+        "release checks wait for reader lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 0.00384,
+          "ci95": [
+            0.003745,
+            0.003996
+          ],
+          "p95": 0.005328,
+          "max": 0.01439
+        },
+        "release writer lock wait": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 0.009063,
+          "ci95": [
+            0.008342,
+            0.009383
+          ],
+          "p95": 0.010414,
+          "max": 0.019628
+        },
+        "release writer lock hold": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 7.957156,
+          "ci95": [
+            7.811159,
+            8.052328
+          ],
+          "p95": 8.634592,
+          "max": 43.418306
+        },
+        "approve request": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 27.747241,
+          "ci95": [
+            25.717319,
+            32.044953
+          ],
+          "p95": 58.05948,
+          "max": 66.992985
+        },
+        "approve copy under reader lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 1.378639,
+          "ci95": [
+            1.301888,
+            1.424963
+          ],
+          "p95": 1.702741,
+          "max": 29.278063
+        },
+        "approve checks no lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 11.563771,
+          "ci95": [
+            10.067691,
+            13.533185
+          ],
+          "p95": 39.726089,
+          "max": 46.312521
+        },
+        "approve checks wait for reader lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 0.003735,
+          "ci95": [
+            0.003695,
+            0.003765
+          ],
+          "p95": 0.00664,
+          "max": 0.010925
+        },
+        "swap writer lock wait": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 0.002353,
+          "ci95": [
+            0.002233,
+            0.002418
+          ],
+          "p95": 0.002804,
+          "max": 0.010685
+        },
+        "swap writer lock hold": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 12.945669,
+          "ci95": [
+            11.353166,
+            14.756075
+          ],
+          "p95": 17.469721,
+          "max": 47.227976
+        }
+      }
+    },
+    "3840": {
+      "approvals, 8 readers": {
+        "approval request": {
+          "unit": "ms",
+          "n_events": 90,
+          "median": 629.240348,
+          "ci95": [
+            562.137478,
+            695.524239
+          ],
+          "p95": 1144.126577,
+          "max": 1411.120042
+        },
+        "approval writer lock wait": {
+          "unit": "ms",
+          "n_events": 90,
+          "median": 515.915282,
+          "ci95": [
+            466.011112,
+            585.878573
+          ],
+          "p95": 1043.978998,
+          "max": 1278.281794
+        },
+        "approval writer lock hold": {
+          "unit": "ms",
+          "n_events": 90,
+          "median": 6.500063,
+          "ci95": [
+            6.424126,
+            6.630285
+          ],
+          "p95": 7.625899,
+          "max": 8.245524
+        },
+        "approval server total": {
+          "unit": "ms",
+          "n_events": 90,
+          "median": 619.944149,
+          "ci95": [
+            557.419691,
+            694.860172
+          ],
+          "p95": 1143.431277,
+          "max": 1409.372088
+        },
+        "first read after": {
+          "unit": "ms",
+          "n_events": 426,
+          "median": 19.370149,
+          "ci95": [
+            17.936105,
+            20.755229
+          ],
+          "p95": 59.806666,
+          "max": 163.079051
+        },
+        "next read after": {
+          "unit": "ms",
+          "n_events": 426,
+          "median": 18.468667,
+          "ci95": [
+            17.429335,
+            19.424049
+          ],
+          "p95": 31.778156,
+          "max": 67.186805
+        },
+        "first minus next": {
+          "unit": "ms",
+          "n_events": 426,
+          "median": 0.604615,
+          "ci95": [
+            0.442055,
+            0.930604
+          ],
+          "p95": 37.666695,
+          "max": 138.470915
+        },
+        "approval: lock wait of the reads that asked for the lock during the write": {
+          "unit": "ms",
+          "n_events": 676,
+          "median": 171.208211,
+          "ci95": [
+            152.727864,
+            192.360151
+          ],
+          "p95": 600.888104,
+          "max": 1095.172908
+        },
+        "reads beside no write: read request": {
+          "unit": "ms",
+          "n_requests": 2946,
+          "n_events": 120,
+          "median": 513.57097,
+          "ci95": [
+            487.591937,
+            527.791734
+          ],
+          "p95": 588.946956,
+          "max": 660.970728
+        },
+        "reads beside no write: reader lock wait": {
+          "unit": "ms",
+          "n_requests": 2946,
+          "n_events": 120,
+          "median": 0.003781,
+          "ci95": [
+            0.003738,
+            0.00382
+          ],
+          "p95": 0.004337,
+          "max": 0.004876
+        }
+      },
+      "approvals, 0 readers": {
+        "approval request": {
+          "unit": "ms",
+          "n_events": 90,
+          "median": 8.507285,
+          "ci95": [
+            8.429719,
+            8.57576
+          ],
+          "p95": 9.126258,
+          "max": 10.96695
+        },
+        "approval writer lock wait": {
+          "unit": "ms",
+          "n_events": 90,
+          "median": 0.001447,
+          "ci95": [
+            0.001407,
+            0.001462
+          ],
+          "p95": 0.001722,
+          "max": 0.013799
+        },
+        "approval writer lock hold": {
+          "unit": "ms",
+          "n_events": 90,
+          "median": 5.267431,
+          "ci95": [
+            5.224164,
+            5.30601
+          ],
+          "p95": 5.64923,
+          "max": 6.927333
+        },
+        "approval server total": {
+          "unit": "ms",
+          "n_events": 90,
+          "median": 7.747583,
+          "ci95": [
+            7.682507,
+            7.797085
+          ],
+          "p95": 8.377458,
+          "max": 10.251682
+        },
+        "first read after": {
+          "unit": "ms",
+          "n_events": 426,
+          "median": 16.775522,
+          "ci95": [
+            15.847835,
+            16.984425
+          ],
+          "p95": 21.180292,
+          "max": 45.33695
+        },
+        "next read after": {
+          "unit": "ms",
+          "n_events": 426,
+          "median": 16.109691,
+          "ci95": [
+            14.709011,
+            16.813794
+          ],
+          "p95": 19.996656,
+          "max": 50.010046
+        },
+        "first minus next": {
+          "unit": "ms",
+          "n_events": 426,
+          "median": 0.141005,
+          "ci95": [
+            0.071053,
+            0.266598
+          ],
+          "p95": 3.494194,
+          "max": 29.454655
+        }
+      },
+      "swaps, 8 readers": {
+        "release request": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 1148.879489,
+          "ci95": [
+            1052.992754,
+            1264.558055
+          ],
+          "p95": 1642.394488,
+          "max": 2148.930114
+        },
+        "release copy under reader lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 4.39308,
+          "ci95": [
+            4.228681,
+            4.57732
+          ],
+          "p95": 5.174575,
+          "max": 7.14448
+        },
+        "release checks no lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 367.579389,
+          "ci95": [
+            271.542402,
+            482.037771
+          ],
+          "p95": 912.672967,
+          "max": 981.725746
+        },
+        "release checks wait for reader lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 0.00723,
+          "ci95": [
+            0.006919,
+            0.007439
+          ],
+          "p95": 0.009714,
+          "max": 0.015863
+        },
+        "release writer lock wait": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 627.182068,
+          "ci95": [
+            564.97497,
+            672.868416
+          ],
+          "p95": 946.11839,
+          "max": 1318.390009
+        },
+        "release writer lock hold": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 22.255157,
+          "ci95": [
+            21.731677,
+            22.975153
+          ],
+          "p95": 65.826164,
+          "max": 92.157224
+        },
+        "approve request": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 460.44179,
+          "ci95": [
+            425.185438,
+            488.161597
+          ],
+          "p95": 1042.579335,
+          "max": 1823.227625
+        },
+        "approve copy under reader lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 4.059941,
+          "ci95": [
+            3.974278,
+            4.232871
+          ],
+          "p95": 5.091192,
+          "max": 89.612817
+        },
+        "approve checks no lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 59.561093,
+          "ci95": [
+            56.911426,
+            63.806002
+          ],
+          "p95": 358.907235,
+          "max": 1184.146504
+        },
+        "approve checks wait for reader lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 0.006629,
+          "ci95": [
+            0.006359,
+            0.007551
+          ],
+          "p95": 294.289356,
+          "max": 1055.983255
+        },
+        "swap writer lock wait": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 237.466319,
+          "ci95": [
+            207.234604,
+            276.705684
+          ],
+          "p95": 524.817756,
+          "max": 1022.033467
+        },
+        "swap writer lock hold": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 32.216014,
+          "ci95": [
+            29.87268,
+            62.33106
+          ],
+          "p95": 73.251548,
+          "max": 83.853465
+        },
+        "approve: lock wait of the reads that asked for the lock during the write": {
+          "unit": "ms",
+          "n_events": 1798,
+          "median": 135.967106,
+          "ci95": [
+            122.307078,
+            153.34884
+          ],
+          "p95": 472.703995,
+          "max": 1360.097857
+        },
+        "release: lock wait of the reads that asked for the lock during the write": {
+          "unit": "ms",
+          "n_events": 1920,
+          "median": 189.439731,
+          "ci95": [
+            176.130338,
+            204.261313
+          ],
+          "p95": 577.912891,
+          "max": 982.542589
+        },
+        "reads beside no write: read request": {
+          "unit": "ms",
+          "n_requests": 2946,
+          "n_events": 120,
+          "median": 513.57097,
+          "ci95": [
+            487.591937,
+            527.791734
+          ],
+          "p95": 588.946956,
+          "max": 660.970728
+        },
+        "reads beside no write: reader lock wait": {
+          "unit": "ms",
+          "n_requests": 2946,
+          "n_events": 120,
+          "median": 0.003781,
+          "ci95": [
+            0.003738,
+            0.00382
+          ],
+          "p95": 0.004337,
+          "max": 0.004876
+        }
+      },
+      "swaps, 0 readers": {
+        "release request": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 312.108481,
+          "ci95": [
+            248.001743,
+            437.712391
+          ],
+          "p95": 848.438565,
+          "max": 937.185577
+        },
+        "release copy under reader lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 3.85727,
+          "ci95": [
+            3.760939,
+            3.968936
+          ],
+          "p95": 4.369973,
+          "max": 4.768143
+        },
+        "release checks no lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 279.037652,
+          "ci95": [
+            214.041892,
+            408.351549
+          ],
+          "p95": 816.547268,
+          "max": 903.714637
+        },
+        "release checks wait for reader lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 0.004151,
+          "ci95": [
+            0.00404,
+            0.004306
+          ],
+          "p95": 0.006529,
+          "max": 0.011817
+        },
+        "release writer lock wait": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 0.008596,
+          "ci95": [
+            0.007816,
+            0.009132
+          ],
+          "p95": 0.010965,
+          "max": 0.076936
+        },
+        "release writer lock hold": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 18.228295,
+          "ci95": [
+            17.665677,
+            18.812537
+          ],
+          "p95": 61.24562,
+          "max": 81.252191
+        },
+        "approve request": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 52.057186,
+          "ci95": [
+            48.473729,
+            79.809179
+          ],
+          "p95": 91.6804,
+          "max": 121.344575
+        },
+        "approve copy under reader lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 2.64021,
+          "ci95": [
+            2.414077,
+            2.905006
+          ],
+          "p95": 3.927333,
+          "max": 36.421616
+        },
+        "approve checks no lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 20.834453,
+          "ci95": [
+            20.1528,
+            22.854982
+          ],
+          "p95": 59.465568,
+          "max": 87.536287
+        },
+        "approve checks wait for reader lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 0.004332,
+          "ci95": [
+            0.004105,
+            0.004607
+          ],
+          "p95": 0.007339,
+          "max": 0.020558
+        },
+        "swap writer lock wait": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 0.002759,
+          "ci95": [
+            0.002683,
+            0.002844
+          ],
+          "p95": 0.003455,
+          "max": 0.010995
+        },
+        "swap writer lock hold": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 23.71534,
+          "ci95": [
+            22.337508,
+            26.609546
+          ],
+          "p95": 60.543516,
+          "max": 74.050548
+        }
+      }
+    },
+    "12800": {
+      "approvals, 8 readers": {
+        "approval request": {
+          "unit": "ms",
+          "n_events": 90,
+          "median": 1635.110714,
+          "ci95": [
+            1381.676304,
+            1840.369388
+          ],
+          "p95": 3293.554284,
+          "max": 3630.611994
+        },
+        "approval writer lock wait": {
+          "unit": "ms",
+          "n_events": 90,
+          "median": 1492.620941,
+          "ci95": [
+            1198.544555,
+            1720.754137
+          ],
+          "p95": 3014.106004,
+          "max": 3524.074418
+        },
+        "approval writer lock hold": {
+          "unit": "ms",
+          "n_events": 90,
+          "median": 11.235754,
+          "ci95": [
+            11.154612,
+            11.392798
+          ],
+          "p95": 12.575473,
+          "max": 18.196966
+        },
+        "approval server total": {
+          "unit": "ms",
+          "n_events": 90,
+          "median": 1601.714535,
+          "ci95": [
+            1371.608984,
+            1807.793908
+          ],
+          "p95": 3245.333016,
+          "max": 3558.603236
+        },
+        "first read after": {
+          "unit": "ms",
+          "n_events": 426,
+          "median": 75.495439,
+          "ci95": [
+            72.092464,
+            77.646693
+          ],
+          "p95": 391.591294,
+          "max": 559.030608
+        },
+        "next read after": {
+          "unit": "ms",
+          "n_events": 426,
+          "median": 70.614246,
+          "ci95": [
+            65.341022,
+            74.589748
+          ],
+          "p95": 138.274649,
+          "max": 239.059344
+        },
+        "first minus next": {
+          "unit": "ms",
+          "n_events": 426,
+          "median": 2.027408,
+          "ci95": [
+            1.436684,
+            3.147085
+          ],
+          "p95": 313.257382,
+          "max": 497.095473
+        },
+        "approval: lock wait of the reads that asked for the lock during the write": {
+          "unit": "ms",
+          "n_events": 678,
+          "median": 361.790791,
+          "ci95": [
+            322.542251,
+            408.796722
+          ],
+          "p95": 1467.976221,
+          "max": 2962.514857
+        },
+        "reads beside no write: read request": {
+          "unit": "ms",
+          "n_requests": 2571,
+          "n_events": 120,
+          "median": 837.691274,
+          "ci95": [
+            642.538986,
+            1090.603307
+          ],
+          "p95": 1555.615213,
+          "max": 1801.6607
+        },
+        "reads beside no write: reader lock wait": {
+          "unit": "ms",
+          "n_requests": 2571,
+          "n_events": 120,
+          "median": 0.004254,
+          "ci95": [
+            0.004161,
+            0.004347
+          ],
+          "p95": 0.004797,
+          "max": 0.005568
+        }
+      },
+      "approvals, 0 readers": {
+        "approval request": {
+          "unit": "ms",
+          "n_events": 90,
+          "median": 12.946967,
+          "ci95": [
+            12.89149,
+            13.053061
+          ],
+          "p95": 13.957814,
+          "max": 16.641672
+        },
+        "approval writer lock wait": {
+          "unit": "ms",
+          "n_events": 90,
+          "median": 0.001442,
+          "ci95": [
+            0.001417,
+            0.001462
+          ],
+          "p95": 0.001633,
+          "max": 0.001833
+        },
+        "approval writer lock hold": {
+          "unit": "ms",
+          "n_events": 90,
+          "median": 9.748305,
+          "ci95": [
+            9.671423,
+            9.815493
+          ],
+          "p95": 10.492189,
+          "max": 13.386596
+        },
+        "approval server total": {
+          "unit": "ms",
+          "n_events": 90,
+          "median": 12.208924,
+          "ci95": [
+            12.153932,
+            12.414606
+          ],
+          "p95": 13.208389,
+          "max": 15.874462
+        },
+        "first read after": {
+          "unit": "ms",
+          "n_events": 426,
+          "median": 60.9024,
+          "ci95": [
+            57.465806,
+            63.523296
+          ],
+          "p95": 77.906119,
+          "max": 141.904188
+        },
+        "next read after": {
+          "unit": "ms",
+          "n_events": 426,
+          "median": 60.417466,
+          "ci95": [
+            57.134282,
+            62.799579
+          ],
+          "p95": 77.677251,
+          "max": 147.027573
+        },
+        "first minus next": {
+          "unit": "ms",
+          "n_events": 426,
+          "median": 0.868399,
+          "ci95": [
+            0.492149,
+            1.195471
+          ],
+          "p95": 5.211315,
+          "max": 74.823416
+        }
+      },
+      "swaps, 8 readers": {
+        "release request": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 2902.799221,
+          "ci95": [
+            2634.809593,
+            3386.421396
+          ],
+          "p95": 4512.965603,
+          "max": 5344.842462
+        },
+        "release copy under reader lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 11.179061,
+          "ci95": [
+            10.706206,
+            11.983686
+          ],
+          "p95": 72.347065,
+          "max": 94.476264
+        },
+        "release checks no lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 631.136868,
+          "ci95": [
+            536.496299,
+            749.55145
+          ],
+          "p95": 2547.396221,
+          "max": 2839.376689
+        },
+        "release checks wait for reader lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 0.009774,
+          "ci95": [
+            0.009548,
+            0.010165
+          ],
+          "p95": 0.013398,
+          "max": 0.018516
+        },
+        "release writer lock wait": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 1784.407151,
+          "ci95": [
+            1598.470474,
+            1926.455643
+          ],
+          "p95": 2655.606117,
+          "max": 3224.311213
+        },
+        "release writer lock hold": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 62.736878,
+          "ci95": [
+            59.294862,
+            64.907539
+          ],
+          "p95": 157.082239,
+          "max": 176.243994
+        },
+        "approve request": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 1333.705292,
+          "ci95": [
+            1218.894502,
+            1490.021694
+          ],
+          "p95": 3148.970054,
+          "max": 5066.647379
+        },
+        "approve copy under reader lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 12.445248,
+          "ci95": [
+            11.830749,
+            13.895529
+          ],
+          "p95": 89.156101,
+          "max": 193.992346
+        },
+        "approve checks no lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 184.583116,
+          "ci95": [
+            160.399098,
+            211.564772
+          ],
+          "p95": 940.236282,
+          "max": 3183.813156
+        },
+        "approve checks wait for reader lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 0.009658,
+          "ci95": [
+            0.009448,
+            0.010029
+          ],
+          "p95": 756.127206,
+          "max": 2990.337329
+        },
+        "swap writer lock wait": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 746.971699,
+          "ci95": [
+            627.362233,
+            862.51319
+          ],
+          "p95": 2292.605103,
+          "max": 3120.675009
+        },
+        "swap writer lock hold": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 73.697546,
+          "ci95": [
+            71.089233,
+            74.823053
+          ],
+          "p95": 166.763326,
+          "max": 182.466954
+        },
+        "approve: lock wait of the reads that asked for the lock during the write": {
+          "unit": "ms",
+          "n_events": 1831,
+          "median": 348.304344,
+          "ci95": [
+            302.584815,
+            422.19651
+          ],
+          "p95": 1648.011493,
+          "max": 3294.329117
+        },
+        "release: lock wait of the reads that asked for the lock during the write": {
+          "unit": "ms",
+          "n_events": 1920,
+          "median": 509.218459,
+          "ci95": [
+            462.278448,
+            557.33118
+          ],
+          "p95": 1539.031031,
+          "max": 2581.011614
+        },
+        "reads beside no write: read request": {
+          "unit": "ms",
+          "n_requests": 2571,
+          "n_events": 120,
+          "median": 837.691274,
+          "ci95": [
+            642.538986,
+            1090.603307
+          ],
+          "p95": 1555.615213,
+          "max": 1801.6607
+        },
+        "reads beside no write: reader lock wait": {
+          "unit": "ms",
+          "n_requests": 2571,
+          "n_events": 120,
+          "median": 0.004254,
+          "ci95": [
+            0.004161,
+            0.004347
+          ],
+          "p95": 0.004797,
+          "max": 0.005568
+        }
+      },
+      "swaps, 0 readers": {
+        "release request": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 545.188157,
+          "ci95": [
+            437.624075,
+            655.457138
+          ],
+          "p95": 2341.008066,
+          "max": 2453.357979
+        },
+        "release copy under reader lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 9.911258,
+          "ci95": [
+            9.638107,
+            10.335372
+          ],
+          "p95": 11.612192,
+          "max": 13.205457
+        },
+        "release checks no lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 441.617977,
+          "ci95": [
+            292.720777,
+            568.745636
+          ],
+          "p95": 2253.395437,
+          "max": 2360.45415
+        },
+        "release checks wait for reader lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 0.007531,
+          "ci95": [
+            0.00675,
+            0.008316
+          ],
+          "p95": 0.011907,
+          "max": 0.016462
+        },
+        "release writer lock wait": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 0.010039,
+          "ci95": [
+            0.009659,
+            0.01028
+          ],
+          "p95": 0.011895,
+          "max": 0.021159
+        },
+        "release writer lock hold": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 58.544397,
+          "ci95": [
+            54.756452,
+            61.03543
+          ],
+          "p95": 140.743904,
+          "max": 166.955054
+        },
+        "approve request": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 193.334484,
+          "ci95": [
+            186.561597,
+            197.88147
+          ],
+          "p95": 232.136804,
+          "max": 254.765151
+        },
+        "approve copy under reader lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 10.406665,
+          "ci95": [
+            9.342683,
+            10.982485
+          ],
+          "p95": 12.959505,
+          "max": 89.912319
+        },
+        "approve checks no lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 117.492789,
+          "ci95": [
+            111.472827,
+            121.031633
+          ],
+          "p95": 151.227589,
+          "max": 167.764221
+        },
+        "approve checks wait for reader lock": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 0.008692,
+          "ci95": [
+            0.008397,
+            0.009002
+          ],
+          "p95": 0.012276,
+          "max": 0.018846
+        },
+        "swap writer lock wait": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 0.003575,
+          "ci95": [
+            0.00351,
+            0.00374
+          ],
+          "p95": 0.004876,
+          "max": 0.009453
+        },
+        "swap writer lock hold": {
+          "unit": "ms",
+          "n_events": 240,
+          "median": 60.88762,
+          "ci95": [
+            58.8256,
+            64.921928
+          ],
+          "p95": 126.39095,
+          "max": 177.565128
+        }
+      }
+    }
+  }
+}

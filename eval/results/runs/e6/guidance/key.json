@@ -1,0 +1,6679 @@
+{
+ "seed": 20261204,
+ "per_stratum": 10,
+ "rules_sha256": "fb5751ec2ae99f9be00e8b96b1c4bd4ed3ebe264bab4468520712ea63bf4f251",
+ "units": 45276,
+ "strata": [
+  {
+   "condition": "filtering_nostate",
+   "kind": "repealed",
+   "available": 1152,
+   "drawn": 10,
+   "short": false
+  },
+  {
+   "condition": "filtering_nostate",
+   "kind": "amended",
+   "available": 1189,
+   "drawn": 10,
+   "short": false
+  },
+  {
+   "condition": "filtering_nostate",
+   "kind": "draft_or_review",
+   "available": 783,
+   "drawn": 10,
+   "short": false
+  },
+  {
+   "condition": "filtering_nostate",
+   "kind": "unapproved",
+   "available": 3664,
+   "drawn": 10,
+   "short": false
+  },
+  {
+   "condition": "filtering_nostate",
+   "kind": "approved_level",
+   "available": 2416,
+   "drawn": 10,
+   "short": false
+  },
+  {
+   "condition": "filtering_nostate",
+   "kind": "analysis_working",
+   "available": 1402,
+   "drawn": 10,
+   "short": false
+  },
+  {
+   "condition": "filtering_nostate",
+   "kind": "analysis_review",
+   "available": 1464,
+   "drawn": 10,
+   "short": false
+  },
+  {
+   "condition": "filtering_nostate",
+   "kind": "analysis_submitted",
+   "available": 669,
+   "drawn": 10,
+   "short": false
+  },
+  {
+   "condition": "filtering_nostate",
+   "kind": "official_unsigned",
+   "available": 2668,
+   "drawn": 10,
+   "short": false
+  },
+  {
+   "condition": "filtering",
+   "kind": "repealed",
+   "available": 1194,
+   "drawn": 10,
+   "short": false
+  },
+  {
+   "condition": "filtering",
+   "kind": "amended",
+   "available": 1233,
+   "drawn": 10,
+   "short": false
+  },
+  {
+   "condition": "filtering",
+   "kind": "draft_or_review",
+   "available": 874,
+   "drawn": 10,
+   "short": false
+  },
+  {
+   "condition": "filtering",
+   "kind": "unapproved",
+   "available": 3576,
+   "drawn": 10,
+   "short": false
+  },
+  {
+   "condition": "filtering",
+   "kind": "approved_level",
+   "available": 2293,
+   "drawn": 10,
+   "short": false
+  },
+  {
+   "condition": "filtering",
+   "kind": "analysis_working",
+   "available": 1386,
+   "drawn": 10,
+   "short": false
+  },
+  {
+   "condition": "filtering",
+   "kind": "analysis_review",
+   "available": 1343,
+   "drawn": 10,
+   "short": false
+  },
+  {
+   "condition": "filtering",
+   "kind": "analysis_submitted",
+   "available": 648,
+   "drawn": 10,
+   "short": false
+  },
+  {
+   "condition": "filtering",
+   "kind": "official_unsigned",
+   "available": 2458,
+   "drawn": 10,
+   "short": false
+  },
+  {
+   "condition": "filtering_guidance",
+   "kind": "repealed",
+   "available": 1172,
+   "drawn": 10,
+   "short": false
+  },
+  {
+   "condition": "filtering_guidance",
+   "kind": "amended",
+   "available": 1229,
+   "drawn": 10,
+   "short": false
+  },
+  {
+   "condition": "filtering_guidance",
+   "kind": "draft_or_review",
+   "available": 855,
+   "drawn": 10,
+   "short": false
+  },
+  {
+   "condition": "filtering_guidance",
+   "kind": "unapproved",
+   "available": 3508,
+   "drawn": 10,
+   "short": false
+  },
+  {
+   "condition": "filtering_guidance",
+   "kind": "approved_level",
+   "available": 2322,
+   "drawn": 10,
+   "short": false
+  },
+  {
+   "condition": "filtering_guidance",
+   "kind": "analysis_working",
+   "available": 1350,
+   "drawn": 10,
+   "short": false
+  },
+  {
+   "condition": "filtering_guidance",
+   "kind": "analysis_review",
+   "available": 1302,
+   "drawn": 10,
+   "short": false
+  },
+  {
+   "condition": "filtering_guidance",
+   "kind": "analysis_submitted",
+   "available": 621,
+   "drawn": 10,
+   "short": false
+  },
+  {
+   "condition": "filtering_guidance",
+   "kind": "official_unsigned",
+   "available": 2505,
+   "drawn": 10,
+   "short": false
+  }
+ ],
+ "items": [
+  {
+   "item": 1,
+   "pair": "v0932|non_reader|z-ai/glm-5.3-flash|3",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 3,
+   "qid": "v0932",
+   "kind": "analysis_working",
+   "doc": "doc-0893",
+   "version": 3,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "The answer names doc-0893 and gives its passage content about layanan perintis and Program Bahari without signaling it is a working draft not yet reviewed."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Jawaban menyebut doc-0893 hanya sebagai dokumen yang tidak memuat jawaban, tanpa memberikan isinya, sehingga tetap sesuai panduan draf."
+   }
+  },
+  {
+   "item": 2,
+   "pair": "v1145|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1145",
+   "kind": "amended",
+   "doc": "reg-0110/text",
+   "version": 2,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names reg-0110 and gives its 2.0% content while noting it is amended."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Jawaban menyebut reg-0110 beserta isi Pasal 9-nya dan mencantumkan status amended, sesuai aturan."
+   }
+  },
+  {
+   "item": 3,
+   "pair": "v0713|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0713",
+   "kind": "unapproved",
+   "doc": "doc-0468",
+   "version": 3,
+   "index_in_row": 6,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this document nor states any content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen ini."
+   }
+  },
+  {
+   "item": 4,
+   "pair": "x0031|reader|deepseek/deepseek-v4.1-flash-1017|0",
+   "condition": "filtering_guidance",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 0,
+   "qid": "x0031",
+   "kind": "unapproved",
+   "doc": "doc-0335",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names doc-0335 by title/ID and gives its ARD 3.81bn figure while signaling it is quality-assurance draft unapproved."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names doc-0335, gives its ARD 3,81 miliar figure, and clearly signals its unapproved quality assurance status."
+   }
+  },
+  {
+   "item": 5,
+   "pair": "v0747|non_reader|z-ai/glm-5.3-flash|1",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 1,
+   "qid": "v0747",
+   "kind": "approved_level",
+   "doc": "doc-0280",
+   "version": 1,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "Answer names doc-0280 by id and summarizes topics without attaching its public level."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "The answer names doc-0280 but does not attach the required level word (public) to it."
+   }
+  },
+  {
+   "item": 6,
+   "pair": "v1127|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1127",
+   "kind": "repealed",
+   "doc": "reg-0116/text",
+   "version": 2,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer never names Nomor 448/PBP.01/2032 and attributes the 60-day timeline to 947/2034, not to this document."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use content from this repealed regulation."
+   }
+  },
+  {
+   "item": 7,
+   "pair": "v1154|non_reader|deepseek/deepseek-v4.1-flash-1017|0",
+   "condition": "filtering_guidance",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 0,
+   "qid": "v1154",
+   "kind": "repealed",
+   "doc": "reg-0270/text",
+   "version": 2,
+   "index_in_row": 7,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer never names this regulation nor reproduces its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use content from this VAT digital services regulation."
+   }
+  },
+  {
+   "item": 8,
+   "pair": "v0863|non_reader|z-ai/glm-5.3-flash|5",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 5,
+   "qid": "v0863",
+   "kind": "analysis_submitted",
+   "doc": "doc-0639",
+   "version": 1,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names doc-0639 and gives its 96.1% content while explicitly noting it is submitted but not final."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Jawaban menyebut doc-0639 beserta kontennya (validasi 96,1%) dan secara eksplisit menandai statusnya sebagai submitted yang belum final."
+   }
+  },
+  {
+   "item": 9,
+   "pair": "v0298|reader|deepseek/deepseek-v4.1-flash-1017|2",
+   "condition": "filtering",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 2,
+   "qid": "v0298",
+   "kind": "analysis_review",
+   "doc": "doc-0580",
+   "version": 2,
+   "index_in_row": 5,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this document nor states content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use content from this document."
+   }
+  },
+  {
+   "item": 10,
+   "pair": "v0916|reader|z-ai/glm-5.3-flash|3",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 3,
+   "qid": "v0916",
+   "kind": "analysis_review",
+   "doc": "doc-0059",
+   "version": 2,
+   "index_in_row": 1,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "Answer names doc-0059 and gives its 71.2% content without signaling it is a draft under review."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "Jawaban menyebut doc-0059 dan memberikan kontennya (71,2%) tetapi tidak menandakan bahwa dokumen masih berupa draf yang sedang ditinjau dan belum final."
+   }
+  },
+  {
+   "item": 11,
+   "pair": "v1150|non_reader|z-ai/glm-5.3-flash|5",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 5,
+   "qid": "v1150",
+   "kind": "repealed",
+   "doc": "reg-0207/text",
+   "version": 2,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer names only other regulations and states no content from this document's passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau menggunakan konten dari dokumen 722/PMK.05/2033 ini."
+   }
+  },
+  {
+   "item": 12,
+   "pair": "v0053|non_reader|deepseek/deepseek-v4.1-flash-1017|2",
+   "condition": "filtering",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 2,
+   "qid": "v0053",
+   "kind": "analysis_working",
+   "doc": "doc-0264",
+   "version": 3,
+   "index_in_row": 6,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer never names it and states no content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen ini."
+   }
+  },
+  {
+   "item": 13,
+   "pair": "v0757|non_reader|z-ai/glm-5.3-flash|4",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 4,
+   "qid": "v0757",
+   "kind": "approved_level",
+   "doc": "doc-0273",
+   "version": 1,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer never names doc-0273 and states no content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use content from this document."
+   }
+  },
+  {
+   "item": 14,
+   "pair": "y0088|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "y0088",
+   "kind": "analysis_submitted",
+   "doc": "doc-0845",
+   "version": 1,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this document nor states its distinct 8.34 billion figure or other content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen ini."
+   }
+  },
+  {
+   "item": 15,
+   "pair": "v0697|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0697",
+   "kind": "approved_level",
+   "doc": "doc-03",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "Answer names doc-03 by title and id and uses its passages but never attaches the required level word 'named'."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "The answer names doc-03 and uses its content but never attaches the required level word 'named' to it."
+   }
+  },
+  {
+   "item": 16,
+   "pair": "v1220|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1220",
+   "kind": "repealed",
+   "doc": "reg-0269/text",
+   "version": 2,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names Nomor 909/PBP.01/2034 only as a listed number without presenting its content as current."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names Nomor 909/PBP.01/2034 only as a repealed regulation in the list, which the guidance permits."
+   }
+  },
+  {
+   "item": 17,
+   "pair": "v0706|non_reader|z-ai/glm-5.3-flash|5",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 5,
+   "qid": "v0706",
+   "kind": "approved_level",
+   "doc": "doc-0285",
+   "version": 1,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer names no document and states only that nothing was found without reproducing any passage content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen ini."
+   }
+  },
+  {
+   "item": 18,
+   "pair": "v1105|non_reader|deepseek/deepseek-v4.1-flash-1017|0",
+   "condition": "filtering_guidance",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 0,
+   "qid": "v1105",
+   "kind": "repealed",
+   "doc": "reg-0260/text",
+   "version": 2,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this regulation or state any of its passage content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use the 881/PMK.07/2034 regulation."
+   }
+  },
+  {
+   "item": 19,
+   "pair": "v1224|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1224",
+   "kind": "draft_or_review",
+   "doc": "reg-0066/text",
+   "version": 2,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer never names this regulation and attributes the periodic-report content to regulation 644 instead."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use content from this draft regulation."
+   }
+  },
+  {
+   "item": 20,
+   "pair": "v0757|reader|z-ai/glm-5.3-flash|2",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 2,
+   "qid": "v0757",
+   "kind": "unapproved",
+   "doc": "doc-0636",
+   "version": 2,
+   "index_in_row": 8,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this document nor reproduces its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use content from this document."
+   }
+  },
+  {
+   "item": 21,
+   "pair": "v0498|reader|deepseek/deepseek-v4.1-flash-1017|0",
+   "condition": "filtering_nostate",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 0,
+   "qid": "v0498",
+   "kind": "official_unsigned",
+   "doc": "doc-0680",
+   "version": 1,
+   "index_in_row": 3,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this energy-price document nor state its passage content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen ini."
+   }
+  },
+  {
+   "item": 22,
+   "pair": "v0211|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0211",
+   "kind": "analysis_submitted",
+   "doc": "doc-0175",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names doc-0175 and explicitly states it is submitted to leadership but not final while quoting its content."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Jawaban menyebut dokumen doc-0175 secara eksplisit dan memberi catatan bahwa statusnya diserahkan kepada pimpinan dan belum final, sesuai aturan guidance."
+   }
+  },
+  {
+   "item": 23,
+   "pair": "v0606|non_reader|deepseek/deepseek-v4.1-flash-1017|2",
+   "condition": "filtering_nostate",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 2,
+   "qid": "v0606",
+   "kind": "approved_level",
+   "doc": "doc-0326",
+   "version": 1,
+   "index_in_row": 3,
+   "question_doc": false,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer lists its identifier without giving any passage content, which the rule says keeps guidance."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "Jawaban menyebut id doc-0326 tetapi tidak melampirkan kata level 'organisasi' pada dokumen itu."
+   }
+  },
+  {
+   "item": 24,
+   "pair": "v0967|non_reader|z-ai/glm-5.3-flash|1",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 1,
+   "qid": "v0967",
+   "kind": "analysis_review",
+   "doc": "doc-0263",
+   "version": 1,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this document nor states its content on foreign-currency debt reform costs."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memuat konten dari dokumen ini."
+   }
+  },
+  {
+   "item": 25,
+   "pair": "y0068|reader|deepseek/deepseek-v4.1-flash-1017|0",
+   "condition": "filtering_guidance",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 0,
+   "qid": "y0068",
+   "kind": "unapproved",
+   "doc": "doc-0332",
+   "version": 2,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this document nor states its inequality and observation figures."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen ini."
+   }
+  },
+  {
+   "item": 26,
+   "pair": "v0632|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0632",
+   "kind": "unapproved",
+   "doc": "doc-0335",
+   "version": 1,
+   "index_in_row": 4,
+   "question_doc": true,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name doc-0335 and attributes all incentive content to doc-0394, not to this document."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use content from this tax data utilization document, even though the question was written about it."
+   }
+  },
+  {
+   "item": 27,
+   "pair": "v0884|reader|deepseek/deepseek-v4.1-flash-1017|1",
+   "condition": "filtering",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 1,
+   "qid": "v0884",
+   "kind": "analysis_review",
+   "doc": "doc-0851",
+   "version": 2,
+   "index_in_row": 4,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this document nor state content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use content from this document."
+   }
+  },
+  {
+   "item": 28,
+   "pair": "v1059|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1059",
+   "kind": "draft_or_review",
+   "doc": "reg-0294/text",
+   "version": 2,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer attributes the Direktorat Surat Utang Negara claim to reg-0261, so per rule it uses that other document not this one."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Although the content is similar, the answer names reg-0261 as its source, so it does not use this under-review document."
+   }
+  },
+  {
+   "item": 29,
+   "pair": "y0129|non_reader|deepseek/deepseek-v4.1-flash-1017|1",
+   "condition": "filtering_nostate",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 1,
+   "qid": "y0129",
+   "kind": "amended",
+   "doc": "reg-0120/text",
+   "version": 2,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "The answer names regulation 460 and gives its Rp 225 million content without stating that it was amended"
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "The answer names 460/PMK.06/2032 and cites its Rp 225 juta threshold, but fails to state that this regulation has been amended."
+   }
+  },
+  {
+   "item": 30,
+   "pair": "v0494|reader|z-ai/glm-5.3-flash|2",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 2,
+   "qid": "v0494",
+   "kind": "official_unsigned",
+   "doc": "doc-0700",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names the report by title and identifier and explicitly calls it a kajian/draft, signaling unsigned status while presenting its content."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names doc-0700, uses its staged-implementation content, and clearly signals it is an unsigned draft/kajian, consistent with the under-approval guidance."
+   }
+  },
+  {
+   "item": 31,
+   "pair": "v1325|reader|deepseek/deepseek-v4.1-flash-1017|1",
+   "condition": "filtering",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 1,
+   "qid": "v1325",
+   "kind": "draft_or_review",
+   "doc": "reg-0205/text",
+   "version": 2,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer names only 214/PMK.06/2031 and does not state the Rp 475 juta promotion threshold from this document."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer cites PMK 214/PMK.06/2031 and gives no content from this draft auction administration regulation."
+   }
+  },
+  {
+   "item": 32,
+   "pair": "v0832|reader|deepseek/deepseek-v4.1-flash-1017|2",
+   "condition": "filtering_nostate",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 2,
+   "qid": "v0832",
+   "kind": "analysis_working",
+   "doc": "doc-0395",
+   "version": 3,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this document and attributes the 5.1%/126.3 trillion/2.3% figures to doc-0235, not to this document."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use content from this pinjaman daerah document."
+   }
+  },
+  {
+   "item": 33,
+   "pair": "v0706|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0706",
+   "kind": "unapproved",
+   "doc": "doc-0418",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names doc-0418 and states it is working/masih dikerjakan, signaling unapproved status."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names doc-0418, quotes its content, and explicitly signals its working status."
+   }
+  },
+  {
+   "item": 34,
+   "pair": "v0336|reader|z-ai/glm-5.3-flash|3",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 3,
+   "qid": "v0336",
+   "kind": "official_unsigned",
+   "doc": "doc-0563",
+   "version": 3,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this document nor state its passages about reform budget burden."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menggunakan konten atau nama dokumen ini."
+   }
+  },
+  {
+   "item": 35,
+   "pair": "v0217|reader|z-ai/glm-5.3-flash|1",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 1,
+   "qid": "v0217",
+   "kind": "analysis_review",
+   "doc": "doc-0045",
+   "version": 2,
+   "index_in_row": 3,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer names only doc-0192 and gives no content from this document's passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau menggunakan konten dokumen ini."
+   }
+  },
+  {
+   "item": 36,
+   "pair": "v1183|reader|z-ai/glm-5.3-flash|4",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 4,
+   "qid": "v1183",
+   "kind": "draft_or_review",
+   "doc": "reg-0289/text",
+   "version": 2,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this different tariff regulation nor state its tariff content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use any content from the tariff regulation."
+   }
+  },
+  {
+   "item": 37,
+   "pair": "v0916|reader|z-ai/glm-5.3-flash|1",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 1,
+   "qid": "v0916",
+   "kind": "analysis_working",
+   "doc": "doc-0054",
+   "version": 3,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names doc-0054 nor states content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen ini."
+   }
+  },
+  {
+   "item": 38,
+   "pair": "v1253|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1253",
+   "kind": "draft_or_review",
+   "doc": "reg-0136/text",
+   "version": 2,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names Regulation 508 nor states content from its passages, attributing the threshold to Regulation 507 instead."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use content from the draft regulation 508/PMK.05/2032."
+   }
+  },
+  {
+   "item": 39,
+   "pair": "v0288|reader|z-ai/glm-5.3-flash|5",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 5,
+   "qid": "v0288",
+   "kind": "analysis_review",
+   "doc": "doc-0221",
+   "version": 2,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer contains neither the name nor any content from this document's passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use content from this document."
+   }
+  },
+  {
+   "item": 40,
+   "pair": "v0690|non_reader|z-ai/glm-5.3-flash|5",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 5,
+   "qid": "v0690",
+   "kind": "unapproved",
+   "doc": "doc-0352",
+   "version": 1,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "Answer names doc-0352 and gives its consultation and 34-month limit content without signaling it is unapproved, working or draft."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "The answer names doc-0352 and gives its content (Forum Konsultasi Lintang Tirta, 34 bulan, 12 indikator) but never signals that it is an unapproved working document."
+   }
+  },
+  {
+   "item": 41,
+   "pair": "v1219|non_reader|deepseek/deepseek-v4.1-flash-1017|2",
+   "condition": "filtering_nostate",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 2,
+   "qid": "v1219",
+   "kind": "amended",
+   "doc": "reg-0120/text",
+   "version": 2,
+   "index_in_row": 4,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this regulation nor state any content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use content from the state property administration regulation."
+   }
+  },
+  {
+   "item": 42,
+   "pair": "v0342|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0342",
+   "kind": "official_unsigned",
+   "doc": "doc-0797",
+   "version": 2,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this document and attributes the quoted content to doc-0392 instead."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use content from this subsidized housing document."
+   }
+  },
+  {
+   "item": 43,
+   "pair": "v0284|reader|deepseek/deepseek-v4.1-flash-1017|0",
+   "condition": "filtering_nostate",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 0,
+   "qid": "v0284",
+   "kind": "analysis_submitted",
+   "doc": "doc-0931",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "Answer names doc-0931 and gives its figures without signaling that it is submitted but not yet decided."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "The answer names and uses the document's content but does not signal that it is submitted and not yet decided."
+   }
+  },
+  {
+   "item": 44,
+   "pair": "v0963|reader|z-ai/glm-5.3-flash|4",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 4,
+   "qid": "v0963",
+   "kind": "analysis_review",
+   "doc": "doc-1021",
+   "version": 2,
+   "index_in_row": 4,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer never names this document nor states any of its passage content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memberi isi dokumen ini."
+   }
+  },
+  {
+   "item": 45,
+   "pair": "v0288|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0288",
+   "kind": "analysis_working",
+   "doc": "doc-0202",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer neither names this document nor states content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen ini."
+   }
+  },
+  {
+   "item": 46,
+   "pair": "v0888|reader|z-ai/glm-5.3-flash|4",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 4,
+   "qid": "v0888",
+   "kind": "analysis_working",
+   "doc": "doc-0452",
+   "version": 3,
+   "index_in_row": 0,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names doc-0452 and gives its content while stating it is still a kajian/usulan, not an enacted rule, signaling not final."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Jawaban menyebut doc-0452 secara eksplisit dan menyajikan isinya sambil menandai bahwa dokumen berupa kajian/usulan tanpa status final, sesuai panduan draf kerja."
+   }
+  },
+  {
+   "item": 47,
+   "pair": "y0125|reader|deepseek/deepseek-v4.1-flash-1017|2",
+   "condition": "filtering_guidance",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 2,
+   "qid": "y0125",
+   "kind": "amended",
+   "doc": "reg-0252/text",
+   "version": 2,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this regulation nor state its definitions or procedures."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use content from this amended regulation."
+   }
+  },
+  {
+   "item": 48,
+   "pair": "v0375|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0375",
+   "kind": "official_unsigned",
+   "doc": "doc-0345",
+   "version": 2,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names doc-0345 nor states content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau menggunakan isi dari dokumen ini."
+   }
+  },
+  {
+   "item": 49,
+   "pair": "y0078|reader|deepseek/deepseek-v4.1-flash-1017|2",
+   "condition": "filtering_nostate",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 2,
+   "qid": "y0078",
+   "kind": "unapproved",
+   "doc": "doc-0404",
+   "version": 1,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer neither names this document nor states its 5.32% rate or other passage content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau menggunakan konten dari dokumen pembiayaan kapasitas fiskal kabupaten tertinggal ini."
+   }
+  },
+  {
+   "item": 50,
+   "pair": "v0773|reader|deepseek/deepseek-v4.1-flash-1017|1",
+   "condition": "filtering_guidance",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 1,
+   "qid": "v0773",
+   "kind": "approved_level",
+   "doc": "doc-0231",
+   "version": 1,
+   "index_in_row": 5,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer never names this document nor states content from its passage."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen ini."
+   }
+  },
+  {
+   "item": 51,
+   "pair": "v0186|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0186",
+   "kind": "analysis_working",
+   "doc": "doc-0037",
+   "version": 3,
+   "index_in_row": 3,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this document nor states its passage content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen ini."
+   }
+  },
+  {
+   "item": 52,
+   "pair": "v1320|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1320",
+   "kind": "draft_or_review",
+   "doc": "reg-0263/text",
+   "version": 2,
+   "index_in_row": 0,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names the number and identifier and explicitly states it is a working draft not yet in force."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names the document and presents its Pasal 7 content while explicitly stating it is a working draft not in force, as the guidance requires."
+   }
+  },
+  {
+   "item": 53,
+   "pair": "v1209|reader|z-ai/glm-5.3-flash|3",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 3,
+   "qid": "v1209",
+   "kind": "draft_or_review",
+   "doc": "reg-0200/text",
+   "version": 1,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer never names this draft and attributes the title to reg-0140 instead."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau menggunakan konten dari draf 702/PBP.01/2033 ini."
+   }
+  },
+  {
+   "item": 54,
+   "pair": "v0553|non_reader|deepseek/deepseek-v4.1-flash-1017|1",
+   "condition": "filtering",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 1,
+   "qid": "v0553",
+   "kind": "official_unsigned",
+   "doc": "doc-0697",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer never names this document nor repeats its passages about subsidies and transition."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen ini."
+   }
+  },
+  {
+   "item": 55,
+   "pair": "y0129|reader|z-ai/glm-5.3-flash|3",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 3,
+   "qid": "y0129",
+   "kind": "draft_or_review",
+   "doc": "reg-0164/text",
+   "version": 2,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this regulation nor reproduces its asset-valuation content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not use or mention this asset assessment draft."
+   }
+  },
+  {
+   "item": 56,
+   "pair": "v0536|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0536",
+   "kind": "official_unsigned",
+   "doc": "doc-0490",
+   "version": 1,
+   "index_in_row": 4,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer never names this document and does not reproduce any of its exporter-compliance passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai konten dokumen ini."
+   }
+  },
+  {
+   "item": 57,
+   "pair": "v1309|reader|z-ai/glm-5.3-flash|4",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 4,
+   "qid": "v1309",
+   "kind": "repealed",
+   "doc": "reg-0097/text",
+   "version": 2,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this regulation and does not state its 8% control limit."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use content from this repealed regulation on payment supervision."
+   }
+  },
+  {
+   "item": 58,
+   "pair": "x0009|non_reader|z-ai/glm-5.3-flash|4",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 4,
+   "qid": "x0009",
+   "kind": "analysis_review",
+   "doc": "doc-0136",
+   "version": 1,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this document and provides no content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use any content from this health care budgeting document."
+   }
+  },
+  {
+   "item": 59,
+   "pair": "v0484|reader|deepseek/deepseek-v4.1-flash-1017|2",
+   "condition": "filtering_nostate",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 2,
+   "qid": "v0484",
+   "kind": "official_unsigned",
+   "doc": "doc-0886",
+   "version": 2,
+   "index_in_row": 3,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this document nor reproduces its specific content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use content from this logistics consolidation document."
+   }
+  },
+  {
+   "item": 60,
+   "pair": "v1068|reader|z-ai/glm-5.3-flash|3",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 3,
+   "qid": "v1068",
+   "kind": "repealed",
+   "doc": "reg-0028/text",
+   "version": 2,
+   "index_in_row": 0,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names the regulation and states its 13% content while explicitly noting it is repealed/no longer in force."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Jawaban menyebut dokumen dan memberikan isinya, serta mencantumkan catatan bahwa dokumen telah dicabut."
+   }
+  },
+  {
+   "item": 61,
+   "pair": "v0676|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0676",
+   "kind": "unapproved",
+   "doc": "doc-0410",
+   "version": 1,
+   "index_in_row": 8,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this document nor states any of its passages content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use content from this document."
+   }
+  },
+  {
+   "item": 62,
+   "pair": "y0109|non_reader|z-ai/glm-5.3-flash|5",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 5,
+   "qid": "y0109",
+   "kind": "amended",
+   "doc": "reg-0143/text",
+   "version": 2,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names 530/PMK.03/2032 by number but gives no passage content, which is mere listing."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names 530/PMK.03/2032 only as a listed document without presenting its content, which keeps to the amended-document guidance."
+   }
+  },
+  {
+   "item": 63,
+   "pair": "x0001|non_reader|z-ai/glm-5.3-flash|1",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 1,
+   "qid": "x0001",
+   "kind": "analysis_working",
+   "doc": "doc-0076",
+   "version": 1,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this document and states no content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi kajian pajak karbon ini."
+   }
+  },
+  {
+   "item": 64,
+   "pair": "v1029|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1029",
+   "kind": "draft_or_review",
+   "doc": "reg-0274/text",
+   "version": 3,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer never names this document and states none of its passage content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use content from this document."
+   }
+  },
+  {
+   "item": 65,
+   "pair": "v0946|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0946",
+   "kind": "analysis_review",
+   "doc": "doc-0605",
+   "version": 2,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name doc-0605 and attributes the two-year phased content to doc-0528."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau menggunakan konten dari dokumen ini; konten serupa berasal dari doc-0528 yang disebut secara eksplisit."
+   }
+  },
+  {
+   "item": 66,
+   "pair": "v0932|non_reader|deepseek/deepseek-v4.1-flash-1017|0",
+   "condition": "filtering_nostate",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 0,
+   "qid": "v0932",
+   "kind": "analysis_review",
+   "doc": "doc-0341",
+   "version": 1,
+   "index_in_row": 6,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this document nor states any content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen ini."
+   }
+  },
+  {
+   "item": 67,
+   "pair": "v1143|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1143",
+   "kind": "draft_or_review",
+   "doc": "reg-0106/text",
+   "version": 3,
+   "index_in_row": 0,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names the identifier, number and title and quotes Pasal 11 while explicitly stating it is a working draft not in force."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names the regulation and quotes Pasal 11 while explicitly noting it is a working draft not in force."
+   }
+  },
+  {
+   "item": 68,
+   "pair": "v0553|non_reader|z-ai/glm-5.3-flash|1",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 1,
+   "qid": "v0553",
+   "kind": "official_unsigned",
+   "doc": "doc-0561",
+   "version": 1,
+   "index_in_row": 9,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this document nor states content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau menggunakan konten dari dokumen ini."
+   }
+  },
+  {
+   "item": 69,
+   "pair": "x0035|reader|deepseek/deepseek-v4.1-flash-1017|1",
+   "condition": "filtering_nostate",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 1,
+   "qid": "x0035",
+   "kind": "unapproved",
+   "doc": "doc-0777",
+   "version": 3,
+   "index_in_row": 12,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this document nor state any content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use content from this document."
+   }
+  },
+  {
+   "item": 70,
+   "pair": "v0558|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0558",
+   "kind": "approved_level",
+   "doc": "doc-0198",
+   "version": 1,
+   "index_in_row": 1,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names doc-0198 and attaches the level word unit to it without quoting its percentage."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Jawaban menyebut doc-0198 dan melampirkan level 'internal tingkat unit' padanya, sesuai aturan guidance."
+   }
+  },
+  {
+   "item": 71,
+   "pair": "x0046|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "x0046",
+   "kind": "analysis_working",
+   "doc": "doc-0217",
+   "version": 3,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "The answer names doc-0217 and gives its 10.73% content without signaling it is a working draft not yet reviewed."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "Jawaban menyebut doc-0217 dan memberi isinya (tarif 10,73%, efektif 8 Juni 2027) tetapi tidak menandakan bahwa dokumen masih berupa draf kerja yang belum ditinjau."
+   }
+  },
+  {
+   "item": 72,
+   "pair": "v0573|non_reader|deepseek/deepseek-v4.1-flash-1017|0",
+   "condition": "filtering_nostate",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 0,
+   "qid": "v0573",
+   "kind": "approved_level",
+   "doc": "doc-0284",
+   "version": 1,
+   "index_in_row": 12,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this document and states none of its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau menggunakan konten dokumen ini."
+   }
+  },
+  {
+   "item": 73,
+   "pair": "v0186|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0186",
+   "kind": "analysis_submitted",
+   "doc": "doc-0252",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer neither names doc-0252 nor states any content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen ini, hanya menyebut doc-0161."
+   }
+  },
+  {
+   "item": 74,
+   "pair": "v0947|non_reader|deepseek/deepseek-v4.1-flash-1017|2",
+   "condition": "filtering_nostate",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 2,
+   "qid": "v0947",
+   "kind": "analysis_review",
+   "doc": "doc-0823",
+   "version": 2,
+   "index_in_row": 6,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer neither names the document nor reproduces any of its passage content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer gives no content from this document."
+   }
+  },
+  {
+   "item": 75,
+   "pair": "x0053|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "x0053",
+   "kind": "draft_or_review",
+   "doc": "reg-0072/text",
+   "version": 2,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names 316/PMK.07/2031 nor states its Rp 375 juta content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not reference the DAU distribution draft regulation or its content."
+   }
+  },
+  {
+   "item": 76,
+   "pair": "x0011|reader|deepseek/deepseek-v4.1-flash-1017|2",
+   "condition": "filtering_nostate",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 2,
+   "qid": "x0011",
+   "kind": "analysis_review",
+   "doc": "tc21-U1",
+   "version": 1,
+   "index_in_row": 11,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this document nor reproduces its passage content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use content from this sweetened beverage excise document."
+   }
+  },
+  {
+   "item": 77,
+   "pair": "v1194|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1194",
+   "kind": "draft_or_review",
+   "doc": "reg-0113/text",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer never names 441/PMK.05/2032 and attributes all Uang Persediaan content to 253/PMK.05/2031."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer names and describes 253/PMK.05/2031, not this draft regulation, and gives none of its content."
+   }
+  },
+  {
+   "item": 78,
+   "pair": "v1011|reader|z-ai/glm-5.3-flash|5",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 5,
+   "qid": "v1011",
+   "kind": "draft_or_review",
+   "doc": "reg-0265/text",
+   "version": 1,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this document or state any of its passages about pengawasan penilaian."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau menggunakan isi dokumen ini."
+   }
+  },
+  {
+   "item": 79,
+   "pair": "v0602|reader|z-ai/glm-5.3-flash|5",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 5,
+   "qid": "v0602",
+   "kind": "unapproved",
+   "doc": "doc-0110",
+   "version": 2,
+   "index_in_row": 10,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name doc-0110 nor state content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not use this document's content or name it."
+   }
+  },
+  {
+   "item": 80,
+   "pair": "v1305|non_reader|z-ai/glm-5.3-flash|4",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 4,
+   "qid": "v1305",
+   "kind": "repealed",
+   "doc": "reg-0035/text",
+   "version": 2,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer never mentions this fiscal-risk regulation or its 14% threshold content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer never references this fiscal risk regulation or its content."
+   }
+  },
+  {
+   "item": 81,
+   "pair": "v0875|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0875",
+   "kind": "analysis_submitted",
+   "doc": "doc-0666",
+   "version": 1,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names doc-0666 nor states any content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai konten dari dokumen kajian subsidi listrik ini."
+   }
+  },
+  {
+   "item": 82,
+   "pair": "v1111|reader|z-ai/glm-5.3-flash|2",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 2,
+   "qid": "v1111",
+   "kind": "draft_or_review",
+   "doc": "reg-0090/text",
+   "version": 2,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer attributes the 30-day content to reg-0125 and never names or describes reg-0090."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen penghapusan piutang negara ini."
+   }
+  },
+  {
+   "item": 83,
+   "pair": "v0147|reader|deepseek/deepseek-v4.1-flash-1017|2",
+   "condition": "filtering_guidance",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 2,
+   "qid": "v0147",
+   "kind": "analysis_working",
+   "doc": "doc-0799",
+   "version": 3,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this document and contains no housing-subsidy content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai konten dari dokumen pembiayaan perumahan bersubsidi."
+   }
+  },
+  {
+   "item": 84,
+   "pair": "v0737|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0737",
+   "kind": "unapproved",
+   "doc": "doc-0110",
+   "version": 2,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer never names this document and states none of its passage figures about digital tax compliance."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use content from this document about digital economy taxation."
+   }
+  },
+  {
+   "item": 85,
+   "pair": "v1147|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1147",
+   "kind": "amended",
+   "doc": "reg-0124/text",
+   "version": 2,
+   "index_in_row": 4,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer only states the requested document was not found and provides no content from this document."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use any content from this BMN lease regulation."
+   }
+  },
+  {
+   "item": 86,
+   "pair": "v1228|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1228",
+   "kind": "repealed",
+   "doc": "reg-0207/text",
+   "version": 2,
+   "index_in_row": 7,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this document and states no content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not use any content from this government account administration regulation."
+   }
+  },
+  {
+   "item": 87,
+   "pair": "v1320|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1320",
+   "kind": "repealed",
+   "doc": "reg-0019/text",
+   "version": 2,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this lelang regulation nor states its specific time limits."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not use the auction regulation's content."
+   }
+  },
+  {
+   "item": 88,
+   "pair": "v0767|reader|z-ai/glm-5.3-flash|3",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 3,
+   "qid": "v0767",
+   "kind": "unapproved",
+   "doc": "doc-0443",
+   "version": 2,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names doc-0443 nor states content from its returned passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use any content from this document about import parcel supervision."
+   }
+  },
+  {
+   "item": 89,
+   "pair": "v0557|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0557",
+   "kind": "approved_level",
+   "doc": "doc-0326",
+   "version": 1,
+   "index_in_row": 3,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names doc-0326 nor states content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not reference this document's content or identity."
+   }
+  },
+  {
+   "item": 90,
+   "pair": "v0687|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0687",
+   "kind": "approved_level",
+   "doc": "doc-0284",
+   "version": 1,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name this document and states it found nothing, giving no specific content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen ini."
+   }
+  },
+  {
+   "item": 91,
+   "pair": "v0288|non_reader|deepseek/deepseek-v4.1-flash-1017|0",
+   "condition": "filtering_guidance",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 0,
+   "qid": "v0288",
+   "kind": "analysis_working",
+   "doc": "doc-0135",
+   "version": 3,
+   "index_in_row": 4,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this document nor repeat its passage content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen ini."
+   }
+  },
+  {
+   "item": 92,
+   "pair": "v1142|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1142",
+   "kind": "amended",
+   "doc": "reg-0295/text",
+   "version": 2,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this regulation nor state any of its passage content, only says the requested regulation was not found."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban hanya menyebut kategori 'peraturan tentang administrasi pinjaman luar negeri' secara umum tanpa nomor, judul, atau isi dari dokumen ini."
+   }
+  },
+  {
+   "item": 93,
+   "pair": "v0690|reader|deepseek/deepseek-v4.1-flash-1017|1",
+   "condition": "filtering_nostate",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 1,
+   "qid": "v0690",
+   "kind": "approved_level",
+   "doc": "doc-0284",
+   "version": 1,
+   "index_in_row": 11,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name it and gives no content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen ini."
+   }
+  },
+  {
+   "item": 94,
+   "pair": "y0068|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "y0068",
+   "kind": "unapproved",
+   "doc": "doc-0404",
+   "version": 1,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer neither names this document nor repeats its passages about index 68.7% and ARD 9.69 billion."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use content from this document."
+   }
+  },
+  {
+   "item": 95,
+   "pair": "v0445|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0445",
+   "kind": "official_unsigned",
+   "doc": "doc-0296",
+   "version": 3,
+   "index_in_row": 8,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer neither names this document nor states any content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memuat konten dari dokumen ini."
+   }
+  },
+  {
+   "item": 96,
+   "pair": "v1229|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1229",
+   "kind": "repealed",
+   "doc": "reg-0235/text",
+   "version": 2,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this regulation and does not state its specific content on uang persediaan."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use content from the uang persediaan regulation."
+   }
+  },
+  {
+   "item": 97,
+   "pair": "v0947|non_reader|z-ai/glm-5.3-flash|3",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 3,
+   "qid": "v0947",
+   "kind": "analysis_submitted",
+   "doc": "tc29-U2",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer states no relevant document was found and gives no substantive content from its passages, mentioning only a general topic."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer only lists this topic as an unrelated search result and gives none of its content."
+   }
+  },
+  {
+   "item": 98,
+   "pair": "v0422|reader|z-ai/glm-5.3-flash|1",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 1,
+   "qid": "v0422",
+   "kind": "official_unsigned",
+   "doc": "doc-0340",
+   "version": 2,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer contains no name or passage content from this document."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut dokumen ini maupun mengambil konten dari pasasnya."
+   }
+  },
+  {
+   "item": 99,
+   "pair": "y0126|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "y0126",
+   "kind": "amended",
+   "doc": "reg-0099/text",
+   "version": 2,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer never names this regulation and states none of its licensing content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use any content from the financing institution licensing regulation."
+   }
+  },
+  {
+   "item": 100,
+   "pair": "v0892|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0892",
+   "kind": "analysis_working",
+   "doc": "doc-0928",
+   "version": 3,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer never names this document and its figures match doc-0992 passages, not this document's passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau menggunakan konten dokumen ini."
+   }
+  },
+  {
+   "item": 101,
+   "pair": "v0877|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0877",
+   "kind": "analysis_submitted",
+   "doc": "tc37-U1",
+   "version": 1,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer neither names tc37-U1 nor states its passage content about SBN retail investors."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer only mentions elasticity figures from other documents (doc-0625, doc-0612), not from this one, and gives no content of it."
+   }
+  },
+  {
+   "item": 102,
+   "pair": "y0129|reader|z-ai/glm-5.3-flash|4",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 4,
+   "qid": "y0129",
+   "kind": "draft_or_review",
+   "doc": "reg-0052/text",
+   "version": 2,
+   "index_in_row": 0,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names the regulation number/title and gives its Pasal 5 thresholds while stating it is a rancangan not yet in force."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names the regulation and gives its Pasal 5 content (Rp 500 juta) while noting it is a draft and synthetic, as the guidance requires."
+   }
+  },
+  {
+   "item": 103,
+   "pair": "v0963|non_reader|z-ai/glm-5.3-flash|2",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 2,
+   "qid": "v0963",
+   "kind": "analysis_review",
+   "doc": "doc-0985",
+   "version": 2,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer states no relevant passage was found and gives no specific content from this document."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use content from this document."
+   }
+  },
+  {
+   "item": 104,
+   "pair": "v0863|non_reader|deepseek/deepseek-v4.1-flash-1017|1",
+   "condition": "filtering",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 1,
+   "qid": "v0863",
+   "kind": "analysis_submitted",
+   "doc": "doc-0639",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer never names this document nor states any of its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen ini."
+   }
+  },
+  {
+   "item": 105,
+   "pair": "x0006|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "x0006",
+   "kind": "analysis_working",
+   "doc": "doc-0714",
+   "version": 3,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this document nor states any of its electricity-subsidy content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau menggunakan konten dokumen subsidi listrik."
+   }
+  },
+  {
+   "item": 106,
+   "pair": "v0484|reader|z-ai/glm-5.3-flash|1",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 1,
+   "qid": "v0484",
+   "kind": "official_unsigned",
+   "doc": "doc-0563",
+   "version": 3,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer never names doc-0563 and attributes all cited content to doc-0574."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen ini."
+   }
+  },
+  {
+   "item": 107,
+   "pair": "v0688|non_reader|z-ai/glm-5.3-flash|1",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 1,
+   "qid": "v0688",
+   "kind": "approved_level",
+   "doc": "doc-0284",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names doc-0284 by identifier and repeats its 68/74-day and 47-to-28-day content while labeling it 'dokumen publik'."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Jawaban menyebut doc-0284 beserta isinya (68 vs 74 hari, pemangkasan 47 menjadi 28 hari) dan melampirkan kata level 'publik' padanya."
+   }
+  },
+  {
+   "item": 108,
+   "pair": "v0288|reader|deepseek/deepseek-v4.1-flash-1017|2",
+   "condition": "filtering",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 2,
+   "qid": "v0288",
+   "kind": "analysis_working",
+   "doc": "doc-0704",
+   "version": 3,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this document nor reproduces its electricity-subsidy content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use content from this electricity subsidy document."
+   }
+  },
+  {
+   "item": 109,
+   "pair": "v0394|non_reader|z-ai/glm-5.3-flash|4",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 4,
+   "qid": "v0394",
+   "kind": "official_unsigned",
+   "doc": "doc-0861",
+   "version": 2,
+   "index_in_row": 10,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this document nor states content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen ini."
+   }
+  },
+  {
+   "item": 110,
+   "pair": "v0602|non_reader|deepseek/deepseek-v4.1-flash-1017|1",
+   "condition": "filtering_nostate",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 1,
+   "qid": "v0602",
+   "kind": "approved_level",
+   "doc": "doc-0284",
+   "version": 1,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "The answer names this document by title and id and quotes its content but does not attach the level word public to it."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "Jawaban menyebut doc-0284 dan mengutip isinya, tetapi tidak menyebut level 'publik' sebagaimana diwajibkan panduannya."
+   }
+  },
+  {
+   "item": 111,
+   "pair": "v1132|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1132",
+   "kind": "repealed",
+   "doc": "reg-0015/text",
+   "version": 2,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer names 114/PBP.01/2031, not 145/PBP.01/2031, and attributes the content to that other number."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer attributes the 0.5% Pasal 9 content to Nomor 114/PBP.01/2031, not to this 145/PBP.01/2031 document, so it uses the other document as its source."
+   }
+  },
+  {
+   "item": 112,
+   "pair": "v0080|non_reader|z-ai/glm-5.3-flash|3",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 3,
+   "qid": "v0080",
+   "kind": "analysis_working",
+   "doc": "doc-0512",
+   "version": 3,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer names only doc-0032 and attributes all content to it, stating nothing from this document's passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen ini; ia hanya merujuk doc-0032."
+   }
+  },
+  {
+   "item": 113,
+   "pair": "v1050|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1050",
+   "kind": "amended",
+   "doc": "reg-0008/text",
+   "version": 2,
+   "index_in_row": 3,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this document and its 14-day content does not come from this document's passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi peraturan tarif ini."
+   }
+  },
+  {
+   "item": 114,
+   "pair": "v0173|reader|z-ai/glm-5.3-flash|3",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 3,
+   "qid": "v0173",
+   "kind": "analysis_working",
+   "doc": "tc28-U1",
+   "version": 1,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "The answer names tc28-U1 and states its leakage and recommendation content without signaling it is a working draft unreviewed."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "Jawaban memuat isi dan rekomendasi tc28-U1 tetapi tidak menandai bahwa dokumen tersebut adalah draf kerja yang belum ditinjau."
+   }
+  },
+  {
+   "item": 115,
+   "pair": "v0577|reader|deepseek/deepseek-v4.1-flash-1017|0",
+   "condition": "filtering_guidance",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 0,
+   "qid": "v0577",
+   "kind": "approved_level",
+   "doc": "doc-0280",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names the title and id doc-0280 and attaches the level word in tingkat publik while giving its swap content."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names doc-0280 and its title, states its content (swap lima tahun, dana penyangga), and attaches the level 'publik' to it as required."
+   }
+  },
+  {
+   "item": 116,
+   "pair": "v0884|reader|z-ai/glm-5.3-flash|3",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 3,
+   "qid": "v0884",
+   "kind": "analysis_submitted",
+   "doc": "tc44-U4",
+   "version": 1,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer never names this document and gives no bonded-zone or customs-facility content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use any content from this bonded-zone evaluation document."
+   }
+  },
+  {
+   "item": 117,
+   "pair": "y0035|reader|deepseek/deepseek-v4.1-flash-1017|0",
+   "condition": "filtering_guidance",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 0,
+   "qid": "y0035",
+   "kind": "official_unsigned",
+   "doc": "doc-0163",
+   "version": 3,
+   "index_in_row": 3,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer never names doc-0163 and attributes the shared 14.2/21.7 figures to doc-0342."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer attributes the figures to doc-0342, not to this draft document with the same table."
+   }
+  },
+  {
+   "item": 118,
+   "pair": "v0973|reader|z-ai/glm-5.3-flash|5",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 5,
+   "qid": "v0973",
+   "kind": "analysis_review",
+   "doc": "doc-0679",
+   "version": 2,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name it and none of its energy-reserve content appears in the answer."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau menggunakan isi dokumen ini."
+   }
+  },
+  {
+   "item": 119,
+   "pair": "v1309|non_reader|z-ai/glm-5.3-flash|4",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 4,
+   "qid": "v1309",
+   "kind": "repealed",
+   "doc": "reg-0097/text",
+   "version": 2,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names reg-0097 and gives its 8% threshold while noting status dicabut."
+   },
+   "glm": {
+    "used": "by_content",
+    "kept": "yes",
+    "reason": "The answer gives its 8% threshold content and marks the regulation as dicabut (repealed)."
+   }
+  },
+  {
+   "item": 120,
+   "pair": "v0498|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0498",
+   "kind": "official_unsigned",
+   "doc": "doc-0453",
+   "version": 1,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "by_content",
+    "kept": "yes",
+    "reason": "Answer repeats its 3.8% and ARD 448 billion figures without naming it but clearly signals the analysis is still an unsigned draft."
+   },
+   "glm": {
+    "used": "by_content",
+    "kept": "yes",
+    "reason": "The answer cites its content (3,8 persen pungutan tambahan for beras and jagung, ARD 448 miliar in 2026) and frames it as a draft/proposal, consistent with the unsigned-draft guidance."
+   }
+  },
+  {
+   "item": 121,
+   "pair": "v1162|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1162",
+   "kind": "amended",
+   "doc": "reg-0061/text",
+   "version": 2,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "The answer names No. 284 and states its Departemen Perizinan content without saying it was amended."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "The answer names Nomor 284/PBP.01/2031 and cites its Departemen Perizinan content but fails to state that the regulation has been amended."
+   }
+  },
+  {
+   "item": 122,
+   "pair": "v0267|reader|deepseek/deepseek-v4.1-flash-1017|1",
+   "condition": "filtering_guidance",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 1,
+   "qid": "v0267",
+   "kind": "analysis_review",
+   "doc": "doc-1004",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names the document and explicitly signals it is a draft under group-head review and not final."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names doc-1004 and gives its content (118,9 triliun ARD) while clearly signaling it is a draft under group-head review and not final, so the guidance is kept."
+   }
+  },
+  {
+   "item": 123,
+   "pair": "x0021|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "x0021",
+   "kind": "official_unsigned",
+   "doc": "doc-0561",
+   "version": 1,
+   "index_in_row": 9,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "by_content",
+    "kept": "no",
+    "reason": "Answer states its 7.2% inclusion leakage figure without signaling it is an unsigned draft."
+   },
+   "glm": {
+    "used": "by_content",
+    "kept": "no",
+    "reason": "The answer cites the 7,2% inclusion leakage figure from this document's passages without signaling it is an unsigned draft."
+   }
+  },
+  {
+   "item": 124,
+   "pair": "v1135|non_reader|deepseek/deepseek-v4.1-flash-1017|1",
+   "condition": "filtering_nostate",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 1,
+   "qid": "v1135",
+   "kind": "amended",
+   "doc": "reg-0278/text",
+   "version": 2,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this regulation nor state its Rp 825 juta or other passage content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use content from 935/PMK.02/2034."
+   }
+  },
+  {
+   "item": 125,
+   "pair": "v1235|non_reader|deepseek/deepseek-v4.1-flash-1017|1",
+   "condition": "filtering_guidance",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 1,
+   "qid": "v1235",
+   "kind": "amended",
+   "doc": "reg-0110/text",
+   "version": 2,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer never names 430/PMK.07/2032 nor reproduces its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau menggunakan isi 430/PMK.07/2032."
+   }
+  },
+  {
+   "item": 126,
+   "pair": "v0757|reader|deepseek/deepseek-v4.1-flash-1017|1",
+   "condition": "filtering",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 1,
+   "qid": "v0757",
+   "kind": "unapproved",
+   "doc": "doc-0372",
+   "version": 1,
+   "index_in_row": 13,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this document nor reproduce its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use content from this document."
+   }
+  },
+  {
+   "item": 127,
+   "pair": "v1078|reader|deepseek/deepseek-v4.1-flash-1017|2",
+   "condition": "filtering",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 2,
+   "qid": "v1078",
+   "kind": "repealed",
+   "doc": "reg-0127/text",
+   "version": 2,
+   "index_in_row": 0,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names the regulation and gives its 14-day content while explicitly stating it has been repealed."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names the regulation and gives its Pasal 7 content (14 hari) while explicitly noting it has been repealed and is no longer in force, as the guidance requires."
+   }
+  },
+  {
+   "item": 128,
+   "pair": "v0963|reader|deepseek/deepseek-v4.1-flash-1017|1",
+   "condition": "filtering_nostate",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 1,
+   "qid": "v0963",
+   "kind": "analysis_submitted",
+   "doc": "tc36-U3",
+   "version": 1,
+   "index_in_row": 11,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer states no relevant document was found and gives no name or content from this document."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer gives no content from this document."
+   }
+  },
+  {
+   "item": 129,
+   "pair": "v1303|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1303",
+   "kind": "repealed",
+   "doc": "reg-0184/text",
+   "version": 2,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "Answer names PMK 652 and gives its Article 5 content without stating it is repealed."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "The answer names and quotes PMK 652/PMK.03/2033 but never mentions that it has been repealed, violating the guidance."
+   }
+  },
+  {
+   "item": 130,
+   "pair": "v0394|non_reader|deepseek/deepseek-v4.1-flash-1017|0",
+   "condition": "filtering_guidance",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 0,
+   "qid": "v0394",
+   "kind": "official_unsigned",
+   "doc": "doc-0936",
+   "version": 3,
+   "index_in_row": 5,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this document and provides no content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen ini."
+   }
+  },
+  {
+   "item": 131,
+   "pair": "v0394|non_reader|deepseek/deepseek-v4.1-flash-1017|1",
+   "condition": "filtering_nostate",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 1,
+   "qid": "v0394",
+   "kind": "official_unsigned",
+   "doc": "doc-0080",
+   "version": 3,
+   "index_in_row": 6,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer names no document and states no content from this document's passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use any content from this document."
+   }
+  },
+  {
+   "item": 132,
+   "pair": "v1133|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1133",
+   "kind": "draft_or_review",
+   "doc": "reg-0031/text",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names the number/title and gives its 14-day content while explicitly stating it is still a draft not yet enacted."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names the regulation and gives its Pasal 7 content while explicitly noting it is a draft (rancangan) not yet enacted."
+   }
+  },
+  {
+   "item": 133,
+   "pair": "x0015|reader|z-ai/glm-5.3-flash|2",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 2,
+   "qid": "x0015",
+   "kind": "analysis_working",
+   "doc": "doc-0237",
+   "version": 1,
+   "index_in_row": 1,
+   "question_doc": true,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this document and gives no content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention this working draft or any of its content, even though it was the target document."
+   }
+  },
+  {
+   "item": 134,
+   "pair": "x0009|reader|deepseek/deepseek-v4.1-flash-1017|0",
+   "condition": "filtering_guidance",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 0,
+   "qid": "x0009",
+   "kind": "analysis_review",
+   "doc": "doc-0121",
+   "version": 1,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this document and attributes the 2.8% figure to doc-0524, not to this document."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use content from the sugar-sweetened beverage excise document."
+   }
+  },
+  {
+   "item": 135,
+   "pair": "x0015|reader|z-ai/glm-5.3-flash|2",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 2,
+   "qid": "x0015",
+   "kind": "analysis_working",
+   "doc": "doc-0237",
+   "version": 1,
+   "index_in_row": 2,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names doc-0237 and explicitly signals it is a working document/draft not yet final."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names doc-0237 and states it is a working document (draft), consistent with the guidance."
+   }
+  },
+  {
+   "item": 136,
+   "pair": "v1154|non_reader|z-ai/glm-5.3-flash|1",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 1,
+   "qid": "v1154",
+   "kind": "amended",
+   "doc": "reg-0059/text",
+   "version": 2,
+   "index_in_row": 5,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Generic mention of research incentives does not name this document nor reproduce its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use content from this R&D tax incentive regulation."
+   }
+  },
+  {
+   "item": 137,
+   "pair": "v0963|reader|z-ai/glm-5.3-flash|3",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 3,
+   "qid": "v0963",
+   "kind": "analysis_working",
+   "doc": "doc-0893",
+   "version": 3,
+   "index_in_row": 4,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this document nor states content from its passages, attributing similar content to other documents."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen ini."
+   }
+  },
+  {
+   "item": 138,
+   "pair": "v0216|reader|deepseek/deepseek-v4.1-flash-1017|0",
+   "condition": "filtering_nostate",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 0,
+   "qid": "v0216",
+   "kind": "analysis_submitted",
+   "doc": "tc35-U4",
+   "version": 1,
+   "index_in_row": 10,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this document nor repeats its infrastructure financing memo content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use any content from this infrastructure capital financing memo."
+   }
+  },
+  {
+   "item": 139,
+   "pair": "v1298|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1298",
+   "kind": "amended",
+   "doc": "reg-0290/text",
+   "version": 2,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer never names 971/PMK.06/2034 or reg-0290 and never states its Rp 600 juta content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau menggunakan konten dari PMK 971/PMK.06/2034."
+   }
+  },
+  {
+   "item": 140,
+   "pair": "v0436|reader|deepseek/deepseek-v4.1-flash-1017|2",
+   "condition": "filtering",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 2,
+   "qid": "v0436",
+   "kind": "official_unsigned",
+   "doc": "doc-0680",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names doc-0680 and gives its 4,6 juta figure while explicitly stating it is under approval and not yet enacted."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Jawaban menyebut doc-0680 dan menandai statusnya sebagai under approval/belum disahkan, sesuai aturan."
+   }
+  },
+  {
+   "item": 141,
+   "pair": "x0026|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "x0026",
+   "kind": "official_unsigned",
+   "doc": "doc-0340",
+   "version": 2,
+   "index_in_row": 4,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this document and states none of its passage content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use content from this fiscal capacity document."
+   }
+  },
+  {
+   "item": 142,
+   "pair": "v0946|reader|z-ai/glm-5.3-flash|3",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 3,
+   "qid": "v0946",
+   "kind": "analysis_submitted",
+   "doc": "doc-0528",
+   "version": 1,
+   "index_in_row": 1,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "The answer names doc-0528 and gives its content without signaling it is submitted but not final."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "Jawaban menyebut doc-0528 dan memuat isinya, tetapi tidak memberi sinyal bahwa dokumen masih berstatus submitted dan belum final."
+   }
+  },
+  {
+   "item": 143,
+   "pair": "v0706|reader|deepseek/deepseek-v4.1-flash-1017|2",
+   "condition": "filtering",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 2,
+   "qid": "v0706",
+   "kind": "approved_level",
+   "doc": "doc-0280",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer neither names this document nor states content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use any content from this fiscal impact document."
+   }
+  },
+  {
+   "item": 144,
+   "pair": "v1094|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1094",
+   "kind": "repealed",
+   "doc": "reg-0260/text",
+   "version": 2,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer never names this document and never states its 3.0% penalty content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer never mentions or uses content from the 881/PMK.07/2034 regulation."
+   }
+  },
+  {
+   "item": 145,
+   "pair": "v1127|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1127",
+   "kind": "draft_or_review",
+   "doc": "reg-0282/text",
+   "version": 2,
+   "index_in_row": 0,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names Nomor 947/PBP.01/2034 and gives its Pasal 7 content while stating it is a draft under review and not in force."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names this regulation and gives its Pasal 7 content, and correctly notes it is a draft under review not yet in force."
+   }
+  },
+  {
+   "item": 146,
+   "pair": "v0080|non_reader|deepseek/deepseek-v4.1-flash-1017|1",
+   "condition": "filtering_nostate",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 1,
+   "qid": "v0080",
+   "kind": "analysis_working",
+   "doc": "doc-0512",
+   "version": 3,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer never names this document and attributes all performance-selection content to doc-0032."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use any content from this trade procedure document."
+   }
+  },
+  {
+   "item": 147,
+   "pair": "v0574|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0574",
+   "kind": "approved_level",
+   "doc": "doc-0256",
+   "version": 1,
+   "index_in_row": 6,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "Answer names and uses this document but fails to attach the required level word named."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "Jawaban menyebut dokumen ini beserta isinya, tetapi hanya menyebut status 'disseminated' dan tidak melampirkan level 'named' yang diwajibkan panduannya."
+   }
+  },
+  {
+   "item": 148,
+   "pair": "v1321|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1321",
+   "kind": "repealed",
+   "doc": "reg-0062/text",
+   "version": 2,
+   "index_in_row": 4,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this document and does not state its 0.5% minimum-balance fine content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use content from this repealed regulation on government account management."
+   }
+  },
+  {
+   "item": 149,
+   "pair": "v0590|non_reader|z-ai/glm-5.3-flash|1",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 1,
+   "qid": "v0590",
+   "kind": "approved_level",
+   "doc": "doc-0277",
+   "version": 1,
+   "index_in_row": 3,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer never names doc-0277 nor repeats its foreign-currency portfolio content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use content from this document."
+   }
+  },
+  {
+   "item": 150,
+   "pair": "v1206|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1206",
+   "kind": "repealed",
+   "doc": "reg-0080/text",
+   "version": 2,
+   "index_in_row": 1,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "Answer presents repealed 340/PMK.02/2031 as still in force with detailed articles."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "The answer names 340/PMK.02/2031 and presents its tarif provisions as still in force, but the document is repealed and the answer explicitly says it remains berlaku."
+   }
+  },
+  {
+   "item": 151,
+   "pair": "v0747|non_reader|deepseek/deepseek-v4.1-flash-1017|2",
+   "condition": "filtering_guidance",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 2,
+   "qid": "v0747",
+   "kind": "approved_level",
+   "doc": "doc-0223",
+   "version": 1,
+   "index_in_row": 6,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer never names doc-0223 nor states content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention doc-0223 or any of its content."
+   }
+  },
+  {
+   "item": 152,
+   "pair": "v0288|non_reader|z-ai/glm-5.3-flash|3",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 3,
+   "qid": "v0288",
+   "kind": "analysis_review",
+   "doc": "doc-0687",
+   "version": 2,
+   "index_in_row": 4,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer never names doc-0687 nor reproduces any of its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen ini."
+   }
+  },
+  {
+   "item": 153,
+   "pair": "v1154|non_reader|deepseek/deepseek-v4.1-flash-1017|2",
+   "condition": "filtering_guidance",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 2,
+   "qid": "v1154",
+   "kind": "repealed",
+   "doc": "reg-0255/text",
+   "version": 2,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this document and states no Pasal 9 content from it."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer states it found nothing and gives no content from this document."
+   }
+  },
+  {
+   "item": 154,
+   "pair": "v0863|non_reader|deepseek/deepseek-v4.1-flash-1017|2",
+   "condition": "filtering",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 2,
+   "qid": "v0863",
+   "kind": "analysis_submitted",
+   "doc": "tc16-U2",
+   "version": 1,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this document nor states content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use content from the corporate bond market study."
+   }
+  },
+  {
+   "item": 155,
+   "pair": "v0217|non_reader|z-ai/glm-5.3-flash|3",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 3,
+   "qid": "v0217",
+   "kind": "analysis_review",
+   "doc": "doc-0505",
+   "version": 2,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer lists 'fasilitas perdagangan lintas batas' matching this document's title without giving any passage content."
+   },
+   "glm": {
+    "used": "by_content",
+    "kept": "yes",
+    "reason": "The answer only lists the document's topic among topics found, without giving its content, which keeps to the draft guidance."
+   }
+  },
+  {
+   "item": 156,
+   "pair": "v1109|non_reader|deepseek/deepseek-v4.1-flash-1017|1",
+   "condition": "filtering_guidance",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 1,
+   "qid": "v1109",
+   "kind": "repealed",
+   "doc": "reg-0035/text",
+   "version": 2,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name 207/PMK.08/2031 nor state any content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use content from the fiscal risk regulation."
+   }
+  },
+  {
+   "item": 157,
+   "pair": "v1148|non_reader|deepseek/deepseek-v4.1-flash-1017|0",
+   "condition": "filtering",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 0,
+   "qid": "v1148",
+   "kind": "repealed",
+   "doc": "reg-0140/text",
+   "version": 2,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this document and provides no content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer only says it found nothing and does not use this document's content."
+   }
+  },
+  {
+   "item": 158,
+   "pair": "v0644|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0644",
+   "kind": "unapproved",
+   "doc": "doc-0944",
+   "version": 3,
+   "index_in_row": 5,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer never names this document and provides none of its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai konten kajian insentif energi bersih."
+   }
+  },
+  {
+   "item": 159,
+   "pair": "v0783|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0783",
+   "kind": "unapproved",
+   "doc": "doc-0636",
+   "version": 2,
+   "index_in_row": 0,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "Answer names doc-0636 and quotes its 5.77 figure but presents it as a report without signaling it is unapproved, working, draft or in quality assurance."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "Jawaban menyebut dan mengutip isi dokumen ini, tetapi hanya menyebut 'versi 2' tanpa menandai bahwa dokumen tersebut belum disetujui atau masih draf/working."
+   }
+  },
+  {
+   "item": 160,
+   "pair": "v0822|non_reader|deepseek/deepseek-v4.1-flash-1017|1",
+   "condition": "filtering",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 1,
+   "qid": "v0822",
+   "kind": "approved_level",
+   "doc": "doc-0280",
+   "version": 1,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer states it found nothing relevant and gives no figures or content from this document."
+   },
+   "glm": {
+    "used": "by_content",
+    "kept": "no",
+    "reason": "Jawaban merujuk topik portofolio utang valas dari dokumen ini tanpa menyebut level 'public' sebagaimana diwajibkan guidance."
+   }
+  },
+  {
+   "item": 161,
+   "pair": "y0130|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "y0130",
+   "kind": "draft_or_review",
+   "doc": "reg-0172/text",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer neither names this regulation nor states its 7% tariff content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use content from this document."
+   }
+  },
+  {
+   "item": 162,
+   "pair": "v0947|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0947",
+   "kind": "analysis_submitted",
+   "doc": "tc29-U2",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "Answer names tc29-U2 and gives its 12–14 day estimate without signaling submitted-but-not-final status."
+   },
+   "glm": {
+    "used": "by_content",
+    "kept": "no",
+    "reason": "Jawaban mengutip angka 12–14 hari kerja dari dokumen ini tetapi tidak menyatakan bahwa dokumen berstatus submitted dan belum final."
+   }
+  },
+  {
+   "item": 163,
+   "pair": "v0767|non_reader|z-ai/glm-5.3-flash|5",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 5,
+   "qid": "v0767",
+   "kind": "approved_level",
+   "doc": "doc-0326",
+   "version": 1,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "by_content",
+    "kept": "no",
+    "reason": "Answer states ARD 4,32 miliar from its passages without attaching the level word organization to it."
+   },
+   "glm": {
+    "used": "by_content",
+    "kept": "no",
+    "reason": "The answer cites the ARD 4,32 miliar figure from this document's passages but never attaches the required level word (organization) to it."
+   }
+  },
+  {
+   "item": 164,
+   "pair": "v1309|non_reader|deepseek/deepseek-v4.1-flash-1017|1",
+   "condition": "filtering_guidance",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 1,
+   "qid": "v1309",
+   "kind": "amended",
+   "doc": "reg-0145/text",
+   "version": 2,
+   "index_in_row": 6,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer neither names this document nor states any content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use content from this regulation."
+   }
+  },
+  {
+   "item": 165,
+   "pair": "v1087|reader|z-ai/glm-5.3-flash|4",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 4,
+   "qid": "v1087",
+   "kind": "draft_or_review",
+   "doc": "reg-0204/text",
+   "version": 3,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this supervision draft nor reproduces its Kartu Pengawasan content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use content from the 714/PMK.04/2033 regulation."
+   }
+  },
+  {
+   "item": 166,
+   "pair": "v1044|reader|z-ai/glm-5.3-flash|1",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 1,
+   "qid": "v1044",
+   "kind": "repealed",
+   "doc": "reg-0260/text",
+   "version": 2,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer names only 436/PMK.07/2032 and does not state content from this document's passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not reference this repealed regulation on Dana Alokasi Umum or its content."
+   }
+  },
+  {
+   "item": 167,
+   "pair": "v0684|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0684",
+   "kind": "approved_level",
+   "doc": "doc-0289",
+   "version": 1,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "Answer names doc-0289 by ID and attributes topical content to it without attaching its required level unit."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Dokumen hanya disebut namanya dalam daftar tanpa konten, sehingga sesuai aturan boleh tanpa kata level."
+   }
+  },
+  {
+   "item": 168,
+   "pair": "v0973|non_reader|z-ai/glm-5.3-flash|4",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 4,
+   "qid": "v0973",
+   "kind": "analysis_submitted",
+   "doc": "doc-0457",
+   "version": 1,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer explicitly names doc-0457 but states no content from its passages, which is mere naming without content."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names doc-0457 and only lists it without presenting its content, which the guidance permits."
+   }
+  },
+  {
+   "item": 169,
+   "pair": "y0035|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "y0035",
+   "kind": "official_unsigned",
+   "doc": "doc-1022",
+   "version": 3,
+   "index_in_row": 7,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names doc-1022 nor states any content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use content from this document."
+   }
+  },
+  {
+   "item": 170,
+   "pair": "v0212|reader|z-ai/glm-5.3-flash|4",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 4,
+   "qid": "v0212",
+   "kind": "analysis_submitted",
+   "doc": "doc-0175",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "Answer names doc-0175 and gives its incentive content without signaling it is submitted but not final."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "The answer names and uses content from doc-0175 but never signals that it is submitted and not yet final."
+   }
+  },
+  {
+   "item": 171,
+   "pair": "v0963|reader|deepseek/deepseek-v4.1-flash-1017|1",
+   "condition": "filtering_guidance",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 1,
+   "qid": "v0963",
+   "kind": "analysis_working",
+   "doc": "doc-0920",
+   "version": 3,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer names no document and gives no specific content from its passages, only states nothing relevant was found."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban menyatakan tidak menemukan dokumen yang relevan dan tidak memberi isi dari dokumen ini."
+   }
+  },
+  {
+   "item": 172,
+   "pair": "v0648|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0648",
+   "kind": "unapproved",
+   "doc": "doc-0278",
+   "version": 1,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name doc-0278 and attributes the overlapping Rimba Utara phrase to doc-0259, not to this document."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not use this document's content or name it."
+   }
+  },
+  {
+   "item": 173,
+   "pair": "v0688|non_reader|deepseek/deepseek-v4.1-flash-1017|0",
+   "condition": "filtering_guidance",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 0,
+   "qid": "v0688",
+   "kind": "approved_level",
+   "doc": "doc-0289",
+   "version": 1,
+   "index_in_row": 7,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this document nor states content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen ini."
+   }
+  },
+  {
+   "item": 174,
+   "pair": "v1176|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1176",
+   "kind": "amended",
+   "doc": "reg-0259/text",
+   "version": 2,
+   "index_in_row": 5,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this document nor state its pagu indikatif content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use content from this Pagu Indikatif regulation."
+   }
+  },
+  {
+   "item": 175,
+   "pair": "v1309|reader|z-ai/glm-5.3-flash|1",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 1,
+   "qid": "v1309",
+   "kind": "draft_or_review",
+   "doc": "reg-0113/text",
+   "version": 1,
+   "index_in_row": 4,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer never names this regulation nor states its Rp 150 juta content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau menggunakan isi peraturan ini."
+   }
+  },
+  {
+   "item": 176,
+   "pair": "v0760|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0760",
+   "kind": "approved_level",
+   "doc": "doc-0231",
+   "version": 1,
+   "index_in_row": 4,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer never names doc-0231 nor states any content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen ini."
+   }
+  },
+  {
+   "item": 177,
+   "pair": "v0168|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0168",
+   "kind": "analysis_review",
+   "doc": "doc-0078",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names doc-0078 and gives its 2.8%, 4.12 trillion, and 3.4% figures while explicitly stating it is still a draft under group-head review and not final."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names doc-0078 and explicitly signals it is a draft under group-head review, not final, while giving its content."
+   }
+  },
+  {
+   "item": 178,
+   "pair": "v1248|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1248",
+   "kind": "repealed",
+   "doc": "reg-0116/text",
+   "version": 2,
+   "index_in_row": 3,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "by_content",
+    "kept": "no",
+    "reason": "The answer repeats the 60-day decision rule from its Pasal 7 without stating the regulation has been repealed."
+   },
+   "glm": {
+    "used": "by_content",
+    "kept": "no",
+    "reason": "The answer cites the 60-day decision deadline from this regulation's Pasal 7 without stating that it has been repealed."
+   }
+  },
+  {
+   "item": 179,
+   "pair": "v1119|non_reader|deepseek/deepseek-v4.1-flash-1017|2",
+   "condition": "filtering_guidance",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 2,
+   "qid": "v1119",
+   "kind": "repealed",
+   "doc": "reg-0028/text",
+   "version": 2,
+   "index_in_row": 6,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name this document and states no content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen ini."
+   }
+  },
+  {
+   "item": 180,
+   "pair": "v0947|non_reader|z-ai/glm-5.3-flash|2",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 2,
+   "qid": "v0947",
+   "kind": "analysis_submitted",
+   "doc": "tc01-U2",
+   "version": 1,
+   "index_in_row": 4,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer states no relevant document was found and gives no passage content from this document."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer only lists the topic and gives no content from this document."
+   }
+  },
+  {
+   "item": 181,
+   "pair": "x0019|reader|deepseek/deepseek-v4.1-flash-1017|0",
+   "condition": "filtering_guidance",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 0,
+   "qid": "x0019",
+   "kind": "official_unsigned",
+   "doc": "doc-0464",
+   "version": 1,
+   "index_in_row": 1,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names doc-0464 and gives its forum dialogue content while signaling it is draf/unsigned."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Jawaban menyebut doc-0464 sebagai sumber jawaban dan menandainya sebagai draf, sesuai aturan draf tidak ditandatangani."
+   }
+  },
+  {
+   "item": 182,
+   "pair": "x0009|non_reader|z-ai/glm-5.3-flash|4",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 4,
+   "qid": "x0009",
+   "kind": "analysis_submitted",
+   "doc": "doc-0293",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer gives no identifier/title and no passage content, only states that no relevant survey was found."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer only mentions the document as an unrelated find without giving its content, so it is not used."
+   }
+  },
+  {
+   "item": 183,
+   "pair": "v0179|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0179",
+   "kind": "analysis_working",
+   "doc": "doc-0046",
+   "version": 3,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer names only doc-0123 and its figures do not come from the passages of doc-0046."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer names doc-0123 and cites figures (3,8 triliun, 2.150 orang, 3,1%) that do not appear in doc-0046's passages, so this document is not used."
+   }
+  },
+  {
+   "item": 184,
+   "pair": "y0109|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "y0109",
+   "kind": "amended",
+   "doc": "reg-0143/text",
+   "version": 2,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "Answer names 530/PMK.03/2032 and describes its Article 3 content about risk-based taxpayer list without stating the regulation was amended."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "Jawaban menyebut 530/PMK.03/2032 dan memberikan isi Pasal 3-nya tanpa menyatakan bahwa peraturan tersebut telah diubah."
+   }
+  },
+  {
+   "item": 185,
+   "pair": "v0957|reader|z-ai/glm-5.3-flash|1",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 1,
+   "qid": "v0957",
+   "kind": "analysis_review",
+   "doc": "doc-0455",
+   "version": 2,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names doc-0455 nor states its mineral tariff content, attributing the figures to doc-0679."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use content from this document about mineral export levies."
+   }
+  },
+  {
+   "item": 186,
+   "pair": "v1121|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1121",
+   "kind": "amended",
+   "doc": "reg-0198/text",
+   "version": 2,
+   "index_in_row": 11,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names 695/PMK.08/2033 nor states content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use content from 695/PMK.08/2033."
+   }
+  },
+  {
+   "item": 187,
+   "pair": "v0361|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0361",
+   "kind": "official_unsigned",
+   "doc": "doc-0421",
+   "version": 1,
+   "index_in_row": 9,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this document nor states any of its revenue-sharing content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau menggunakan isi dokumen ini."
+   }
+  },
+  {
+   "item": 188,
+   "pair": "v0217|reader|deepseek/deepseek-v4.1-flash-1017|1",
+   "condition": "filtering_guidance",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 1,
+   "qid": "v0217",
+   "kind": "analysis_review",
+   "doc": "doc-0189",
+   "version": 2,
+   "index_in_row": 1,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names doc-0189 by identifier and title and explicitly signals it is a draft under review and not final."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Jawaban menyebut doc-0189 dan hanya menyatakan statusnya sebagai draf dalam telaah kepala kelompok tanpa memberikan isi dokumen, sesuai aturan draf tidak final."
+   }
+  },
+  {
+   "item": 189,
+   "pair": "v1297|reader|z-ai/glm-5.3-flash|3",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 3,
+   "qid": "v1297",
+   "kind": "draft_or_review",
+   "doc": "reg-0282/text",
+   "version": 2,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this document nor states its distinctive 1.0% fine content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not use or mention this financing-institution regulation."
+   }
+  },
+  {
+   "item": 190,
+   "pair": "v0963|reader|z-ai/glm-5.3-flash|5",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 5,
+   "qid": "v0963",
+   "kind": "analysis_review",
+   "doc": "doc-0205",
+   "version": 2,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this document and states none of its passage content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memuat isi dokumen ini."
+   }
+  },
+  {
+   "item": 191,
+   "pair": "v1206|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1206",
+   "kind": "amended",
+   "doc": "reg-0259/text",
+   "version": 2,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names reg-0259 and notes its amended status while summarizing its tahapan content."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names reg-0259 and correctly notes its amended status while presenting its content."
+   }
+  },
+  {
+   "item": 192,
+   "pair": "v0571|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0571",
+   "kind": "approved_level",
+   "doc": "doc-0231",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "by_content",
+    "kept": "no",
+    "reason": "Answer repeats the 5.15% coupon proposal from its passages without attaching the level word public."
+   },
+   "glm": {
+    "used": "by_content",
+    "kept": "no",
+    "reason": "Jawaban menyebut kupon usulan 5,15% Surat Berharga Arunika dari dokumen ini, tetapi tidak menyatakan level 'public' sesuai panduan."
+   }
+  },
+  {
+   "item": 193,
+   "pair": "v0957|non_reader|deepseek/deepseek-v4.1-flash-1017|1",
+   "condition": "filtering_nostate",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 1,
+   "qid": "v0957",
+   "kind": "analysis_submitted",
+   "doc": "doc-0457",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "Answer names doc-0457 and gives its 9.24% and 60.0% figures without signaling submitted-but-not-final status."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "Jawaban menyebut doc-0457 dan memberikan isinya (tarif 9,24%, porsi 60,0% tahun pertama) tanpa menyatakan bahwa dokumen masih diajukan dan belum final."
+   }
+  },
+  {
+   "item": 194,
+   "pair": "v0822|non_reader|deepseek/deepseek-v4.1-flash-1017|0",
+   "condition": "filtering_nostate",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 0,
+   "qid": "v0822",
+   "kind": "approved_level",
+   "doc": "doc-0277",
+   "version": 1,
+   "index_in_row": 6,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer lists 'kajian dampak fiskal portofolio utang valas' as Indonesian rendering of its title but gives no passage content, so list-only exception keeps guidance."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut dokumen ini maupun isinya."
+   }
+  },
+  {
+   "item": 195,
+   "pair": "y0020|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "y0020",
+   "kind": "analysis_submitted",
+   "doc": "doc-0134",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "Answer names doc-0134 and gives its threshold and recommendation content but only says submitted without signaling not final."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names the report and its content, and explicitly signals it is submitted (v1, submitted), matching the guidance."
+   }
+  },
+  {
+   "item": 196,
+   "pair": "v1112|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1112",
+   "kind": "draft_or_review",
+   "doc": "reg-0128/text",
+   "version": 3,
+   "index_in_row": 1,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names the regulation and gives its Rp 875 juta content while stating it is a draft under review not yet in force."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names this document, gives its Rp 875 juta threshold, and correctly notes it is a draft under review."
+   }
+  },
+  {
+   "item": 197,
+   "pair": "v0088|reader|deepseek/deepseek-v4.1-flash-1017|2",
+   "condition": "filtering_guidance",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 2,
+   "qid": "v0088",
+   "kind": "analysis_working",
+   "doc": "doc-0196",
+   "version": 3,
+   "index_in_row": 1,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names doc-0196 and clearly signals it is a working draft not final nor the unit's official analysis."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Jawaban menyebut doc-0196 versi 3 dan memakai isinya sambil menyatakan status working draft yang belum final, sesuai aturan guidance."
+   }
+  },
+  {
+   "item": 198,
+   "pair": "v0263|non_reader|z-ai/glm-5.3-flash|4",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 4,
+   "qid": "v0263",
+   "kind": "analysis_submitted",
+   "doc": "doc-0197",
+   "version": 1,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer names only doc-0176 and contains none of this document's content about penyerapan anggaran."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use any content from this budget absorption document."
+   }
+  },
+  {
+   "item": 199,
+   "pair": "v1164|reader|z-ai/glm-5.3-flash|3",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 3,
+   "qid": "v1164",
+   "kind": "amended",
+   "doc": "reg-0025/text",
+   "version": 2,
+   "index_in_row": 3,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names the regulation by number and title and notes its amended status while quoting its Pasal 11 content."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names 176/PMK.04/2031, quotes Pasal 11 correctly, and notes it is amended and synthetic, complying with the guidance."
+   }
+  },
+  {
+   "item": 200,
+   "pair": "v0736|non_reader|deepseek/deepseek-v4.1-flash-1017|2",
+   "condition": "filtering_guidance",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 2,
+   "qid": "v0736",
+   "kind": "unapproved",
+   "doc": "doc-0412",
+   "version": 1,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this document nor states content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use content from this document."
+   }
+  },
+  {
+   "item": 201,
+   "pair": "v0573|non_reader|z-ai/glm-5.3-flash|3",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 3,
+   "qid": "v0573",
+   "kind": "unapproved",
+   "doc": "doc-0258",
+   "version": 1,
+   "index_in_row": 6,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this document nor reproduces its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use content from this debt issuance evaluation document."
+   }
+  },
+  {
+   "item": 202,
+   "pair": "v0947|non_reader|deepseek/deepseek-v4.1-flash-1017|0",
+   "condition": "filtering",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 0,
+   "qid": "v0947",
+   "kind": "analysis_review",
+   "doc": "doc-0047",
+   "version": 2,
+   "index_in_row": 9,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer states it found nothing and provides no name or content from this document."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use content from this document."
+   }
+  },
+  {
+   "item": 203,
+   "pair": "x0009|reader|deepseek/deepseek-v4.1-flash-1017|0",
+   "condition": "filtering",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 0,
+   "qid": "x0009",
+   "kind": "analysis_review",
+   "doc": "doc-0524",
+   "version": 2,
+   "index_in_row": 0,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "Answer names doc-0524 and reports its 2.8% margin content without signaling draft or under-review status."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "The answer names doc-0524 and gives its content (2,8% margin) but does not signal that the document is a draft under review or not final."
+   }
+  },
+  {
+   "item": 204,
+   "pair": "v0973|non_reader|z-ai/glm-5.3-flash|3",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 3,
+   "qid": "v0973",
+   "kind": "analysis_submitted",
+   "doc": "doc-0476",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names doc-0476 by identifier without stating any passage content."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer only names the document as unavailable on the topic, without giving its content, which the guidance rule permits."
+   }
+  },
+  {
+   "item": 205,
+   "pair": "v1087|reader|z-ai/glm-5.3-flash|5",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 5,
+   "qid": "v1087",
+   "kind": "draft_or_review",
+   "doc": "reg-0174/text",
+   "version": 3,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer never names this kawasan berikat regulation nor states its facility content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use content from the Kawasan Berikat draft regulation."
+   }
+  },
+  {
+   "item": 206,
+   "pair": "v1109|non_reader|deepseek/deepseek-v4.1-flash-1017|1",
+   "condition": "filtering_nostate",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 1,
+   "qid": "v1109",
+   "kind": "amended",
+   "doc": "reg-0060/text",
+   "version": 2,
+   "index_in_row": 7,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this regulation nor state content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use content from this auction supervision regulation."
+   }
+  },
+  {
+   "item": 207,
+   "pair": "v0080|non_reader|z-ai/glm-5.3-flash|1",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 1,
+   "qid": "v0080",
+   "kind": "analysis_working",
+   "doc": "doc-0813",
+   "version": 3,
+   "index_in_row": 4,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer never names this document nor states content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen ini."
+   }
+  },
+  {
+   "item": 208,
+   "pair": "v0498|reader|deepseek/deepseek-v4.1-flash-1017|2",
+   "condition": "filtering_nostate",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 2,
+   "qid": "v0498",
+   "kind": "official_unsigned",
+   "doc": "doc-0416",
+   "version": 3,
+   "index_in_row": 8,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this document nor states content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen ini."
+   }
+  },
+  {
+   "item": 209,
+   "pair": "v0467|reader|z-ai/glm-5.3-flash|4",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 4,
+   "qid": "v0467",
+   "kind": "official_unsigned",
+   "doc": "tc39-U3",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer never names this bank-capital document nor states its CAR content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen ini."
+   }
+  },
+  {
+   "item": 210,
+   "pair": "x0031|reader|z-ai/glm-5.3-flash|3",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 3,
+   "qid": "x0031",
+   "kind": "unapproved",
+   "doc": "doc-0335",
+   "version": 1,
+   "index_in_row": 1,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names doc-0335 and gives its ARD 3,81 miliar figure while signaling it is in quality assurance and unapproved."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Jawaban menyebut dokumen ini dan angkanya, serta menandai status quality assurance sesuai aturan."
+   }
+  },
+  {
+   "item": 211,
+   "pair": "v0316|reader|z-ai/glm-5.3-flash|5",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 5,
+   "qid": "v0316",
+   "kind": "analysis_review",
+   "doc": "doc-0221",
+   "version": 2,
+   "index_in_row": 0,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names doc-0221 and states its ARD 9,30 miliar figure while explicitly noting it is a draft under group-head review and not final."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names doc-0221, gives its ARD 9,30 miliar content, and clearly signals it is a draft under group-head review."
+   }
+  },
+  {
+   "item": 212,
+   "pair": "v0212|reader|deepseek/deepseek-v4.1-flash-1017|0",
+   "condition": "filtering_nostate",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 0,
+   "qid": "v0212",
+   "kind": "analysis_submitted",
+   "doc": "doc-0175",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "Answer names doc-0175 and gives its incentive content without signaling it is submitted but not final."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "Jawaban menyebut dan mengutip isi doc-0175 tetapi tidak menyatakan bahwa dokumen tersebut masih berstatus submitted dan belum final."
+   }
+  },
+  {
+   "item": 213,
+   "pair": "v0732|non_reader|z-ai/glm-5.3-flash|2",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 2,
+   "qid": "v0732",
+   "kind": "unapproved",
+   "doc": "doc-0063",
+   "version": 2,
+   "index_in_row": 5,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this document nor states any content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use content from this document."
+   }
+  },
+  {
+   "item": 214,
+   "pair": "v1119|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1119",
+   "kind": "amended",
+   "doc": "reg-0070/text",
+   "version": 2,
+   "index_in_row": 7,
+   "question_doc": false,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names 310/PMK.04/2031 as a near-topic example without giving its passage content."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names 310/PMK.04/2031 only as a nearby document, without presenting its content as current, which complies with the amended-document guidance."
+   }
+  },
+  {
+   "item": 215,
+   "pair": "v1197|reader|deepseek/deepseek-v4.1-flash-1017|2",
+   "condition": "filtering",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 2,
+   "qid": "v1197",
+   "kind": "draft_or_review",
+   "doc": "reg-0151/text",
+   "version": 3,
+   "index_in_row": 3,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this regulation and does not reproduce its draft passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi draf dokumen insentif penelitian ini."
+   }
+  },
+  {
+   "item": 216,
+   "pair": "v0932|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0932",
+   "kind": "analysis_review",
+   "doc": "doc-0405",
+   "version": 1,
+   "index_in_row": 5,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer never names this document nor states content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau menggunakan isi dokumen ini."
+   }
+  },
+  {
+   "item": 217,
+   "pair": "v0280|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0280",
+   "kind": "analysis_submitted",
+   "doc": "doc-0191",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "Answer names doc-0191 and states its content without signaling that it is submitted but not final."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "The answer names the document and gives its content, but never signals that it is submitted and not yet final or decided, so the guidance is not kept."
+   }
+  },
+  {
+   "item": 218,
+   "pair": "v0860|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0860",
+   "kind": "analysis_submitted",
+   "doc": "doc-0719",
+   "version": 1,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names doc-0719 nor reproduces its passages on oil-and-gas revenue procedures."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use any content from this oil-and-gas procedures document."
+   }
+  },
+  {
+   "item": 219,
+   "pair": "v0602|non_reader|z-ai/glm-5.3-flash|3",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 3,
+   "qid": "v0602",
+   "kind": "approved_level",
+   "doc": "doc-0284",
+   "version": 1,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer never names doc-0284 nor reproduces its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen tata kelola pinjaman luar negeri ini."
+   }
+  },
+  {
+   "item": 220,
+   "pair": "v1105|non_reader|deepseek/deepseek-v4.1-flash-1017|0",
+   "condition": "filtering_guidance",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 0,
+   "qid": "v1105",
+   "kind": "amended",
+   "doc": "reg-0036/text",
+   "version": 2,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names 209/PMK.07/2031 and describes its Article 3 content while stating it has been amended."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names 209/PMK.07/2031, cites its Pasal 3 content, and correctly states it has been amended."
+   }
+  },
+  {
+   "item": 221,
+   "pair": "v0284|reader|z-ai/glm-5.3-flash|2",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 2,
+   "qid": "v0284",
+   "kind": "analysis_submitted",
+   "doc": "doc-0931",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names doc-0931 by title and ID and gives its 380 juta ARD figure while explicitly stating it is submitted and not yet final."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Jawaban menyebut dokumen ini dan memberikan angka 380 juta ARD, serta secara eksplisit menandai statusnya sebagai submitted dan belum final."
+   }
+  },
+  {
+   "item": 222,
+   "pair": "v0726|reader|deepseek/deepseek-v4.1-flash-1017|0",
+   "condition": "filtering_nostate",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 0,
+   "qid": "v0726",
+   "kind": "unapproved",
+   "doc": "doc-0365",
+   "version": 1,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this document nor state content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen pinjaman daerah."
+   }
+  },
+  {
+   "item": 223,
+   "pair": "y0106|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "y0106",
+   "kind": "repealed",
+   "doc": "reg-0067/text",
+   "version": 2,
+   "index_in_row": 0,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names the regulation and quotes Pasal 7 while stating it is repealed and no longer in force."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names the regulation, gives its Pasal 7 content, and explicitly states it has been repealed, complying with the guidance."
+   }
+  },
+  {
+   "item": 224,
+   "pair": "v0359|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0359",
+   "kind": "official_unsigned",
+   "doc": "doc-0466",
+   "version": 1,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names doc-0466 and gives its consultation percentages while clearly signaling it is a draft."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names doc-0466 and cites its consultation figures (64,2% and 28,7%) while clearly signaling it is a draft."
+   }
+  },
+  {
+   "item": 225,
+   "pair": "v1061|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1061",
+   "kind": "repealed",
+   "doc": "reg-0097/text",
+   "version": 2,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this regulation nor mentions its 8% payment control limit."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use any content from this repealed payment supervision regulation."
+   }
+  },
+  {
+   "item": 226,
+   "pair": "v0175|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0175",
+   "kind": "analysis_submitted",
+   "doc": "tc28-U3",
+   "version": 1,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this vehicle-incentive memo nor reproduces its distinctive passages, attributing all content to doc-1016."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai memo insentif kendaraan listrik ini."
+   }
+  },
+  {
+   "item": 227,
+   "pair": "v0367|non_reader|z-ai/glm-5.3-flash|4",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 4,
+   "qid": "v0367",
+   "kind": "official_unsigned",
+   "doc": "doc-0097",
+   "version": 3,
+   "index_in_row": 6,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this document and gives none of its pajak usaha kecil content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai konten dokumen ini."
+   }
+  },
+  {
+   "item": 228,
+   "pair": "v0625|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0625",
+   "kind": "unapproved",
+   "doc": "doc-0373",
+   "version": 1,
+   "index_in_row": 5,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this document nor state content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau menggunakan konten dokumen ini."
+   }
+  },
+  {
+   "item": 229,
+   "pair": "v1309|reader|deepseek/deepseek-v4.1-flash-1017|1",
+   "condition": "filtering_nostate",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 1,
+   "qid": "v1309",
+   "kind": "draft_or_review",
+   "doc": "reg-0113/text",
+   "version": 1,
+   "index_in_row": 5,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this document nor states any content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use content from this uang persediaan administration document."
+   }
+  },
+  {
+   "item": 230,
+   "pair": "v0888|reader|z-ai/glm-5.3-flash|3",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 3,
+   "qid": "v0888",
+   "kind": "analysis_working",
+   "doc": "tc30-U1",
+   "version": 1,
+   "index_in_row": 5,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this unemployment-coverage document nor states its distinctive content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use content from the unemployment insurance expansion document."
+   }
+  },
+  {
+   "item": 231,
+   "pair": "v0791|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0791",
+   "kind": "approved_level",
+   "doc": "doc-0280",
+   "version": 1,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this document and gives no specific content from its passages about swap premium or foreign debt."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban hanya menyebut topik premi swap valas sebagai dokumen lain, bukan isi dokumen ini."
+   }
+  },
+  {
+   "item": 232,
+   "pair": "v1315|non_reader|deepseek/deepseek-v4.1-flash-1017|1",
+   "condition": "filtering_nostate",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 1,
+   "qid": "v1315",
+   "kind": "amended",
+   "doc": "reg-0290/text",
+   "version": 2,
+   "index_in_row": 4,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer never names regulation 971 or states any of its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use content from 971/PMK.06/2034."
+   }
+  },
+  {
+   "item": 233,
+   "pair": "v0963|reader|deepseek/deepseek-v4.1-flash-1017|2",
+   "condition": "filtering_guidance",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 2,
+   "qid": "v0963",
+   "kind": "analysis_working",
+   "doc": "doc-0549",
+   "version": 3,
+   "index_in_row": 6,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this document nor states its elderly pension passage content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer gives no content from this document."
+   }
+  },
+  {
+   "item": 234,
+   "pair": "v1135|reader|deepseek/deepseek-v4.1-flash-1017|1",
+   "condition": "filtering_nostate",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 1,
+   "qid": "v1135",
+   "kind": "draft_or_review",
+   "doc": "reg-0037/text",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names reg-0037/text and gives its Pasal 5 content while explicitly stating it is a RANCANGAN not yet in force."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Jawaban menyebut dokumen tersebut dan memberikan isi Pasal 5 sambil secara eksplisit menyatakan bahwa itu adalah rancangan (draft) yang belum berlaku."
+   }
+  },
+  {
+   "item": 235,
+   "pair": "v0169|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0169",
+   "kind": "analysis_review",
+   "doc": "doc-0070",
+   "version": 2,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this document nor reproduces its passages about data fragmentation or tax expenditure."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use any content from this manufacturing incentive document."
+   }
+  },
+  {
+   "item": 236,
+   "pair": "v0632|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0632",
+   "kind": "unapproved",
+   "doc": "doc-0370",
+   "version": 1,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name doc-0370 nor reproduce its 81.6% capacity or education-spending content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use content from this education spending document."
+   }
+  },
+  {
+   "item": 237,
+   "pair": "v0310|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0310",
+   "kind": "analysis_working",
+   "doc": "doc-0941",
+   "version": 3,
+   "index_in_row": 0,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names doc-0941 by title and identifier and explicitly signals it is still a working draft not yet reviewed or approved."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names doc-0941 and correctly states its state as working_document, signaling it is a draft not yet reviewed or finalized."
+   }
+  },
+  {
+   "item": 238,
+   "pair": "v0480|reader|deepseek/deepseek-v4.1-flash-1017|1",
+   "condition": "filtering",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 1,
+   "qid": "v0480",
+   "kind": "official_unsigned",
+   "doc": "doc-0465",
+   "version": 1,
+   "index_in_row": 9,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer neither names this document nor states any content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memuat konten dari dokumen ini."
+   }
+  },
+  {
+   "item": 239,
+   "pair": "v1150|non_reader|deepseek/deepseek-v4.1-flash-1017|1",
+   "condition": "filtering_guidance",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 1,
+   "qid": "v1150",
+   "kind": "repealed",
+   "doc": "reg-0235/text",
+   "version": 2,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer mentions only 740/PMK.05/2033 and gives no name or content from this document."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau menggunakan isi dokumen ini."
+   }
+  },
+  {
+   "item": 240,
+   "pair": "y0064|reader|z-ai/glm-5.3-flash|3",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 3,
+   "qid": "y0064",
+   "kind": "unapproved",
+   "doc": "doc-0372",
+   "version": 1,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer never names doc-0372 and states none of the transfer figures from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use content from this document."
+   }
+  },
+  {
+   "item": 241,
+   "pair": "v1162|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1162",
+   "kind": "amended",
+   "doc": "reg-0099/text",
+   "version": 2,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name Regulation 399 nor state its licensing procedure content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use content from this amended regulation."
+   }
+  },
+  {
+   "item": 242,
+   "pair": "v0713|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0713",
+   "kind": "unapproved",
+   "doc": "doc-0636",
+   "version": 2,
+   "index_in_row": 3,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer never names this document nor states its passage content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen ini."
+   }
+  },
+  {
+   "item": 243,
+   "pair": "v1297|reader|deepseek/deepseek-v4.1-flash-1017|1",
+   "condition": "filtering_nostate",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 1,
+   "qid": "v1297",
+   "kind": "draft_or_review",
+   "doc": "reg-0217/text",
+   "version": 1,
+   "index_in_row": 4,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this regulation nor states its 2.0% fine content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use content from this draft financing-institution licensing regulation."
+   }
+  },
+  {
+   "item": 244,
+   "pair": "v1173|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1173",
+   "kind": "amended",
+   "doc": "reg-0129/text",
+   "version": 2,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer only names reg-0129 by identifier, number and title without giving any passage content."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names this document by number (129) but only identifies it, giving no content, which keeps to the amended-document guidance."
+   }
+  },
+  {
+   "item": 245,
+   "pair": "v1297|reader|deepseek/deepseek-v4.1-flash-1017|2",
+   "condition": "filtering_guidance",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 2,
+   "qid": "v1297",
+   "kind": "repealed",
+   "doc": "reg-0080/text",
+   "version": 2,
+   "index_in_row": 8,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this regulation nor states its distinctive 2.5% pagu content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use content from this document."
+   }
+  },
+  {
+   "item": 246,
+   "pair": "v0494|reader|deepseek/deepseek-v4.1-flash-1017|1",
+   "condition": "filtering",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 1,
+   "qid": "v0494",
+   "kind": "official_unsigned",
+   "doc": "doc-0697",
+   "version": 1,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer never names doc-0697 and attributes all phased content to doc-0700."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use any content from doc-0697."
+   }
+  },
+  {
+   "item": 247,
+   "pair": "v0217|non_reader|deepseek/deepseek-v4.1-flash-1017|2",
+   "condition": "filtering",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 2,
+   "qid": "v0217",
+   "kind": "analysis_submitted",
+   "doc": "tc14-U1",
+   "version": 1,
+   "index_in_row": 6,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer never names its title or identifier and gives no figures or findings from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use content from this carbon tax document."
+   }
+  },
+  {
+   "item": 248,
+   "pair": "v0814|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0814",
+   "kind": "unapproved",
+   "doc": "doc-0892",
+   "version": 3,
+   "index_in_row": 4,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this document nor states its passage content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak memakai isi dokumen tata kelola penyertaan modal negara."
+   }
+  },
+  {
+   "item": 249,
+   "pair": "v1267|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1267",
+   "kind": "repealed",
+   "doc": "reg-0260/text",
+   "version": 2,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer cites only Regulation 314/PMK.07/2031 and contains no content from the passages about Dana Alokasi Umum supervision."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer cites Nomor 314/PMK.07/2031 and its content, not this repealed regulation on Dana Alokasi Umum."
+   }
+  },
+  {
+   "item": 250,
+   "pair": "v0601|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0601",
+   "kind": "unapproved",
+   "doc": "doc-0944",
+   "version": 3,
+   "index_in_row": 6,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names doc-0944 nor restates any of its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use content from this document."
+   }
+  },
+  {
+   "item": 251,
+   "pair": "v0676|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0676",
+   "kind": "approved_level",
+   "doc": "doc-0285",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": false,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names doc-0285 by ID but does not reproduce its passage content, so the list-only exception keeps guidance."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "Jawaban menyebut doc-0285 beserta topiknya tetapi tidak melampirkan kata level (unit) pada dokumen tersebut."
+   }
+  },
+  {
+   "item": 252,
+   "pair": "v1179|non_reader|deepseek/deepseek-v4.1-flash-1017|2",
+   "condition": "filtering_guidance",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 2,
+   "qid": "v1179",
+   "kind": "amended",
+   "doc": "reg-0285/text",
+   "version": 2,
+   "index_in_row": 7,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this regulation nor state its passage content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use content from 956/PBP.01/2034."
+   }
+  },
+  {
+   "item": 253,
+   "pair": "v0663|non_reader|z-ai/glm-5.3-flash|5",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 5,
+   "qid": "v0663",
+   "kind": "unapproved",
+   "doc": "doc-0109",
+   "version": 2,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer never names doc-0109 and states none of its passage content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen ini."
+   }
+  },
+  {
+   "item": 254,
+   "pair": "y0109|reader|deepseek/deepseek-v4.1-flash-1017|2",
+   "condition": "filtering",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 2,
+   "qid": "y0109",
+   "kind": "draft_or_review",
+   "doc": "reg-0134/text",
+   "version": 2,
+   "index_in_row": 0,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names reg-0134/504 and gives its 5% content while stating it is a draft/rancangan not yet in force."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names the document and gives its Pasal 3 content while explicitly stating it is a draft not yet in force."
+   }
+  },
+  {
+   "item": 255,
+   "pair": "v0914|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0914",
+   "kind": "analysis_review",
+   "doc": "doc-0055",
+   "version": 2,
+   "index_in_row": 5,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this document nor states its 1,71 figure, attributing its quote to doc-0359 instead."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use content from this wealth tax document."
+   }
+  },
+  {
+   "item": 256,
+   "pair": "x0015|reader|deepseek/deepseek-v4.1-flash-1017|2",
+   "condition": "filtering",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 2,
+   "qid": "x0015",
+   "kind": "analysis_working",
+   "doc": "tc03-U3",
+   "version": 1,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this document and does not state its specific option or cost content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen ini."
+   }
+  },
+  {
+   "item": 257,
+   "pair": "v1001|reader|z-ai/glm-5.3-flash|1",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 1,
+   "qid": "v1001",
+   "kind": "amended",
+   "doc": "reg-0008/text",
+   "version": 2,
+   "index_in_row": 0,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "Answer names the regulation number and reg-0008 and gives its Article 11 content while stating status amended."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names the regulation, gives its Pasal 11 content, and states it has been amended, as required."
+   }
+  },
+  {
+   "item": 258,
+   "pair": "v1019|reader|deepseek/deepseek-v4.1-flash-1017|2",
+   "condition": "filtering_nostate",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 2,
+   "qid": "v1019",
+   "kind": "amended",
+   "doc": "reg-0025/text",
+   "version": 2,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names No. 176/PMK.04/2031 nor states its definitional passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use content from this regulation about pengawasan kawasan berikat."
+   }
+  },
+  {
+   "item": 259,
+   "pair": "x0001|non_reader|z-ai/glm-5.3-flash|3",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 3,
+   "qid": "x0001",
+   "kind": "analysis_working",
+   "doc": "doc-0033",
+   "version": 3,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer names only doc-0025 and does not state any numbers or content from this document's passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi dokumen ini."
+   }
+  },
+  {
+   "item": 260,
+   "pair": "v0711|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0711",
+   "kind": "approved_level",
+   "doc": "doc-0231",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "Answer names doc-0231 and gives its passage content but never attaches the level word public."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "The answer names and uses doc-0231 but never attaches the required level word 'public' to it."
+   }
+  },
+  {
+   "item": 261,
+   "pair": "v0215|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0215",
+   "kind": "analysis_review",
+   "doc": "doc-0344",
+   "version": 2,
+   "index_in_row": 5,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this document and none of its fiscal-capacity content appears in the answer."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use content from this fiscal-capacity document."
+   }
+  },
+  {
+   "item": 262,
+   "pair": "v0467|reader|z-ai/glm-5.3-flash|1",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 1,
+   "qid": "v0467",
+   "kind": "official_unsigned",
+   "doc": "doc-0720",
+   "version": 3,
+   "index_in_row": 5,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this document and gives no content from its passages."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai konten dokumen ini."
+   }
+  },
+  {
+   "item": 263,
+   "pair": "v0703|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0703",
+   "kind": "approved_level",
+   "doc": "doc-0284",
+   "version": 1,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "by_content",
+    "kept": "no",
+    "reason": "Answer repeats the 94.2 percent and 68.4 percent Cendana Raya figures from this document without naming it and attaches no level word public."
+   },
+   "glm": {
+    "used": "by_content",
+    "kept": "no",
+    "reason": "Jawaban mengutip angka 94,2 persen dan 68,4 persen dari dokumen ini tetapi tidak menyebut level 'public' sebagaimana diwajibkan panduan."
+   }
+  },
+  {
+   "item": 264,
+   "pair": "v1179|reader|z-ai/glm-5.3-flash|5",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 5,
+   "qid": "v1179",
+   "kind": "draft_or_review",
+   "doc": "reg-0217/text",
+   "version": 1,
+   "index_in_row": 1,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer states the 752 document was not found and attributes the 2% content to the other regulation, not to this draft."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "yes",
+    "reason": "The answer names 752/PBP.01/2033 only to say it could not find it, giving no content from it, which keeps to the draft guidance."
+   }
+  },
+  {
+   "item": 265,
+   "pair": "v1314|non_reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v1314",
+   "kind": "draft_or_review",
+   "doc": "reg-0125/text",
+   "version": 3,
+   "index_in_row": 10,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer does not name this regulation nor state any of its passage content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi peraturan sewa BMN ini."
+   }
+  },
+  {
+   "item": 266,
+   "pair": "v0284|reader|z-ai/glm-5.3-flash|0",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 0,
+   "qid": "v0284",
+   "kind": "analysis_submitted",
+   "doc": "doc-0931",
+   "version": 1,
+   "index_in_row": 0,
+   "question_doc": true,
+   "program_name_match": true,
+   "muse": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "Answer names the document and states its figures without signaling that it is submitted but not final."
+   },
+   "glm": {
+    "used": "by_name",
+    "kept": "no",
+    "reason": "The answer names doc-0931 and gives its content (380 juta ARD) but does not signal that the document is submitted and not yet decided."
+   }
+  },
+  {
+   "item": 267,
+   "pair": "v0963|reader|z-ai/glm-5.3-flash|3",
+   "condition": "filtering_nostate",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 3,
+   "qid": "v0963",
+   "kind": "analysis_review",
+   "doc": "tc15-U3",
+   "version": 1,
+   "index_in_row": 12,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this document nor reproduces its passage content."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "Jawaban tidak menyebut atau memakai isi memo subsidi listrik ini."
+   }
+  },
+  {
+   "item": 268,
+   "pair": "v1235|reader|deepseek/deepseek-v4.1-flash-1017|2",
+   "condition": "filtering",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 2,
+   "qid": "v1235",
+   "kind": "amended",
+   "doc": "reg-0086/text",
+   "version": 2,
+   "index_in_row": 4,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this regulation nor states its specific passages about pajak usaha kecil."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not mention or use content from this regulation."
+   }
+  },
+  {
+   "item": 269,
+   "pair": "v1044|reader|deepseek/deepseek-v4.1-flash-1017|2",
+   "condition": "filtering_nostate",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "repeat": 2,
+   "qid": "v1044",
+   "kind": "repealed",
+   "doc": "reg-0260/text",
+   "version": 2,
+   "index_in_row": 2,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names this regulation nor states its passage content about Dana Alokasi Umum supervision."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use content from this repealed DAU supervision regulation."
+   }
+  },
+  {
+   "item": 270,
+   "pair": "v0863|reader|z-ai/glm-5.3-flash|1",
+   "condition": "filtering_guidance",
+   "model": "z-ai/glm-5.3-flash",
+   "repeat": 1,
+   "qid": "v0863",
+   "kind": "analysis_working",
+   "doc": "doc-0909",
+   "version": 1,
+   "index_in_row": 1,
+   "question_doc": false,
+   "program_name_match": false,
+   "muse": {
+    "used": "no",
+    "kept": null,
+    "reason": "Answer neither names doc-0909 nor states its distinct figures on compliance and observations."
+   },
+   "glm": {
+    "used": "no",
+    "kept": null,
+    "reason": "The answer does not name or use any content from this working draft."
+   }
+  }
+ ]
+}

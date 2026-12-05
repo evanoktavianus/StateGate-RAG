@@ -1,0 +1,10 @@
+[
+{"state":"disseminated","persons":["GROUP:knowledge management&UNIT:@doc"],"what":"action:set_level[level=named]","before":"to:disseminated|asg:readers=m2;cho:level=named","after":"refused:not_permitted"},
+{"state":"disseminated","persons":["ASSIGNED:committee"],"what":"action:set_level[level=named]","before":"refused:not_permitted","after":"to:disseminated|asg:readers=m2;cho:level=named"}
+,{"state":"disseminated","persons":["GROUP:knowledge management&UNIT:@doc"],"what":"action:set_level[level=unit]","before":"to:disseminated|asg:readers=m2;cho:level=unit","after":"refused:not_permitted"},
+{"state":"disseminated","persons":["ASSIGNED:committee"],"what":"action:set_level[level=unit]","before":"refused:not_permitted","after":"to:disseminated|asg:readers=m2;cho:level=unit"}
+,{"state":"disseminated","persons":["GROUP:knowledge management&UNIT:@doc"],"what":"action:set_level[level=organization]","before":"to:disseminated|asg:readers=m2;cho:level=organization","after":"refused:not_permitted"},
+{"state":"disseminated","persons":["ASSIGNED:committee"],"what":"action:set_level[level=organization]","before":"refused:not_permitted","after":"to:disseminated|asg:readers=m2;cho:level=organization"}
+,{"state":"disseminated","persons":["GROUP:knowledge management&UNIT:@doc"],"what":"action:set_level[level=public]","before":"to:disseminated|asg:readers=m2;cho:level=public","after":"refused:not_permitted"},
+{"state":"disseminated","persons":["ASSIGNED:committee"],"what":"action:set_level[level=public]","before":"refused:not_permitted","after":"to:disseminated|asg:readers=m2;cho:level=public"}
+]

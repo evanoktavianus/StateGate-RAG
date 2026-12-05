@@ -28,6 +28,7 @@
 
 name: Policy analysis
 initial: working
+default_access: own        # a person no rule covers who has standing (a role, invited, the author or a current slot holder) reads the latest version (the language's default is deny)
 
 states:
   working:
@@ -106,6 +107,7 @@ states:
       - when: { audience: organization }
         who: organization
         role: viewer
+        serve: latest
       - when: { audience: organization }
         who: public
         role: none
@@ -113,6 +115,7 @@ states:
       - when: { audience: public }
         who: public
         role: viewer
+        serve: latest
     on:
       # The release stays; the working line starts again, and the new version is uploaded there.
       start_update: { to: working }

@@ -1,0 +1,1822 @@
+{
+  "study": "concurrent approvals",
+  "setup": {
+    "modes": "all at once; duplicates",
+    "repetitions_per_case": 100
+  },
+  "configurations": [
+    {
+      "workflow": "card7_official_document",
+      "store": "world",
+      "approvers": "2; 3; 5"
+    },
+    {
+      "workflow": "card7_official_document",
+      "store": "memory",
+      "approvers": "2; 3; 5"
+    },
+    {
+      "workflow": "card7_official_document",
+      "store": "PostgreSQL",
+      "approvers": "2; 3; 5"
+    },
+    {
+      "workflow": "knowledge_asset",
+      "store": "world",
+      "approvers": "3; 5"
+    },
+    {
+      "workflow": "knowledge_asset",
+      "store": "memory",
+      "approvers": "3; 5"
+    },
+    {
+      "workflow": "knowledge_asset",
+      "store": "PostgreSQL",
+      "approvers": "3; 5"
+    }
+  ],
+  "results": {
+    "card7_official_document, world": {
+      "stock engine, 2 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 200
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 200,
+          "of": 200
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "stock engine, 2 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 200,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "stock engine, 3 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 300,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "stock engine, 3 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 300,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "stock engine, 5 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 500,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "stock engine, 5 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 900
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 500,
+          "of": 900
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "planted: lost approval, 2 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 200
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 200,
+          "of": 200
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 200
+        }
+      },
+      "planted: lost approval, 2 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 300,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 400
+        }
+      },
+      "planted: lost approval, 3 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 300,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 200
+        }
+      },
+      "planted: lost approval, 3 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 500,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 400
+        }
+      },
+      "planted: lost approval, 5 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 500,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 200
+        }
+      },
+      "planted: lost approval, 5 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 900
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 900,
+          "of": 900
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 400
+        }
+      },
+      "planted: majority met by one approval, 2 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 200
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 200,
+          "of": 200
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "planted: majority met by one approval, 2 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 200,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "planted: majority met by one approval, 3 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 300,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "planted: majority met by one approval, 3 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 300,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "planted: majority met by one approval, 5 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 500,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "planted: majority met by one approval, 5 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 900
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 500,
+          "of": 900
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      }
+    },
+    "card7_official_document, memory": {
+      "stock engine, 2 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 200
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 200,
+          "of": 200
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "stock engine, 2 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 200,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "stock engine, 3 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 300,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "stock engine, 3 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 300,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "stock engine, 5 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 500,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "stock engine, 5 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 900
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 500,
+          "of": 900
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "planted: lost approval, 2 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 200
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 200,
+          "of": 200
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 200
+        }
+      },
+      "planted: lost approval, 2 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 300,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 400
+        }
+      },
+      "planted: lost approval, 3 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 300,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 200
+        }
+      },
+      "planted: lost approval, 3 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 500,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 400
+        }
+      },
+      "planted: lost approval, 5 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 500,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 200
+        }
+      },
+      "planted: lost approval, 5 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 900
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 900,
+          "of": 900
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 400
+        }
+      },
+      "planted: majority met by one approval, 2 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 200
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 200,
+          "of": 200
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "planted: majority met by one approval, 2 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 200,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "planted: majority met by one approval, 3 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 300,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "planted: majority met by one approval, 3 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 300,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "planted: majority met by one approval, 5 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 500,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "planted: majority met by one approval, 5 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 900
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 500,
+          "of": 900
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      }
+    },
+    "card7_official_document, PostgreSQL": {
+      "stock engine, 2 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 200
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 200,
+          "of": 200
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "stock engine, 2 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 200,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "stock engine, 3 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 300,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "stock engine, 3 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 300,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "stock engine, 5 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 500,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "stock engine, 5 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 900
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 500,
+          "of": 900
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "planted: lost approval, 2 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 200
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 200,
+          "of": 200
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 200
+        }
+      },
+      "planted: lost approval, 2 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 300,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 400
+        }
+      },
+      "planted: lost approval, 3 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 300,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 200
+        }
+      },
+      "planted: lost approval, 3 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 500,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 400
+        }
+      },
+      "planted: lost approval, 5 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 500,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 200
+        }
+      },
+      "planted: lost approval, 5 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 900
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 900,
+          "of": 900
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 400
+        }
+      },
+      "planted: majority met by one approval, 2 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 200
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 200,
+          "of": 200
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "planted: majority met by one approval, 2 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 200,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "planted: majority met by one approval, 3 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 300,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "planted: majority met by one approval, 3 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 300,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "planted: majority met by one approval, 5 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 500,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "planted: majority met by one approval, 5 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 900
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 500,
+          "of": 900
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      }
+    },
+    "knowledge_asset, world": {
+      "stock engine, 3 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 200,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "stock engine, 3 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 200,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "stock engine, 5 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 300,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "stock engine, 5 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 300,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "planted: lost approval, 3 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 300,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 300
+        }
+      },
+      "planted: lost approval, 3 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 300,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 400
+        }
+      },
+      "planted: lost approval, 5 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 500,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 300
+        }
+      },
+      "planted: lost approval, 5 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 500,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 400
+        }
+      },
+      "planted: majority met by one approval, 3 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 100,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 200
+        }
+      },
+      "planted: majority met by one approval, 3 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 200,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 400
+        }
+      },
+      "planted: majority met by one approval, 5 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 100,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 200
+        }
+      },
+      "planted: majority met by one approval, 5 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 200,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 500
+        }
+      }
+    },
+    "knowledge_asset, memory": {
+      "stock engine, 3 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 200,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "stock engine, 3 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 200,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "stock engine, 5 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 300,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "stock engine, 5 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 300,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "planted: lost approval, 3 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 300,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 300
+        }
+      },
+      "planted: lost approval, 3 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 300,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 400
+        }
+      },
+      "planted: lost approval, 5 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 500,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 300
+        }
+      },
+      "planted: lost approval, 5 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 500,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 400
+        }
+      },
+      "planted: majority met by one approval, 3 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 100,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 200
+        }
+      },
+      "planted: majority met by one approval, 3 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 200,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 400
+        }
+      },
+      "planted: majority met by one approval, 5 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 100,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 200
+        }
+      },
+      "planted: majority met by one approval, 5 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 200,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 500
+        }
+      }
+    },
+    "knowledge_asset, PostgreSQL": {
+      "stock engine, 3 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 200,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "stock engine, 3 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 200,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "stock engine, 5 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 300,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "stock engine, 5 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 300,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "planted: lost approval, 3 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 300,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 300
+        }
+      },
+      "planted: lost approval, 3 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 300,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 400
+        }
+      },
+      "planted: lost approval, 5 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 500,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 300
+        }
+      },
+      "planted: lost approval, 5 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 500,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 400
+        }
+      },
+      "planted: majority met by one approval, 3 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 100,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 200
+        }
+      },
+      "planted: majority met by one approval, 3 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 300
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 200,
+          "of": 300
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 400
+        }
+      },
+      "planted: majority met by one approval, 5 approvers, all at once": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 100,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 200
+        }
+      },
+      "planted: majority met by one approval, 5 approvers, duplicates": {
+        "repetitions": {
+          "unit": "count",
+          "value": 100
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 500
+        },
+        "approvals accepted": {
+          "unit": "count",
+          "value": 200,
+          "of": 500
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 500
+        }
+      }
+    },
+    "all workflows": {
+      "stock engine": {
+        "repetitions": {
+          "unit": "count",
+          "value": 3000
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 12900
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 0
+        },
+        "cases with a failure found": {
+          "unit": "count",
+          "value": 0,
+          "of": 30
+        }
+      },
+      "planted: lost approval": {
+        "repetitions": {
+          "unit": "count",
+          "value": 3000
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 12900
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 9600
+        },
+        "cases with a failure found": {
+          "unit": "count",
+          "value": 30,
+          "of": 30
+        }
+      },
+      "planted: majority met by one approval": {
+        "repetitions": {
+          "unit": "count",
+          "value": 3000
+        },
+        "approving threads": {
+          "unit": "count",
+          "value": 12900
+        },
+        "failures found": {
+          "unit": "count",
+          "value": 3900
+        },
+        "cases with a failure found": {
+          "unit": "count",
+          "value": 12,
+          "of": 30
+        }
+      }
+    }
+  }
+}

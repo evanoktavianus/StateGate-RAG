@@ -6,6 +6,7 @@ from dataclasses import dataclass, field
 from typing import Any
 
 ROLES = ("admin", "editor", "contributor", "viewer")
+NO_GROUP = "none"  # the value of a document's group attribute that says it has none; no person is in a group of this name
 
 
 @dataclass(frozen=True)
@@ -26,6 +27,10 @@ class Person:
     unit: str | None = None
     positions: tuple[str, ...] = ()  # a place in the organization (leadership, staff …), not a workspace role
     attrs: dict = field(default_factory=dict)  # any other attribute of the person, by name (clearance, region …)
+
+    def __post_init__(self):
+        if any(g.strip().lower() == NO_GROUP for g in self.groups):
+            raise ValueError(f"{NO_GROUP!r} is the value of a document made without a group, not the name of a group a person can be in")
 
 
 @dataclass(frozen=True)
@@ -50,14 +55,17 @@ class Context:
     unit: str | None = None  # the unit the document belongs to (its author's)
     choices: dict[str, str] = field(default_factory=dict)  # choices made so far, by name
     digest: str | None = None  # the host's digest of the version being acted on (what a signature is bound to)
+    digest_of: Any = field(default=None, compare=False, repr=False)  # or how to work it out: called only when a step checks a signature, after the checks that may refuse it
     event: str | None = None  # set when an outside event, not a person, fires the action
+    voted: frozenset[str] = frozenset()  # who has voted in this round for another action of the state that needs people's parts (filled in by the timeline)
 
 
 class Refused(Exception):
     """An action that isn't allowed. `reason` says why; `detail` has the specifics.
 
     Reasons: unknown_state, not_accepted, not_permitted, assignment_needed,
-    assignment_invalid, choice_needed, requirement_unmet, already_given.
+    assignment_invalid, choice_needed, requirement_unmet, already_given, not_applicable (the document's attributes
+    do not allow the action: its `when` or `unless`).
     """
 
     def __init__(self, reason: str, **detail: Any) -> None:

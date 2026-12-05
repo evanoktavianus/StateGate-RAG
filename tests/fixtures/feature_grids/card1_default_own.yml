@@ -1,0 +1,20 @@
+# Card 1 with `default_access: own` written. A test fixture for the request grid, with a workspace that gives people roles; the workflow in workflows/ is unchanged.
+# Card 1. Policy analysis, simple: unit staff see the analysis only after it is finalized. A single document.
+name: Policy analysis, simple
+initial: working_document
+default_access: own                 # a person no rule covers who has standing (a role, invited, the author or a current slot holder) reads the latest version
+
+states:
+  working_document:
+    guidance: "Working draft, not finalized; do not present it as the unit's analysis."
+    access:
+      - { who: author, serve: latest, find: latest }
+    on:
+      upload: { to: working_document, by: author }
+      mark_finalized: { to: finalized, by: author }              # 1 the analyst marks the analysis finalized
+      comment: { to: working_document, by: anyone, assign: { helper: { from: { group: helpers }, min: 1, max: 1 } } }   # anyone with standing; names a helper, who gets standing
+
+  finalized:
+    access:
+      - { who: [author, unit], serve: { from: finalized }, find: { from: finalized } }
+    on: {}

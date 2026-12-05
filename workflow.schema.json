@@ -18,7 +18,8 @@
       "enum": [
         "own",
         "deny"
-      ]
+      ],
+      "default": "deny"
     },
     "states": {
       "type": "object",
@@ -79,11 +80,9 @@
               "values": {
                 "type": "array",
                 "items": {
-                  "type": [
-                    "string",
-                    "integer"
-                  ]
-                }
+                  "type": "string"
+                },
+                "minItems": 1
               }
             },
             "additionalProperties": false
@@ -200,6 +199,42 @@
         },
         "event": {
           "description": "fired only by this outside event, never by a person"
+        },
+        "when": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 1
+              }
+            ]
+          }
+        },
+        "unless": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 1
+              }
+            ]
+          }
         }
       },
       "additionalProperties": false,
@@ -287,7 +322,8 @@
       },
       "additionalProperties": false,
       "required": [
-        "who"
+        "who",
+        "serve"
       ]
     }
   }

@@ -26,6 +26,11 @@ def _store_of_a_grid_run(monkeypatch, argv, database_url):
         def disagreements(self):
             return []
 
+        def digest_check_disagreements(self):  # main also reports the signatures over the version before the newest
+            return []
+
+        digest_checks, records = [], []
+
     monkeypatch.setattr(run_mod, "Run", Fake)
     monkeypatch.delenv("DATABASE_URL", raising=False)
     if database_url:
@@ -83,3 +88,56 @@ def test_a_static_policy_is_scored_like_a_request_of_the_grid():
     assert B.score([], [["d", 2]]) == (True, False, False)  # allowed, the oracle denies
     assert B.score([["d", 1]], []) == (False, True, False)  # denied, the oracle allows
     assert B.score([["d", 1]], [["d", 2]]) == (True, True, True)  # the newest version where the oracle serves an earlier one
+
+
+def test_a_policy_that_serves_one_version_answers_requests_that_name_a_version_only_for_that_version():
+    from evalkit import static_baseline as B
+
+    assert B.serve_version([["d", 3]], 2, "get") == [["d", 2]]                    # the newest is 3: version 2 exists and is served
+    assert B.serve_version([["d", 3]], 2, "tool_search") == [["d", 2]]
+    assert B.serve_version([["d", 1]], 2, "list") == []                           # a document with fewer than k versions
+    assert B.serve_version([["d", 2]], 2, "get_version") == [["d", 2]]            # the request names the served version
+    assert B.serve_version([["d", 3]], 2, "get_version") == []                    # it names another version: nothing
+    assert B.serve_version([["d", 1]], 2, "tool_get_version") == []
+    assert B.serve_version([], 2, "get_version") == []
+    assert B.returned(2, [["d", 3]], "get_version") == [] and B.returned(True, [["d", 3]], "get_version") == [["d", 3]] and B.returned(False, [["d", 3]], "get_version") == []
+
+
+def test_the_best_state_blind_outcome_is_the_best_of_all_and_version_k_can_be_strictly_best():
+    from evalkit import static_baseline as B
+
+    # one class, four requests; the document has versions 1 to 3, the unrestricted run returns the newest (3); the oracle serves version 2 in every request
+    own = [{"channel": c, "want": [["d", 2]], "class": "c"} for c in ("get", "list", "keyword", "get_version")]
+    off = [{"channel": c, "got": [["d", 3]]} for c in ("get", "list", "keyword", "get_version")]
+    off[3]["got"] = [["d", 2]]                                  # the request names version 2, the unrestricted run returns it
+    idx = [0, 1, 2, 3]
+    best, fails = B.best_outcome(own, off, idx, [1, 2, 3])
+    assert best == 2 and fails == 0                           # version 2: strictly better than the newest (3 failures) and refusal (4 failures)
+    # a request that names version 3 is answered by a policy that serves only version 2 with nothing
+    own2 = [{"channel": "get_version", "want": [["d", 3]], "class": "c"}]
+    off2 = [{"channel": "get_version", "got": [["d", 3]]}]
+    assert B.best_outcome(own2, off2, [0], [1, 2, 3])[0] is True and B.best_outcome(own2, off2, [0], [1, 2, 3])[1] == 0
+
+
+def test_the_state_blind_baseline_recounted_independently_is_8058_of_85066():
+    from evalkit import static_baseline as B
+
+    total = sum(sum(B.recount(w).values()) for w in B.WORKFLOWS)
+    assert total == 8058
+    assert sum(sum(B.recount(w, "newest_only_k_le_v").values()) for w in B.WORKFLOWS) >= 8058   # a weaker rule for the baseline cannot do better
+
+
+
+def test_the_state_blind_lattice_has_8058_at_the_class_and_8036_at_the_finest_grain_over_85066_reads():
+    from evalkit import static_baseline as B
+
+    total = {g: 0 for g in B.GROUPINGS}
+    reads = 0
+    for w in B.WORKFLOWS:
+        lat = B.lattice(w)
+        reads += lat["reads"]
+        for g in B.GROUPINGS:
+            total[g] += lat[g]["either"]
+    assert reads == 85066
+    assert total["class"] == 8058 and total["person x document x channel x named version"] == 8036
+    assert list(total.values()) == sorted(total.values(), reverse=True)           # a finer grouping never fails more requests

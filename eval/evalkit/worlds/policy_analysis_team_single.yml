@@ -1,3 +1,23 @@
 workflow: policy_analysis_team_single
 scenario: scenarios/policy_analysis_team_single.yml
-document: { id: d, owner: chair, creator: lead, assign: { chair: [chair], team: [m1] }, attrs: { group: [g1, g2] } }
+document: { id: d, owner: chair, creator: lead, assign: { chair: [chair], team: [m1] }, attrs: { group: [g1, g2, none] } }
+
+coverage:
+  people: { au: { org: O1, unit: U1 } }
+  variants:
+    author_apart:                                            # the author of the document is not the chair; and creations the original refuses or accepts
+      owner: au
+      in_blind_sample: false
+      checks:
+        - { create: two_chairs,            by: lead, assign: { chair: [chair, m1] } }
+        - { create: chair_of_other_unit,   by: lead, assign: { chair: [z_same_org_other_unit] } }
+        - { create: member_of_other_unit,  by: lead, assign: { team: [z_same_org_other_unit] } }
+        - { create: no_team,               by: lead, assign: { team: [] } }                       # accepted: the team may be empty
+  moves:
+    - { name: member_leaves,         person: m1,                          unit: ZU }
+    - { name: chair_leaves,          person: chair,                       unit: ZU }
+    - { name: leader_leaves,         person: lead,                        unit: ZU }
+    - { name: leader_arrives,        person: z_pos_leadership_other_unit, unit: U1 }
+    - { name: promoted,              person: staff,                       positions: [group_head], groups: [g1] }
+    - { name: group_head_demoted,    person: gh,                          positions: [] }
+    - { name: group_head_regrouped,  person: gh,                          groups: [g2] }

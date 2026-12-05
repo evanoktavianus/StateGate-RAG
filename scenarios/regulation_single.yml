@@ -52,7 +52,7 @@ steps:
       docs: { T: A-text }
       table: { t1: T, t2: T, lead: T, staff: T, inv: T, emp: T, cit: T, ag: T }
       versions: { T: 2 }
-      guidance: { T: "This regulation has been amended; the rest is unchanged. Present both." }
+      guidance: { T: "This regulation has been amended. The text shown is the text as enacted; the amendment is its own document. Say that it has been amended; do not present the text as the current rule." }
   - event: { doc: A-text, action: amend, event: amendment_in_force }        # amended twice: it stays amended
   - expect_state: { doc: A-text, state: amended }
 

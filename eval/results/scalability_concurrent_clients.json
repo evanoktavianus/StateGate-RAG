@@ -1,0 +1,1196 @@
+{
+  "study": "scalability: concurrent clients and approval pairs",
+  "setup": {
+    "part": "concurrent clients",
+    "worker_threads": 40,
+    "window_seconds": 180.0,
+    "documents": 1280,
+    "machine_cores": 8,
+    "machine_cpu": "AMD EPYC-Milan Processor",
+    "machine_memory_gib": 30.6
+  },
+  "runs": [
+    {
+      "clients": 1,
+      "database_connections": 1
+    },
+    {
+      "clients": 3,
+      "database_connections": 1
+    },
+    {
+      "clients": 10,
+      "database_connections": 1
+    },
+    {
+      "clients": 30,
+      "database_connections": 1
+    },
+    {
+      "clients": 100,
+      "database_connections": 1
+    },
+    {
+      "clients": 1,
+      "database_connections": 41
+    },
+    {
+      "clients": 3,
+      "database_connections": 41
+    },
+    {
+      "clients": 10,
+      "database_connections": 41
+    },
+    {
+      "clients": 30,
+      "database_connections": 41
+    },
+    {
+      "clients": 100,
+      "database_connections": 41
+    }
+  ],
+  "results": {
+    "1 clients, one database connection": {
+      "all calls timed, direct and through the agent tools": {
+        "calls per second": {
+          "unit": "1/s",
+          "value": 54.99
+        },
+        "wait": {
+          "unit": "ms",
+          "n_calls": 9899,
+          "median": 1.942,
+          "p95": 82.584
+        },
+        "wait for the database connection": {
+          "unit": "ms",
+          "n_calls": 9899,
+          "median": 0.008,
+          "mean": 0.023
+        },
+        "wait for a worker thread": {
+          "unit": "ms",
+          "n_calls": 9899,
+          "median": 0.233,
+          "mean": 0.236
+        },
+        "ranking": {
+          "unit": "ms",
+          "n_calls": 9899,
+          "median": 0.0,
+          "mean": 14.155
+        },
+        "access check": {
+          "unit": "ms",
+          "n_calls": 9899,
+          "median": 0.0,
+          "mean": 1.678
+        },
+        "failures": {
+          "unit": "count",
+          "value": 0
+        },
+        "answers outside the visible set": {
+          "unit": "count",
+          "value": 0
+        },
+        "server cores used": {
+          "unit": "cores",
+          "value": 0.354
+        },
+        "client cores used": {
+          "unit": "cores",
+          "value": 0.027
+        }
+      },
+      "hybrid": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 707,
+          "median": 87.814
+        }
+      },
+      "keyword": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 708,
+          "median": 46.973
+        }
+      },
+      "list": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 707,
+          "median": 7.679
+        }
+      },
+      "open": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 707,
+          "median": 1.892
+        }
+      },
+      "open_refused": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 707,
+          "median": 0.947
+        }
+      },
+      "open_version": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 707,
+          "median": 1.656
+        }
+      },
+      "open_version_refused": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 707,
+          "median": 0.887
+        }
+      },
+      "vector": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 707,
+          "median": 38.098
+        }
+      }
+    },
+    "3 clients, one database connection": {
+      "all calls timed, direct and through the agent tools": {
+        "calls per second": {
+          "unit": "1/s",
+          "value": 56.1
+        },
+        "wait": {
+          "unit": "ms",
+          "n_calls": 10099,
+          "median": 12.916,
+          "p95": 241.876
+        },
+        "wait for the database connection": {
+          "unit": "ms",
+          "n_calls": 10099,
+          "median": 9.344,
+          "mean": 31.8
+        },
+        "wait for a worker thread": {
+          "unit": "ms",
+          "n_calls": 10099,
+          "median": 0.272,
+          "mean": 0.438
+        },
+        "ranking": {
+          "unit": "ms",
+          "n_calls": 10099,
+          "median": 0.0,
+          "mean": 16.761
+        },
+        "access check": {
+          "unit": "ms",
+          "n_calls": 10099,
+          "median": 0.0,
+          "mean": 1.612
+        },
+        "failures": {
+          "unit": "count",
+          "value": 0
+        },
+        "answers outside the visible set": {
+          "unit": "count",
+          "value": 0
+        },
+        "server cores used": {
+          "unit": "cores",
+          "value": 0.418
+        },
+        "client cores used": {
+          "unit": "cores",
+          "value": 0.029
+        }
+      },
+      "hybrid": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 722,
+          "median": 257.095
+        }
+      },
+      "keyword": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 722,
+          "median": 150.16
+        }
+      },
+      "list": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 721,
+          "median": 8.02
+        }
+      },
+      "open": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 721,
+          "median": 16.493
+        }
+      },
+      "open_refused": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 721,
+          "median": 1.216
+        }
+      },
+      "open_version": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 721,
+          "median": 16.029
+        }
+      },
+      "open_version_refused": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 721,
+          "median": 1.176
+        }
+      },
+      "vector": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 724,
+          "median": 91.51
+        }
+      }
+    },
+    "10 clients, one database connection": {
+      "all calls timed, direct and through the agent tools": {
+        "calls per second": {
+          "unit": "1/s",
+          "value": 53.6
+        },
+        "wait": {
+          "unit": "ms",
+          "n_calls": 9649,
+          "median": 61.384,
+          "p95": 871.696
+        },
+        "wait for the database connection": {
+          "unit": "ms",
+          "n_calls": 9649,
+          "median": 57.87,
+          "mean": 163.663
+        },
+        "wait for a worker thread": {
+          "unit": "ms",
+          "n_calls": 9649,
+          "median": 0.293,
+          "mean": 0.487
+        },
+        "ranking": {
+          "unit": "ms",
+          "n_calls": 9649,
+          "median": 0.0,
+          "mean": 17.545
+        },
+        "access check": {
+          "unit": "ms",
+          "n_calls": 9649,
+          "median": 0.0,
+          "mean": 1.632
+        },
+        "failures": {
+          "unit": "count",
+          "value": 0
+        },
+        "answers outside the visible set": {
+          "unit": "count",
+          "value": 0
+        },
+        "server cores used": {
+          "unit": "cores",
+          "value": 0.436
+        },
+        "client cores used": {
+          "unit": "cores",
+          "value": 0.03
+        }
+      },
+      "hybrid": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 694,
+          "median": 908.893
+        }
+      },
+      "keyword": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 687,
+          "median": 543.385
+        }
+      },
+      "list": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 689,
+          "median": 8.04
+        }
+      },
+      "open": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 689,
+          "median": 72.911
+        }
+      },
+      "open_refused": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 689,
+          "median": 1.353
+        }
+      },
+      "open_version": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 689,
+          "median": 71.203
+        }
+      },
+      "open_version_refused": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 688,
+          "median": 1.412
+        }
+      },
+      "vector": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 696,
+          "median": 296.776
+        }
+      }
+    },
+    "30 clients, one database connection": {
+      "all calls timed, direct and through the agent tools": {
+        "calls per second": {
+          "unit": "1/s",
+          "value": 52.6
+        },
+        "wait": {
+          "unit": "ms",
+          "n_calls": 9469,
+          "median": 193.591,
+          "p95": 2768.813
+        },
+        "wait for the database connection": {
+          "unit": "ms",
+          "n_calls": 9469,
+          "median": 188.977,
+          "mean": 544.266
+        },
+        "wait for a worker thread": {
+          "unit": "ms",
+          "n_calls": 9469,
+          "median": 0.302,
+          "mean": 0.632
+        },
+        "ranking": {
+          "unit": "ms",
+          "n_calls": 9469,
+          "median": 0.0,
+          "mean": 17.731
+        },
+        "access check": {
+          "unit": "ms",
+          "n_calls": 9469,
+          "median": 0.0,
+          "mean": 1.658
+        },
+        "failures": {
+          "unit": "count",
+          "value": 0
+        },
+        "answers outside the visible set": {
+          "unit": "count",
+          "value": 0
+        },
+        "server cores used": {
+          "unit": "cores",
+          "value": 0.44
+        },
+        "client cores used": {
+          "unit": "cores",
+          "value": 0.031
+        }
+      },
+      "hybrid": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 690,
+          "median": 2859.001
+        }
+      },
+      "keyword": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 662,
+          "median": 1683.035
+        }
+      },
+      "list": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 679,
+          "median": 8.18
+        }
+      },
+      "open": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 679,
+          "median": 228.611
+        }
+      },
+      "open_refused": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 678,
+          "median": 1.368
+        }
+      },
+      "open_version": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 678,
+          "median": 219.558
+        }
+      },
+      "open_version_refused": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 677,
+          "median": 1.406
+        }
+      },
+      "vector": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 690,
+          "median": 939.394
+        }
+      }
+    },
+    "100 clients, one database connection": {
+      "all calls timed, direct and through the agent tools": {
+        "calls per second": {
+          "unit": "1/s",
+          "value": 50.01
+        },
+        "wait": {
+          "unit": "ms",
+          "n_calls": 9003,
+          "median": 1302.638,
+          "p95": 5621.967
+        },
+        "wait for the database connection": {
+          "unit": "ms",
+          "n_calls": 9003,
+          "median": 261.987,
+          "mean": 766.03
+        },
+        "wait for a worker thread": {
+          "unit": "ms",
+          "n_calls": 9003,
+          "median": 887.279,
+          "mean": 1173.79
+        },
+        "ranking": {
+          "unit": "ms",
+          "n_calls": 9003,
+          "median": 0.0,
+          "mean": 18.438
+        },
+        "access check": {
+          "unit": "ms",
+          "n_calls": 9003,
+          "median": 0.0,
+          "mean": 1.651
+        },
+        "failures": {
+          "unit": "count",
+          "value": 0
+        },
+        "answers outside the visible set": {
+          "unit": "count",
+          "value": 0
+        },
+        "server cores used": {
+          "unit": "cores",
+          "value": 0.446
+        },
+        "client cores used": {
+          "unit": "cores",
+          "value": 0.033
+        }
+      },
+      "hybrid": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 692,
+          "median": 5836.991
+        }
+      },
+      "keyword": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 618,
+          "median": 4026.29
+        }
+      },
+      "list": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 656,
+          "median": 1341.69
+        }
+      },
+      "open": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 646,
+          "median": 1242.888
+        }
+      },
+      "open_refused": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 643,
+          "median": 547.482
+        }
+      },
+      "open_version": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 639,
+          "median": 997.023
+        }
+      },
+      "open_version_refused": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 634,
+          "median": 492.134
+        }
+      },
+      "vector": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 709,
+          "median": 3191.992
+        }
+      }
+    },
+    "1 clients, 41 connections": {
+      "all calls timed, direct and through the agent tools": {
+        "calls per second": {
+          "unit": "1/s",
+          "value": 48.78
+        },
+        "wait": {
+          "unit": "ms",
+          "n_calls": 8781,
+          "median": 2.111,
+          "p95": 92.469
+        },
+        "wait for the database connection": {
+          "unit": "ms",
+          "n_calls": 8781,
+          "median": 0.024,
+          "mean": 0.06
+        },
+        "wait for a worker thread": {
+          "unit": "ms",
+          "n_calls": 8781,
+          "median": 0.196,
+          "mean": 0.205
+        },
+        "ranking": {
+          "unit": "ms",
+          "n_calls": 8781,
+          "median": 0.0,
+          "mean": 16.647
+        },
+        "access check": {
+          "unit": "ms",
+          "n_calls": 8781,
+          "median": 0.0,
+          "mean": 1.555
+        },
+        "failures": {
+          "unit": "count",
+          "value": 0
+        },
+        "answers outside the visible set": {
+          "unit": "count",
+          "value": 0
+        },
+        "server cores used": {
+          "unit": "cores",
+          "value": 0.312
+        },
+        "client cores used": {
+          "unit": "cores",
+          "value": 0.022
+        }
+      },
+      "hybrid": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 628,
+          "median": 98.185
+        }
+      },
+      "keyword": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 628,
+          "median": 55.383
+        }
+      },
+      "list": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 627,
+          "median": 7.201
+        }
+      },
+      "open": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 627,
+          "median": 2.058
+        }
+      },
+      "open_refused": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 627,
+          "median": 0.834
+        }
+      },
+      "open_version": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 627,
+          "median": 1.829
+        }
+      },
+      "open_version_refused": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 627,
+          "median": 0.782
+        }
+      },
+      "vector": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 628,
+          "median": 39.893
+        }
+      }
+    },
+    "3 clients, 41 connections": {
+      "all calls timed, direct and through the agent tools": {
+        "calls per second": {
+          "unit": "1/s",
+          "value": 92.02
+        },
+        "wait": {
+          "unit": "ms",
+          "n_calls": 16564,
+          "median": 7.189,
+          "p95": 146.117
+        },
+        "wait for the database connection": {
+          "unit": "ms",
+          "n_calls": 16564,
+          "median": 0.029,
+          "mean": 0.095
+        },
+        "wait for a worker thread": {
+          "unit": "ms",
+          "n_calls": 16564,
+          "median": 0.374,
+          "mean": 0.713
+        },
+        "ranking": {
+          "unit": "ms",
+          "n_calls": 16564,
+          "median": 0.0,
+          "mean": 25.602
+        },
+        "access check": {
+          "unit": "ms",
+          "n_calls": 16564,
+          "median": 0.0,
+          "mean": 1.748
+        },
+        "failures": {
+          "unit": "count",
+          "value": 0
+        },
+        "answers outside the visible set": {
+          "unit": "count",
+          "value": 0
+        },
+        "server cores used": {
+          "unit": "cores",
+          "value": 0.83
+        },
+        "client cores used": {
+          "unit": "cores",
+          "value": 0.054
+        }
+      },
+      "hybrid": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 1184,
+          "median": 156.105
+        }
+      },
+      "keyword": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 1183,
+          "median": 89.291
+        }
+      },
+      "list": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 1183,
+          "median": 9.765
+        }
+      },
+      "open": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 1183,
+          "median": 4.899
+        }
+      },
+      "open_refused": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 1183,
+          "median": 2.002
+        }
+      },
+      "open_version": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 1183,
+          "median": 4.219
+        }
+      },
+      "open_version_refused": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 1183,
+          "median": 1.926
+        }
+      },
+      "vector": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 1184,
+          "median": 58.538
+        }
+      }
+    },
+    "10 clients, 41 connections": {
+      "all calls timed, direct and through the agent tools": {
+        "calls per second": {
+          "unit": "1/s",
+          "value": 92.74
+        },
+        "wait": {
+          "unit": "ms",
+          "n_calls": 16694,
+          "median": 34.645,
+          "p95": 484.447
+        },
+        "wait for the database connection": {
+          "unit": "ms",
+          "n_calls": 16694,
+          "median": 0.037,
+          "mean": 0.149
+        },
+        "wait for a worker thread": {
+          "unit": "ms",
+          "n_calls": 16694,
+          "median": 5.597,
+          "mean": 6.898
+        },
+        "ranking": {
+          "unit": "ms",
+          "n_calls": 16694,
+          "median": 0.0,
+          "mean": 78.659
+        },
+        "access check": {
+          "unit": "ms",
+          "n_calls": 16694,
+          "median": 0.0,
+          "mean": 1.858
+        },
+        "failures": {
+          "unit": "count",
+          "value": 0
+        },
+        "answers outside the visible set": {
+          "unit": "count",
+          "value": 0
+        },
+        "server cores used": {
+          "unit": "cores",
+          "value": 1.143
+        },
+        "client cores used": {
+          "unit": "cores",
+          "value": 0.067
+        }
+      },
+      "hybrid": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 1198,
+          "median": 502.394
+        }
+      },
+      "keyword": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 1190,
+          "median": 291.13
+        }
+      },
+      "list": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 1193,
+          "median": 24.502
+        }
+      },
+      "open": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 1193,
+          "median": 38.675
+        }
+      },
+      "open_refused": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 1192,
+          "median": 13.167
+        }
+      },
+      "open_version": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 1192,
+          "median": 38.605
+        }
+      },
+      "open_version_refused": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 1192,
+          "median": 13.201
+        }
+      },
+      "vector": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 1198,
+          "median": 137.452
+        }
+      }
+    },
+    "30 clients, 41 connections": {
+      "all calls timed, direct and through the agent tools": {
+        "calls per second": {
+          "unit": "1/s",
+          "value": 93.19
+        },
+        "wait": {
+          "unit": "ms",
+          "n_calls": 16775,
+          "median": 153.693,
+          "p95": 1233.337
+        },
+        "wait for the database connection": {
+          "unit": "ms",
+          "n_calls": 16775,
+          "median": 0.038,
+          "mean": 0.111
+        },
+        "wait for a worker thread": {
+          "unit": "ms",
+          "n_calls": 16775,
+          "median": 41.29,
+          "mean": 42.906
+        },
+        "ranking": {
+          "unit": "ms",
+          "n_calls": 16775,
+          "median": 0.0,
+          "mean": 192.787
+        },
+        "access check": {
+          "unit": "ms",
+          "n_calls": 16775,
+          "median": 0.0,
+          "mean": 2.058
+        },
+        "failures": {
+          "unit": "count",
+          "value": 0
+        },
+        "answers outside the visible set": {
+          "unit": "count",
+          "value": 0
+        },
+        "server cores used": {
+          "unit": "cores",
+          "value": 1.146
+        },
+        "client cores used": {
+          "unit": "cores",
+          "value": 0.071
+        }
+      },
+      "hybrid": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 1204,
+          "median": 1319.218
+        }
+      },
+      "keyword": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 1189,
+          "median": 790.802
+        }
+      },
+      "list": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 1203,
+          "median": 119.456
+        }
+      },
+      "open": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 1202,
+          "median": 167.165
+        }
+      },
+      "open_refused": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 1200,
+          "median": 86.773
+        }
+      },
+      "open_version": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 1200,
+          "median": 169.723
+        }
+      },
+      "open_version_refused": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 1198,
+          "median": 84.38
+        }
+      },
+      "vector": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 1208,
+          "median": 369.386
+        }
+      }
+    },
+    "100 clients, 41 connections": {
+      "all calls timed, direct and through the agent tools": {
+        "calls per second": {
+          "unit": "1/s",
+          "value": 93.67
+        },
+        "wait": {
+          "unit": "ms",
+          "n_calls": 16862,
+          "median": 799.913,
+          "p95": 2707.129
+        },
+        "wait for the database connection": {
+          "unit": "ms",
+          "n_calls": 16862,
+          "median": 0.036,
+          "mean": 0.114
+        },
+        "wait for a worker thread": {
+          "unit": "ms",
+          "n_calls": 16862,
+          "median": 559.311,
+          "mean": 669.224
+        },
+        "ranking": {
+          "unit": "ms",
+          "n_calls": 16862,
+          "median": 0.0,
+          "mean": 250.421
+        },
+        "access check": {
+          "unit": "ms",
+          "n_calls": 16862,
+          "median": 0.0,
+          "mean": 2.017
+        },
+        "failures": {
+          "unit": "count",
+          "value": 0
+        },
+        "answers outside the visible set": {
+          "unit": "count",
+          "value": 0
+        },
+        "server cores used": {
+          "unit": "cores",
+          "value": 1.153
+        },
+        "client cores used": {
+          "unit": "cores",
+          "value": 0.069
+        }
+      },
+      "hybrid": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 1252,
+          "median": 2766.597
+        }
+      },
+      "keyword": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 1165,
+          "median": 1753.466
+        }
+      },
+      "list": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 1235,
+          "median": 895.18
+        }
+      },
+      "open": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 1231,
+          "median": 809.186
+        }
+      },
+      "open_refused": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 1216,
+          "median": 542.563
+        }
+      },
+      "open_version": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 1203,
+          "median": 684.618
+        }
+      },
+      "open_version_refused": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 1199,
+          "median": 484.854
+        }
+      },
+      "vector": {
+        "wait": {
+          "unit": "ms",
+          "n_calls": 1256,
+          "median": 1462.564
+        }
+      }
+    },
+    "approval pairs, stock engine": {
+      "pairs run": {
+        "unit": "count",
+        "value": 74,
+        "of": 100
+      },
+      "documents": {
+        "unit": "count",
+        "value": 50
+      },
+      "failures": {
+        "unit": "count",
+        "value": 0
+      },
+      "documents with a lost update": {
+        "unit": "count",
+        "value": 0,
+        "of": 50
+      }
+    },
+    "approval pairs, planted lost approval": {
+      "pairs run": {
+        "unit": "count",
+        "value": 74,
+        "of": 100
+      },
+      "documents": {
+        "unit": "count",
+        "value": 50
+      },
+      "failures": {
+        "unit": "count",
+        "value": 472
+      },
+      "documents with a lost update": {
+        "unit": "count",
+        "value": 50,
+        "of": 50
+      }
+    }
+  }
+}

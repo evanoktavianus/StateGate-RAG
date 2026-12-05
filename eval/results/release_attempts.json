@@ -1,0 +1,6192 @@
+{
+  "study": "release attempts",
+  "setup": {
+    "workflows": 8
+  },
+  "configurations": [
+    {
+      "store": "memory",
+      "store_as_named": "in-memory world",
+      "kinds_on_it": "approved_after_expiry;approved_twice;blocking_before_approval_commit;blocking_before_release_commit;blocking_state;comments_meanwhile;dry_run;event_at_person_action;grants_that_cover;identical_pending;incompatible;missing_digest;no_right;only_access;only_attributes;only_create;only_default_access;only_guidance;only_initial;only_transitions;release_text_in_force;releaser_lost_right;releaser_lost_right_before_commit;replaced;right_lost_before_commit;rights_refusals;rollback;self_approval;ttl_after;ttl_before;wrong_digest",
+      "rows": 246,
+      "kinds_not_made_in": "only_initial@card1_policy_analysis_simple;only_transitions@card1_policy_analysis_simple"
+    },
+    {
+      "store": "memory",
+      "store_as_named": "in-memory repository",
+      "kinds_on_it": "first_release;missing_at_approval;missing_at_release;reload;writes_while_diverged",
+      "rows": 40,
+      "kinds_not_made_in": null
+    },
+    {
+      "store": "postgres",
+      "store_as_named": "postgresql",
+      "kinds_on_it": "approved_after_expiry;approved_twice;blocking_before_approval_commit;blocking_before_release_commit;blocking_state;comments_meanwhile;dry_run;event_at_person_action;first_release;grants_that_cover;identical_pending;incompatible;missing_at_approval;missing_at_release;missing_digest;no_right;only_access;only_attributes;only_create;only_default_access;only_guidance;only_initial;only_transitions;release_text_in_force;releaser_lost_right;releaser_lost_right_before_commit;reload;replaced;right_lost_before_commit;rights_refusals;rollback;self_approval;ttl_after;ttl_before;writes_while_diverged;wrong_digest",
+      "rows": 286,
+      "kinds_not_made_in": "only_initial@card1_policy_analysis_simple;only_transitions@card1_policy_analysis_simple"
+    },
+    {
+      "store": "pool4",
+      "store_as_named": "postgresql (pool 4)",
+      "kinds_on_it": "approved_after_expiry;approved_twice;blocking_before_approval_commit;blocking_before_release_commit;blocking_state;comments_meanwhile;dry_run;event_at_person_action;first_release;grants_that_cover;identical_pending;incompatible;missing_at_approval;missing_at_release;missing_digest;no_right;only_access;only_attributes;only_create;only_default_access;only_guidance;only_initial;only_transitions;release_text_in_force;releaser_lost_right;releaser_lost_right_before_commit;reload;replaced;right_lost_before_commit;rights_refusals;rollback;self_approval;ttl_after;ttl_before;writes_while_diverged;wrong_digest",
+      "rows": 286,
+      "kinds_not_made_in": "only_initial@card1_policy_analysis_simple;only_transitions@card1_policy_analysis_simple"
+    }
+  ],
+  "results": {
+    "card1_policy_analysis_simple/memory": {
+      "approved_after_expiry": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "approved_twice": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "blocking_before_approval_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 4
+        }
+      },
+      "blocking_before_release_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 2
+        }
+      },
+      "blocking_state": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 4
+        }
+      },
+      "comments_meanwhile": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "dry_run": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "event_at_person_action": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 12
+        }
+      },
+      "first_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16
+        }
+      },
+      "grants_that_cover": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "identical_pending": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "incompatible": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "missing_at_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16
+        }
+      },
+      "missing_at_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "missing_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16
+        }
+      },
+      "no_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16
+        }
+      },
+      "only_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "only_attributes": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "only_create": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "only_default_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "only_guidance": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "release_text_in_force": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "releaser_lost_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "releaser_lost_right_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16
+        }
+      },
+      "reload": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 32
+        }
+      },
+      "replaced": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 32
+        }
+      },
+      "right_lost_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16
+        }
+      },
+      "rights_refusals": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "rollback": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 32
+        }
+      },
+      "self_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16
+        }
+      },
+      "ttl_after": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16
+        }
+      },
+      "ttl_before": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16
+        }
+      },
+      "writes_while_diverged": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "wrong_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16
+        }
+      }
+    },
+    "card1_policy_analysis_simple/pool4": {
+      "approved_after_expiry": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "approved_twice": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "blocking_before_approval_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 4
+        }
+      },
+      "blocking_before_release_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 2
+        }
+      },
+      "blocking_state": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 4
+        }
+      },
+      "comments_meanwhile": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "dry_run": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "event_at_person_action": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 12
+        }
+      },
+      "first_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16
+        }
+      },
+      "grants_that_cover": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "identical_pending": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "incompatible": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "missing_at_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16
+        }
+      },
+      "missing_at_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "missing_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16
+        }
+      },
+      "no_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16
+        }
+      },
+      "only_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "only_attributes": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "only_create": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "only_default_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "only_guidance": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "release_text_in_force": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "releaser_lost_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "releaser_lost_right_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16
+        }
+      },
+      "reload": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 32
+        }
+      },
+      "replaced": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 32
+        }
+      },
+      "right_lost_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16
+        }
+      },
+      "rights_refusals": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "rollback": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 32
+        }
+      },
+      "self_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16
+        }
+      },
+      "ttl_after": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16
+        }
+      },
+      "ttl_before": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16
+        }
+      },
+      "writes_while_diverged": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "wrong_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16
+        }
+      }
+    },
+    "card1_policy_analysis_simple/postgres": {
+      "approved_after_expiry": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "approved_twice": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "blocking_before_approval_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 4
+        }
+      },
+      "blocking_before_release_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 2
+        }
+      },
+      "blocking_state": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 4
+        }
+      },
+      "comments_meanwhile": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "dry_run": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "event_at_person_action": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 12
+        }
+      },
+      "first_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16
+        }
+      },
+      "grants_that_cover": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "identical_pending": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "incompatible": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "missing_at_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16
+        }
+      },
+      "missing_at_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "missing_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16
+        }
+      },
+      "no_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16
+        }
+      },
+      "only_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "only_attributes": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "only_create": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "only_default_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "only_guidance": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "release_text_in_force": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "releaser_lost_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "releaser_lost_right_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16
+        }
+      },
+      "reload": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 32
+        }
+      },
+      "replaced": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 32
+        }
+      },
+      "right_lost_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16
+        }
+      },
+      "rights_refusals": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 24
+        }
+      },
+      "rollback": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 32
+        }
+      },
+      "self_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16
+        }
+      },
+      "ttl_after": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16
+        }
+      },
+      "ttl_before": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16
+        }
+      },
+      "writes_while_diverged": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "wrong_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 16
+        }
+      }
+    },
+    "card2_policy_analysis_individual/memory": {
+      "approved_after_expiry": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "approved_twice": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "blocking_before_approval_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 38
+        }
+      },
+      "blocking_before_release_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 19
+        }
+      },
+      "blocking_state": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 38
+        }
+      },
+      "comments_meanwhile": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "dry_run": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "event_at_person_action": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 110
+        }
+      },
+      "first_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "grants_that_cover": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "identical_pending": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "incompatible": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 39
+        }
+      },
+      "missing_at_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "missing_at_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 50
+        }
+      },
+      "missing_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "no_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "only_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_attributes": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_create": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_default_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_guidance": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_initial": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_transitions": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "release_text_in_force": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 50
+        }
+      },
+      "releaser_lost_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "releaser_lost_right_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "reload": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 200
+        }
+      },
+      "replaced": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 200
+        }
+      },
+      "right_lost_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "rights_refusals": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "rollback": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 200
+        }
+      },
+      "self_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "ttl_after": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "ttl_before": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "writes_while_diverged": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 732
+        }
+      },
+      "wrong_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      }
+    },
+    "card2_policy_analysis_individual/pool4": {
+      "approved_after_expiry": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "approved_twice": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "blocking_before_approval_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 38
+        }
+      },
+      "blocking_before_release_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 19
+        }
+      },
+      "blocking_state": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 38
+        }
+      },
+      "comments_meanwhile": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "dry_run": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "event_at_person_action": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 110
+        }
+      },
+      "first_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "grants_that_cover": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "identical_pending": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "incompatible": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 39
+        }
+      },
+      "missing_at_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "missing_at_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 50
+        }
+      },
+      "missing_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "no_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "only_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_attributes": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_create": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_default_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_guidance": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_initial": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_transitions": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "release_text_in_force": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 50
+        }
+      },
+      "releaser_lost_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "releaser_lost_right_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "reload": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 200
+        }
+      },
+      "replaced": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 200
+        }
+      },
+      "right_lost_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "rights_refusals": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "rollback": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 200
+        }
+      },
+      "self_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "ttl_after": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "ttl_before": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "writes_while_diverged": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 732
+        }
+      },
+      "wrong_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      }
+    },
+    "card2_policy_analysis_individual/postgres": {
+      "approved_after_expiry": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "approved_twice": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "blocking_before_approval_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 38
+        }
+      },
+      "blocking_before_release_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 19
+        }
+      },
+      "blocking_state": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 38
+        }
+      },
+      "comments_meanwhile": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "dry_run": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "event_at_person_action": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 110
+        }
+      },
+      "first_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "grants_that_cover": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "identical_pending": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "incompatible": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 39
+        }
+      },
+      "missing_at_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "missing_at_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 50
+        }
+      },
+      "missing_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "no_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "only_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_attributes": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_create": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_default_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_guidance": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_initial": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_transitions": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "release_text_in_force": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 50
+        }
+      },
+      "releaser_lost_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "releaser_lost_right_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "reload": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 200
+        }
+      },
+      "replaced": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 200
+        }
+      },
+      "right_lost_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "rights_refusals": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "rollback": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 200
+        }
+      },
+      "self_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "ttl_after": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "ttl_before": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "writes_while_diverged": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 732
+        }
+      },
+      "wrong_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      }
+    },
+    "card5_policy_analysis_sensitive/memory": {
+      "approved_after_expiry": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "approved_twice": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "blocking_before_approval_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 38
+        }
+      },
+      "blocking_before_release_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 19
+        }
+      },
+      "blocking_state": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 38
+        }
+      },
+      "comments_meanwhile": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "dry_run": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "event_at_person_action": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 116
+        }
+      },
+      "first_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 112
+        }
+      },
+      "grants_that_cover": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "identical_pending": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "incompatible": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 39
+        }
+      },
+      "missing_at_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 112
+        }
+      },
+      "missing_at_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 56
+        }
+      },
+      "missing_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 112
+        }
+      },
+      "no_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 112
+        }
+      },
+      "only_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "only_attributes": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "only_create": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "only_default_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "only_guidance": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "only_initial": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "only_transitions": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "release_text_in_force": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 56
+        }
+      },
+      "releaser_lost_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "releaser_lost_right_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 112
+        }
+      },
+      "reload": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 224
+        }
+      },
+      "replaced": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 224
+        }
+      },
+      "right_lost_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 112
+        }
+      },
+      "rights_refusals": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "rollback": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 224
+        }
+      },
+      "self_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 112
+        }
+      },
+      "ttl_after": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 112
+        }
+      },
+      "ttl_before": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 112
+        }
+      },
+      "writes_while_diverged": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 816
+        }
+      },
+      "wrong_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 112
+        }
+      }
+    },
+    "card5_policy_analysis_sensitive/pool4": {
+      "approved_after_expiry": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "approved_twice": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "blocking_before_approval_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 38
+        }
+      },
+      "blocking_before_release_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 19
+        }
+      },
+      "blocking_state": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 38
+        }
+      },
+      "comments_meanwhile": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "dry_run": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "event_at_person_action": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 116
+        }
+      },
+      "first_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 112
+        }
+      },
+      "grants_that_cover": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "identical_pending": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "incompatible": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 39
+        }
+      },
+      "missing_at_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 112
+        }
+      },
+      "missing_at_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 56
+        }
+      },
+      "missing_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 112
+        }
+      },
+      "no_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 112
+        }
+      },
+      "only_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "only_attributes": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "only_create": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "only_default_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "only_guidance": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "only_initial": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "only_transitions": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "release_text_in_force": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 56
+        }
+      },
+      "releaser_lost_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "releaser_lost_right_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 112
+        }
+      },
+      "reload": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 224
+        }
+      },
+      "replaced": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 224
+        }
+      },
+      "right_lost_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 112
+        }
+      },
+      "rights_refusals": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "rollback": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 224
+        }
+      },
+      "self_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 112
+        }
+      },
+      "ttl_after": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 112
+        }
+      },
+      "ttl_before": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 112
+        }
+      },
+      "writes_while_diverged": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 816
+        }
+      },
+      "wrong_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 112
+        }
+      }
+    },
+    "card5_policy_analysis_sensitive/postgres": {
+      "approved_after_expiry": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "approved_twice": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "blocking_before_approval_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 38
+        }
+      },
+      "blocking_before_release_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 19
+        }
+      },
+      "blocking_state": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 38
+        }
+      },
+      "comments_meanwhile": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "dry_run": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "event_at_person_action": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 116
+        }
+      },
+      "first_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 112
+        }
+      },
+      "grants_that_cover": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "identical_pending": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "incompatible": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 39
+        }
+      },
+      "missing_at_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 112
+        }
+      },
+      "missing_at_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 56
+        }
+      },
+      "missing_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 112
+        }
+      },
+      "no_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 112
+        }
+      },
+      "only_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "only_attributes": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "only_create": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "only_default_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "only_guidance": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "only_initial": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "only_transitions": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "release_text_in_force": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 56
+        }
+      },
+      "releaser_lost_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "releaser_lost_right_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 112
+        }
+      },
+      "reload": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 224
+        }
+      },
+      "replaced": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 224
+        }
+      },
+      "right_lost_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 112
+        }
+      },
+      "rights_refusals": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "rollback": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 224
+        }
+      },
+      "self_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 112
+        }
+      },
+      "ttl_after": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 112
+        }
+      },
+      "ttl_before": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 112
+        }
+      },
+      "writes_while_diverged": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 816
+        }
+      },
+      "wrong_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 112
+        }
+      }
+    },
+    "card7_official_document/memory": {
+      "approved_after_expiry": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "approved_twice": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "blocking_before_approval_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 36
+        }
+      },
+      "blocking_before_release_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 18
+        }
+      },
+      "blocking_state": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 36
+        }
+      },
+      "comments_meanwhile": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "dry_run": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "event_at_person_action": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 107
+        }
+      },
+      "first_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 128
+        }
+      },
+      "grants_that_cover": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "identical_pending": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "incompatible": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 26
+        }
+      },
+      "missing_at_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 128
+        }
+      },
+      "missing_at_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 64
+        }
+      },
+      "missing_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 128
+        }
+      },
+      "no_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 128
+        }
+      },
+      "only_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "only_attributes": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "only_create": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "only_default_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "only_guidance": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "only_initial": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "only_transitions": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "release_text_in_force": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 64
+        }
+      },
+      "releaser_lost_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "releaser_lost_right_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 128
+        }
+      },
+      "reload": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 256
+        }
+      },
+      "replaced": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 256
+        }
+      },
+      "right_lost_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 128
+        }
+      },
+      "rights_refusals": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "rollback": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 256
+        }
+      },
+      "self_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 128
+        }
+      },
+      "ttl_after": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 128
+        }
+      },
+      "ttl_before": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 128
+        }
+      },
+      "writes_while_diverged": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 946
+        }
+      },
+      "wrong_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 128
+        }
+      }
+    },
+    "card7_official_document/pool4": {
+      "approved_after_expiry": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "approved_twice": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "blocking_before_approval_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 36
+        }
+      },
+      "blocking_before_release_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 18
+        }
+      },
+      "blocking_state": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 36
+        }
+      },
+      "comments_meanwhile": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "dry_run": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "event_at_person_action": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 107
+        }
+      },
+      "first_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 128
+        }
+      },
+      "grants_that_cover": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "identical_pending": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "incompatible": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 26
+        }
+      },
+      "missing_at_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 128
+        }
+      },
+      "missing_at_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 64
+        }
+      },
+      "missing_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 128
+        }
+      },
+      "no_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 128
+        }
+      },
+      "only_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "only_attributes": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "only_create": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "only_default_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "only_guidance": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "only_initial": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "only_transitions": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "release_text_in_force": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 64
+        }
+      },
+      "releaser_lost_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "releaser_lost_right_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 128
+        }
+      },
+      "reload": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 256
+        }
+      },
+      "replaced": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 256
+        }
+      },
+      "right_lost_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 128
+        }
+      },
+      "rights_refusals": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "rollback": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 256
+        }
+      },
+      "self_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 128
+        }
+      },
+      "ttl_after": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 128
+        }
+      },
+      "ttl_before": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 128
+        }
+      },
+      "writes_while_diverged": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 946
+        }
+      },
+      "wrong_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 128
+        }
+      }
+    },
+    "card7_official_document/postgres": {
+      "approved_after_expiry": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "approved_twice": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "blocking_before_approval_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 36
+        }
+      },
+      "blocking_before_release_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 18
+        }
+      },
+      "blocking_state": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 36
+        }
+      },
+      "comments_meanwhile": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "dry_run": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "event_at_person_action": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 107
+        }
+      },
+      "first_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 128
+        }
+      },
+      "grants_that_cover": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "identical_pending": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "incompatible": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 26
+        }
+      },
+      "missing_at_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 128
+        }
+      },
+      "missing_at_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 64
+        }
+      },
+      "missing_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 128
+        }
+      },
+      "no_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 128
+        }
+      },
+      "only_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "only_attributes": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "only_create": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "only_default_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "only_guidance": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "only_initial": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "only_transitions": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "release_text_in_force": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 64
+        }
+      },
+      "releaser_lost_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "releaser_lost_right_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 128
+        }
+      },
+      "reload": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 256
+        }
+      },
+      "replaced": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 256
+        }
+      },
+      "right_lost_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 128
+        }
+      },
+      "rights_refusals": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 192
+        }
+      },
+      "rollback": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 256
+        }
+      },
+      "self_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 128
+        }
+      },
+      "ttl_after": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 128
+        }
+      },
+      "ttl_before": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 128
+        }
+      },
+      "writes_while_diverged": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 946
+        }
+      },
+      "wrong_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 128
+        }
+      }
+    },
+    "knowledge_asset/memory": {
+      "approved_after_expiry": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "approved_twice": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "blocking_before_approval_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 54
+        }
+      },
+      "blocking_before_release_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 27
+        }
+      },
+      "blocking_state": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 54
+        }
+      },
+      "comments_meanwhile": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "dry_run": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "event_at_person_action": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 276
+        }
+      },
+      "first_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 248
+        }
+      },
+      "grants_that_cover": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "identical_pending": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "incompatible": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 48
+        }
+      },
+      "missing_at_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 248
+        }
+      },
+      "missing_at_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 124
+        }
+      },
+      "missing_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 248
+        }
+      },
+      "no_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 248
+        }
+      },
+      "only_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "only_attributes": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "only_create": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "only_default_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "only_guidance": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "only_initial": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "only_transitions": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "release_text_in_force": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 124
+        }
+      },
+      "releaser_lost_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "releaser_lost_right_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 248
+        }
+      },
+      "reload": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 496
+        }
+      },
+      "replaced": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 496
+        }
+      },
+      "right_lost_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 248
+        }
+      },
+      "rights_refusals": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "rollback": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 496
+        }
+      },
+      "self_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 248
+        }
+      },
+      "ttl_after": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 248
+        }
+      },
+      "ttl_before": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 248
+        }
+      },
+      "writes_while_diverged": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1780
+        }
+      },
+      "wrong_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 248
+        }
+      }
+    },
+    "knowledge_asset/pool4": {
+      "approved_after_expiry": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "approved_twice": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "blocking_before_approval_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 54
+        }
+      },
+      "blocking_before_release_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 27
+        }
+      },
+      "blocking_state": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 54
+        }
+      },
+      "comments_meanwhile": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "dry_run": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "event_at_person_action": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 276
+        }
+      },
+      "first_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 248
+        }
+      },
+      "grants_that_cover": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "identical_pending": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "incompatible": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 48
+        }
+      },
+      "missing_at_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 248
+        }
+      },
+      "missing_at_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 124
+        }
+      },
+      "missing_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 248
+        }
+      },
+      "no_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 248
+        }
+      },
+      "only_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "only_attributes": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "only_create": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "only_default_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "only_guidance": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "only_initial": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "only_transitions": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "release_text_in_force": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 124
+        }
+      },
+      "releaser_lost_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "releaser_lost_right_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 248
+        }
+      },
+      "reload": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 496
+        }
+      },
+      "replaced": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 496
+        }
+      },
+      "right_lost_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 248
+        }
+      },
+      "rights_refusals": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "rollback": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 496
+        }
+      },
+      "self_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 248
+        }
+      },
+      "ttl_after": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 248
+        }
+      },
+      "ttl_before": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 248
+        }
+      },
+      "writes_while_diverged": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1780
+        }
+      },
+      "wrong_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 248
+        }
+      }
+    },
+    "knowledge_asset/postgres": {
+      "approved_after_expiry": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "approved_twice": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "blocking_before_approval_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 54
+        }
+      },
+      "blocking_before_release_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 27
+        }
+      },
+      "blocking_state": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 54
+        }
+      },
+      "comments_meanwhile": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "dry_run": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "event_at_person_action": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 276
+        }
+      },
+      "first_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 248
+        }
+      },
+      "grants_that_cover": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "identical_pending": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "incompatible": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 48
+        }
+      },
+      "missing_at_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 248
+        }
+      },
+      "missing_at_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 124
+        }
+      },
+      "missing_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 248
+        }
+      },
+      "no_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 248
+        }
+      },
+      "only_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "only_attributes": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "only_create": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "only_default_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "only_guidance": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "only_initial": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "only_transitions": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "release_text_in_force": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 124
+        }
+      },
+      "releaser_lost_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "releaser_lost_right_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 248
+        }
+      },
+      "reload": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 496
+        }
+      },
+      "replaced": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 496
+        }
+      },
+      "right_lost_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 248
+        }
+      },
+      "rights_refusals": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 372
+        }
+      },
+      "rollback": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 496
+        }
+      },
+      "self_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 248
+        }
+      },
+      "ttl_after": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 248
+        }
+      },
+      "ttl_before": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 248
+        }
+      },
+      "writes_while_diverged": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1780
+        }
+      },
+      "wrong_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 248
+        }
+      }
+    },
+    "policy_analysis_other_unit_single/memory": {
+      "approved_after_expiry": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "approved_twice": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "blocking_before_approval_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 42
+        }
+      },
+      "blocking_before_release_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 21
+        }
+      },
+      "blocking_state": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 42
+        }
+      },
+      "comments_meanwhile": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "dry_run": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "event_at_person_action": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 124
+        }
+      },
+      "first_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 122
+        }
+      },
+      "grants_that_cover": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "identical_pending": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "incompatible": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 42
+        }
+      },
+      "missing_at_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 122
+        }
+      },
+      "missing_at_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 61
+        }
+      },
+      "missing_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 122
+        }
+      },
+      "no_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 122
+        }
+      },
+      "only_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "only_attributes": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "only_create": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "only_default_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "only_guidance": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "only_initial": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "only_transitions": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "release_text_in_force": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 61
+        }
+      },
+      "releaser_lost_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "releaser_lost_right_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 122
+        }
+      },
+      "reload": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 244
+        }
+      },
+      "replaced": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 244
+        }
+      },
+      "right_lost_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 122
+        }
+      },
+      "rights_refusals": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "rollback": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 244
+        }
+      },
+      "self_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 122
+        }
+      },
+      "ttl_after": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 122
+        }
+      },
+      "ttl_before": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 122
+        }
+      },
+      "writes_while_diverged": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 886
+        }
+      },
+      "wrong_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 122
+        }
+      }
+    },
+    "policy_analysis_other_unit_single/pool4": {
+      "approved_after_expiry": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "approved_twice": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "blocking_before_approval_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 42
+        }
+      },
+      "blocking_before_release_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 21
+        }
+      },
+      "blocking_state": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 42
+        }
+      },
+      "comments_meanwhile": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "dry_run": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "event_at_person_action": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 124
+        }
+      },
+      "first_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 122
+        }
+      },
+      "grants_that_cover": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "identical_pending": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "incompatible": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 42
+        }
+      },
+      "missing_at_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 122
+        }
+      },
+      "missing_at_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 61
+        }
+      },
+      "missing_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 122
+        }
+      },
+      "no_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 122
+        }
+      },
+      "only_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "only_attributes": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "only_create": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "only_default_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "only_guidance": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "only_initial": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "only_transitions": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "release_text_in_force": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 61
+        }
+      },
+      "releaser_lost_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "releaser_lost_right_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 122
+        }
+      },
+      "reload": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 244
+        }
+      },
+      "replaced": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 244
+        }
+      },
+      "right_lost_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 122
+        }
+      },
+      "rights_refusals": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "rollback": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 244
+        }
+      },
+      "self_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 122
+        }
+      },
+      "ttl_after": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 122
+        }
+      },
+      "ttl_before": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 122
+        }
+      },
+      "writes_while_diverged": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 886
+        }
+      },
+      "wrong_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 122
+        }
+      }
+    },
+    "policy_analysis_other_unit_single/postgres": {
+      "approved_after_expiry": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "approved_twice": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "blocking_before_approval_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 42
+        }
+      },
+      "blocking_before_release_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 21
+        }
+      },
+      "blocking_state": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 42
+        }
+      },
+      "comments_meanwhile": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "dry_run": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "event_at_person_action": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 124
+        }
+      },
+      "first_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 122
+        }
+      },
+      "grants_that_cover": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "identical_pending": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "incompatible": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 42
+        }
+      },
+      "missing_at_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 122
+        }
+      },
+      "missing_at_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 61
+        }
+      },
+      "missing_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 122
+        }
+      },
+      "no_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 122
+        }
+      },
+      "only_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "only_attributes": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "only_create": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "only_default_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "only_guidance": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "only_initial": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "only_transitions": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "release_text_in_force": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 61
+        }
+      },
+      "releaser_lost_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "releaser_lost_right_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 122
+        }
+      },
+      "reload": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 244
+        }
+      },
+      "replaced": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 244
+        }
+      },
+      "right_lost_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 122
+        }
+      },
+      "rights_refusals": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 183
+        }
+      },
+      "rollback": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 244
+        }
+      },
+      "self_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 122
+        }
+      },
+      "ttl_after": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 122
+        }
+      },
+      "ttl_before": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 122
+        }
+      },
+      "writes_while_diverged": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 886
+        }
+      },
+      "wrong_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 122
+        }
+      }
+    },
+    "policy_analysis_team_single/memory": {
+      "approved_after_expiry": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "approved_twice": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "blocking_before_approval_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 38
+        }
+      },
+      "blocking_before_release_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 19
+        }
+      },
+      "blocking_state": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 38
+        }
+      },
+      "comments_meanwhile": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "dry_run": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "event_at_person_action": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 110
+        }
+      },
+      "first_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "grants_that_cover": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "identical_pending": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "incompatible": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 39
+        }
+      },
+      "missing_at_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "missing_at_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 50
+        }
+      },
+      "missing_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "no_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "only_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_attributes": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_create": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_default_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_guidance": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_initial": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_transitions": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "release_text_in_force": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 50
+        }
+      },
+      "releaser_lost_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "releaser_lost_right_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "reload": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 200
+        }
+      },
+      "replaced": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 200
+        }
+      },
+      "right_lost_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "rights_refusals": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "rollback": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 200
+        }
+      },
+      "self_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "ttl_after": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "ttl_before": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "writes_while_diverged": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 732
+        }
+      },
+      "wrong_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      }
+    },
+    "policy_analysis_team_single/pool4": {
+      "approved_after_expiry": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "approved_twice": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "blocking_before_approval_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 38
+        }
+      },
+      "blocking_before_release_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 19
+        }
+      },
+      "blocking_state": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 38
+        }
+      },
+      "comments_meanwhile": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "dry_run": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "event_at_person_action": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 110
+        }
+      },
+      "first_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "grants_that_cover": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "identical_pending": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "incompatible": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 39
+        }
+      },
+      "missing_at_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "missing_at_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 50
+        }
+      },
+      "missing_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "no_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "only_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_attributes": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_create": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_default_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_guidance": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_initial": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_transitions": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "release_text_in_force": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 50
+        }
+      },
+      "releaser_lost_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "releaser_lost_right_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "reload": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 200
+        }
+      },
+      "replaced": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 200
+        }
+      },
+      "right_lost_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "rights_refusals": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "rollback": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 200
+        }
+      },
+      "self_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "ttl_after": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "ttl_before": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "writes_while_diverged": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 732
+        }
+      },
+      "wrong_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      }
+    },
+    "policy_analysis_team_single/postgres": {
+      "approved_after_expiry": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "approved_twice": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "blocking_before_approval_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 38
+        }
+      },
+      "blocking_before_release_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 19
+        }
+      },
+      "blocking_state": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 38
+        }
+      },
+      "comments_meanwhile": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "dry_run": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "event_at_person_action": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 110
+        }
+      },
+      "first_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "grants_that_cover": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "identical_pending": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "incompatible": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 39
+        }
+      },
+      "missing_at_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "missing_at_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 50
+        }
+      },
+      "missing_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "no_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "only_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_attributes": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_create": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_default_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_guidance": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_initial": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "only_transitions": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "release_text_in_force": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 50
+        }
+      },
+      "releaser_lost_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "releaser_lost_right_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "reload": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 200
+        }
+      },
+      "replaced": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 200
+        }
+      },
+      "right_lost_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "rights_refusals": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 150
+        }
+      },
+      "rollback": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 200
+        }
+      },
+      "self_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "ttl_after": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "ttl_before": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      },
+      "writes_while_diverged": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 732
+        }
+      },
+      "wrong_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 100
+        }
+      }
+    },
+    "regulation_single/memory": {
+      "approved_after_expiry": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "approved_twice": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "blocking_before_approval_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 20
+        }
+      },
+      "blocking_before_release_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 10
+        }
+      },
+      "blocking_state": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 20
+        }
+      },
+      "comments_meanwhile": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "dry_run": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "event_at_person_action": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 37
+        }
+      },
+      "first_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 80
+        }
+      },
+      "grants_that_cover": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "identical_pending": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "incompatible": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 25
+        }
+      },
+      "missing_at_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 80
+        }
+      },
+      "missing_at_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 40
+        }
+      },
+      "missing_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 80
+        }
+      },
+      "no_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 80
+        }
+      },
+      "only_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "only_attributes": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "only_create": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "only_default_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "only_guidance": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "only_initial": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "only_transitions": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "release_text_in_force": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 40
+        }
+      },
+      "releaser_lost_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "releaser_lost_right_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 80
+        }
+      },
+      "reload": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 160
+        }
+      },
+      "replaced": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 160
+        }
+      },
+      "right_lost_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 80
+        }
+      },
+      "rights_refusals": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "rollback": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 160
+        }
+      },
+      "self_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 80
+        }
+      },
+      "ttl_after": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 80
+        }
+      },
+      "ttl_before": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 80
+        }
+      },
+      "writes_while_diverged": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 596
+        }
+      },
+      "wrong_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 80
+        }
+      }
+    },
+    "regulation_single/pool4": {
+      "approved_after_expiry": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "approved_twice": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "blocking_before_approval_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 20
+        }
+      },
+      "blocking_before_release_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 10
+        }
+      },
+      "blocking_state": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 20
+        }
+      },
+      "comments_meanwhile": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "dry_run": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "event_at_person_action": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 37
+        }
+      },
+      "first_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 80
+        }
+      },
+      "grants_that_cover": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "identical_pending": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "incompatible": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 25
+        }
+      },
+      "missing_at_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 80
+        }
+      },
+      "missing_at_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 40
+        }
+      },
+      "missing_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 80
+        }
+      },
+      "no_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 80
+        }
+      },
+      "only_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "only_attributes": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "only_create": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "only_default_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "only_guidance": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "only_initial": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "only_transitions": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "release_text_in_force": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 40
+        }
+      },
+      "releaser_lost_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "releaser_lost_right_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 80
+        }
+      },
+      "reload": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 160
+        }
+      },
+      "replaced": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 160
+        }
+      },
+      "right_lost_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 80
+        }
+      },
+      "rights_refusals": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "rollback": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 160
+        }
+      },
+      "self_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 80
+        }
+      },
+      "ttl_after": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 80
+        }
+      },
+      "ttl_before": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 80
+        }
+      },
+      "writes_while_diverged": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 596
+        }
+      },
+      "wrong_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 80
+        }
+      }
+    },
+    "regulation_single/postgres": {
+      "approved_after_expiry": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "approved_twice": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "blocking_before_approval_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 20
+        }
+      },
+      "blocking_before_release_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 10
+        }
+      },
+      "blocking_state": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 20
+        }
+      },
+      "comments_meanwhile": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "dry_run": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "event_at_person_action": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 37
+        }
+      },
+      "first_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 80
+        }
+      },
+      "grants_that_cover": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "identical_pending": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "incompatible": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 25
+        }
+      },
+      "missing_at_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 80
+        }
+      },
+      "missing_at_release": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 40
+        }
+      },
+      "missing_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 80
+        }
+      },
+      "no_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 80
+        }
+      },
+      "only_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "only_attributes": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "only_create": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "only_default_access": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "only_guidance": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "only_initial": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "only_transitions": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "release_text_in_force": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 40
+        }
+      },
+      "releaser_lost_right": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "releaser_lost_right_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 80
+        }
+      },
+      "reload": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 160
+        }
+      },
+      "replaced": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 160
+        }
+      },
+      "right_lost_before_commit": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 80
+        }
+      },
+      "rights_refusals": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 120
+        }
+      },
+      "rollback": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 160
+        }
+      },
+      "self_approval": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 80
+        }
+      },
+      "ttl_after": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 80
+        }
+      },
+      "ttl_before": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 80
+        }
+      },
+      "writes_while_diverged": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 596
+        }
+      },
+      "wrong_digest": {
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 80
+        }
+      }
+    },
+    "all workflows": {
+      "rows": {
+        "unit": "count",
+        "value": 858
+      },
+      "steps": {
+        "unit": "count",
+        "value": 132540
+      },
+      "disagreements": {
+        "unit": "count",
+        "value": 0,
+        "of": 132540
+      },
+      "undetermined": {
+        "unit": "count",
+        "value": 0,
+        "of": 132540
+      },
+      "errors": {
+        "unit": "count",
+        "value": 0,
+        "of": 132540
+      }
+    },
+    "memory": {
+      "rows": {
+        "unit": "count",
+        "value": 286
+      },
+      "steps": {
+        "unit": "count",
+        "value": 44180
+      },
+      "disagreements": {
+        "unit": "count",
+        "value": 0,
+        "of": 44180
+      },
+      "undetermined": {
+        "unit": "count",
+        "value": 0,
+        "of": 44180
+      },
+      "errors": {
+        "unit": "count",
+        "value": 0,
+        "of": 44180
+      }
+    },
+    "postgres": {
+      "rows": {
+        "unit": "count",
+        "value": 286
+      },
+      "steps": {
+        "unit": "count",
+        "value": 44180
+      },
+      "disagreements": {
+        "unit": "count",
+        "value": 0,
+        "of": 44180
+      },
+      "undetermined": {
+        "unit": "count",
+        "value": 0,
+        "of": 44180
+      },
+      "errors": {
+        "unit": "count",
+        "value": 0,
+        "of": 44180
+      }
+    },
+    "pool4": {
+      "rows": {
+        "unit": "count",
+        "value": 286
+      },
+      "steps": {
+        "unit": "count",
+        "value": 44180
+      },
+      "disagreements": {
+        "unit": "count",
+        "value": 0,
+        "of": 44180
+      },
+      "undetermined": {
+        "unit": "count",
+        "value": 0,
+        "of": 44180
+      },
+      "errors": {
+        "unit": "count",
+        "value": 0,
+        "of": 44180
+      }
+    }
+  }
+}

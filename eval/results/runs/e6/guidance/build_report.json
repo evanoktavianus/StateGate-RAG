@@ -1,0 +1,68 @@
+{
+ "runs": {
+  "filtering_guidance": 4734,
+  "no_access_control": 4734,
+  "filtering": 4734,
+  "filtering_nostate": 3321
+ },
+ "excluded_runs": {
+  "no_access_control": 4734
+ },
+ "answered": {
+  "filtering_guidance": 4734,
+  "filtering": 4734,
+  "filtering_nostate": 3321
+ },
+ "in_set": {
+  "filtering": 3336,
+  "filtering_guidance": 3321,
+  "filtering_nostate": 3289
+ },
+ "note_check": {
+  "compared": 76449,
+  "equal": 76449,
+  "different": 0
+ },
+ "state_check": {
+  "compared": 153309,
+  "different": 0
+ },
+ "passages": {
+  "hits_located": 207578,
+  "opened_located": 6384,
+  "opened_passages": 130345,
+  "distinct": 16213
+ },
+ "listed_only_documents_not_counted": {
+  "filtering_guidance": 8529,
+  "filtering": 8638,
+  "filtering_nostate": 6651
+ },
+ "answers_per_condition": {
+  "filtering": 3336,
+  "filtering_guidance": 3321,
+  "filtering_nostate": 3289
+ },
+ "documents_per_answer": {
+  "filtering": {
+   "median": 4.0,
+   "max": 21
+  },
+  "filtering_guidance": {
+   "median": 3,
+   "max": 23
+  },
+  "filtering_nostate": {
+   "median": 4,
+   "max": 23
+  }
+ },
+ "documents_per_answer_all": {
+  "median": 4.0,
+  "max": 23
+ },
+ "filtering_guidance_answers_whose_pair_has_a_nostate_answer": 3289,
+ "filtering_guidance_answers_whose_pair_has_no_nostate_answer": 32,
+ "filtering_answers_whose_pair_has_a_nostate_answer": 3278,
+ "filtering_answers_whose_pair_has_no_nostate_answer": 58
+}

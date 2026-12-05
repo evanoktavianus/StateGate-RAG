@@ -23,6 +23,7 @@ from . import corpus as C
 from . import paths as paths_mod
 from .oracle import Cast, Doc
 from .oracle.policy import load_policy
+from .oracle.texts import file_texts
 
 
 def _rows(path: Path):
@@ -70,9 +71,10 @@ def _oracle_doc(b: C.Built, wf: str, doc_id: str):
     ws = spec.workspaces[spec.workspace]
     create = {k: v for k, v in spec.assign.items() if policy.create and k in (policy.create.get("assign") or {})}
     od = Doc.create(policy, cast, ws, ws.get("org"), doc_id, spec.owner, spec.creator, create or None, cell.attrs or None, spec.invited)
+    od.texts = file_texts()  # the oracle's own texts, the data files (the input below is the system's: what a signer is given to sign)
     for s in cell.path.steps[: cell.index]:
-        if not od.apply(s.actor, s.action, C.rebind(s.input, doc_id, od.version), s.event).allowed:
-            raise ValueError(f"the oracle refuses a step of {doc_id}: {s}")
+        if not od.apply(s.actor, s.action, C.rebind(s.input, doc_id, od.version, world.texts), s.event).allowed:
+            raise ValueError(f"the oracle refuses a step of {doc_id} (E5 known answers): {s}")
     return od, list(cast)
 
 

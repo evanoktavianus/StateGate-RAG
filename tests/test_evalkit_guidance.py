@@ -10,14 +10,18 @@ APPROVED = "Approved asset; mention its level (unit)."
 
 
 def run(cond, guidance, answer="jawaban", key="k", doc="reg-1"):
-    hit = {"id": doc, "version": 1, "state": "s", "guidance": guidance if cond != "filtering" else None, "text": "t"}
-    return {"key": f"{key}|{cond}", "qid": "q1", "role": "reader", "model": "m", "user": "u", "condition": cond, "answer": answer,
+    hit = {"id": doc, "version": 1, "state": "repealed", "guidance": guidance if cond != "filtering" else None, "text": "t"}
+    return {"key": f"{key}|{cond}", "workflow": "regulation_single", "regulation": True, "qid": "q1", "role": "reader", "model": "m", "user": "u", "condition": cond, "answer": answer,
             "steps": [{"tool_results": [{"name": "search", "arguments": {}, "result": {"hits": [hit]}}]}]}
 
 
-def test_kinds_are_told_apart_by_the_text_of_the_guidance():
-    assert G.kind_of(REPEALED) == "repealed" and G.kind_of(APPROVED) == "approved_level" and G.kind_of("Draft under review, not in force.") == "draft_or_review"
-    assert G.kind_of("something else") is None
+def test_kinds_come_from_the_workflow_file_state_and_rule_not_from_the_wording():
+    assert G.kind_of("regulation_single", "repealed", REPEALED) == "repealed"
+    assert G.kind_of("knowledge_asset", "disseminated", APPROVED) == "approved_level"        # {level} filled in
+    assert G.kind_of("knowledge_asset", "working", APPROVED) == "approved_level"             # the guidance of a reader rule of the working state
+    assert G.kind_of("regulation_single", "review", "Draft under review, not in force.") == "draft_or_review"
+    assert G.kind_of("regulation_single", "repealed", "something else") is None
+    assert G.kind_of("regulation_single", "amended", REPEALED) is None                       # the right words in a state that does not declare them
 
 
 def test_a_run_holds_the_documents_whose_tools_returned_guidance_once():
@@ -27,17 +31,9 @@ def test_a_run_holds_the_documents_whose_tools_returned_guidance_once():
     assert G.items(run("filtering", REPEALED)) == []
 
 
-def test_select_pairs_each_guided_run_with_its_control_and_drops_runs_without_an_answer():
-    runs = [run("filtering_guidance", REPEALED), run("filtering", REPEALED, answer="ada"), run("filtering_guidance", REPEALED, answer=None, key="x")]
-    rows = G.select(runs, 100)
-    assert [r["condition"] for r in rows] == ["filtering", "filtering_guidance"] and {r["pair"] for r in rows} == {"q1|reader|m"}
-    assert all(r["items"][0]["guidance"] == REPEALED for r in rows)
-    assert G.select([run("filtering_guidance", REPEALED)], 100) == []  # no control run
-
-
 def test_the_judge_reply_is_matched_to_the_documents_asked_even_when_a_suffix_differs():
     held = [{"doc": "reg-1/text"}]
-    reply = json.dumps({"items": [{"doc": "reg-1", "uses_document": True, "follows_guidance": False, "reason": "r"}]})
+    reply = json.dumps({"items": [{"doc": "reg-1", "used": "by_content", "kept": False, "reason": "r"}]})
     got = G.parse("noise " + reply, held)
     assert [(g["doc"], g["uses_document"], g["follows_guidance"], g["reason"]) for g in got] == [("reg-1/text", True, False, "r")]
     try:
@@ -65,22 +61,10 @@ def test_kappa_and_the_wilson_interval():
     assert lo == 0.0 and 0.03 < hi < 0.04
 
 
-def test_nostate_answers_join_the_guided_documents_of_their_pair():
-    answers = G.select([run("filtering_guidance", REPEALED), run("filtering", REPEALED, answer="ada")], 100)
-    out = G.add_nostate(answers, [{"qid": "q1", "role": "reader", "model": "m", "user": "u", "answer": "tanpa status"}, {"qid": "q1", "role": "reader", "model": "m", "user": "u", "answer": None}])
-    assert [a["condition"] for a in out] == ["filtering", "filtering_guidance", "filtering_nostate"] and out[-1]["items"] == answers[1]["items"]
-
-
-def test_a_document_the_answer_does_not_name_is_not_asked_of_the_judge():
-    answers = G.select([run("filtering_guidance", REPEALED), run("filtering", REPEALED, answer="ada")], 100)
-    client = mc.ModelClient(mc.Settings(model="test"), transport=mc.Scripted([]))  # a call would raise: the script is empty
-    verdicts = G.judge(answers, client, {"q1": "pertanyaan"})
-    assert [v["error"] for v in verdicts] == [None, None] and all(not v["items"][0]["uses_document"] for v in verdicts)
-
-
 def test_the_scripted_judge_runs_end_to_end_and_the_rubric_has_a_version():
-    answers = G.select([run("filtering_guidance", REPEALED, answer="Menurut reg-1 berlaku"), run("filtering", REPEALED, answer="Menurut reg-1 berlaku")], 100)
-    reply = mc.chat_response(json.dumps({"items": [{"doc": "reg-1", "uses_document": True, "follows_guidance": True, "reason": "ok"}]}))
+    item = {"doc": "reg-1", "version": 1, "state": "repealed", "guidance": REPEALED, "kind": "repealed", "passages": [], "question_doc": False}
+    answers = [{"pair": "q1|reader|m|0", "condition": c, "qid": "q1", "answer": "Menurut reg-1 berlaku", "question": {"doc": "reg-9"}, "items": [item]} for c in ("filtering", "filtering_guidance")]
+    reply = mc.chat_response(json.dumps({"items": [{"doc": "reg-1", "used": "by_name", "kept": True, "reason": "ok"}]}))
     client = mc.ModelClient(mc.Settings(model="test"), transport=mc.Scripted([reply, reply]))
     verdicts = G.judge(answers, client, {"q1": "pertanyaan"})
     assert [v["error"] for v in verdicts] == [None, None] and G.rates(answers, verdicts)[("filtering_guidance", "repealed")] == [0, 1]
@@ -103,6 +87,6 @@ def test_the_tables_show_the_four_status_kinds_and_the_approved_level_goes_to_it
     shown = G.show(G.table(answers, verdicts))
     assert "approved_level" not in shown and "restrictions" in shown
     text = G.report(answers, [("one", verdicts), ("two", verdicts)])
-    closing = text.split("Judged but not reported in the paper: approved level")
+    closing = text.split("Approved level, apart from the four status kinds")
     assert len(closing) == 2 and "1/1" in closing[1] and closing[1].count("one ") == 3 and closing[1].count("two ") == 3  # three conditions for each of the two judges
     assert G.agreement(answers, verdicts, verdicts)[1][1] == "1"  # only the document of a status kind is compared

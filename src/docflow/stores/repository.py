@@ -24,7 +24,7 @@ from contextlib import contextmanager
 from dataclasses import dataclass, replace
 
 from .people_roles_units import User, Workspace
-from .search_index import DIMS, Corpus, Passage
+from .search_index import DIMS, Corpus, Passage, bm25_score
 
 SUFFIX = re.compile(r"^\.[a-z0-9]{1,8}$")
 UNASSIGNED = "-"  # the unit of a document whose owner belongs to none
@@ -90,6 +90,11 @@ def sha256_hex(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
 
 
+def version_digest(texts) -> str:
+    """The digest of a version: the sha256 of its passages' texts joined by a blank line, the bytes a repository stores for it."""
+    return sha256_hex("\n\n".join(texts).encode("utf-8"))
+
+
 def folder_name(text: str) -> str:
     """A name safe on a file system for any id: its readable part and a short hash, so two ids never share a folder."""
     return re.sub(r"[^A-Za-z0-9._-]", "_", text).strip(".")[:40] + "-" + hashlib.sha256(text.encode()).hexdigest()[:8]
@@ -126,6 +131,35 @@ class UnitIndex(ABC):
     def similar(self, vector, visible: dict[str, int], limit: int = 5) -> list[tuple[float, Passage]]:
         """Search by meaning (cosine), ranked within the versions in `visible`."""
 
+    @abstractmethod
+    def keyword_counts(self, terms: list[str], visible: dict[str, int]) -> tuple[int, int, list]:
+        """What keyword search needs from this unit's passages of the versions in `visible`: (how many, their total words,
+        [(doc, key, words, count of each of `terms`)] for the passages holding a term), the key ordering passages within a version.
+        A search over several units adds these up, so its statistics are those of all the visible passages (`PartitionedIndex`)."""
+
+    @abstractmethod
+    def passages_by_key(self, keys: list) -> dict:
+        """The passages named by keys from `keyword_counts`."""
+
+    def keyword_stats(self, terms: list[str], visible: dict[str, int]) -> tuple[int, int, list[int]]:
+        """(how many passages, their total words, how many hold each of `terms`) over the passages of the versions in `visible`:
+        what BM25's statistics need. A search over several units adds these up before any passage is scored."""
+        n, total, hits = self.keyword_counts(terms, visible)
+        return n, total, [sum(1 for h in hits if h[3][j]) for j in range(len(terms))]
+
+    def keyword_top(self, terms: list[str], visible: dict[str, int], idf: list[float], avg: float, limit: int,
+                    place: dict[str, int]) -> list[tuple[float, int, object]]:
+        """[(score, place of the document, key)] of this unit's best `limit` passages, scored with the given term weights and average
+        length (those of every visible passage, from `keyword_stats`), best first; ties by (place, key), as `rank_counted` orders them."""
+        _, _, hits = self.keyword_counts(terms, visible)
+        scored = []
+        for doc, key, length, tfs in hits:
+            s = bm25_score(idf, avg, length, tfs)
+            if s > 0:
+                scored.append((s, place[doc], key))
+        scored.sort(key=lambda x: (-x[0], x[1], x[2]))
+        return scored[:limit]
+
 
 class Repository(ABC):
     # ── Orgs, units, people, roles (the host feeds them; the engine reads) ──
@@ -147,12 +181,29 @@ class Repository(ABC):
     def workspaces(self) -> list[Workspace]: ...
 
     # ── Workflow definitions ───────────────────────────────────────────
+    # Every version of a workflow is kept, append-only (name, sha256, text); one of them per name is the released one, the
+    # version documents follow; every release attempt is kept in the release log.
     @abstractmethod
     def put_workflow(self, name: str, text: str) -> str:
-        """Keeps the YAML text; returns its sha256."""
+        """Keeps the YAML text as a version and makes it the released one; returns its sha256."""
     @abstractmethod
     def workflows(self) -> dict[str, tuple[str, str]]:
-        """name -> (YAML text, sha256)"""
+        """The released version of each workflow: name -> (YAML text, sha256)"""
+    @abstractmethod
+    def put_workflow_version(self, name: str, text: str) -> str:
+        """Keeps a version (nothing changes if it is already kept); returns its sha256. It is not released."""
+    @abstractmethod
+    def workflow_versions(self) -> list[tuple[str, str, str]]:
+        """Every version kept: (name, sha256, YAML text), in the order they were first kept."""
+    @abstractmethod
+    def release_workflow(self, name: str, sha256: str) -> None:
+        """Makes a kept version the released one; raises `NoSuchRecord` if it is not kept."""
+    @abstractmethod
+    def append_release(self, entry: dict) -> None:
+        """Adds an entry to the release log (time, workflow, hash, who, accepted or refused and why)."""
+    @abstractmethod
+    def releases(self) -> list[dict]:
+        """The release log, oldest first."""
 
     # ── Documents ──────────────────────────────────────────────────────
     @abstractmethod
@@ -162,6 +213,10 @@ class Repository(ABC):
         """Every document, in the order they were first stored."""
     @abstractmethod
     def unit_of_document(self, doc_id: str) -> str: ...
+
+    def units_of_documents(self, doc_ids: list[str]) -> dict[str, str]:
+        """`unit_of_document` for many documents at once; raises `NoSuchRecord` if any is unknown. A store may answer in one call."""
+        return {d: self.unit_of_document(d) for d in doc_ids}
 
     @abstractmethod
     def ingest_version(self, unit: str, doc_id: str, version: int, content: bytes, passages: list[PassageIn], *,
@@ -210,6 +265,15 @@ class _MemoryIndex(UnitIndex):
         vectored = self.repo._vectored[self.unit]
         return self.corpus.similar(vector, {d: v for d, v in visible.items() if (d, v) in vectored}, limit)
 
+    def keyword_counts(self, terms, visible):
+        c = self.corpus
+        rows = c.candidates(visible)
+        hits = [(c.passages[i].doc, i, c._len[i], [c._tf[i].get(t, 0) for t in terms]) for i in rows if any(t in c._tf[i] for t in terms)]
+        return len(rows), sum(c._len[i] for i in rows), hits
+
+    def passages_by_key(self, keys):
+        return {i: self.corpus.passages[i] for i in keys}
+
 
 class InMemoryRepository(Repository):
     def __init__(self) -> None:
@@ -217,7 +281,9 @@ class InMemoryRepository(Repository):
         self._units: dict[str, str | None] = {}
         self._people: dict[str, User] = {}
         self._workspaces: dict[str, Workspace] = {}
-        self._workflows: dict[str, tuple[str, str]] = {}
+        self._workflows: dict[str, tuple[str, str]] = {}  # the released version of each workflow: name -> (text, sha256)
+        self._workflow_versions: dict[tuple[str, str], str] = {}  # (name, sha256) -> text: every version kept, in order
+        self._releases: list[dict] = []  # the release log
         self._documents: dict[str, DocumentRecord] = {}
         self._versions: dict[tuple[str, str], dict[int, VersionRecord]] = {}
         self._files: dict[tuple[str, str, int], bytes] = {}
@@ -287,12 +353,34 @@ class InMemoryRepository(Repository):
 
     # workflows
     def put_workflow(self, name, text):
-        sha = sha256_hex(text.encode("utf-8"))
-        self._workflows[name] = (text, sha)
+        sha = self.put_workflow_version(name, text)
+        self.release_workflow(name, sha)
         return sha
 
     def workflows(self):
         return dict(self._workflows)
+
+    def put_workflow_version(self, name, text):
+        sha = sha256_hex(text.encode("utf-8"))
+        self._workflow_versions.setdefault((name, sha), text)
+        return sha
+
+    def workflow_versions(self):
+        return [(n, s, t) for (n, s), t in self._workflow_versions.items()]
+
+    def release_workflow(self, name, sha256):
+        text = self._workflow_versions.get((name, sha256))
+        if text is None:
+            raise NoSuchRecord(f"no version {sha256} of workflow {name} is kept")
+        self._workflows[name] = (text, sha256)
+
+    def append_release(self, entry):
+        if entry.get("n") is not None and any(e.get("n") == entry["n"] for e in self._releases):
+            raise HistoryConflict(f"release-log entry {entry['n']} is already there")
+        self._releases.append(_copy(entry))
+
+    def releases(self):
+        return [_copy(e) for e in self._releases]
 
     # documents
     def put_document(self, record):

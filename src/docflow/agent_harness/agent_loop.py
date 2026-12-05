@@ -23,6 +23,8 @@ from . import tool_controller
 
 SYSTEM_PROMPT_FILE = Path(__file__).resolve().parent / "system_prompt.txt"
 DEFAULT_STEP_LIMIT = 8
+ANSWER_NOW_DEFAULT = False  # `run(answer_now=...)`: off: a run that reaches the step limit ends without an answer
+ANSWER_NOW_MESSAGE = "You have used all your tool steps. Do not call tools. Answer the question now with what the tools have returned so far; if it does not answer the question, say so."
 
 
 def load_system_prompt(path: str | Path = SYSTEM_PROMPT_FILE) -> str:
@@ -33,17 +35,22 @@ def load_system_prompt(path: str | Path = SYSTEM_PROMPT_FILE) -> str:
 @dataclass(frozen=True)
 class RunResult:
     answer: str | None  # None when the run did not end in an answer
-    stop_reason: str  # answered | step_limit | empty_reply | model_error
+    stop_reason: str  # answered | step_limit | step_limit_then_answered | step_limit_then_empty | empty_reply | model_error
     log: dict  # JSON-serialisable: settings, messages, steps, totals
 
 
 def run(client: model_client.ModelClient, tools: dict, question: str, *, who: str | None = None,
-        step_limit: int = DEFAULT_STEP_LIMIT, system_prompt: str | None = None) -> RunResult:
-    """Runs the loop for one question. `who` only labels the log; it is not shown to the model."""
+        step_limit: int = DEFAULT_STEP_LIMIT, system_prompt: str | None = None, answer_now: bool = ANSWER_NOW_DEFAULT) -> RunResult:
+    """Runs the loop for one question. `who` only labels the log; it is not shown to the model.
+
+    `answer_now` (off by default; the setting is recorded in the log of every run, also when it never fires): when the step limit is reached without an answer, the model is asked
+    once more, with the same tools offered so the history stays valid and `tool_choice` "none", to answer in words with what it has; the stop reason is then
+    `step_limit_then_answered` (or `step_limit_then_empty` if it still gave no text or asked for a tool), never `answered`, and the extra step is logged with `"answer_now": true`.
+    Tool calls in that last reply are not run, and a reply that holds any is not added to the history."""
     system = system_prompt if system_prompt is not None else load_system_prompt()
     messages: list[dict] = [{"role": "system", "content": system}, {"role": "user", "content": question}]
     log = {
-        "who": who, "question": question, "step_limit": step_limit,
+        "who": who, "question": question, "step_limit": step_limit, "answer_now": answer_now,
         "settings": client.settings.as_log(), "system_prompt_sha256": hashlib.sha256(system.encode()).hexdigest(),
         "steps": [], "messages": messages, "answer": None, "stop_reason": None, "totals": None,
     }
@@ -67,10 +74,20 @@ def run(client: model_client.ModelClient, tools: dict, question: str, *, who: st
             answer = (reply.message.get("content") or "").strip()
             stop = "answered" if answer else "empty_reply"
             break
+        failed = False
         for call in calls:
-            result = tool_controller.call(tools, call.name, call.arguments)
+            try:
+                result = tool_controller.call(tools, call.name, call.arguments)
+            except model_client.ModelClientError as error:  # the query of a search by meaning could not be embedded
+                step["error"], failed = str(error), True
+                break
             step["tool_results"].append({"id": call.id, "name": call.name, "arguments": call.arguments, "result": result})
             messages.append({"role": "tool", "tool_call_id": call.id, "content": json.dumps(result, ensure_ascii=False)})
+        if failed:
+            stop = "model_error"
+            break
+    if stop == "step_limit" and answer_now:
+        stop, answer = _answer_now(client, messages, log)
     log["answer"], log["stop_reason"], log["totals"] = answer, stop, _spent(client, before)
     return RunResult(answer, stop, log)
 
@@ -87,3 +104,23 @@ def _spent(client: model_client.ModelClient, before: dict) -> dict:
     out = {k: now[k] - before[k] for k in now}
     out["cost_rupiah"] = out["cost_usd"] * model_client.RUPIAH_PER_USD
     return out
+
+
+def _answer_now(client: model_client.ModelClient, messages: list[dict], log: dict) -> tuple[str, str | None]:
+    """The one extra call after the step limit: (stop reason, answer)."""
+    messages.append({"role": "user", "content": ANSWER_NOW_MESSAGE})
+    step = {"step": len(log["steps"]) + 1, "messages_sent": len(messages), "reply": None, "usage": None, "cached": None, "tool_results": [], "answer_now": True}
+    log["steps"].append(step)
+    try:
+        reply = client.chat(list(messages), tools=tool_controller.SCHEMAS, tool_choice="none")
+    except model_client.ModelClientError as error:
+        step["error"] = str(error)
+        return "model_error", None
+    step["reply"], step["cached"] = reply.message, reply.cached
+    step["usage"] = {"prompt_tokens": reply.usage.prompt_tokens, "completion_tokens": reply.usage.completion_tokens,
+                     "reasoning_tokens": reply.usage.reasoning_tokens, "cost_usd": reply.usage.cost_usd}
+    if model_client.tool_calls(reply.message):  # not an answer, and no unanswered tool call is left in the history
+        return "step_limit_then_empty", None
+    messages.append(reply.message)
+    answer = (reply.message.get("content") or "").strip()
+    return ("step_limit_then_answered", answer) if answer else ("step_limit_then_empty", None)

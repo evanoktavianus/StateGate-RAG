@@ -1,0 +1,32 @@
+{
+  "study": "next-request check",
+  "setup": {
+    "part": "every accepted step of the request grid's paths; after each, the open and search requests of every test person",
+    "store": "memory",
+    "workflows": 8
+  },
+  "results": {
+    "all workflows": {
+      "in memory": {
+        "accepted steps": {
+          "unit": "count",
+          "value": 372
+        },
+        "steps that added a version": {
+          "unit": "count",
+          "value": 41,
+          "of": 372
+        },
+        "checks after a step": {
+          "unit": "count",
+          "value": 11120
+        },
+        "disagreements with the oracle": {
+          "unit": "count",
+          "value": 0,
+          "of": 11120
+        }
+      }
+    }
+  }
+}

@@ -1,4 +1,4 @@
-"""P4: the agent loop, with a scripted model. No network, no paid call. Who may
+"""The agent loop, with a scripted model. No network, no paid call. Who may
 read what comes from the table in test_access_control.py, the passage texts and the guidance from its fixture and from
 workflows/knowledge_asset.yml."""
 
@@ -67,7 +67,7 @@ def test_an_answer_without_tools_ends_the_run(gw):
 
 
 def test_a_tool_call_is_run_and_its_result_goes_back_to_the_model(gw):
-    result, script, _ = run(gw, "ext", [chat_response(None, calls=[("search", {"query": "gamma"})]), chat_response("It is public.")])
+    result, script, _ = run(gw, "ext", [chat_response(None, calls=[("search", {"query": "gamma", "kind": "keyword"})]), chat_response("It is public.")])
     assert result.stop_reason == "answered" and result.answer == "It is public."
     second = script.requests[1][1]["messages"]
     assert [m["role"] for m in second] == ["system", "user", "assistant", "tool"]
@@ -97,7 +97,7 @@ def test_a_tool_the_model_invents_or_misuses_gets_a_fixed_refusal(gw):
 
 
 def test_arguments_that_are_not_an_object_are_a_bad_request(gw):
-    reply = chat_response(None, calls=[("search", {"query": "x"})])
+    reply = chat_response(None, calls=[("search", {"query": "x", "kind": "keyword"})])
     reply["choices"][0]["message"]["tool_calls"][0]["function"]["arguments"] = "{not json"
     result, script, _ = run(gw, "ext", [reply, chat_response("ok")])
     assert json.loads(script.requests[1][1]["messages"][-1]["content"]) == {"error": "bad_request"}
@@ -110,7 +110,7 @@ def test_a_hidden_document_and_a_missing_one_look_the_same_to_the_model(gw):
 
 
 def test_the_run_stops_at_the_step_limit(gw):
-    loop = [chat_response(None, calls=[("search", {"query": "zebra"})]) for _ in range(5)]
+    loop = [chat_response(None, calls=[("search", {"query": "zebra", "kind": "keyword"})]) for _ in range(5)]
     result, script, _ = run(gw, "ext", loop, step_limit=3)
     assert (result.answer, result.stop_reason) == (None, "step_limit")
     assert len(script.requests) == 3 and len(result.log["steps"]) == 3 and result.log["step_limit"] == 3
@@ -125,7 +125,7 @@ def test_an_empty_reply_and_a_failing_service_end_the_run_without_a_crash(gw):
 
 
 def test_the_log_records_every_step_with_tokens_and_cost(gw):
-    result, _, client = run(gw, "ext", [chat_response(None, calls=[("search", {"query": "gamma"})], prompt_tokens=100, completion_tokens=10, cost=0.001),
+    result, _, client = run(gw, "ext", [chat_response(None, calls=[("search", {"query": "gamma", "kind": "keyword"})], prompt_tokens=100, completion_tokens=10, cost=0.001),
                                         chat_response("answer", prompt_tokens=150, completion_tokens=20, cost=0.002)])
     log = result.log
     assert json.loads(json.dumps(log)) == log  # plain JSON
@@ -152,14 +152,14 @@ def test_the_loop_is_given_tools_and_never_the_person():
 def asks_then_reads_everything(gw, user):
     """The model searches, then opens each document the search found, then answers."""
     found = [d for d in ORACLE if user in ORACLE[d]]
-    return run(gw, user, [chat_response(None, calls=[("search", {"query": "zebra", "limit": 50})]),
+    return run(gw, user, [chat_response(None, calls=[("search", {"query": "zebra", "kind": "keyword", "limit": 50})]),
                           chat_response(None, calls=[("get_document", {"doc_id": d}) for d in found]),
                           chat_response("Summary.")])
 
 
 def asks_for_everything(gw, user):
     """The model lists, searches, and asks for every document in the world, hidden ones and other versions too."""
-    asks = [("list_documents", {}), ("search", {"query": "zebra", "limit": 50})]
+    asks = [("list_documents", {}), ("search", {"query": "zebra", "kind": "keyword", "limit": 50})]
     asks += [("get_document", {"doc_id": d}) for d in ORACLE] + [("get_document", {"doc_id": "revised", "version": 1}), ("get_document", {"doc_id": "revised", "version": 2})]
     return run(gw, user, [chat_response(None, calls=asks), chat_response("Summary.")])
 
@@ -248,3 +248,66 @@ def test_a_named_version_opens_only_if_it_is_the_version_the_person_is_served(gw
             assert TEXT[("revised", version)] == out["passages"][0]["text"]
         else:
             assert out == {"error": "not_found"}, (user, version)
+
+
+# ── "answer now" at the step limit (off by default) ──
+
+def _loop(n):
+    return [chat_response(None, calls=[("search", {"query": "zebra", "kind": "keyword"})]) for _ in range(n)]
+
+
+def test_answer_now_is_off_by_default_and_the_flag_is_named():
+    assert agent_loop.ANSWER_NOW_DEFAULT is False
+    assert "answer_now" in agent_loop.run.__code__.co_varnames
+
+
+def test_at_the_step_limit_the_model_is_asked_once_to_answer_with_what_it_has(gw):
+    result, script, _ = run(gw, "ext", _loop(3) + [chat_response("Dari yang ditemukan: belum ada jawaban pasti.")], step_limit=3, answer_now=True)
+    assert (result.answer, result.stop_reason) == ("Dari yang ditemukan: belum ada jawaban pasti.", "step_limit_then_answered")
+    assert len(script.requests) == 4                                     # three steps and one extra call, never a fifth
+    last = script.requests[-1][1]["messages"]
+    assert last[-1] == {"role": "user", "content": agent_loop.ANSWER_NOW_MESSAGE} and last[-2]["role"] == "tool"
+    assert script.requests[-1][1]["tool_choice"] == "none" and "tool_choice" not in script.requests[0][1]
+    assert "guidance" not in agent_loop.ANSWER_NOW_MESSAGE.lower()                       # neutral: it says nothing about what to say
+    assert [s.get("answer_now") for s in result.log["steps"]] == [None, None, None, True] and result.log["answer_now"] is True
+    assert result.log["stop_reason"] == "step_limit_then_answered" and result.log["answer"] == result.answer
+
+
+def test_a_last_reply_that_calls_a_tool_again_or_is_empty_is_not_an_answer(gw):
+    again, script, _ = run(gw, "ext", _loop(4), step_limit=3, answer_now=True)
+    assert (again.answer, again.stop_reason) == (None, "step_limit_then_empty")
+    assert len(script.requests) == 4 and again.log["steps"][-1]["tool_results"] == []   # the call in the last reply is not run
+    assert again.log["messages"][-1] == {"role": "user", "content": agent_loop.ANSWER_NOW_MESSAGE}   # the reply with a tool call is not in the history
+    empty, _, _ = run(gw, "ext", _loop(3) + [chat_response("  ")], step_limit=3, answer_now=True)
+    assert (empty.answer, empty.stop_reason) == (None, "step_limit_then_empty")
+
+
+def test_a_failure_in_the_extra_call_is_a_model_error_and_a_run_that_answers_in_time_has_no_extra_call(gw):
+    failing, _, _ = run(gw, "ext", _loop(3) + [mc.HttpError(503, "unavailable")], step_limit=3, answer_now=True)
+    assert (failing.answer, failing.stop_reason) == (None, "model_error") and failing.log["steps"][-1]["error"] == "HTTP 503: unavailable"
+    done, script, _ = run(gw, "ext", [chat_response("jawaban")], step_limit=3, answer_now=True)
+    assert (done.stop_reason, len(script.requests)) == ("answered", 1)
+    off, script, _ = run(gw, "ext", _loop(3), step_limit=3)
+    assert (off.stop_reason, len(script.requests)) == ("step_limit", 3)
+
+
+def test_answer_now_works_through_the_runners_own_client(gw, tmp_path):
+    """The E6 runner does not use `ModelClient` itself but a subclass whose `chat` is its own: the answer-now step must go through it too."""
+    from evalkit.e6 import client as C
+
+    script = Scripted(_loop(3) + [chat_response("Tidak ditemukan di dokumen yang tersedia.")])
+    client = C.NoCacheClient(Settings(), script, C.CallLog(tmp_path / "calls.jsonl"))
+    result = agent_loop.run(client, tool_controller.tools(gw, "ext"), QUESTION, who="ext", step_limit=3, answer_now=True)
+    assert (result.stop_reason, result.answer) == ("step_limit_then_answered", "Tidak ditemukan di dokumen yang tersedia.")
+    assert script.requests[-1][1]["tool_choice"] == "none" and all("tool_choice" not in b for _, b in script.requests[:-1])
+
+
+def test_every_model_client_class_takes_the_arguments_the_harness_passes():
+    import inspect
+
+    from docflow import model_client as mc
+    from evalkit.e6 import client as C
+
+    base = inspect.signature(mc.ModelClient.chat)
+    for cls in (mc.ModelClient, C.NoCacheClient):
+        assert set(base.parameters) <= set(inspect.signature(cls.chat).parameters), cls

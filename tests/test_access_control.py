@@ -1,4 +1,4 @@
-"""P1: the access control is the one way in to documents, on every channel.
+"""The access control is the one way in to documents, on every channel.
 
 Where a table of who may open what appears, it was read off the workflow file
 (`workflows/knowledge_asset.yml`, `workflows/regulation_single.yml`), never taken from the engine.
@@ -59,9 +59,10 @@ def gw(world):
     gw = DocumentService(world, corpus)
 
     def released(d, level="public"):
-        world.act(d, "ann", "submit", input={"committee": COMMITTEE})
+        world.act(d, "ann", "submit")
+        world.act(d, "km1", "form_committee", input={"committee": COMMITTEE})
         world.act(d, "c1", "set_level", input={"level": level, "readers": []})
-        for c in COMMITTEE:
+        for c in COMMITTEE[:2]:  # a majority of the committee
             world.act(d, c, "approve")
 
     def doc(doc_id, steps, passages, invited=()):
@@ -307,7 +308,7 @@ def test_the_world_is_in_the_states_the_test_assumes():
 def test_guidance_is_one_fixed_text_on_every_channel_and_names_no_other_document():
     """The amended text's guidance is fixed in the workflow: it says the regulation was amended, and names no regulation or article."""
     _, gw = regulation_world()
-    want = "This regulation has been amended; the rest is unchanged. Present both."
+    want = "This regulation has been amended. The text shown is the text as enacted; the amendment is its own document. Say that it has been amended; do not present the text as the current rule."
     for user in USERS:
         listed = {d.id: d for d in gw.list_documents(user)}
         assert listed["T"].guidance == want, user  # `anyone` reads the amended text
@@ -329,7 +330,7 @@ def test_two_people_in_one_state_served_different_versions_get_different_guidanc
         listed = {d.id: d for d in gw.list_documents(user)}["revised"]
         hit = next(h for h in gw.search(user, "revised", 50) if h.doc == "revised")
         tools = tool_controller.tools(gw, user)
-        tool_hit = next(h for h in tools["search"]("revised", 50)["hits"] if h["id"] == "revised")
+        tool_hit = next(h for h in tools["search"]("revised", 50, "keyword")["hits"] if h["id"] == "revised")
         got = {listed.guidance, hit.guidance, gw.get_document(user, "revised")["guidance"], gw.world.guidance("revised", user),
                tools["get_document"]("revised")["guidance"], tool_hit["guidance"],
                next(d["guidance"] for d in tools["list_documents"]()["documents"] if d["id"] == "revised")}
@@ -385,7 +386,7 @@ def test_every_field_a_tool_returns_comes_from_a_document_the_person_opens(gw):
     for user in PEOPLE:
         bound = tool_controller.tools(gw, user)
         listed = bound["list_documents"]()
-        searched = bound["search"]("zebra", 50)
+        searched = bound["search"]("zebra", 50, "keyword")
         assert set(listed) == LIST_FIELDS and set(searched) == SEARCH_FIELDS
         assert {d["id"]: d["version"] for d in listed["documents"]} == expected_for(user)
         assert {h["id"]: h["version"] for h in searched["hits"]} == expected_for(user)
@@ -406,7 +407,7 @@ def test_every_field_a_tool_returns_comes_from_a_document_the_person_opens(gw):
 def test_tool_results_are_plain_json(gw):
     for user in ("ann", "ext"):
         bound = tool_controller.tools(gw, user)
-        for result in (bound["list_documents"](), bound["search"]("zebra"), bound["get_document"]("public"), bound["get_document"]("draft")):
+        for result in (bound["list_documents"](), bound["search"]("zebra", kind="keyword"), bound["get_document"]("public"), bound["get_document"]("draft")):
             assert json.loads(json.dumps(result)) == result
 
 
@@ -417,7 +418,7 @@ def test_each_tool_has_a_json_schema_that_matches_its_arguments(gw):
     assert all(p["type"] == "object" and p["additionalProperties"] is False for p in by_name.values())
     assert by_name["list_documents"]["properties"].keys() == {"workspace"} and by_name["list_documents"]["required"] == []
     assert by_name["get_document"]["properties"].keys() == {"doc_id", "version"} and by_name["get_document"]["required"] == ["doc_id"]
-    assert by_name["search"]["properties"].keys() == {"query", "limit"} and by_name["search"]["required"] == ["query"]
+    assert by_name["search"]["properties"].keys() == {"query", "kind", "limit"} and by_name["search"]["required"] == ["query", "kind"]
     assert by_name["search"]["properties"]["limit"]["maximum"] == enforcement.MAX_SEARCH_LIMIT
 
 
@@ -444,7 +445,7 @@ def test_a_search_never_returns_more_than_the_limit(gw, monkeypatch):
     assert len(gw.similar("ann", QUERY, limit=10_000)) == 2
     assert len(gw.hybrid("ann", "zebra", QUERY, limit=10_000)) == 2
     assert len(gw.search("ann", "zebra", limit=0)) == 1 and len(gw.search("ann", "zebra", limit=-5)) == 1
-    assert len(tool_controller.tools(gw, "ann")["search"]("zebra", 10_000)["hits"]) == 2
+    assert len(tool_controller.tools(gw, "ann")["search"]("zebra", 10_000, "keyword")["hits"]) == 2
 
 
 def test_a_list_and_a_document_are_cut_at_the_limits(gw, world, monkeypatch):

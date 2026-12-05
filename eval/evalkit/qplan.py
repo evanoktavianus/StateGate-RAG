@@ -33,17 +33,17 @@ BUCKETS = {  # workflow bucket -> (questions, workflows)
 # The stages a status question can have as its answer, and the stage each state of each workflow means. One table, from the
 # workflows; a test checks that every state of every workflow is in it. (Decisions: `finalized` of the simple variant is "final", `stored`
 # of the official document is "diarsipkan".)
-STAGES = ["draf", "dalam reviu", "diajukan", "diserahkan", "dalam persetujuan", "disetujui", "ditandatangani", "disebarluaskan", "berlaku", "diubah", "dicabut",
-          "dirilis ke unit", "dibagikan ke unit peminta", "final", "diarsipkan"]
+STAGES = ["draf", "menunggu pembentukan komite", "dalam reviu", "diajukan", "diserahkan", "dalam persetujuan", "disetujui", "diputuskan", "ditandatangani", "disebarluaskan", "berlaku", "diubah", "dicabut",
+          "dibuka kepada unit", "dibagikan ke unit peminta", "final", "diarsipkan"]
 STATUS = {
     "card1_policy_analysis_simple": {"working_document": "draf", "finalized": "final"},
     "card2_policy_analysis_individual": {"working_document": "draf", "group_head_review": "dalam reviu", "submitted": "diajukan", "handed_over": "diserahkan"},
     "policy_analysis_team_single": {"working_document": "draf", "group_head_review": "dalam reviu", "submitted": "diajukan", "handed_over": "diserahkan"},
     "policy_analysis_other_unit_single": {"working_document": "draf", "group_head_review": "dalam reviu", "submitted": "diajukan", "handed_over": "diserahkan",
                                           "shared_with_requesting_unit": "dibagikan ke unit peminta"},
-    "card5_policy_analysis_sensitive": {"working_document": "draf", "group_head_review": "dalam reviu", "submitted": "diajukan", "decision_taken": "disetujui",
-                                        "released_to_unit": "dirilis ke unit"},
-    "knowledge_asset": {"working": "draf", "quality_assurance": "dalam reviu", "disseminated": "disebarluaskan"},
+    "card5_policy_analysis_sensitive": {"working_document": "draf", "group_head_review": "dalam reviu", "submitted": "diajukan", "decision_taken": "diputuskan",
+                                        "released_to_unit": "dibuka kepada unit"},
+    "knowledge_asset": {"working": "draf", "awaiting_committee": "menunggu pembentukan komite", "quality_assurance": "dalam reviu", "disseminated": "disebarluaskan"},
     "card7_official_document": {"draft": "draf", "under_approval": "dalam persetujuan", "approved": "disetujui", "signed": "ditandatangani", "stored": "diarsipkan"},
     "regulation_single": {"working_draft": "draf", "review": "dalam reviu", "in_force": "berlaku", "amended": "diubah", "repealed": "dicabut"},
 }

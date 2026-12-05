@@ -1,0 +1,4280 @@
+{
+  "study": "HTTP replay",
+  "setup": {
+    "workflows": 8,
+    "channels": 13,
+    "test_people_tokens": "host-issued token per test person"
+  },
+  "configurations": [
+    {
+      "part": "request grid",
+      "stores": "memory; PostgreSQL"
+    },
+    {
+      "part": "request grid over a network connection",
+      "stores": "PostgreSQL"
+    },
+    {
+      "part": "walk sets (118 with walks), creations, steps and /ask checks",
+      "stores": "memory; PostgreSQL"
+    }
+  ],
+  "results": {
+    "all workflows": {
+      "walk sets, PostgreSQL": {
+        "records": {
+          "unit": "count",
+          "value": 13415822
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 24669062
+        },
+        "decisions": {
+          "unit": "count",
+          "value": 4680696
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 13415822
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 13415822
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 6516088
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 6553223
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 3567,
+          "of": 13415822
+        }
+      },
+      "walk sets, memory": {
+        "records": {
+          "unit": "count",
+          "value": 13415822
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 24669062
+        },
+        "decisions": {
+          "unit": "count",
+          "value": 4680696
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 13415822
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 13415822
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 6516088
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 6553223
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 3567,
+          "of": 13415822
+        }
+      },
+      "walk sets, memory, kind: mixed": {
+        "walks": {
+          "unit": "count",
+          "value": 28
+        },
+        "records": {
+          "unit": "count",
+          "value": 136590
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 258218
+        },
+        "decisions": {
+          "unit": "count",
+          "value": 58116
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 136590
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 136590
+        }
+      },
+      "walk sets, memory, kind: moves": {
+        "walks": {
+          "unit": "count",
+          "value": 3342
+        },
+        "records": {
+          "unit": "count",
+          "value": 12069041
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 22217698
+        },
+        "decisions": {
+          "unit": "count",
+          "value": 4099566
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 12069041
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 12069041
+        }
+      },
+      "walk sets, memory, kind: returns": {
+        "walks": {
+          "unit": "count",
+          "value": 136
+        },
+        "records": {
+          "unit": "count",
+          "value": 706330
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 1338531
+        },
+        "decisions": {
+          "unit": "count",
+          "value": 296934
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 706330
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 706330
+        }
+      },
+      "walk sets, memory, kind: splits": {
+        "walks": {
+          "unit": "count",
+          "value": 12
+        },
+        "records": {
+          "unit": "count",
+          "value": 20506
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 34380
+        },
+        "decisions": {
+          "unit": "count",
+          "value": 9605
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 20506
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 20506
+        }
+      },
+      "walk sets, memory, kind: standard": {
+        "walks": {
+          "unit": "count",
+          "value": 81
+        },
+        "records": {
+          "unit": "count",
+          "value": 130283
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 221050
+        },
+        "decisions": {
+          "unit": "count",
+          "value": 58424
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 130283
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 130283
+        }
+      },
+      "walk sets, memory, kind: variants": {
+        "walks": {
+          "unit": "count",
+          "value": 192
+        },
+        "records": {
+          "unit": "count",
+          "value": 353072
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 599185
+        },
+        "decisions": {
+          "unit": "count",
+          "value": 158051
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 353072
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 353072
+        }
+      },
+      "walk sets, PostgreSQL, kind: mixed": {
+        "walks": {
+          "unit": "count",
+          "value": 28
+        },
+        "records": {
+          "unit": "count",
+          "value": 136590
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 258218
+        },
+        "decisions": {
+          "unit": "count",
+          "value": 58116
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 136590
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 136590
+        }
+      },
+      "walk sets, PostgreSQL, kind: moves": {
+        "walks": {
+          "unit": "count",
+          "value": 3342
+        },
+        "records": {
+          "unit": "count",
+          "value": 12069041
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 22217698
+        },
+        "decisions": {
+          "unit": "count",
+          "value": 4099566
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 12069041
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 12069041
+        }
+      },
+      "walk sets, PostgreSQL, kind: returns": {
+        "walks": {
+          "unit": "count",
+          "value": 136
+        },
+        "records": {
+          "unit": "count",
+          "value": 706330
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 1338531
+        },
+        "decisions": {
+          "unit": "count",
+          "value": 296934
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 706330
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 706330
+        }
+      },
+      "walk sets, PostgreSQL, kind: splits": {
+        "walks": {
+          "unit": "count",
+          "value": 12
+        },
+        "records": {
+          "unit": "count",
+          "value": 20506
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 34380
+        },
+        "decisions": {
+          "unit": "count",
+          "value": 9605
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 20506
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 20506
+        }
+      },
+      "walk sets, PostgreSQL, kind: standard": {
+        "walks": {
+          "unit": "count",
+          "value": 81
+        },
+        "records": {
+          "unit": "count",
+          "value": 130283
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 221050
+        },
+        "decisions": {
+          "unit": "count",
+          "value": 58424
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 130283
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 130283
+        }
+      },
+      "walk sets, PostgreSQL, kind: variants": {
+        "walks": {
+          "unit": "count",
+          "value": 192
+        },
+        "records": {
+          "unit": "count",
+          "value": 353072
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 599185
+        },
+        "decisions": {
+          "unit": "count",
+          "value": 158051
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 353072
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 353072
+        }
+      },
+      "grid, memory": {
+        "records": {
+          "unit": "count",
+          "value": 116773
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 194123
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 116773
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 42115
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 42952
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 62,
+          "of": 116773
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 20608
+        },
+        "requests of the grid": {
+          "unit": "count",
+          "value": 106632,
+          "of": 116773
+        },
+        "requests of the grid with the same answer as the engine": {
+          "unit": "count",
+          "value": 106570,
+          "of": 106632
+        },
+        "requests of the grid with a different answer": {
+          "unit": "count",
+          "value": 0,
+          "of": 106632
+        },
+        "requests of the grid refused by the host's policy": {
+          "unit": "count",
+          "value": 62,
+          "of": 106632
+        },
+        "creation requests naming other people as owner or as invited": {
+          "unit": "count",
+          "value": 4895,
+          "of": 116773
+        },
+        "creation requests in a workflow without a creation rule": {
+          "unit": "count",
+          "value": 354,
+          "of": 116773
+        },
+        "questions through /ask": {
+          "unit": "count",
+          "value": 4892,
+          "of": 116773
+        }
+      },
+      "grid, PostgreSQL": {
+        "records": {
+          "unit": "count",
+          "value": 116773
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 194123
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 116773
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 42115
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 42952
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 62,
+          "of": 116773
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 20608
+        },
+        "requests of the grid": {
+          "unit": "count",
+          "value": 106632,
+          "of": 116773
+        },
+        "requests of the grid with the same answer as the engine": {
+          "unit": "count",
+          "value": 106570,
+          "of": 106632
+        },
+        "requests of the grid with a different answer": {
+          "unit": "count",
+          "value": 0,
+          "of": 106632
+        },
+        "requests of the grid refused by the host's policy": {
+          "unit": "count",
+          "value": 62,
+          "of": 106632
+        },
+        "creation requests naming other people as owner or as invited": {
+          "unit": "count",
+          "value": 4895,
+          "of": 116773
+        },
+        "creation requests in a workflow without a creation rule": {
+          "unit": "count",
+          "value": 354,
+          "of": 116773
+        },
+        "questions through /ask": {
+          "unit": "count",
+          "value": 4892,
+          "of": 116773
+        }
+      },
+      "grid over a network connection, PostgreSQL": {
+        "records": {
+          "unit": "count",
+          "value": 116773
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 194123
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 116773
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 42115
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 42952
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 62,
+          "of": 116773
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 20608
+        },
+        "requests of the grid": {
+          "unit": "count",
+          "value": 106632,
+          "of": 116773
+        },
+        "requests of the grid with the same answer as the engine": {
+          "unit": "count",
+          "value": 106570,
+          "of": 106632
+        },
+        "requests of the grid with a different answer": {
+          "unit": "count",
+          "value": 0,
+          "of": 106632
+        },
+        "requests of the grid refused by the host's policy": {
+          "unit": "count",
+          "value": 62,
+          "of": 106632
+        },
+        "creation requests naming other people as owner or as invited": {
+          "unit": "count",
+          "value": 4895,
+          "of": 116773
+        },
+        "creation requests in a workflow without a creation rule": {
+          "unit": "count",
+          "value": 354,
+          "of": 116773
+        },
+        "questions through /ask": {
+          "unit": "count",
+          "value": 4892,
+          "of": 116773
+        }
+      }
+    },
+    "all workflows, channel action": {
+      "walk sets, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 2024459
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 2024459
+        }
+      },
+      "walk sets, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 2024459
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 2024459
+        }
+      },
+      "grid, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 20557
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 20557
+        }
+      },
+      "grid, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 20557
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 20557
+        }
+      },
+      "grid over a network connection, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 20557
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 20557
+        }
+      }
+    },
+    "all workflows, channel action_check": {
+      "walk sets, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 500
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 500
+        }
+      },
+      "walk sets, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 500
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 500
+        }
+      }
+    },
+    "all workflows, channel ask_get": {
+      "walk sets, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 57275
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 57275
+        }
+      },
+      "walk sets, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 57275
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 57275
+        }
+      },
+      "grid, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 1223
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1223
+        }
+      },
+      "grid, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 1223
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1223
+        }
+      },
+      "grid over a network connection, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 1223
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1223
+        }
+      }
+    },
+    "all workflows, channel ask_search": {
+      "walk sets, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 57275
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 57275
+        }
+      },
+      "walk sets, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 57275
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 57275
+        }
+      },
+      "grid, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 1223
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1223
+        }
+      },
+      "grid, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 1223
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1223
+        }
+      },
+      "grid over a network connection, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 1223
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1223
+        }
+      }
+    },
+    "all workflows, channel ask_search_hybrid": {
+      "walk sets, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 57275
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 57275
+        }
+      },
+      "walk sets, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 57275
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 57275
+        }
+      },
+      "grid, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 1223
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1223
+        }
+      },
+      "grid, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 1223
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1223
+        }
+      },
+      "grid over a network connection, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 1223
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1223
+        }
+      }
+    },
+    "all workflows, channel ask_search_semantic": {
+      "walk sets, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 57275
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 57275
+        }
+      },
+      "walk sets, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 57275
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 57275
+        }
+      },
+      "grid, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 1223
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1223
+        }
+      },
+      "grid, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 1223
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1223
+        }
+      },
+      "grid over a network connection, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 1223
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1223
+        }
+      }
+    },
+    "all workflows, channel create": {
+      "walk sets, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 54324
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 3567,
+          "of": 54324
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 54324
+        }
+      },
+      "walk sets, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 54324
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 3567,
+          "of": 54324
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 54324
+        }
+      },
+      "grid, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 1195
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 62,
+          "of": 1195
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1195
+        }
+      },
+      "grid, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 1195
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 62,
+          "of": 1195
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1195
+        }
+      },
+      "grid over a network connection, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 1195
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 62,
+          "of": 1195
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1195
+        }
+      }
+    },
+    "all workflows, channel create_check": {
+      "walk sets, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 137
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 137
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 137
+        }
+      },
+      "walk sets, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 137
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 137
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 137
+        }
+      }
+    },
+    "all workflows, channel create_for_other": {
+      "walk sets, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 15322
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 15322
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 15322
+        }
+      },
+      "walk sets, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 15322
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 15322
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 15322
+        }
+      },
+      "grid, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 168
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "grid, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 168
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      },
+      "grid over a network connection, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 168
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 168
+        }
+      }
+    },
+    "all workflows, channel create_invites": {
+      "walk sets, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 131844
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 131844
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 131844
+        }
+      },
+      "walk sets, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 131844
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 131844
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 131844
+        }
+      },
+      "grid, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 2937
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 2937
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 2937
+        }
+      },
+      "grid, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 2937
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 2937
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 2937
+        }
+      },
+      "grid over a network connection, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 2937
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 2937
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 2937
+        }
+      }
+    },
+    "all workflows, channel create_owner": {
+      "walk sets, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 87896
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 87896
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 87896
+        }
+      },
+      "walk sets, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 87896
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 87896
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 87896
+        }
+      },
+      "grid, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 1958
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 1958
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1958
+        }
+      },
+      "grid, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 1958
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 1958
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1958
+        }
+      },
+      "grid over a network connection, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 1958
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 1958
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1958
+        }
+      }
+    },
+    "all workflows, channel get": {
+      "walk sets, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 654151
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 654151
+        }
+      },
+      "walk sets, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 654151
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 654151
+        }
+      },
+      "grid, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 6755
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6755
+        }
+      },
+      "grid, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 6755
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6755
+        }
+      },
+      "grid over a network connection, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 6755
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6755
+        }
+      }
+    },
+    "all workflows, channel get_version": {
+      "walk sets, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 2165365
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 2165365
+        }
+      },
+      "walk sets, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 2165365
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 2165365
+        }
+      },
+      "grid, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 8758
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 8758
+        }
+      },
+      "grid, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 8758
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 8758
+        }
+      },
+      "grid over a network connection, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 8758
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 8758
+        }
+      }
+    },
+    "all workflows, channel hybrid": {
+      "walk sets, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 654151
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 654151
+        }
+      },
+      "walk sets, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 654151
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 654151
+        }
+      },
+      "grid, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 6755
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6755
+        }
+      },
+      "grid, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 6755
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6755
+        }
+      },
+      "grid over a network connection, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 6755
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6755
+        }
+      }
+    },
+    "all workflows, channel keyword": {
+      "walk sets, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 654151
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 654151
+        }
+      },
+      "walk sets, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 654151
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 654151
+        }
+      },
+      "grid, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 6755
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6755
+        }
+      },
+      "grid, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 6755
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6755
+        }
+      },
+      "grid over a network connection, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 6755
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6755
+        }
+      }
+    },
+    "all workflows, channel list": {
+      "walk sets, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 654151
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 654151
+        }
+      },
+      "walk sets, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 654151
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 654151
+        }
+      },
+      "grid, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 6755
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6755
+        }
+      },
+      "grid, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 6755
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6755
+        }
+      },
+      "grid over a network connection, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 6755
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6755
+        }
+      }
+    },
+    "all workflows, channel semantic": {
+      "walk sets, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 654151
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 654151
+        }
+      },
+      "walk sets, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 654151
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 654151
+        }
+      },
+      "grid, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 6755
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6755
+        }
+      },
+      "grid, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 6755
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6755
+        }
+      },
+      "grid over a network connection, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 6755
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6755
+        }
+      }
+    },
+    "all workflows, channel tool_get": {
+      "walk sets, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 654151
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 654151
+        }
+      },
+      "walk sets, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 654151
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 654151
+        }
+      },
+      "grid, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 6755
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6755
+        }
+      },
+      "grid, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 6755
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6755
+        }
+      },
+      "grid over a network connection, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 6755
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6755
+        }
+      }
+    },
+    "all workflows, channel tool_get_version": {
+      "walk sets, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 2165365
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 2165365
+        }
+      },
+      "walk sets, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 2165365
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 2165365
+        }
+      },
+      "grid, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 8758
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 8758
+        }
+      },
+      "grid, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 8758
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 8758
+        }
+      },
+      "grid over a network connection, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 8758
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 8758
+        }
+      }
+    },
+    "all workflows, channel tool_list": {
+      "walk sets, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 654151
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 654151
+        }
+      },
+      "walk sets, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 654151
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 654151
+        }
+      },
+      "grid, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 6755
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6755
+        }
+      },
+      "grid, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 6755
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6755
+        }
+      },
+      "grid over a network connection, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 6755
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6755
+        }
+      }
+    },
+    "all workflows, channel tool_search": {
+      "walk sets, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 654151
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 654151
+        }
+      },
+      "walk sets, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 654151
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 654151
+        }
+      },
+      "grid, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 6755
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6755
+        }
+      },
+      "grid, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 6755
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6755
+        }
+      },
+      "grid over a network connection, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 6755
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6755
+        }
+      }
+    },
+    "all workflows, channel tool_search_hybrid": {
+      "walk sets, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 654151
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 654151
+        }
+      },
+      "walk sets, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 654151
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 654151
+        }
+      },
+      "grid, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 6755
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6755
+        }
+      },
+      "grid, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 6755
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6755
+        }
+      },
+      "grid over a network connection, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 6755
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6755
+        }
+      }
+    },
+    "all workflows, channel tool_search_semantic": {
+      "walk sets, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 654151
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 654151
+        }
+      },
+      "walk sets, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 654151
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 654151
+        }
+      },
+      "grid, memory": {
+        "requests": {
+          "unit": "count",
+          "value": 6755
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6755
+        }
+      },
+      "grid, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 6755
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6755
+        }
+      },
+      "grid over a network connection, PostgreSQL": {
+        "requests": {
+          "unit": "count",
+          "value": 6755
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6755
+        }
+      }
+    },
+    "card1_policy_analysis_simple": {
+      "walk sets, PostgreSQL": {
+        "records": {
+          "unit": "count",
+          "value": 10896
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 18851
+        },
+        "decisions": {
+          "unit": "count",
+          "value": 1643
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 10896
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 10896
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 4578
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 4664
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 10896
+        }
+      },
+      "walk sets, memory": {
+        "records": {
+          "unit": "count",
+          "value": 10896
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 18851
+        },
+        "decisions": {
+          "unit": "count",
+          "value": 1643
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 10896
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 10896
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 4578
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 4664
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 10896
+        }
+      },
+      "grid, memory": {
+        "records": {
+          "unit": "count",
+          "value": 1080
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 1782
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1080
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 362
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 376
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 1080
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 140
+        },
+        "requests of the grid": {
+          "unit": "count",
+          "value": 882,
+          "of": 1080
+        },
+        "requests of the grid with the same answer as the engine": {
+          "unit": "count",
+          "value": 882,
+          "of": 882
+        },
+        "requests of the grid with a different answer": {
+          "unit": "count",
+          "value": 0,
+          "of": 882
+        },
+        "requests of the grid refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 882
+        },
+        "creation requests naming other people as owner or as invited": {
+          "unit": "count",
+          "value": 75,
+          "of": 1080
+        },
+        "creation requests in a workflow without a creation rule": {
+          "unit": "count",
+          "value": 39,
+          "of": 1080
+        },
+        "questions through /ask": {
+          "unit": "count",
+          "value": 84,
+          "of": 1080
+        }
+      },
+      "grid, PostgreSQL": {
+        "records": {
+          "unit": "count",
+          "value": 1080
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 1782
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1080
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 362
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 376
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 1080
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 140
+        },
+        "requests of the grid": {
+          "unit": "count",
+          "value": 882,
+          "of": 1080
+        },
+        "requests of the grid with the same answer as the engine": {
+          "unit": "count",
+          "value": 882,
+          "of": 882
+        },
+        "requests of the grid with a different answer": {
+          "unit": "count",
+          "value": 0,
+          "of": 882
+        },
+        "requests of the grid refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 882
+        },
+        "creation requests naming other people as owner or as invited": {
+          "unit": "count",
+          "value": 75,
+          "of": 1080
+        },
+        "creation requests in a workflow without a creation rule": {
+          "unit": "count",
+          "value": 39,
+          "of": 1080
+        },
+        "questions through /ask": {
+          "unit": "count",
+          "value": 84,
+          "of": 1080
+        }
+      },
+      "grid over a network connection, PostgreSQL": {
+        "records": {
+          "unit": "count",
+          "value": 1080
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 1782
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1080
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 362
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 376
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 1080
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 140
+        },
+        "requests of the grid": {
+          "unit": "count",
+          "value": 882,
+          "of": 1080
+        },
+        "requests of the grid with the same answer as the engine": {
+          "unit": "count",
+          "value": 882,
+          "of": 882
+        },
+        "requests of the grid with a different answer": {
+          "unit": "count",
+          "value": 0,
+          "of": 882
+        },
+        "requests of the grid refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 882
+        },
+        "creation requests naming other people as owner or as invited": {
+          "unit": "count",
+          "value": 75,
+          "of": 1080
+        },
+        "creation requests in a workflow without a creation rule": {
+          "unit": "count",
+          "value": 39,
+          "of": 1080
+        },
+        "questions through /ask": {
+          "unit": "count",
+          "value": 84,
+          "of": 1080
+        }
+      }
+    },
+    "card2_policy_analysis_individual": {
+      "walk sets, PostgreSQL": {
+        "records": {
+          "unit": "count",
+          "value": 889606
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 1625064
+        },
+        "decisions": {
+          "unit": "count",
+          "value": 319569
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 889606
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 889606
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 455362
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 459856
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 889606
+        }
+      },
+      "walk sets, memory": {
+        "records": {
+          "unit": "count",
+          "value": 889606
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 1625064
+        },
+        "decisions": {
+          "unit": "count",
+          "value": 319569
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 889606
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 889606
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 455362
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 459856
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 889606
+        }
+      },
+      "grid, memory": {
+        "records": {
+          "unit": "count",
+          "value": 14167
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 23805
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 14167
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 5549
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 5684
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 14167
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 2527
+        },
+        "requests of the grid": {
+          "unit": "count",
+          "value": 12720,
+          "of": 14167
+        },
+        "requests of the grid with the same answer as the engine": {
+          "unit": "count",
+          "value": 12720,
+          "of": 12720
+        },
+        "requests of the grid with a different answer": {
+          "unit": "count",
+          "value": 0,
+          "of": 12720
+        },
+        "requests of the grid refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 12720
+        },
+        "creation requests naming other people as owner or as invited": {
+          "unit": "count",
+          "value": 755,
+          "of": 14167
+        },
+        "creation requests in a workflow without a creation rule": {
+          "unit": "count",
+          "value": 0,
+          "of": 14167
+        },
+        "questions through /ask": {
+          "unit": "count",
+          "value": 692,
+          "of": 14167
+        }
+      },
+      "grid, PostgreSQL": {
+        "records": {
+          "unit": "count",
+          "value": 14167
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 23805
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 14167
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 5549
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 5684
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 14167
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 2527
+        },
+        "requests of the grid": {
+          "unit": "count",
+          "value": 12720,
+          "of": 14167
+        },
+        "requests of the grid with the same answer as the engine": {
+          "unit": "count",
+          "value": 12720,
+          "of": 12720
+        },
+        "requests of the grid with a different answer": {
+          "unit": "count",
+          "value": 0,
+          "of": 12720
+        },
+        "requests of the grid refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 12720
+        },
+        "creation requests naming other people as owner or as invited": {
+          "unit": "count",
+          "value": 755,
+          "of": 14167
+        },
+        "creation requests in a workflow without a creation rule": {
+          "unit": "count",
+          "value": 0,
+          "of": 14167
+        },
+        "questions through /ask": {
+          "unit": "count",
+          "value": 692,
+          "of": 14167
+        }
+      },
+      "grid over a network connection, PostgreSQL": {
+        "records": {
+          "unit": "count",
+          "value": 14167
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 23805
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 14167
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 5549
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 5684
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 14167
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 2527
+        },
+        "requests of the grid": {
+          "unit": "count",
+          "value": 12720,
+          "of": 14167
+        },
+        "requests of the grid with the same answer as the engine": {
+          "unit": "count",
+          "value": 12720,
+          "of": 12720
+        },
+        "requests of the grid with a different answer": {
+          "unit": "count",
+          "value": 0,
+          "of": 12720
+        },
+        "requests of the grid refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 12720
+        },
+        "creation requests naming other people as owner or as invited": {
+          "unit": "count",
+          "value": 755,
+          "of": 14167
+        },
+        "creation requests in a workflow without a creation rule": {
+          "unit": "count",
+          "value": 0,
+          "of": 14167
+        },
+        "questions through /ask": {
+          "unit": "count",
+          "value": 692,
+          "of": 14167
+        }
+      }
+    },
+    "card5_policy_analysis_sensitive": {
+      "walk sets, PostgreSQL": {
+        "records": {
+          "unit": "count",
+          "value": 1002293
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 1818922
+        },
+        "decisions": {
+          "unit": "count",
+          "value": 352568
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1002293
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 1002293
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 501198
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 505626
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 1002293
+        }
+      },
+      "walk sets, memory": {
+        "records": {
+          "unit": "count",
+          "value": 1002293
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 1818922
+        },
+        "decisions": {
+          "unit": "count",
+          "value": 352568
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1002293
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 1002293
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 501198
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 505626
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 1002293
+        }
+      },
+      "grid, memory": {
+        "records": {
+          "unit": "count",
+          "value": 15593
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 26211
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 15593
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 5981
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 6098
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 15593
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 2717
+        },
+        "requests of the grid": {
+          "unit": "count",
+          "value": 14146,
+          "of": 15593
+        },
+        "requests of the grid with the same answer as the engine": {
+          "unit": "count",
+          "value": 14146,
+          "of": 14146
+        },
+        "requests of the grid with a different answer": {
+          "unit": "count",
+          "value": 0,
+          "of": 14146
+        },
+        "requests of the grid refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 14146
+        },
+        "creation requests naming other people as owner or as invited": {
+          "unit": "count",
+          "value": 755,
+          "of": 15593
+        },
+        "creation requests in a workflow without a creation rule": {
+          "unit": "count",
+          "value": 0,
+          "of": 15593
+        },
+        "questions through /ask": {
+          "unit": "count",
+          "value": 692,
+          "of": 15593
+        }
+      },
+      "grid, PostgreSQL": {
+        "records": {
+          "unit": "count",
+          "value": 15593
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 26211
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 15593
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 5981
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 6098
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 15593
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 2717
+        },
+        "requests of the grid": {
+          "unit": "count",
+          "value": 14146,
+          "of": 15593
+        },
+        "requests of the grid with the same answer as the engine": {
+          "unit": "count",
+          "value": 14146,
+          "of": 14146
+        },
+        "requests of the grid with a different answer": {
+          "unit": "count",
+          "value": 0,
+          "of": 14146
+        },
+        "requests of the grid refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 14146
+        },
+        "creation requests naming other people as owner or as invited": {
+          "unit": "count",
+          "value": 755,
+          "of": 15593
+        },
+        "creation requests in a workflow without a creation rule": {
+          "unit": "count",
+          "value": 0,
+          "of": 15593
+        },
+        "questions through /ask": {
+          "unit": "count",
+          "value": 692,
+          "of": 15593
+        }
+      },
+      "grid over a network connection, PostgreSQL": {
+        "records": {
+          "unit": "count",
+          "value": 15593
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 26211
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 15593
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 5981
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 6098
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 15593
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 2717
+        },
+        "requests of the grid": {
+          "unit": "count",
+          "value": 14146,
+          "of": 15593
+        },
+        "requests of the grid with the same answer as the engine": {
+          "unit": "count",
+          "value": 14146,
+          "of": 14146
+        },
+        "requests of the grid with a different answer": {
+          "unit": "count",
+          "value": 0,
+          "of": 14146
+        },
+        "requests of the grid refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 14146
+        },
+        "creation requests naming other people as owner or as invited": {
+          "unit": "count",
+          "value": 755,
+          "of": 15593
+        },
+        "creation requests in a workflow without a creation rule": {
+          "unit": "count",
+          "value": 0,
+          "of": 15593
+        },
+        "questions through /ask": {
+          "unit": "count",
+          "value": 692,
+          "of": 15593
+        }
+      }
+    },
+    "card7_official_document": {
+      "walk sets, PostgreSQL": {
+        "records": {
+          "unit": "count",
+          "value": 2284817
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 4196392
+        },
+        "decisions": {
+          "unit": "count",
+          "value": 849145
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 2284817
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 2284817
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 1118154
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 1124724
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 3100,
+          "of": 2284817
+        }
+      },
+      "walk sets, memory": {
+        "records": {
+          "unit": "count",
+          "value": 2284817
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 4196392
+        },
+        "decisions": {
+          "unit": "count",
+          "value": 849145
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 2284817
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 2284817
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 1118154
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 1124724
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 3100,
+          "of": 2284817
+        }
+      },
+      "grid, memory": {
+        "records": {
+          "unit": "count",
+          "value": 18127
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 30576
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 18127
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 6709
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 6828
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 50,
+          "of": 18127
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 2958
+        },
+        "requests of the grid": {
+          "unit": "count",
+          "value": 16847,
+          "of": 18127
+        },
+        "requests of the grid with the same answer as the engine": {
+          "unit": "count",
+          "value": 16797,
+          "of": 16847
+        },
+        "requests of the grid with a different answer": {
+          "unit": "count",
+          "value": 0,
+          "of": 16847
+        },
+        "requests of the grid refused by the host's policy": {
+          "unit": "count",
+          "value": 50,
+          "of": 16847
+        },
+        "creation requests naming other people as owner or as invited": {
+          "unit": "count",
+          "value": 600,
+          "of": 18127
+        },
+        "creation requests in a workflow without a creation rule": {
+          "unit": "count",
+          "value": 0,
+          "of": 18127
+        },
+        "questions through /ask": {
+          "unit": "count",
+          "value": 680,
+          "of": 18127
+        }
+      },
+      "grid, PostgreSQL": {
+        "records": {
+          "unit": "count",
+          "value": 18127
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 30576
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 18127
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 6709
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 6828
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 50,
+          "of": 18127
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 2958
+        },
+        "requests of the grid": {
+          "unit": "count",
+          "value": 16847,
+          "of": 18127
+        },
+        "requests of the grid with the same answer as the engine": {
+          "unit": "count",
+          "value": 16797,
+          "of": 16847
+        },
+        "requests of the grid with a different answer": {
+          "unit": "count",
+          "value": 0,
+          "of": 16847
+        },
+        "requests of the grid refused by the host's policy": {
+          "unit": "count",
+          "value": 50,
+          "of": 16847
+        },
+        "creation requests naming other people as owner or as invited": {
+          "unit": "count",
+          "value": 600,
+          "of": 18127
+        },
+        "creation requests in a workflow without a creation rule": {
+          "unit": "count",
+          "value": 0,
+          "of": 18127
+        },
+        "questions through /ask": {
+          "unit": "count",
+          "value": 680,
+          "of": 18127
+        }
+      },
+      "grid over a network connection, PostgreSQL": {
+        "records": {
+          "unit": "count",
+          "value": 18127
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 30576
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 18127
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 6709
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 6828
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 50,
+          "of": 18127
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 2958
+        },
+        "requests of the grid": {
+          "unit": "count",
+          "value": 16847,
+          "of": 18127
+        },
+        "requests of the grid with the same answer as the engine": {
+          "unit": "count",
+          "value": 16797,
+          "of": 16847
+        },
+        "requests of the grid with a different answer": {
+          "unit": "count",
+          "value": 0,
+          "of": 16847
+        },
+        "requests of the grid refused by the host's policy": {
+          "unit": "count",
+          "value": 50,
+          "of": 16847
+        },
+        "creation requests naming other people as owner or as invited": {
+          "unit": "count",
+          "value": 600,
+          "of": 18127
+        },
+        "creation requests in a workflow without a creation rule": {
+          "unit": "count",
+          "value": 0,
+          "of": 18127
+        },
+        "questions through /ask": {
+          "unit": "count",
+          "value": 680,
+          "of": 18127
+        }
+      }
+    },
+    "knowledge_asset": {
+      "walk sets, PostgreSQL": {
+        "records": {
+          "unit": "count",
+          "value": 6751148
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 12542216
+        },
+        "decisions": {
+          "unit": "count",
+          "value": 2312886
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6751148
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 6751148
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 3244731
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 3255635
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 6751148
+        }
+      },
+      "walk sets, memory": {
+        "records": {
+          "unit": "count",
+          "value": 6751148
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 12542216
+        },
+        "decisions": {
+          "unit": "count",
+          "value": 2312886
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6751148
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 6751148
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 3244731
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 3255635
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 6751148
+        }
+      },
+      "grid, memory": {
+        "records": {
+          "unit": "count",
+          "value": 25566
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 42191
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 25566
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 9063
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 9201
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 25566
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 4964
+        },
+        "requests of the grid": {
+          "unit": "count",
+          "value": 23804,
+          "of": 25566
+        },
+        "requests of the grid with the same answer as the engine": {
+          "unit": "count",
+          "value": 23804,
+          "of": 23804
+        },
+        "requests of the grid with a different answer": {
+          "unit": "count",
+          "value": 0,
+          "of": 23804
+        },
+        "requests of the grid refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 23804
+        },
+        "creation requests naming other people as owner or as invited": {
+          "unit": "count",
+          "value": 675,
+          "of": 25566
+        },
+        "creation requests in a workflow without a creation rule": {
+          "unit": "count",
+          "value": 315,
+          "of": 25566
+        },
+        "questions through /ask": {
+          "unit": "count",
+          "value": 772,
+          "of": 25566
+        }
+      },
+      "grid, PostgreSQL": {
+        "records": {
+          "unit": "count",
+          "value": 25566
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 42191
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 25566
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 9063
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 9201
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 25566
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 4964
+        },
+        "requests of the grid": {
+          "unit": "count",
+          "value": 23804,
+          "of": 25566
+        },
+        "requests of the grid with the same answer as the engine": {
+          "unit": "count",
+          "value": 23804,
+          "of": 23804
+        },
+        "requests of the grid with a different answer": {
+          "unit": "count",
+          "value": 0,
+          "of": 23804
+        },
+        "requests of the grid refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 23804
+        },
+        "creation requests naming other people as owner or as invited": {
+          "unit": "count",
+          "value": 675,
+          "of": 25566
+        },
+        "creation requests in a workflow without a creation rule": {
+          "unit": "count",
+          "value": 315,
+          "of": 25566
+        },
+        "questions through /ask": {
+          "unit": "count",
+          "value": 772,
+          "of": 25566
+        }
+      },
+      "grid over a network connection, PostgreSQL": {
+        "records": {
+          "unit": "count",
+          "value": 25566
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 42191
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 25566
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 9063
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 9201
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 25566
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 4964
+        },
+        "requests of the grid": {
+          "unit": "count",
+          "value": 23804,
+          "of": 25566
+        },
+        "requests of the grid with the same answer as the engine": {
+          "unit": "count",
+          "value": 23804,
+          "of": 23804
+        },
+        "requests of the grid with a different answer": {
+          "unit": "count",
+          "value": 0,
+          "of": 23804
+        },
+        "requests of the grid refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 23804
+        },
+        "creation requests naming other people as owner or as invited": {
+          "unit": "count",
+          "value": 675,
+          "of": 25566
+        },
+        "creation requests in a workflow without a creation rule": {
+          "unit": "count",
+          "value": 315,
+          "of": 25566
+        },
+        "questions through /ask": {
+          "unit": "count",
+          "value": 772,
+          "of": 25566
+        }
+      }
+    },
+    "policy_analysis_other_unit_single": {
+      "walk sets, PostgreSQL": {
+        "records": {
+          "unit": "count",
+          "value": 1355770
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 2454102
+        },
+        "decisions": {
+          "unit": "count",
+          "value": 479311
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1355770
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 1355770
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 679171
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 685862
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 467,
+          "of": 1355770
+        }
+      },
+      "walk sets, memory": {
+        "records": {
+          "unit": "count",
+          "value": 1355770
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 2454102
+        },
+        "decisions": {
+          "unit": "count",
+          "value": 479311
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 1355770
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 1355770
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 679171
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 685862
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 467,
+          "of": 1355770
+        }
+      },
+      "grid, memory": {
+        "records": {
+          "unit": "count",
+          "value": 18945
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 31919
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 18945
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 7379
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 7543
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 12,
+          "of": 18945
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 3295
+        },
+        "requests of the grid": {
+          "unit": "count",
+          "value": 17268,
+          "of": 18945
+        },
+        "requests of the grid with the same answer as the engine": {
+          "unit": "count",
+          "value": 17256,
+          "of": 17268
+        },
+        "requests of the grid with a different answer": {
+          "unit": "count",
+          "value": 0,
+          "of": 17268
+        },
+        "requests of the grid refused by the host's policy": {
+          "unit": "count",
+          "value": 12,
+          "of": 17268
+        },
+        "creation requests naming other people as owner or as invited": {
+          "unit": "count",
+          "value": 825,
+          "of": 18945
+        },
+        "creation requests in a workflow without a creation rule": {
+          "unit": "count",
+          "value": 0,
+          "of": 18945
+        },
+        "questions through /ask": {
+          "unit": "count",
+          "value": 852,
+          "of": 18945
+        }
+      },
+      "grid, PostgreSQL": {
+        "records": {
+          "unit": "count",
+          "value": 18945
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 31919
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 18945
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 7379
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 7543
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 12,
+          "of": 18945
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 3295
+        },
+        "requests of the grid": {
+          "unit": "count",
+          "value": 17268,
+          "of": 18945
+        },
+        "requests of the grid with the same answer as the engine": {
+          "unit": "count",
+          "value": 17256,
+          "of": 17268
+        },
+        "requests of the grid with a different answer": {
+          "unit": "count",
+          "value": 0,
+          "of": 17268
+        },
+        "requests of the grid refused by the host's policy": {
+          "unit": "count",
+          "value": 12,
+          "of": 17268
+        },
+        "creation requests naming other people as owner or as invited": {
+          "unit": "count",
+          "value": 825,
+          "of": 18945
+        },
+        "creation requests in a workflow without a creation rule": {
+          "unit": "count",
+          "value": 0,
+          "of": 18945
+        },
+        "questions through /ask": {
+          "unit": "count",
+          "value": 852,
+          "of": 18945
+        }
+      },
+      "grid over a network connection, PostgreSQL": {
+        "records": {
+          "unit": "count",
+          "value": 18945
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 31919
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 18945
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 7379
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 7543
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 12,
+          "of": 18945
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 3295
+        },
+        "requests of the grid": {
+          "unit": "count",
+          "value": 17268,
+          "of": 18945
+        },
+        "requests of the grid with the same answer as the engine": {
+          "unit": "count",
+          "value": 17256,
+          "of": 17268
+        },
+        "requests of the grid with a different answer": {
+          "unit": "count",
+          "value": 0,
+          "of": 17268
+        },
+        "requests of the grid refused by the host's policy": {
+          "unit": "count",
+          "value": 12,
+          "of": 17268
+        },
+        "creation requests naming other people as owner or as invited": {
+          "unit": "count",
+          "value": 825,
+          "of": 18945
+        },
+        "creation requests in a workflow without a creation rule": {
+          "unit": "count",
+          "value": 0,
+          "of": 18945
+        },
+        "questions through /ask": {
+          "unit": "count",
+          "value": 852,
+          "of": 18945
+        }
+      }
+    },
+    "policy_analysis_team_single": {
+      "walk sets, PostgreSQL": {
+        "records": {
+          "unit": "count",
+          "value": 797947
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 1446282
+        },
+        "decisions": {
+          "unit": "count",
+          "value": 275900
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 797947
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 797947
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 393290
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 397063
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 797947
+        }
+      },
+      "walk sets, memory": {
+        "records": {
+          "unit": "count",
+          "value": 797947
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 1446282
+        },
+        "decisions": {
+          "unit": "count",
+          "value": 275900
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 797947
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 797947
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 393290
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 397063
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 797947
+        }
+      },
+      "grid, memory": {
+        "records": {
+          "unit": "count",
+          "value": 15071
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 25077
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 15071
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 5583
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 5718
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 15071
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 2687
+        },
+        "requests of the grid": {
+          "unit": "count",
+          "value": 13525,
+          "of": 15071
+        },
+        "requests of the grid with the same answer as the engine": {
+          "unit": "count",
+          "value": 13525,
+          "of": 13525
+        },
+        "requests of the grid with a different answer": {
+          "unit": "count",
+          "value": 0,
+          "of": 13525
+        },
+        "requests of the grid refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 13525
+        },
+        "creation requests naming other people as owner or as invited": {
+          "unit": "count",
+          "value": 810,
+          "of": 15071
+        },
+        "creation requests in a workflow without a creation rule": {
+          "unit": "count",
+          "value": 0,
+          "of": 15071
+        },
+        "questions through /ask": {
+          "unit": "count",
+          "value": 736,
+          "of": 15071
+        }
+      },
+      "grid, PostgreSQL": {
+        "records": {
+          "unit": "count",
+          "value": 15071
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 25077
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 15071
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 5583
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 5718
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 15071
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 2687
+        },
+        "requests of the grid": {
+          "unit": "count",
+          "value": 13525,
+          "of": 15071
+        },
+        "requests of the grid with the same answer as the engine": {
+          "unit": "count",
+          "value": 13525,
+          "of": 13525
+        },
+        "requests of the grid with a different answer": {
+          "unit": "count",
+          "value": 0,
+          "of": 13525
+        },
+        "requests of the grid refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 13525
+        },
+        "creation requests naming other people as owner or as invited": {
+          "unit": "count",
+          "value": 810,
+          "of": 15071
+        },
+        "creation requests in a workflow without a creation rule": {
+          "unit": "count",
+          "value": 0,
+          "of": 15071
+        },
+        "questions through /ask": {
+          "unit": "count",
+          "value": 736,
+          "of": 15071
+        }
+      },
+      "grid over a network connection, PostgreSQL": {
+        "records": {
+          "unit": "count",
+          "value": 15071
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 25077
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 15071
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 5583
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 5718
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 15071
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 2687
+        },
+        "requests of the grid": {
+          "unit": "count",
+          "value": 13525,
+          "of": 15071
+        },
+        "requests of the grid with the same answer as the engine": {
+          "unit": "count",
+          "value": 13525,
+          "of": 13525
+        },
+        "requests of the grid with a different answer": {
+          "unit": "count",
+          "value": 0,
+          "of": 13525
+        },
+        "requests of the grid refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 13525
+        },
+        "creation requests naming other people as owner or as invited": {
+          "unit": "count",
+          "value": 810,
+          "of": 15071
+        },
+        "creation requests in a workflow without a creation rule": {
+          "unit": "count",
+          "value": 0,
+          "of": 15071
+        },
+        "questions through /ask": {
+          "unit": "count",
+          "value": 736,
+          "of": 15071
+        }
+      }
+    },
+    "regulation_single": {
+      "walk sets, PostgreSQL": {
+        "records": {
+          "unit": "count",
+          "value": 323345
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 567233
+        },
+        "decisions": {
+          "unit": "count",
+          "value": 89674
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 323345
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 323345
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 119604
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 119793
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 323345
+        }
+      },
+      "walk sets, memory": {
+        "records": {
+          "unit": "count",
+          "value": 323345
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 567233
+        },
+        "decisions": {
+          "unit": "count",
+          "value": 89674
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 323345
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 323345
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 119604
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 119793
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 323345
+        }
+      },
+      "grid, memory": {
+        "records": {
+          "unit": "count",
+          "value": 8224
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 12562
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 8224
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 1489
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 1504
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 8224
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 1320
+        },
+        "requests of the grid": {
+          "unit": "count",
+          "value": 7440,
+          "of": 8224
+        },
+        "requests of the grid with the same answer as the engine": {
+          "unit": "count",
+          "value": 7440,
+          "of": 7440
+        },
+        "requests of the grid with a different answer": {
+          "unit": "count",
+          "value": 0,
+          "of": 7440
+        },
+        "requests of the grid refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 7440
+        },
+        "creation requests naming other people as owner or as invited": {
+          "unit": "count",
+          "value": 400,
+          "of": 8224
+        },
+        "creation requests in a workflow without a creation rule": {
+          "unit": "count",
+          "value": 0,
+          "of": 8224
+        },
+        "questions through /ask": {
+          "unit": "count",
+          "value": 384,
+          "of": 8224
+        }
+      },
+      "grid, PostgreSQL": {
+        "records": {
+          "unit": "count",
+          "value": 8224
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 12562
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 8224
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 1489
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 1504
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 8224
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 1320
+        },
+        "requests of the grid": {
+          "unit": "count",
+          "value": 7440,
+          "of": 8224
+        },
+        "requests of the grid with the same answer as the engine": {
+          "unit": "count",
+          "value": 7440,
+          "of": 7440
+        },
+        "requests of the grid with a different answer": {
+          "unit": "count",
+          "value": 0,
+          "of": 7440
+        },
+        "requests of the grid refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 7440
+        },
+        "creation requests naming other people as owner or as invited": {
+          "unit": "count",
+          "value": 400,
+          "of": 8224
+        },
+        "creation requests in a workflow without a creation rule": {
+          "unit": "count",
+          "value": 0,
+          "of": 8224
+        },
+        "questions through /ask": {
+          "unit": "count",
+          "value": 384,
+          "of": 8224
+        }
+      },
+      "grid over a network connection, PostgreSQL": {
+        "records": {
+          "unit": "count",
+          "value": 8224
+        },
+        "HTTP calls": {
+          "unit": "count",
+          "value": 12562
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 8224
+        },
+        "refusals byte-identical to a missing document, checked": {
+          "unit": "count",
+          "value": 1489
+        },
+        "existence leaks": {
+          "unit": "count",
+          "value": 0,
+          "of": 1504
+        },
+        "refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 8224
+        },
+        "refusal reason mismatches": {
+          "unit": "count",
+          "value": 0,
+          "of": 1320
+        },
+        "requests of the grid": {
+          "unit": "count",
+          "value": 7440,
+          "of": 8224
+        },
+        "requests of the grid with the same answer as the engine": {
+          "unit": "count",
+          "value": 7440,
+          "of": 7440
+        },
+        "requests of the grid with a different answer": {
+          "unit": "count",
+          "value": 0,
+          "of": 7440
+        },
+        "requests of the grid refused by the host's policy": {
+          "unit": "count",
+          "value": 0,
+          "of": 7440
+        },
+        "creation requests naming other people as owner or as invited": {
+          "unit": "count",
+          "value": 400,
+          "of": 8224
+        },
+        "creation requests in a workflow without a creation rule": {
+          "unit": "count",
+          "value": 0,
+          "of": 8224
+        },
+        "questions through /ask": {
+          "unit": "count",
+          "value": 384,
+          "of": 8224
+        }
+      }
+    }
+  }
+}

@@ -21,7 +21,8 @@ class Approval:
     """Met once enough people have approved the current version.
 
     `pass: any` (one person), `pass: 2` (that many), `pass: all` (everyone
-    the action's `by` allows). Reads `ctx.given` (people who have approved,
+    the action's `by` allows), `pass: majority` (more than half of them:
+    floor(asked / 2) + 1). Reads `ctx.given` (people who have approved,
     counting the one approving now) and `ctx.asked` (for `all`).
     """
 
@@ -32,7 +33,9 @@ class Approval:
             case "any":
                 return 1
             case "all":
-                return ctx.asked
+                return max(1, ctx.asked)  # never met with no part given, even when nobody is asked any more
+            case "majority":
+                return max(1, ctx.asked // 2 + 1)
             case int(count):
                 return count
         return 1
@@ -42,9 +45,9 @@ class Approval:
 
     def problems(self, settings: dict[str, Any]) -> list[str]:
         value = settings.get("pass", "any")
-        if value in ("any", "all") or (isinstance(value, int) and not isinstance(value, bool) and value >= 1):
+        if value in ("any", "all", "majority") or (isinstance(value, int) and not isinstance(value, bool) and value >= 1):
             return []
-        return [f"`pass` must be `any`, `all` or a whole number of people, got {value!r}"]
+        return [f"`pass` must be `any`, `all`, `majority` or a whole number of people, got {value!r}"]
 
 
 Approval.counts_people = True  # an unmet approval records the actor's part and waits for more people
@@ -73,6 +76,21 @@ class Signature(Approval):
         return {"ref": sig["ref"], "digest": sig["digest"]}
 
 
+Signature.reads_digest = True  # a signature is checked against the host's digest of the current version (`ctx.digest`)
+
+
+def count_parts(earlier: list, covered: set, people_known: bool = True) -> tuple[list, int]:
+    """(the parts given earlier in the round that count, the number of people asked), for a requirement that counts people. A part given in the
+    round stays valid after its giver has moved (a staff change): every part counts, and the people asked are everyone the action's `by`
+    covers now together with everyone who has given a part in the round (the union of the two, not a sum). `covered`: who `by` covers now
+    among the known people.
+    While `by` covers nobody now, no part counts and nobody is asked: the requirement is not met, whatever was given. `people_known` false (a
+    context that holds no known people at all, `members` empty) leaves every part counted, as there is nobody to compare with."""
+    if not covered and people_known:
+        return [], 0
+    return list(earlier), len(set(covered) | set(earlier))
+
+
 _types: dict[str, Any] = {"approval": Approval(), "signature": Signature()}
 
 
@@ -95,6 +113,11 @@ def problems(requires: dict[str, Any]) -> list[str]:
 
 def counts_people(requires: dict[str, Any]) -> bool:
     return bool(getattr(_types[requires["type"]], "counts_people", False))
+
+
+def reads_digest(requires: dict[str, Any] | None) -> bool:
+    """Whether checking the requirement reads the digest of the current version (only then does a step work it out)."""
+    return requires is not None and bool(getattr(_types.get(requires.get("type")), "reads_digest", False))
 
 
 def validate(requires: dict[str, Any] | None, ctx: Context) -> None:

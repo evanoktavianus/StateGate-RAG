@@ -1,0 +1,23 @@
+# Intellectual assets. `readers` is given when the level is `named`.
+workflow: knowledge_asset
+scenario: scenario_knowledge_asset.yml
+document: { id: d, owner: ann, assign: { readers: [m2] } }
+
+coverage:
+  people: { c4: { org: O1, unit: U2, groups: [Committee] } }    # a fourth member of the committee group, in the variants only
+  variants:
+    invited_member:                                              # a committee-group member who is invited, and is not named to the committee
+      invited: [c4]
+      checks:                                                    # naming an invited person to the committee is refused
+        - { action: submit, by: km, state: working, input: { committee: [c1, c2, c4] } }
+    first_c2: { first: [c2, c3, c4, c1] }                        # the committee named is c2, c3, c4: another person gives the first approval
+    first_c3: { first: [c3, c4, c1, c2] }
+  moves:
+    - { name: km_leaves,             person: km,                          unit: U2 }      # a knowledge-management actor of the unit moves out
+    - { name: km_arrives,            person: z_group_knowledge_management, unit: U1 }    # one from another unit moves in
+    - { name: km_leaves_group,       person: km,                          groups: [] }    # a change of position: leaves the group
+    - { name: committee_member_leaves, person: c1,                        unit: U1 }      # a named committee member moves into the author's unit
+    - { name: member_leaves,         person: u1x,                         unit: U2 }
+    - { name: outsider_arrives,      person: ext,                         unit: U1 }
+    - { name: author_leaves,         person: ann,                         unit: U2 }
+    - { name: reader_leaves,         person: m2,                          unit: U1 }      # a named reader of level `named` moves

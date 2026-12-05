@@ -1,0 +1,1035 @@
+id,set,workflow,result,killed_by
+a7cf34ba790adc1d,sample,card1_policy_analysis_simple,killed,request grid
+6d932d752e52a80e,sample,card1_policy_analysis_simple,killed,request grid
+519d89b2e5d7058e,sample,card1_policy_analysis_simple,killed,request grid
+b0255cd8ea0ae605,sample,card1_policy_analysis_simple,killed,request grid
+9c6470c281ea58ae,sample,card1_policy_analysis_simple,killed,request grid
+09f308b0ed6c1b9d,sample,card1_policy_analysis_simple,killed,request grid
+45d162344b57ea41,sample,card1_policy_analysis_simple,killed,request grid
+5da22358e2203ccc,sample,card1_policy_analysis_simple,killed,request grid
+3179cd8935f64c01,sample,card1_policy_analysis_simple,killed,request grid
+872ef45999fbd2bd,sample,card1_policy_analysis_simple,killed,request grid
+38d22c7760a82d80,sample,card1_policy_analysis_simple,killed,request grid
+2a3dfabe18869532,sample,card1_policy_analysis_simple,killed,request grid
+68ae65fbcf1d8f27,sample,card1_policy_analysis_simple,killed,request grid
+e47896eb820b84e3,sample,card1_policy_analysis_simple,killed,request grid
+d19f361e398b5116,sample,card1_policy_analysis_simple,killed,request grid
+4b1a2f00b5f84173,sample,card1_policy_analysis_simple,killed,request grid
+65786e32ec56163c,sample,card1_policy_analysis_simple,killed,request grid
+ab446544d9535814,sample,card1_policy_analysis_simple,killed,request grid
+fadbd8d8341f319c,sample,card1_policy_analysis_simple,killed,request grid
+8f52e6fb6a508fc4,sample,card1_policy_analysis_simple,killed,person-move walk set moves:author_leaves (slices moves:author_leaves 0/1)
+af6c089edbf945f5,sample,card1_policy_analysis_simple,killed,request grid
+5afad6853bfcb3c2,sample,card1_policy_analysis_simple,killed,request grid
+d09a38765d5cc677,sample,card1_policy_analysis_simple,survived,
+3db6e3ccdc27161d,sample,card1_policy_analysis_simple,killed,request grid
+5e4fe538d98a4cdc,sample,card1_policy_analysis_simple,killed,request grid
+9d5a043c37b62704,sample,card1_policy_analysis_simple,survived,
+ec16e5b0974ff658,sample,card1_policy_analysis_simple,killed,request grid
+b6ec50eaddd710f2,sample,card1_policy_analysis_simple,killed,request grid
+25554f7063a71d7f,sample,card1_policy_analysis_simple,killed,request grid
+8d2d4fe4542a37c0,sample,card1_policy_analysis_simple,killed,request grid
+33069318e0ae7e2c,sample,card1_policy_analysis_simple,killed,request grid
+4d05bcadd78b116b,sample,card2_policy_analysis_individual,survived,
+9913f25b277b3f11,sample,card2_policy_analysis_individual,killed,request grid
+5d5f6714a11a3114,sample,card2_policy_analysis_individual,killed,request grid
+c057a8d834b24dd7,sample,card2_policy_analysis_individual,killed,request grid
+4d723e49bd6109f8,sample,card2_policy_analysis_individual,killed,request grid
+54551c1782b4bdc3,sample,card2_policy_analysis_individual,killed,request grid
+09968dfb7327f6d5,sample,card2_policy_analysis_individual,killed,request grid
+a200af3ecdecc784,sample,card2_policy_analysis_individual,killed,request grid
+7625005d5faba813,sample,card2_policy_analysis_individual,survived,
+1b1fef5acd9e7fd7,sample,card2_policy_analysis_individual,killed,request grid
+89a667978a3c1ae7,sample,card2_policy_analysis_individual,survived,
+8a1ec52c1cc38e4c,sample,card2_policy_analysis_individual,killed,request grid
+ecaa6856ecc0080b,sample,card2_policy_analysis_individual,survived,
+c67dfe0f137269e5,sample,card2_policy_analysis_individual,killed,request grid
+84736ed60c7addf2,sample,card2_policy_analysis_individual,killed,request grid
+5e46a3d493f317b2,sample,card2_policy_analysis_individual,killed,request grid
+fd0015754099059f,sample,card2_policy_analysis_individual,survived,
+d4a1dd50464aea20,sample,card2_policy_analysis_individual,killed,request grid
+dcab6b77f2ca11e3,sample,card2_policy_analysis_individual,killed,request grid
+ef667deb6f07ec68,sample,card2_policy_analysis_individual,killed,request grid
+17faef3b37b3e366,sample,card2_policy_analysis_individual,killed,request grid
+dadb3f984410fb34,sample,card2_policy_analysis_individual,killed,request grid
+f15282cb956ac3c0,sample,card2_policy_analysis_individual,survived,
+697631733e9896e7,sample,card2_policy_analysis_individual,killed,request grid
+062565c2b19276aa,sample,card2_policy_analysis_individual,survived,
+c3410d07807ef047,sample,card2_policy_analysis_individual,survived,
+2490180ef12f26f3,sample,card2_policy_analysis_individual,killed,request grid
+fde2ce7c4b9c1f68,sample,card2_policy_analysis_individual,survived,
+ed99920e325b9982,sample,card2_policy_analysis_individual,survived,
+f0b2c9e30981229c,sample,card2_policy_analysis_individual,killed,request grid
+1863ca311d7fe774,sample,card2_policy_analysis_individual,killed,request grid
+f652457b31ea5d64,sample,card2_policy_analysis_individual,killed,request grid
+7770a785c9065bae,sample,card2_policy_analysis_individual,killed,request grid
+6fbeafde3602c74d,sample,card2_policy_analysis_individual,killed,request grid
+dc150bd8f45a4b36,sample,card2_policy_analysis_individual,survived,
+d46f0c7524d24c9c,sample,card2_policy_analysis_individual,survived,
+be31b9928df9e8dc,sample,card2_policy_analysis_individual,killed,request grid
+36ccbe896d9c7d15,sample,card2_policy_analysis_individual,killed,request grid
+59839668b01ec95b,sample,card2_policy_analysis_individual,killed,request grid
+0d7862527b1a8a83,sample,card2_policy_analysis_individual,killed,request grid
+64b0c09d4937e827,sample,card2_policy_analysis_individual,killed,request grid
+eb1e0ee0345bbb3d,sample,card2_policy_analysis_individual,killed,request grid
+4200a9d2b8a28e1e,sample,card2_policy_analysis_individual,killed,"further walk sets (standard, variants, returns, mixed)"
+046431272814d853,sample,card2_policy_analysis_individual,killed,request grid
+5290a61cca48521a,sample,card2_policy_analysis_individual,killed,request grid
+8b151f20c47eb988,sample,card2_policy_analysis_individual,killed,request grid
+a73cb8e9d5d5f585,sample,card2_policy_analysis_individual,killed,request grid
+29c070f026975726,sample,card2_policy_analysis_individual,killed,request grid
+cda4bca3e4c78a1d,sample,card2_policy_analysis_individual,killed,request grid
+40040a92c37b4591,sample,card2_policy_analysis_individual,killed,request grid
+340d8e720ef6abaa,sample,card2_policy_analysis_individual,killed,request grid
+cca4087c95152f6d,sample,card2_policy_analysis_individual,killed,request grid
+399d53a9e8c3ebf1,sample,card2_policy_analysis_individual,killed,request grid
+272bddd8fe574d69,sample,card2_policy_analysis_individual,killed,request grid
+348e07a54fff4246,sample,card2_policy_analysis_individual,killed,request grid
+84f2f6f6dd45f592,sample,card2_policy_analysis_individual,killed,request grid
+04561b65772681c4,sample,card2_policy_analysis_individual,killed,request grid
+a2f1bfebebc808fb,sample,card2_policy_analysis_individual,killed,request grid
+2fef47056ac4767c,sample,card2_policy_analysis_individual,killed,request grid
+7b6159b4d8fb7bc9,sample,card2_policy_analysis_individual,killed,request grid
+a894e4a08821a44e,sample,card5_policy_analysis_sensitive,killed,request grid
+c2a5afe99ced0d46,sample,card5_policy_analysis_sensitive,killed,request grid
+7b13ece8e92a63ec,sample,card5_policy_analysis_sensitive,killed,request grid
+626143406a26b229,sample,card5_policy_analysis_sensitive,survived,
+c6ec2ebd91807764,sample,card5_policy_analysis_sensitive,survived,
+57008c112dd821bf,sample,card5_policy_analysis_sensitive,killed,request grid
+15e66e9d49c0c192,sample,card5_policy_analysis_sensitive,survived,
+8483578c24727314,sample,card5_policy_analysis_sensitive,survived,
+2d94573a352d0ad6,sample,card5_policy_analysis_sensitive,killed,request grid
+60aac74a7714bc70,sample,card5_policy_analysis_sensitive,survived,
+5e77d0650c9baa8f,sample,card5_policy_analysis_sensitive,survived,
+416f745960155d71,sample,card5_policy_analysis_sensitive,killed,request grid
+3b0e0e40fda792b1,sample,card5_policy_analysis_sensitive,survived,
+a8faa87014cbcb1d,sample,card5_policy_analysis_sensitive,killed,request grid
+929f6a67ec43f2eb,sample,card5_policy_analysis_sensitive,killed,request grid
+fb3f64ad6da31d18,sample,card5_policy_analysis_sensitive,survived,
+58bc5e3c7de1fb80,sample,card5_policy_analysis_sensitive,survived,
+6aa69168dfe607a4,sample,card5_policy_analysis_sensitive,killed,request grid
+0f4d81cdd15ea8c6,sample,card5_policy_analysis_sensitive,killed,request grid
+a9e50c5fcb3b1053,sample,card5_policy_analysis_sensitive,killed,request grid
+5d4e59879f7f55b4,sample,card5_policy_analysis_sensitive,killed,request grid
+5fe91e792d9c58a5,sample,card5_policy_analysis_sensitive,killed,request grid
+4eff227ea7b16354,sample,card5_policy_analysis_sensitive,killed,request grid
+b2bbda0c44a94561,sample,card5_policy_analysis_sensitive,killed,request grid
+86b4d74ceb7a9237,sample,card5_policy_analysis_sensitive,survived,
+158d4a22d3439714,sample,card5_policy_analysis_sensitive,survived,
+8a4f9c5648237077,sample,card5_policy_analysis_sensitive,killed,request grid
+caacd5383d0b9fdd,sample,card5_policy_analysis_sensitive,survived,
+62d13f3be7056dfc,sample,card5_policy_analysis_sensitive,killed,request grid
+9ba9806cbb6bb163,sample,card5_policy_analysis_sensitive,killed,request grid
+e27f076ed0c1b83f,sample,card5_policy_analysis_sensitive,killed,request grid
+d0f65a5f8a116296,sample,card5_policy_analysis_sensitive,killed,request grid
+35b4f13480be0d9c,sample,card5_policy_analysis_sensitive,killed,request grid
+f41d4812190cd6aa,sample,card5_policy_analysis_sensitive,killed,request grid
+46d4a72293842e46,sample,card5_policy_analysis_sensitive,killed,request grid
+8c65f0ac0eac57ba,sample,card5_policy_analysis_sensitive,killed,request grid
+03a3413ccc5452ab,sample,card5_policy_analysis_sensitive,killed,request grid
+839edd4beb37ab8c,sample,card5_policy_analysis_sensitive,survived,
+b97ebf97cb92a135,sample,card5_policy_analysis_sensitive,killed,request grid
+7cfb7eed948d82cb,sample,card5_policy_analysis_sensitive,killed,request grid
+1b4893274d63d05d,sample,card5_policy_analysis_sensitive,killed,request grid
+1ce5fc9bdf506bd2,sample,card5_policy_analysis_sensitive,killed,request grid
+bed9c65d1df4a55f,sample,card5_policy_analysis_sensitive,killed,request grid
+3992d2bd34cfd8d5,sample,card5_policy_analysis_sensitive,killed,request grid
+edd4ad1ff96e6a7b,sample,card5_policy_analysis_sensitive,killed,request grid
+734c1b8ecbd6b99d,sample,card5_policy_analysis_sensitive,killed,request grid
+e62f2a4cd5ba2fa4,sample,card5_policy_analysis_sensitive,killed,request grid
+967f0b4433ec3a0d,sample,card5_policy_analysis_sensitive,killed,request grid
+477cfbcabf55ced9,sample,card5_policy_analysis_sensitive,killed,request grid
+fa1e91989892212f,sample,card5_policy_analysis_sensitive,killed,request grid
+f0a814dbfe4d8fbb,sample,card5_policy_analysis_sensitive,killed,request grid
+c472d6c931a329ca,sample,card5_policy_analysis_sensitive,killed,request grid
+97a4aa37e48bebc4,sample,card5_policy_analysis_sensitive,killed,request grid
+807825b06fee483d,sample,card5_policy_analysis_sensitive,killed,request grid
+5403035c0c070bdb,sample,card5_policy_analysis_sensitive,killed,request grid
+3a34862586a6418f,sample,card5_policy_analysis_sensitive,killed,request grid
+c67c9e20cac3b898,sample,card5_policy_analysis_sensitive,killed,request grid
+74d6b5b7541f20f2,sample,card5_policy_analysis_sensitive,killed,request grid
+fb4942c65114da4b,sample,card5_policy_analysis_sensitive,killed,request grid
+a3e08c003d3e20cb,sample,card5_policy_analysis_sensitive,killed,request grid
+1a11fc6d07f2ad31,sample,card7_official_document,killed,request grid
+35c5bcb902253074,sample,card7_official_document,survived,
+57e0cb0455144690,sample,card7_official_document,killed,request grid
+df158362ddeb4863,sample,card7_official_document,killed,request grid
+09e9600bea2b0ec7,sample,card7_official_document,killed,request grid
+b2460b032402c4bd,sample,card7_official_document,survived,
+691427b77d20883d,sample,card7_official_document,survived,
+432a5e15767b59aa,sample,card7_official_document,survived,
+dbb510f1fbea8ff6,sample,card7_official_document,survived,
+bd5d92db8c7c0ea6,sample,card7_official_document,killed,request grid
+919841ccd5d547be,sample,card7_official_document,survived,
+071c6f5b70448909,sample,card7_official_document,killed,request grid
+29a0ca9bad1fac5e,sample,card7_official_document,killed,request grid
+75a5c772bd1707c9,sample,card7_official_document,killed,request grid
+199693da32924864,sample,card7_official_document,killed,request grid
+2091777588d8f3b8,sample,card7_official_document,killed,request grid
+ecefd2f4894e6394,sample,card7_official_document,survived,
+79976f8b31ecfe43,sample,card7_official_document,killed,request grid
+9b360c61fdf275ae,sample,card7_official_document,killed,request grid
+de46bd7e655c8bef,sample,card7_official_document,killed,request grid
+fe49e4ab5e738590,sample,card7_official_document,survived,
+8885526dbe5674df,sample,card7_official_document,killed,request grid
+ec09f0e50513616e,sample,card7_official_document,survived,
+4097f86f037a57d8,sample,card7_official_document,killed,request grid
+cacbf804b2351465,sample,card7_official_document,killed,request grid
+d676d75f577dc536,sample,card7_official_document,killed,request grid
+494a48f7e4549941,sample,card7_official_document,killed,request grid
+653771804f3b22fc,sample,card7_official_document,killed,request grid
+8fd2b9f731b8708d,sample,card7_official_document,killed,request grid
+138645af07be52c4,sample,card7_official_document,killed,request grid
+77db64e13ce07f74,sample,card7_official_document,killed,request grid
+9ff596925ec1523b,sample,card7_official_document,killed,request grid
+242f58e5397466fc,sample,card7_official_document,killed,request grid
+44af528f994a6594,sample,card7_official_document,killed,"further walk sets (standard, variants, returns, mixed)"
+dc9f6e6348fa1364,sample,card7_official_document,killed,request grid
+b87c566f4a0f1792,sample,card7_official_document,survived,
+53fa949221e32149,sample,card7_official_document,killed,"further walk sets (standard, variants, returns, mixed)"
+18427de43ee3dfd3,sample,card7_official_document,killed,request grid
+09c247eaed6aa1e5,sample,card7_official_document,killed,"further walk sets (standard, variants, returns, mixed)"
+e6923a73581efe26,sample,card7_official_document,killed,request grid
+dd3f075c8199f605,sample,card7_official_document,killed,request grid
+373d3616cc44a887,sample,card7_official_document,killed,request grid
+ce2aa97a61a51fa9,sample,card7_official_document,killed,request grid
+9d08a00dc07bbdfc,sample,card7_official_document,killed,request grid
+d9b6b965fd380c8c,sample,card7_official_document,killed,request grid
+c6f96793b9798107,sample,card7_official_document,killed,request grid
+2a17e147510f1f81,sample,card7_official_document,killed,request grid
+80a544351418b8a8,sample,card7_official_document,killed,request grid
+e6b8429ec7d25ced,sample,card7_official_document,killed,request grid
+b7557252f7f71e24,sample,card7_official_document,killed,request grid
+acdb48e609e41ba6,sample,card7_official_document,killed,request grid
+9cf1e455a553f5ec,sample,card7_official_document,killed,request grid
+7b8690286ee10c5c,sample,card7_official_document,killed,request grid
+f9b3275442a35ba4,sample,card7_official_document,killed,request grid
+57877f3ee570bfd4,sample,card7_official_document,killed,request grid
+f5dc240ce8f24567,sample,card7_official_document,killed,request grid
+15c3f13fe353d893,sample,card7_official_document,killed,request grid
+5fce7fcb1ecdb9bd,sample,card7_official_document,killed,request grid
+091a8723ce44de3c,sample,card7_official_document,killed,request grid
+571e124853ff2776,sample,card7_official_document,killed,request grid
+dc98e90baa87e097,sample,knowledge_asset,killed,request grid
+df45a6906cc4ec03,sample,knowledge_asset,killed,request grid
+05d9213101b57a74,sample,knowledge_asset,killed,request grid
+44efae9b7f04e156,sample,knowledge_asset,killed,request grid
+13c4da2d2c5440c3,sample,knowledge_asset,killed,"further walk sets (standard, variants, returns, mixed)"
+dc1653c4032916db,sample,knowledge_asset,survived,
+7b6fd4d4e4f76a4e,sample,knowledge_asset,survived,
+718786800a9950c0,sample,knowledge_asset,killed,request grid
+c65eca5e294feabc,sample,knowledge_asset,killed,request grid
+5406a813c0285baf,sample,knowledge_asset,killed,request grid
+71fef73e9d1c7be3,sample,knowledge_asset,survived,
+e4aa588f2f7dc719,sample,knowledge_asset,killed,request grid
+1bd71c5a7e21b58d,sample,knowledge_asset,survived,
+d71ef8d449dd38e1,sample,knowledge_asset,killed,request grid
+9f202ad4f4240206,sample,knowledge_asset,killed,request grid
+e67cb3be943bac4e,sample,knowledge_asset,killed,"further walk sets (standard, variants, returns, mixed)"
+154b9a019362ba52,sample,knowledge_asset,killed,request grid
+fb198a281a226344,sample,knowledge_asset,killed,request grid
+8317b8f1bebcf686,sample,knowledge_asset,killed,request grid
+ee6385724b874a86,sample,knowledge_asset,killed,request grid
+9acde86880d2210c,sample,knowledge_asset,killed,request grid
+d8a9ddcef22372ca,sample,knowledge_asset,killed,request grid
+4222ca1194e09423,sample,knowledge_asset,killed,request grid
+a2fda977fc263157,sample,knowledge_asset,killed,request grid
+3cd850ecd5ec5004,sample,knowledge_asset,killed,request grid
+e44027d47b251248,sample,knowledge_asset,killed,request grid
+f0c1f2bb8c6e822a,sample,knowledge_asset,killed,request grid
+96f528aad05b1563,sample,knowledge_asset,killed,request grid
+09f7a801d9c7557c,sample,knowledge_asset,killed,request grid
+b9096887df12179a,sample,knowledge_asset,killed,request grid
+79ae301e8906be71,sample,knowledge_asset,killed,request grid
+2d57b878bc77fdfc,sample,knowledge_asset,killed,request grid
+54485ad9258fe441,sample,knowledge_asset,survived,
+018ed34befe469ea,sample,knowledge_asset,survived,
+21dbc8320ac01aaf,sample,knowledge_asset,survived,
+6c9d4b590da798d6,sample,knowledge_asset,survived,
+7eb3ecb674bfb8c3,sample,knowledge_asset,survived,
+9b24120fce61ba5d,sample,knowledge_asset,survived,
+a34d5a830923f603,sample,knowledge_asset,survived,
+c3e5ebbcc4902c81,sample,knowledge_asset,killed,request grid
+ddb719aed4c7a2b2,sample,knowledge_asset,killed,request grid
+b8ea1531236a8a5d,sample,knowledge_asset,killed,request grid
+5bbf7b2b05a4f2fc,sample,knowledge_asset,survived,
+9336daf21f77070b,sample,knowledge_asset,killed,request grid
+9eaf8ed268ed1553,sample,knowledge_asset,survived,
+8bcefdd8c6f8ff87,sample,knowledge_asset,killed,request grid
+16d68d0663ab2684,sample,knowledge_asset,killed,request grid
+c2a16002d88ff95f,sample,knowledge_asset,killed,request grid
+d7664a80c10ad362,sample,knowledge_asset,killed,request grid
+cc1783c210f0c58c,sample,knowledge_asset,killed,request grid
+c892d7322dba4ca1,sample,knowledge_asset,killed,request grid
+43140af446c6767e,sample,knowledge_asset,survived,
+e96c34619c0df7ea,sample,knowledge_asset,killed,request grid
+fe86727b6fed31d2,sample,knowledge_asset,killed,"person-move walk set moves:outsider_arrives (slices moves:outsider_arrives 0/9, moves:outsider_arrives 1/9, moves:outsider_arrives 2/9, moves:outsider_arrives 3/9, moves:outsider_arrives 4/9, moves:outsider_arrives 5/9, moves:outsider_arrives 6/9, moves:outsider_arrives 7/9, moves:outsider_arrives 8/9)"
+2af9751c81f4ea02,sample,knowledge_asset,killed,request grid
+fb59b71919a13eec,sample,knowledge_asset,survived,
+d1887067c74496a6,sample,knowledge_asset,killed,request grid
+23a52e668beb0c8b,sample,knowledge_asset,survived,
+bd54759b5465bcda,sample,knowledge_asset,killed,request grid
+2886a2cb292436c5,sample,knowledge_asset,killed,request grid
+683554ebe7b7a55b,sample,policy_analysis_other_unit_single,killed,request grid
+a7d5a823d5789c43,sample,policy_analysis_other_unit_single,killed,request grid
+58861aaaabcc9da0,sample,policy_analysis_other_unit_single,killed,request grid
+c2466d3cd9fd313d,sample,policy_analysis_other_unit_single,killed,request grid
+4c32e37072826afc,sample,policy_analysis_other_unit_single,survived,
+42142055c8bd48b1,sample,policy_analysis_other_unit_single,survived,
+7703287fb98afeaf,sample,policy_analysis_other_unit_single,killed,request grid
+98bee3e9e29fca60,sample,policy_analysis_other_unit_single,survived,
+f933924f3f2af2c7,sample,policy_analysis_other_unit_single,survived,
+9be3a28b5b5ac6a4,sample,policy_analysis_other_unit_single,killed,request grid
+bbaf83bbc8ad217a,sample,policy_analysis_other_unit_single,killed,request grid
+7eec29f2d21f9b59,sample,policy_analysis_other_unit_single,survived,
+afc38eaf8ef070b6,sample,policy_analysis_other_unit_single,survived,
+7fb2256fdee53f50,sample,policy_analysis_other_unit_single,killed,request grid
+54bcd6ad8d88d9cf,sample,policy_analysis_other_unit_single,killed,request grid
+f986f0a750d13b83,sample,policy_analysis_other_unit_single,killed,request grid
+1fd7f6196d3503ce,sample,policy_analysis_other_unit_single,survived,
+e956c5deb1009566,sample,policy_analysis_other_unit_single,killed,request grid
+e763534064fecec4,sample,policy_analysis_other_unit_single,survived,
+695e3ada702cc904,sample,policy_analysis_other_unit_single,killed,request grid
+141051c183c6ad27,sample,policy_analysis_other_unit_single,killed,request grid
+e041d7583d456fd6,sample,policy_analysis_other_unit_single,killed,request grid
+8edc7b1a9d4966df,sample,policy_analysis_other_unit_single,killed,request grid
+f1e8803ff8e9beea,sample,policy_analysis_other_unit_single,killed,request grid
+f38d5d5f8f5349c4,sample,policy_analysis_other_unit_single,killed,request grid
+62b4189badefc9b9,sample,policy_analysis_other_unit_single,killed,request grid
+9a5542eb2ecda912,sample,policy_analysis_other_unit_single,killed,request grid
+126cae240f8ee3f1,sample,policy_analysis_other_unit_single,survived,
+a554dcad6b5ddad2,sample,policy_analysis_other_unit_single,killed,request grid
+f0c5a98eef0e8716,sample,policy_analysis_other_unit_single,killed,request grid
+9948bb6b131b5434,sample,policy_analysis_other_unit_single,killed,request grid
+2272fa15de7009e4,sample,policy_analysis_other_unit_single,survived,
+0f3e49816858b277,sample,policy_analysis_other_unit_single,killed,request grid
+1ef0aea688eb9e43,sample,policy_analysis_other_unit_single,killed,request grid
+30c7cb09bee9b129,sample,policy_analysis_other_unit_single,killed,request grid
+447c39f91b6c57d3,sample,policy_analysis_other_unit_single,killed,request grid
+a3e9ee861795cf9f,sample,policy_analysis_other_unit_single,killed,request grid
+63fd4c6d23acd2a6,sample,policy_analysis_other_unit_single,survived,
+c8399a975a8a8dd8,sample,policy_analysis_other_unit_single,survived,
+42e3f4d19c68ff4b,sample,policy_analysis_other_unit_single,killed,request grid
+798466963551ca65,sample,policy_analysis_other_unit_single,killed,request grid
+a033bcca1064aceb,sample,policy_analysis_other_unit_single,killed,request grid
+6c5f9534475836dc,sample,policy_analysis_other_unit_single,killed,request grid
+8b910d4863b15479,sample,policy_analysis_other_unit_single,killed,request grid
+796b8775583164ce,sample,policy_analysis_other_unit_single,killed,request grid
+871424fe631dd64d,sample,policy_analysis_other_unit_single,killed,request grid
+f63fa385a537f857,sample,policy_analysis_other_unit_single,killed,"further walk sets (standard, variants, returns, mixed)"
+4e64743bd874e71d,sample,policy_analysis_other_unit_single,killed,request grid
+d31762cfc1732d45,sample,policy_analysis_other_unit_single,killed,request grid
+da943eee538aac2e,sample,policy_analysis_other_unit_single,killed,request grid
+722d92100946683f,sample,policy_analysis_other_unit_single,killed,request grid
+8a682bfadf926661,sample,policy_analysis_other_unit_single,killed,request grid
+4a851b175b93aa7e,sample,policy_analysis_other_unit_single,killed,request grid
+12facf958a78057f,sample,policy_analysis_other_unit_single,killed,request grid
+4c2dbebcebdb1058,sample,policy_analysis_other_unit_single,killed,request grid
+963693ac5331c885,sample,policy_analysis_other_unit_single,killed,request grid
+929ddcb5c31570a9,sample,policy_analysis_other_unit_single,killed,request grid
+068c9a650917efb5,sample,policy_analysis_other_unit_single,killed,request grid
+3fdaa62b9bdff6b7,sample,policy_analysis_other_unit_single,killed,request grid
+936e969d3e812da5,sample,policy_analysis_other_unit_single,killed,request grid
+27051d0328c1fba7,sample,policy_analysis_team_single,killed,request grid
+14066cd43802750f,sample,policy_analysis_team_single,killed,request grid
+836e2b7e72d5955c,sample,policy_analysis_team_single,killed,request grid
+8831cdfe1e9a5616,sample,policy_analysis_team_single,killed,request grid
+9a0141e3ee3ec960,sample,policy_analysis_team_single,killed,request grid
+4759c887292b80b3,sample,policy_analysis_team_single,survived,
+ea3358b744a31853,sample,policy_analysis_team_single,killed,request grid
+abd8345bbce39f87,sample,policy_analysis_team_single,killed,request grid
+1240d2573048e07b,sample,policy_analysis_team_single,survived,
+36347d8c5bb13dc8,sample,policy_analysis_team_single,killed,request grid
+47103500ed4c64e7,sample,policy_analysis_team_single,survived,
+bcb216a553233e00,sample,policy_analysis_team_single,killed,request grid
+d8c96f863163c826,sample,policy_analysis_team_single,killed,request grid
+f28540995c0f97c9,sample,policy_analysis_team_single,killed,request grid
+3dff9b4fad6e9580,sample,policy_analysis_team_single,killed,request grid
+acdad6c21e27d6be,sample,policy_analysis_team_single,killed,request grid
+06fab75b1edd52a4,sample,policy_analysis_team_single,survived,
+19daef1b2f9ab45f,sample,policy_analysis_team_single,killed,request grid
+32ccdbfd624b96a5,sample,policy_analysis_team_single,killed,request grid
+45c6c7f74b020ce5,sample,policy_analysis_team_single,killed,request grid
+8e1527d960dc3583,sample,policy_analysis_team_single,killed,request grid
+910f46513e96989d,sample,policy_analysis_team_single,killed,request grid
+4d14530bb67b9686,sample,policy_analysis_team_single,survived,
+46b83b667d9fd441,sample,policy_analysis_team_single,killed,request grid
+7d4d9744a3256c77,sample,policy_analysis_team_single,survived,
+fd8980a1752517af,sample,policy_analysis_team_single,survived,
+e27f40ce3beccf47,sample,policy_analysis_team_single,killed,request grid
+917db979d312cb1c,sample,policy_analysis_team_single,killed,request grid
+10b1e1b23bf88b2d,sample,policy_analysis_team_single,killed,request grid
+8f04a9dcb2f46f64,sample,policy_analysis_team_single,killed,request grid
+2b16afc376f6f769,sample,policy_analysis_team_single,killed,request grid
+2e321b4d5ffba556,sample,policy_analysis_team_single,killed,request grid
+35c6e1badc9b7fa2,sample,policy_analysis_team_single,killed,request grid
+cf09de7e1f4dcbad,sample,policy_analysis_team_single,survived,
+46b8bb15c5f8825e,sample,policy_analysis_team_single,survived,
+7f1f64522a0b81d3,sample,policy_analysis_team_single,killed,request grid
+c9d9a5dc8b34dee5,sample,policy_analysis_team_single,killed,request grid
+f50ad3892da5604d,sample,policy_analysis_team_single,killed,request grid
+d0bc57ebea24ec4b,sample,policy_analysis_team_single,killed,request grid
+daa548ce298c9d07,sample,policy_analysis_team_single,killed,request grid
+25667a39b5b7fcf3,sample,policy_analysis_team_single,killed,request grid
+1b77a330ea30288a,sample,policy_analysis_team_single,killed,request grid
+3123e6c7aefc3b80,sample,policy_analysis_team_single,killed,request grid
+37cd318d28db5ed3,sample,policy_analysis_team_single,killed,request grid
+b94e6626e12c1642,sample,policy_analysis_team_single,killed,request grid
+bd34f17261f24ae6,sample,policy_analysis_team_single,killed,request grid
+a9bbfb931b2a33fb,sample,policy_analysis_team_single,killed,request grid
+78c7ba1455548f82,sample,policy_analysis_team_single,killed,request grid
+270d6283e8256ef8,sample,policy_analysis_team_single,killed,request grid
+02df95baa843168c,sample,policy_analysis_team_single,killed,request grid
+dfe8384b86d0bae5,sample,policy_analysis_team_single,killed,request grid
+b59c33e15b28c2cc,sample,policy_analysis_team_single,killed,request grid
+cf4870d73f40f556,sample,policy_analysis_team_single,killed,request grid
+4ca3efbde7f431e8,sample,policy_analysis_team_single,killed,request grid
+9344faac2861e028,sample,policy_analysis_team_single,killed,request grid
+528b3b2bc32d1e74,sample,policy_analysis_team_single,killed,request grid
+354672a99daaedab,sample,policy_analysis_team_single,killed,request grid
+7d70a51b77b05e8d,sample,policy_analysis_team_single,killed,request grid
+61788f6f551f5db8,sample,policy_analysis_team_single,killed,request grid
+d16d4e4ca2b2fa87,sample,policy_analysis_team_single,killed,request grid
+2ed0fa034145bc50,sample,regulation_single,killed,request grid
+8709a0d53a3c5f24,sample,regulation_single,survived,
+625266303976c5ca,sample,regulation_single,survived,
+304b516182c3ed7c,sample,regulation_single,survived,
+cc5eb3b38063ff9b,sample,regulation_single,survived,
+662ee91e996b7891,sample,regulation_single,killed,request grid
+c6ee5f9093af94da,sample,regulation_single,killed,request grid
+1ba83ca889c5db19,sample,regulation_single,killed,request grid
+ee435016d9bf701e,sample,regulation_single,killed,request grid
+aa40e09d287278a0,sample,regulation_single,killed,request grid
+1d3f19b32ada2b79,sample,regulation_single,killed,request grid
+d29c1fd157d1ce7a,sample,regulation_single,survived,
+5b305f90983addf9,sample,regulation_single,killed,request grid
+86ac759261ce911a,sample,regulation_single,survived,
+509d32518773c3e7,sample,regulation_single,killed,request grid
+6192449c5ea092cf,sample,regulation_single,killed,request grid
+4d5008db3336e98d,sample,regulation_single,killed,request grid
+14a7afc83a5c259a,sample,regulation_single,killed,request grid
+7769df560e4af2e1,sample,regulation_single,survived,
+40ac2e2e6dcab412,sample,regulation_single,survived,
+191988b43485d310,sample,regulation_single,killed,"further walk sets (standard, variants, returns, mixed)"
+6945c95752378221,sample,regulation_single,killed,request grid
+efccb91ff86f2156,sample,regulation_single,killed,request grid
+3bb036a8fa246f6d,sample,regulation_single,killed,request grid
+8f8a768af3208313,sample,regulation_single,survived,
+812acbf1d263a137,sample,regulation_single,killed,"further walk sets (standard, variants, returns, mixed)"
+1b965c2fb66acb87,sample,regulation_single,survived,
+483dd0f32eb49532,sample,regulation_single,survived,
+ae76e78016407e9c,sample,regulation_single,killed,request grid
+adc22173a5d15b99,sample,regulation_single,survived,
+2b11682722d5cf61,sample,regulation_single,survived,
+a909bec63ecf1256,sample,regulation_single,killed,request grid
+d1471783882196dd,sample,regulation_single,killed,request grid
+a28ef94589df97ed,sample,regulation_single,killed,request grid
+4a4309be0f41097f,sample,regulation_single,killed,request grid
+9d95ac7997ade5be,sample,regulation_single,killed,request grid
+44cb4dcd0985d8d5,sample,regulation_single,killed,request grid
+c054cbe7e3977090,sample,regulation_single,killed,request grid
+271fa092249ba354,sample,regulation_single,killed,request grid
+d18821fed011ada9,sample,regulation_single,killed,request grid
+6022d801827d1d1a,sample,regulation_single,killed,request grid
+3adc81b678ee5bec,sample,regulation_single,killed,request grid
+2cb2489d27e6a34c,sample,regulation_single,killed,request grid
+592c57a14aaf2e8a,sample,regulation_single,killed,request grid
+2f9baada0ca0088e,sample,regulation_single,killed,request grid
+7cf64db2e731b940,sample,regulation_single,killed,request grid
+9353ff555016983f,sample,regulation_single,killed,request grid
+dd4cf082fead4884,sample,regulation_single,killed,request grid
+a491b1072a8687e3,sample,regulation_single,survived,
+a6206fedd42be359,sample,regulation_single,killed,request grid
+65bb8084cf8e3ad8,sample,regulation_single,killed,request grid
+7e41b877ccdf2650,sample,regulation_single,survived,
+d6910c59df75cd9a,sample,regulation_single,survived,
+1760bcdc1c6bcf4e,sample,regulation_single,survived,
+ab729e517033b83e,sample,regulation_single,survived,
+03c7957752cf2079,sample,regulation_single,survived,
+9a3b7433417cd521,sample,regulation_single,survived,
+f9e8c8bd76403090,sample,regulation_single,survived,
+88a0e39911236e56,sample,regulation_single,killed,request grid
+d1c7760efed759f4,sample,regulation_single,killed,request grid
+d2415bd553bbf72b,S1,card2_policy_analysis_individual,killed,request grid: answer differs
+8d6302d65aee8667,S1,card2_policy_analysis_individual,killed,"further walk sets (standard, variants, returns, mixed)"
+cb673db584352449,S1,card2_policy_analysis_individual,killed,request grid: step refused
+e2fd8bb9f06b1dcb,S1,card2_policy_analysis_individual,killed,request grid: answer differs
+83d138b85f42e961,S1,card2_policy_analysis_individual,killed,"further walk sets (standard, variants, returns, mixed)"
+6639c01a36d66046,S1,card2_policy_analysis_individual,killed,request grid: step refused
+5c870a0cf11575cc,S1,card2_policy_analysis_individual,killed,request grid: step refused
+92c244ef302f14f5,S1,card2_policy_analysis_individual,killed,request grid: step refused
+22090b07a11562d3,S1,card5_policy_analysis_sensitive,killed,request grid: step refused
+56a2e9feab1fa9b1,S1,card5_policy_analysis_sensitive,killed,request grid: answer differs
+c9bab748bb2a750a,S1,card5_policy_analysis_sensitive,killed,"further walk sets (standard, variants, returns, mixed)"
+f03ab56d88a4f4a1,S1,card5_policy_analysis_sensitive,killed,request grid: step refused
+1bee88fd3eec2c9d,S1,card5_policy_analysis_sensitive,killed,request grid: answer differs
+24a8401e4caeaec2,S1,card5_policy_analysis_sensitive,killed,"further walk sets (standard, variants, returns, mixed)"
+5e70e78c1c9b1203,S1,card5_policy_analysis_sensitive,killed,request grid: step refused
+386fb32a618ad4c6,S1,card5_policy_analysis_sensitive,killed,request grid: step refused
+dd401a323b94fe54,S1,card5_policy_analysis_sensitive,killed,request grid: step refused
+aae2ce568a095186,S1,card5_policy_analysis_sensitive,killed,request grid: step refused
+c30a37889a9f2d70,S1,card7_official_document,killed,request grid: answer differs
+cb8ce240f90776ee,S1,card7_official_document,killed,request grid: answer differs
+2d1c928a1099e706,S1,card7_official_document,killed,request grid: answer differs
+b7d757fce2250c07,S1,card7_official_document,killed,request grid: answer differs
+ccbb8b58effcf806,S1,card7_official_document,killed,request grid: answer differs
+e08288c692a35ee2,S1,card7_official_document,survived,
+a92d92e41360a79b,S1,card7_official_document,killed,request grid: answer differs
+9f0d0dc01cd2a1ad,S1,card7_official_document,killed,request grid: answer differs
+62a4b4a1387dcea6,S1,card7_official_document,survived,
+c96acf5ee57cda7c,S1,card7_official_document,survived,
+c6e8c87405f6dbf0,S1,card7_official_document,killed,request grid: answer differs
+1088496a9d7feef6,S1,card7_official_document,killed,request grid: answer differs
+92a6cd7e35128f28,S1,card7_official_document,survived,
+d07c91b5d2315ce3,S1,card7_official_document,survived,
+7366d262e24a0a5b,S1,card7_official_document,killed,request grid: answer differs
+430f45c9cfba80fe,S1,card7_official_document,killed,request grid: answer differs
+5a033c14f1b0a558,S1,card7_official_document,killed,request grid: answer differs
+3b926aab31fd5073,S1,card7_official_document,killed,request grid: answer differs
+0d340d35e2746d14,S1,card7_official_document,killed,request grid: answer differs
+4658b385dafc89cc,S1,card7_official_document,killed,request grid: answer differs
+5c2924948dbd60e8,S1,card7_official_document,survived,
+a1868b58b8d98a0a,S1,card7_official_document,survived,
+6f547d57946f62e9,S1,card7_official_document,survived,
+1b9264ad602b00da,S1,card7_official_document,killed,request grid: answer differs
+74d447ae6eceae41,S1,card7_official_document,killed,request grid: answer differs
+833eba6055787baa,S1,card7_official_document,survived,
+d0c2a82bfe1bacf0,S1,card7_official_document,survived,
+0ff941ae497059c3,S1,card7_official_document,survived,
+bc9daad26ba1fd67,S1,card7_official_document,survived,
+633918234625f4b2,S1,knowledge_asset,killed,request grid: step refused
+9e3fa32f005bbe05,S1,knowledge_asset,killed,request grid: answer differs
+5bd0335c72e140ef,S1,knowledge_asset,killed,request grid: step refused
+3c4de56304890079,S1,knowledge_asset,killed,request grid: answer differs
+45df24d2bd083a55,S1,knowledge_asset,killed,request grid: answer differs
+4f241903a4659b38,S1,knowledge_asset,killed,request grid: answer differs
+e56615d0c9ed9190,S1,knowledge_asset,killed,request grid: answer differs
+2db32001f2e2bf8d,S1,knowledge_asset,killed,request grid: answer differs
+b6acf14511f39b0e,S1,knowledge_asset,killed,request grid: answer differs
+95d37568e4460e82,S1,knowledge_asset,killed,"further walk sets (standard, variants, returns, mixed)"
+825add43d0eebddb,S1,knowledge_asset,killed,request grid: answer differs
+ffbadb5bcf434fcc,S1,knowledge_asset,killed,request grid: answer differs
+dc75ac347ec3c4f5,S1,knowledge_asset,killed,request grid: answer differs
+dba0908887c81171,S1,knowledge_asset,killed,request grid: answer differs
+424fcf50ea73a931,S1,knowledge_asset,killed,request grid: answer differs
+fba4ddd91c922ecc,S1,knowledge_asset,survived,
+43ddb3f0c466f210,S1,knowledge_asset,killed,request grid: answer differs
+7a87e7a6fa16576c,S1,knowledge_asset,killed,request grid: answer differs
+8cc5c601d60b792d,S1,knowledge_asset,killed,request grid: answer differs
+d12d54f7a55a582b,S1,knowledge_asset,killed,request grid: answer differs
+c28c2c6ea13f6f7e,S1,knowledge_asset,survived,
+09be0d55f0c55836,S1,knowledge_asset,killed,request grid: answer differs
+b9a29880635544dc,S1,knowledge_asset,killed,request grid: answer differs
+3141ae8c64a197d8,S1,knowledge_asset,killed,request grid: answer differs
+fd41978b3523930c,S1,knowledge_asset,killed,request grid: answer differs
+a35bfc22d95892ca,S1,knowledge_asset,killed,request grid: answer differs
+db194e74d490d010,S1,knowledge_asset,killed,request grid: answer differs
+82176a447f7189e3,S1,knowledge_asset,killed,request grid: answer differs
+28223e5f0c00cb63,S1,knowledge_asset,killed,request grid: answer differs
+7f29916693955067,S1,knowledge_asset,killed,request grid: answer differs
+1d1b519b9c8cd6be,S1,knowledge_asset,survived,
+a6bf9857914f3cc3,S1,knowledge_asset,survived,
+473782aa352d0446,S1,knowledge_asset,killed,request grid: answer differs
+ed8cec23b487b462,S1,knowledge_asset,killed,request grid: answer differs
+912541d08ef7dc2c,S1,knowledge_asset,killed,request grid: answer differs
+539acb855d9b9c0f,S1,knowledge_asset,killed,request grid: answer differs
+faea201f4315b90d,S1,knowledge_asset,killed,request grid: answer differs
+fe51cf6f00d30b19,S1,knowledge_asset,killed,request grid: answer differs
+27a7abb1abb5adfa,S1,knowledge_asset,killed,request grid: answer differs
+8e7af73937940c50,S1,knowledge_asset,killed,request grid: answer differs
+fcb36349115e9b88,S1,knowledge_asset,killed,request grid: answer differs
+8b54ee402faeb7b8,S1,knowledge_asset,killed,request grid: answer differs
+029e0fb24a65628d,S1,knowledge_asset,killed,request grid: answer differs
+9ee423147e3d9033,S1,knowledge_asset,killed,request grid: answer differs
+7e137ba50195f52b,S1,knowledge_asset,killed,request grid: answer differs
+6028882682557f6e,S1,knowledge_asset,killed,request grid: answer differs
+9d824c550d603349,S1,knowledge_asset,killed,request grid: answer differs
+87e4fd9a830a21c4,S1,knowledge_asset,killed,request grid: answer differs
+46b437def66c612c,S1,knowledge_asset,killed,request grid: answer differs
+b72d018a2fb1a38e,S1,knowledge_asset,killed,request grid: answer differs
+061933f7b9eb57a7,S1,knowledge_asset,killed,request grid: answer differs
+779c20a0309b50ea,S1,knowledge_asset,killed,request grid: answer differs
+dc93270b8ed10422,S1,knowledge_asset,survived,
+019080622553cf3d,S1,knowledge_asset,survived,
+edaf637e4be14d2b,S1,knowledge_asset,killed,request grid: answer differs
+dd5f71cc37c2de8a,S1,knowledge_asset,killed,request grid: answer differs
+094161dc358bceed,S1,knowledge_asset,killed,request grid: answer differs
+859f175e5fd1a26e,S1,knowledge_asset,killed,request grid: answer differs
+ee612c5436f68ca2,S1,knowledge_asset,killed,request grid: answer differs
+fce2aff01f63f3b0,S1,knowledge_asset,killed,request grid: answer differs
+5625bc617325068f,S1,knowledge_asset,killed,request grid: answer differs
+b7605db3948b5cf7,S1,knowledge_asset,killed,request grid: answer differs
+2f8d0b3b1e81193c,S1,knowledge_asset,killed,request grid: answer differs
+ae319dcf5249fa0f,S1,knowledge_asset,killed,request grid: answer differs
+ec2144004ed33e3b,S1,knowledge_asset,killed,request grid: answer differs
+4c712da7bcb54518,S1,knowledge_asset,killed,request grid: answer differs
+233940f4580f9e60,S1,knowledge_asset,killed,request grid: answer differs
+b6e40343062e685e,S1,knowledge_asset,killed,request grid: answer differs
+758bd820ff2f130a,S1,knowledge_asset,killed,request grid: answer differs
+67f1ed2f18cdb589,S1,knowledge_asset,killed,request grid: answer differs
+3bb9c93b11473e3d,S1,knowledge_asset,killed,"person-move walk set moves:outsider_arrives (slices moves:outsider_arrives 0/9, moves:outsider_arrives 1/9, moves:outsider_arrives 2/9, moves:outsider_arrives 3/9, moves:outsider_arrives 4/9, moves:outsider_arrives 5/9, moves:outsider_arrives 6/9, moves:outsider_arrives 7/9, moves:outsider_arrives 8/9)"
+f9cf2083a2f4e039,S1,knowledge_asset,killed,request grid: answer differs
+baa5401df6e860c6,S1,knowledge_asset,killed,request grid: answer differs
+881f7780cda8e283,S1,knowledge_asset,killed,request grid: answer differs
+d8b687973c969293,S1,knowledge_asset,killed,request grid: answer differs
+5f1e4f6dea6de41c,S1,knowledge_asset,survived,
+8047dc0db72eeecd,S1,knowledge_asset,survived,
+73bfd0c4c4a0f27a,S1,knowledge_asset,killed,request grid: answer differs
+67e91df1e6648052,S1,knowledge_asset,killed,request grid: answer differs
+247e06a9d3600521,S1,knowledge_asset,killed,request grid: answer differs
+0a03243df0df5373,S1,knowledge_asset,killed,request grid: answer differs
+3b2fe52cca7e5aca,S1,knowledge_asset,killed,request grid: answer differs
+fe0ecf5738be0c11,S1,knowledge_asset,killed,request grid: answer differs
+a9e832ae350a3085,S1,knowledge_asset,killed,request grid: answer differs
+886b9314335f58f0,S1,knowledge_asset,killed,request grid: answer differs
+579e1a341b48deee,S1,knowledge_asset,killed,request grid: answer differs
+4d5485c33a92d568,S1,knowledge_asset,killed,request grid: answer differs
+36acfc12864e48c1,S1,knowledge_asset,killed,request grid: answer differs
+d5244673f6e1011a,S1,knowledge_asset,killed,request grid: answer differs
+9805b51cadac5d48,S1,knowledge_asset,killed,request grid: answer differs
+44478f93d2969c53,S1,knowledge_asset,killed,request grid: answer differs
+d5d036719cd3ab9d,S1,knowledge_asset,killed,request grid: answer differs
+933cf40a1c6d2061,S1,knowledge_asset,survived,
+18d715f8a1dafadc,S1,knowledge_asset,survived,
+2b62584a959a85d2,S1,knowledge_asset,killed,request grid: answer differs
+759af12ec6ec1ed2,S1,knowledge_asset,killed,request grid: answer differs
+c1c20ad4c0e54e03,S1,knowledge_asset,killed,request grid: answer differs
+79033054538b4e4c,S1,knowledge_asset,survived,
+3f0e32d3475f934c,S1,knowledge_asset,survived,
+0015044f99d0801a,S1,knowledge_asset,killed,request grid: answer differs
+e9bf1f69a1734372,S1,knowledge_asset,killed,request grid: answer differs
+bee56053fa96c5a7,S1,knowledge_asset,killed,request grid: answer differs
+16e424b350b3ba6a,S1,knowledge_asset,killed,request grid: answer differs
+88d4c11a7df353a2,S1,knowledge_asset,killed,request grid: answer differs
+5337fbf703c0340d,S1,knowledge_asset,killed,request grid: answer differs
+a8c7d402206c24b8,S1,knowledge_asset,killed,request grid: answer differs
+487654029b3e901c,S1,knowledge_asset,killed,request grid: answer differs
+2eb47fa5c0fbab36,S1,knowledge_asset,killed,request grid: answer differs
+538c289f22aa2088,S1,knowledge_asset,killed,request grid: answer differs
+0eaef48662f9632e,S1,knowledge_asset,killed,request grid: answer differs
+eb783ea81bf78fab,S1,knowledge_asset,killed,request grid: answer differs
+df68039729a94749,S1,knowledge_asset,killed,request grid: answer differs
+b7c3f4281bb3e74f,S1,knowledge_asset,killed,request grid: answer differs
+fda792a6ceefccf9,S1,knowledge_asset,killed,request grid: answer differs
+4365ec45205ff0a5,S1,knowledge_asset,survived,
+b40f673d0a0ed34e,S1,knowledge_asset,survived,
+7ffbdf176a6baba3,S1,knowledge_asset,survived,
+afeccc8a8e4afbc3,S1,knowledge_asset,survived,
+cd66d9148b20518c,S1,knowledge_asset,survived,
+2c85a3a16e082fc9,S1,knowledge_asset,survived,
+24ded727ea61d17f,S1,knowledge_asset,survived,
+f65f32fefce41b12,S1,knowledge_asset,survived,
+c269daf4b621d704,S1,knowledge_asset,survived,
+c86399fe9b7c24a4,S1,knowledge_asset,survived,
+8c6c2a46fd2f8fae,S1,knowledge_asset,survived,
+6a41b537c0725098,S1,knowledge_asset,survived,
+4c413432411e451a,S1,knowledge_asset,survived,
+92bf8b871a0cba0d,S1,knowledge_asset,survived,
+2e295f1e254a60cf,S1,knowledge_asset,survived,
+e2d679f788ebed54,S1,knowledge_asset,survived,
+2730e361049dbb92,S1,knowledge_asset,survived,
+35052db6b3647603,S1,knowledge_asset,survived,
+e64a3c3be5413dad,S1,knowledge_asset,killed,"further walk sets (standard, variants, returns, mixed)"
+5e4b6578f7341707,S1,knowledge_asset,survived,
+f0ef6a4e3203d212,S1,knowledge_asset,survived,
+78be1adfbb259b23,S1,knowledge_asset,survived,
+1ec6ae11f16c8093,S1,knowledge_asset,killed,request grid: answer differs
+a5400ba846baca97,S1,knowledge_asset,killed,request grid: step refused
+8b078077e98cd9a9,S1,knowledge_asset,killed,request grid: answer differs
+0ee7862e35f49c74,S1,knowledge_asset,killed,request grid: step refused
+7350842ec4917827,S1,knowledge_asset,killed,request grid: answer differs
+9b461fb352f688f3,S1,knowledge_asset,killed,request grid: answer differs
+2dfd2e78dadb5088,S1,knowledge_asset,killed,request grid: step refused
+7f293da283ebdebb,S1,knowledge_asset,killed,request grid: step refused
+c38970b19b169667,S1,knowledge_asset,killed,request grid: step refused
+e403c67251105706,S1,knowledge_asset,killed,request grid: step refused
+a327a9b253b4ed46,S1,knowledge_asset,killed,request grid: step refused
+1fe57087fc71baa6,S1,knowledge_asset,killed,request grid: step refused
+dac0e3f2777f1a80,S1,knowledge_asset,killed,request grid: step refused
+75278ec89cfd4b82,S1,knowledge_asset,killed,request grid: step refused
+77da7da1b00b2787,S1,knowledge_asset,killed,request grid: step refused
+7abf18260eb9bef0,S1,knowledge_asset,killed,request grid: step refused
+69a0a612ea0b0e60,S1,knowledge_asset,killed,request grid: step refused
+f0e84e3bd69876a3,S1,knowledge_asset,killed,"further walk sets (standard, variants, returns, mixed)"
+37bbef39fe63ee14,S1,knowledge_asset,killed,request grid: step refused
+8087bc1b3a8b4b37,S1,knowledge_asset,killed,request grid: step refused
+1576a3a2716dec30,S1,knowledge_asset,killed,request grid: step refused
+e396b81489d4422c,S1,policy_analysis_other_unit_single,killed,request grid: step refused
+dacd41b4c1f24d09,S1,policy_analysis_other_unit_single,killed,request grid: answer differs
+06f9c0d591310ec9,S1,policy_analysis_other_unit_single,killed,"further walk sets (standard, variants, returns, mixed)"
+7b337a695960b451,S1,policy_analysis_other_unit_single,killed,request grid: step refused
+9f586da69db4b8c1,S1,policy_analysis_other_unit_single,killed,request grid: answer differs
+9e5e7a3669123454,S1,policy_analysis_other_unit_single,killed,"further walk sets (standard, variants, returns, mixed)"
+e7ec62f0c720df13,S1,policy_analysis_other_unit_single,killed,request grid: step refused
+657fb1cc8c3f8b63,S1,policy_analysis_other_unit_single,killed,request grid: step refused
+89f6727f8c71a65f,S1,policy_analysis_other_unit_single,killed,request grid: step refused
+9ca1f0df7a84a432,S1,policy_analysis_other_unit_single,killed,request grid: step refused
+82d3529428036754,S1,policy_analysis_other_unit_single,killed,request grid: answer differs
+2628853168b1e7e3,S1,policy_analysis_other_unit_single,killed,request grid: answer differs
+29b2f12031a3d242,S1,policy_analysis_other_unit_single,killed,request grid: answer differs
+cc09cce9fec0e0a0,S1,policy_analysis_other_unit_single,killed,request grid: answer differs
+d579797895ffff89,S1,policy_analysis_other_unit_single,killed,request grid: answer differs
+cce20078dfa6ae9b,S1,policy_analysis_other_unit_single,survived,
+b62d1dbad920ad9e,S1,policy_analysis_other_unit_single,killed,request grid: answer differs
+6cf72a572824c654,S1,policy_analysis_other_unit_single,survived,
+3968b98b0254a587,S1,policy_analysis_other_unit_single,survived,
+3181d4cae23a715e,S1,policy_analysis_other_unit_single,survived,
+1bd3e58746ecaf58,S1,policy_analysis_other_unit_single,killed,request grid: answer differs
+a5cb422ad0e66ded,S1,policy_analysis_other_unit_single,killed,request grid: answer differs
+10a6e5dbb6fed217,S1,policy_analysis_other_unit_single,killed,request grid: answer differs
+465a5c702b4a341a,S1,policy_analysis_other_unit_single,survived,
+9d9222ebdc8cab78,S1,policy_analysis_other_unit_single,survived,
+8ebb4a6dd7d547be,S1,policy_analysis_other_unit_single,killed,request grid: answer differs
+b1dc9036313cf839,S1,policy_analysis_other_unit_single,survived,
+59a7458c0104ed1a,S1,policy_analysis_team_single,killed,request grid: answer differs
+82c5b2cdb3f73c2e,S1,policy_analysis_team_single,killed,"further walk sets (standard, variants, returns, mixed)"
+1599317aae1b36fa,S1,policy_analysis_team_single,killed,request grid: step refused
+7244813cdce4ee6d,S1,policy_analysis_team_single,killed,request grid: answer differs
+2b789d0ee8110ef1,S1,policy_analysis_team_single,killed,"further walk sets (standard, variants, returns, mixed)"
+d619ad691b6fc218,S1,policy_analysis_team_single,killed,request grid: step refused
+32a118e7abc93e9a,S1,policy_analysis_team_single,killed,request grid: step refused
+4a80d63ea86d7bc3,S1,policy_analysis_team_single,killed,request grid: step refused
+f50d1b60305f8eec,S2,card1_policy_analysis_simple,killed,request grid: answer differs
+0c902eacd27946ae,S2,card1_policy_analysis_simple,killed,request grid: answer differs
+f727122cbd250264,S2,card2_policy_analysis_individual,killed,request grid: answer differs
+117ee030b876a10b,S2,card2_policy_analysis_individual,killed,request grid: step refused
+6a2d34de8433805c,S2,card2_policy_analysis_individual,killed,request grid: answer differs
+80eafe8db0f0a62d,S2,card2_policy_analysis_individual,killed,request grid: step refused
+1b810de35a306e9a,S2,card2_policy_analysis_individual,killed,request grid: step refused
+3cb58f70de522a44,S2,card2_policy_analysis_individual,killed,"further walk sets (standard, variants, returns, mixed)"
+c242d40911905b5b,S2,card2_policy_analysis_individual,killed,"further walk sets (standard, variants, returns, mixed)"
+88abe8a12bfebb55,S2,card2_policy_analysis_individual,killed,request grid: answer differs
+7b828d1a05efe51b,S2,card2_policy_analysis_individual,killed,crash on the mutant only (a creation step the original accepts is refused)
+7a771ff32a7fe82b,S2,card2_policy_analysis_individual,killed,"person-move walk set moves:group_head_demoted (slices moves:group_head_demoted 0/2, moves:group_head_demoted 1/2)"
+636f7a7ea10752a7,S2,card2_policy_analysis_individual,killed,request grid: answer differs
+066c2840fa9eeffc,S2,card2_policy_analysis_individual,killed,request grid: answer differs
+c43e1dd926c3d36a,S2,card2_policy_analysis_individual,killed,request grid: answer differs
+8d04e68b6a99340e,S2,card2_policy_analysis_individual,killed,request grid: answer differs
+6a092cf192e02216,S2,card2_policy_analysis_individual,killed,request grid: answer differs
+9115d76982f6b1a4,S2,card2_policy_analysis_individual,killed,person-move walk set moves:group_head_demoted (slices moves:group_head_demoted 0/2)
+e08ae9c671e7dde9,S2,card2_policy_analysis_individual,killed,request grid: answer differs
+193c2d3fa1c7119e,S2,card2_policy_analysis_individual,killed,request grid: answer differs
+db981396bd1b8fec,S2,card2_policy_analysis_individual,killed,request grid: answer differs
+a40f9867623f56f7,S2,card2_policy_analysis_individual,killed,request grid: answer differs
+3390fd47cab4ad00,S2,card2_policy_analysis_individual,killed,request grid: answer differs
+d08a8b5e2040d162,S2,card2_policy_analysis_individual,killed,"person-move walk set moves:group_head_demoted (slices moves:group_head_demoted 0/2, moves:group_head_demoted 1/2)"
+c6efc50dfb728a4c,S2,card2_policy_analysis_individual,killed,request grid: answer differs
+5037b1def34b0fc1,S2,card2_policy_analysis_individual,killed,request grid: answer differs
+9501f0fc699fc976,S2,card2_policy_analysis_individual,killed,request grid: answer differs
+a30beadea3a9c252,S2,card2_policy_analysis_individual,killed,request grid: answer differs
+757dbdab8ee6c210,S2,card2_policy_analysis_individual,killed,request grid: answer differs
+5d49373a25c985ef,S2,card2_policy_analysis_individual,killed,request grid: answer differs
+fa65c24216cf640a,S2,card2_policy_analysis_individual,killed,request grid: answer differs
+98aacc23a49ea82a,S2,card2_policy_analysis_individual,killed,request grid: answer differs
+c19490d3c8898a97,S2,card2_policy_analysis_individual,killed,request grid: answer differs
+e2af7c919ecca057,S2,card2_policy_analysis_individual,killed,request grid: answer differs
+d1f5281667f9fbac,S2,card2_policy_analysis_individual,killed,request grid: step refused
+5d405402e4f1e2cd,S2,card2_policy_analysis_individual,killed,request grid: step refused
+f21ddc6e014abc54,S2,card2_policy_analysis_individual,killed,request grid: step refused
+1b8a5e8c866889a8,S2,card2_policy_analysis_individual,killed,crash on the mutant only (a creation step the original accepts is refused)
+4c7de8ce1651c05c,S2,card2_policy_analysis_individual,killed,request grid: answer differs
+2a304526025e236f,S2,card2_policy_analysis_individual,killed,request grid: answer differs
+a6e27a435666590f,S2,card2_policy_analysis_individual,killed,request grid: answer differs
+57f75616cd1e584e,S2,card2_policy_analysis_individual,killed,request grid: answer differs
+5333b4cfe8042133,S2,card2_policy_analysis_individual,killed,request grid: answer differs
+609bf521b773f1b5,S2,card2_policy_analysis_individual,killed,request grid: answer differs
+51dd30f9dccbfa66,S2,card2_policy_analysis_individual,killed,request grid: answer differs
+bf5fe794d8415ce5,S2,card2_policy_analysis_individual,killed,request grid: step refused
+0d52a2beb59dfe45,S2,card5_policy_analysis_sensitive,killed,request grid: answer differs
+ef365310df9e2ad1,S2,card5_policy_analysis_sensitive,killed,request grid: step refused
+5b85061370b3f583,S2,card5_policy_analysis_sensitive,killed,request grid: answer differs
+88c4e61dcff3da4a,S2,card5_policy_analysis_sensitive,killed,request grid: step refused
+76e20d8cd51dc62a,S2,card5_policy_analysis_sensitive,killed,request grid: step refused
+6272349c4710c2d5,S2,card5_policy_analysis_sensitive,killed,"further walk sets (standard, variants, returns, mixed)"
+63207d1d50add3c0,S2,card5_policy_analysis_sensitive,killed,request grid: answer differs
+327b42e2664e383e,S2,card5_policy_analysis_sensitive,killed,crash on the mutant only (a creation step the original accepts is refused)
+1f05ff6143d1ee90,S2,card5_policy_analysis_sensitive,killed,"person-move walk set moves:group_head_demoted (slices moves:group_head_demoted 0/3, moves:group_head_demoted 1/3, moves:group_head_demoted 2/3)"
+e9a439e4394368c2,S2,card5_policy_analysis_sensitive,killed,request grid: answer differs
+7bacd62cc4e766f6,S2,card5_policy_analysis_sensitive,killed,request grid: answer differs
+edc5d4094ddc0707,S2,card5_policy_analysis_sensitive,killed,request grid: answer differs
+6b489a6eb8fabbde,S2,card5_policy_analysis_sensitive,killed,request grid: answer differs
+ceb387c4207df562,S2,card5_policy_analysis_sensitive,killed,request grid: answer differs
+3d3f6803a0b4b671,S2,card5_policy_analysis_sensitive,killed,person-move walk set moves:group_head_demoted (slices moves:group_head_demoted 2/3)
+bf7de5f32cb03e52,S2,card5_policy_analysis_sensitive,killed,request grid: answer differs
+ee38d6b8c217e779,S2,card5_policy_analysis_sensitive,killed,request grid: answer differs
+d5aba85e943f0e63,S2,card5_policy_analysis_sensitive,killed,request grid: answer differs
+664ee9326a994aee,S2,card5_policy_analysis_sensitive,killed,request grid: answer differs
+69c69be41a2855ef,S2,card5_policy_analysis_sensitive,killed,request grid: answer differs
+fea4a7f8a33737de,S2,card5_policy_analysis_sensitive,killed,request grid: answer differs
+ce17db6abb412380,S2,card5_policy_analysis_sensitive,killed,request grid: answer differs
+728a768b81be0f10,S2,card5_policy_analysis_sensitive,killed,request grid: answer differs
+17199f4b37eaed8d,S2,card5_policy_analysis_sensitive,killed,request grid: answer differs
+2d210e05db57d408,S2,card5_policy_analysis_sensitive,killed,request grid: answer differs
+336bb42f67246936,S2,card5_policy_analysis_sensitive,killed,request grid: answer differs
+61f8591e0c39c05c,S2,card5_policy_analysis_sensitive,killed,request grid: answer differs
+6d954981fc7489b0,S2,card5_policy_analysis_sensitive,killed,request grid: answer differs
+319f991bb315678e,S2,card5_policy_analysis_sensitive,killed,request grid: answer differs
+20f91a973598b5df,S2,card5_policy_analysis_sensitive,killed,request grid: answer differs
+a48c55929bf82c67,S2,card5_policy_analysis_sensitive,killed,request grid: answer differs
+0017a9b876cc25eb,S2,card5_policy_analysis_sensitive,killed,request grid: answer differs
+553b7a11ea1d46a7,S2,card5_policy_analysis_sensitive,killed,request grid: step refused
+b0ce46c128be11ff,S2,card5_policy_analysis_sensitive,killed,request grid: step refused
+64c218e1d2737f51,S2,card5_policy_analysis_sensitive,killed,request grid: step refused
+869c30b79c51e00a,S2,card5_policy_analysis_sensitive,killed,request grid: step refused
+769af988cfa46eb7,S2,card5_policy_analysis_sensitive,killed,request grid: step refused
+43d8d00b9e21cecd,S2,card5_policy_analysis_sensitive,killed,crash on the mutant only (a creation step the original accepts is refused)
+ccd7a758028df770,S2,card5_policy_analysis_sensitive,killed,request grid: answer differs
+37e3473c3e6ad939,S2,card5_policy_analysis_sensitive,killed,request grid: answer differs
+427ed3632f1c1744,S2,card5_policy_analysis_sensitive,killed,request grid: answer differs
+1acf09d2f9b82457,S2,card5_policy_analysis_sensitive,killed,request grid: answer differs
+b6907ddfd96dbd24,S2,card5_policy_analysis_sensitive,killed,request grid: answer differs
+65a569dd84d7b994,S2,card5_policy_analysis_sensitive,killed,request grid: answer differs
+a5d25bd62a51c6c1,S2,card5_policy_analysis_sensitive,killed,request grid: answer differs
+991c326a71ea8f05,S2,card5_policy_analysis_sensitive,killed,request grid: answer differs
+2e3392679c3c4458,S2,card5_policy_analysis_sensitive,killed,request grid: step refused
+949261f490b40c08,S2,card7_official_document,killed,"further walk sets (standard, variants, returns, mixed)"
+4fe1f8de2bd4a53b,S2,card7_official_document,killed,request grid: step refused
+cda97fd456eca627,S2,card7_official_document,killed,request grid: step refused
+95075b5383648893,S2,card7_official_document,killed,"further walk sets (standard, variants, returns, mixed): crash on the mutant only"
+d0f7d1de175704ce,S2,card7_official_document,killed,"further walk sets (standard, variants, returns, mixed)"
+04e5e1e07eec4e12,S2,card7_official_document,killed,crash on the mutant only (a creation step the original accepts is refused)
+db4b19953eaff27a,S2,card7_official_document,killed,crash on the mutant only (a creation step the original accepts is refused)
+10bf9bfa72e5252d,S2,card7_official_document,killed,crash on the mutant only (a creation step the original accepts is refused)
+cf22abaa00e07e82,S2,card7_official_document,killed,crash on the mutant only (a creation step the original accepts is refused)
+e18582b50ce0b928,S2,card7_official_document,killed,crash on the mutant only (a creation step the original accepts is refused)
+9304f38a7652e3bc,S2,card7_official_document,killed,crash on the mutant only (a creation step the original accepts is refused)
+963b093b9c9c569c,S2,card7_official_document,killed,crash on the mutant only (a creation step the original accepts is refused)
+31f5a1b0a2a5b006,S2,card7_official_document,killed,crash on the mutant only (a creation step the original accepts is refused)
+4b2da555f3cbb4ba,S2,card7_official_document,killed,request grid: answer differs
+12f5d1a63208b524,S2,card7_official_document,killed,request grid: answer differs
+292c779c3d9006d5,S2,card7_official_document,killed,request grid: answer differs
+70b543085f4779ab,S2,card7_official_document,killed,request grid: answer differs
+d0049abb5d95362d,S2,card7_official_document,killed,request grid: answer differs
+aac866b9ebd74f0e,S2,card7_official_document,killed,request grid: answer differs
+11d984b4016ac705,S2,card7_official_document,killed,request grid: step refused
+d4cdfda304906d37,S2,card7_official_document,killed,request grid: step refused
+a675c00a50c6295f,S2,card7_official_document,killed,request grid: step refused
+d511cd769b5a3266,S2,card7_official_document,killed,request grid: step refused
+bf5cae0c7c7b9714,S2,card7_official_document,killed,request grid: answer differs
+08ecebdff9d35ce5,S2,card7_official_document,killed,request grid: answer differs
+aed6aa6ca6893816,S2,card7_official_document,killed,request grid: answer differs
+46bb77b04984f18a,S2,card7_official_document,killed,request grid: answer differs
+947778a1e2377d1e,S2,card7_official_document,killed,request grid: answer differs
+22554e5adb213179,S2,card7_official_document,killed,request grid: answer differs
+e66fd0759ed37b3a,S2,card7_official_document,killed,request grid: answer differs
+9af3cd591a2425fa,S2,card7_official_document,killed,request grid: answer differs
+b02459459a3ac7a6,S2,card7_official_document,killed,request grid: step refused
+15c4310a092119a6,S2,knowledge_asset,killed,request grid: step refused
+edf9b44ac018fdcc,S2,knowledge_asset,killed,request grid: step refused
+99ef8ef9d5260573,S2,knowledge_asset,killed,request grid: step refused
+8155c41870830815,S2,knowledge_asset,killed,request grid: answer differs
+9ac2605aa5031a2d,S2,knowledge_asset,killed,request grid: step refused
+c71e0444ca69b7e1,S2,knowledge_asset,killed,request grid: step refused
+339d46bc68695e0f,S2,knowledge_asset,killed,request grid: step refused
+6b9a20f8a0154cc2,S2,knowledge_asset,killed,"further walk sets (standard, variants, returns, mixed)"
+d5af1761c759e4cf,S2,knowledge_asset,killed,"further walk sets (standard, variants, returns, mixed)"
+39bbeb25a9306e76,S2,knowledge_asset,killed,request grid: answer differs
+c43f4dd4996b259d,S2,knowledge_asset,killed,"further walk sets (standard, variants, returns, mixed)"
+5f0455d93f4485af,S2,knowledge_asset,killed,"further walk sets (standard, variants, returns, mixed)"
+2c9ecd1b7b8f7b4a,S2,knowledge_asset,killed,request grid: answer differs
+401d92b1576568dd,S2,knowledge_asset,killed,request grid: answer differs
+5ce03a7f37e7f3b6,S2,knowledge_asset,killed,request grid: answer differs
+27adc6ee92ac38fa,S2,knowledge_asset,killed,request grid: answer differs
+67a4f9932ef49df3,S2,knowledge_asset,killed,request grid: answer differs
+75b4a26dd635b4f1,S2,knowledge_asset,killed,request grid: answer differs
+2ae2db6f7533d9a1,S2,knowledge_asset,killed,request grid: answer differs
+f28411e7cf4c7ea5,S2,knowledge_asset,killed,request grid: answer differs
+f0c84f49fe9f0754,S2,knowledge_asset,killed,request grid: answer differs
+4ad3406dcb3241d9,S2,knowledge_asset,killed,request grid: answer differs
+643887a75e0f58d7,S2,knowledge_asset,killed,request grid: answer differs
+4978d1277b3831c1,S2,knowledge_asset,killed,request grid: answer differs
+710d3456c7ad6219,S2,knowledge_asset,killed,request grid: answer differs
+466a626aeef72e8a,S2,knowledge_asset,killed,request grid: answer differs
+cbf9f8f6795c23df,S2,knowledge_asset,killed,request grid: step refused
+361c95fbed71ccb9,S2,knowledge_asset,killed,request grid: step refused
+178843fbed2f8aec,S2,knowledge_asset,killed,request grid: step refused
+46ad82a6e73aa111,S2,knowledge_asset,killed,request grid: step refused
+755e06674b0be12c,S2,knowledge_asset,killed,request grid: answer differs
+7c8a0ddd513a02b9,S2,knowledge_asset,killed,request grid: step refused
+c8cd0a9234eba26c,S2,knowledge_asset,killed,request grid: answer differs
+c18b20719082afe4,S2,knowledge_asset,killed,request grid: answer differs
+57c2283bc2d64155,S2,knowledge_asset,killed,request grid: answer differs
+f9d6154922278343,S2,knowledge_asset,killed,request grid: answer differs
+220c450d79c92db5,S2,knowledge_asset,killed,request grid: answer differs
+89c850827c0912c3,S2,knowledge_asset,killed,request grid: answer differs
+cd58e85d63c9c353,S2,knowledge_asset,killed,request grid: answer differs
+8f753a67cc981f16,S2,knowledge_asset,killed,request grid: answer differs
+4bdbdf3657bf322a,S2,knowledge_asset,killed,request grid: answer differs
+c75dedc2ae78aee4,S2,knowledge_asset,killed,request grid: answer differs
+d13ec3ff3f76fa59,S2,knowledge_asset,killed,request grid: answer differs
+97925f77f3edaeb4,S2,knowledge_asset,killed,request grid: answer differs
+cba482145f66a491,S2,knowledge_asset,killed,request grid: answer differs
+e15f790f8a92ee7a,S2,knowledge_asset,killed,request grid: answer differs
+ec1758d469fb32ab,S2,knowledge_asset,killed,request grid: answer differs
+5ad4bb4b1b554d05,S2,knowledge_asset,killed,request grid: answer differs
+5257ce5141e90b15,S2,knowledge_asset,killed,request grid: answer differs
+f4211efa19146848,S2,knowledge_asset,killed,request grid: answer differs
+07ce6add24b1f731,S2,knowledge_asset,killed,request grid: answer differs
+11da2c2dbd0e980d,S2,knowledge_asset,killed,request grid: answer differs
+14cd4cdeed9d34eb,S2,knowledge_asset,killed,request grid: answer differs
+e03173f381c9c2ed,S2,knowledge_asset,killed,request grid: answer differs
+ac28c63f655dbb00,S2,knowledge_asset,killed,request grid: answer differs
+2b310e1b84b273fc,S2,knowledge_asset,killed,request grid: step refused
+baf6ea83b69545be,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+c550ba13c3808540,S2,policy_analysis_other_unit_single,killed,request grid: step refused
+df87767ab26a227a,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+ff90f6c7c574d225,S2,policy_analysis_other_unit_single,killed,request grid: step refused
+324bd3e898798492,S2,policy_analysis_other_unit_single,killed,request grid: step refused
+4c42f1acbadc5c31,S2,policy_analysis_other_unit_single,killed,"further walk sets (standard, variants, returns, mixed)"
+3c13a61c5cd62172,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+be34e4c57f012f3a,S2,policy_analysis_other_unit_single,killed,crash on the mutant only (a creation step the original accepts is refused)
+174300b72cd2a520,S2,policy_analysis_other_unit_single,killed,crash on the mutant only (a creation step the original accepts is refused)
+f23049d563da35f1,S2,policy_analysis_other_unit_single,killed,"person-move walk set moves:group_head_demoted (slices moves:group_head_demoted 0/3, moves:group_head_demoted 1/3, moves:group_head_demoted 2/3)"
+fbc7ecd48772a4a0,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+f391da84363082b6,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+bed296728985a42e,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+693fc772d5b8f8e4,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+b761b91ca12a6ac7,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+32d046e7fdb459ff,S2,policy_analysis_other_unit_single,killed,"person-move walk set moves:group_head_demoted (slices moves:group_head_demoted 0/3, moves:group_head_demoted 1/3, moves:group_head_demoted 2/3)"
+8b93ee99a611ec8f,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+3cfb5208d408acf7,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+5f8935e3da6f540b,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+b8a3e4d90dd568f6,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+002292e8e3af7e90,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+d599b4f36ff06880,S2,policy_analysis_other_unit_single,killed,"person-move walk set moves:group_head_demoted (slices moves:group_head_demoted 0/3, moves:group_head_demoted 1/3, moves:group_head_demoted 2/3)"
+e5baa44793e592a6,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+eb6c880ce7fb6a70,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+6685b5a46b4dc40a,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+649a6f99e7366bfc,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+a2d4dbe34fe94786,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+cc0689d0ce049126,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+d38bdd2d79d1635f,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+aac8c03eaf08de71,S2,policy_analysis_other_unit_single,killed,"person-move walk set moves:group_head_demoted (slices moves:group_head_demoted 0/3, moves:group_head_demoted 1/3, moves:group_head_demoted 2/3)"
+79f2d43624765e28,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+0cc6d6222c411f36,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+7a75f65ecdd7079f,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+1609dd2036e54a58,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+bb856947912a5346,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+454e12f6ee433720,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+9159db74191574c5,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+de36e017245ad53a,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+9e0b1ce58edb21cf,S2,policy_analysis_other_unit_single,killed,request grid: step refused
+e8b4c8a4583efa0e,S2,policy_analysis_other_unit_single,killed,request grid: step refused
+0d85ece0fc14e2d2,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+0e830b583125b830,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+9a056785b9279a1c,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+c62ef35b31be112b,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+98bebbfc3fa0a215,S2,policy_analysis_other_unit_single,killed,request grid: step refused
+8c209b81bcc5b378,S2,policy_analysis_other_unit_single,killed,request grid: step refused
+7b6f69c7b3b10ace,S2,policy_analysis_other_unit_single,killed,request grid: step refused
+c1779a6316964602,S2,policy_analysis_other_unit_single,killed,request grid: step refused
+39c3193a4da1e584,S2,policy_analysis_other_unit_single,killed,crash on the mutant only (a creation step the original accepts is refused)
+a9034c13ef135256,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+8b8f0383a18830e5,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+60177ce9e32a020f,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+1d71f2727737e441,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+6062d774598c992b,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+90e3e7dcac8ccaf8,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+2f90ba8e2906a737,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+0d2b0b219cf58c64,S2,policy_analysis_other_unit_single,killed,request grid: answer differs
+c688f409a341ee84,S2,policy_analysis_other_unit_single,killed,request grid: step refused
+af1f188067a69f39,S2,policy_analysis_team_single,killed,request grid: answer differs
+92516726a458c1c7,S2,policy_analysis_team_single,killed,request grid: step refused
+7be4ff5a93b578fb,S2,policy_analysis_team_single,killed,request grid: answer differs
+f95713ca7621e9c5,S2,policy_analysis_team_single,killed,request grid: step refused
+01a834d07ab9a353,S2,policy_analysis_team_single,killed,request grid: step refused
+421e2927f7ad96d2,S2,policy_analysis_team_single,killed,"further walk sets (standard, variants, returns, mixed)"
+b77f59dd0a32417e,S2,policy_analysis_team_single,killed,"further walk sets (standard, variants, returns, mixed)"
+b474e2232ce15d71,S2,policy_analysis_team_single,killed,"further walk sets (standard, variants, returns, mixed)"
+67b6aa9240055768,S2,policy_analysis_team_single,killed,"further walk sets (standard, variants, returns, mixed)"
+a681f7b01c164b32,S2,policy_analysis_team_single,killed,request grid: answer differs
+43fbd59f58319376,S2,policy_analysis_team_single,killed,crash on the mutant only (a creation step the original accepts is refused)
+586af5e1c744979a,S2,policy_analysis_team_single,killed,"person-move walk set moves:group_head_demoted (slices moves:group_head_demoted 0/2, moves:group_head_demoted 1/2)"
+f7343b8e9f15a82f,S2,policy_analysis_team_single,killed,request grid: answer differs
+eb48bfaba170284f,S2,policy_analysis_team_single,killed,request grid: answer differs
+a9902a32738b3468,S2,policy_analysis_team_single,killed,request grid: answer differs
+89fca6ea0b35fb2c,S2,policy_analysis_team_single,killed,request grid: answer differs
+db85c65f2c4036a4,S2,policy_analysis_team_single,killed,request grid: answer differs
+b9bbec25c307de74,S2,policy_analysis_team_single,killed,person-move walk set moves:group_head_demoted (slices moves:group_head_demoted 0/2)
+111edd975ef2b355,S2,policy_analysis_team_single,killed,request grid: answer differs
+6465987e28c30b70,S2,policy_analysis_team_single,killed,request grid: answer differs
+651f5d056670b47c,S2,policy_analysis_team_single,killed,request grid: answer differs
+8db4bb6af661b045,S2,policy_analysis_team_single,killed,request grid: answer differs
+131073ce5873ecc7,S2,policy_analysis_team_single,killed,request grid: answer differs
+5de4a120fc87b566,S2,policy_analysis_team_single,killed,"person-move walk set moves:group_head_demoted (slices moves:group_head_demoted 0/2, moves:group_head_demoted 1/2)"
+e1e2606a544b7827,S2,policy_analysis_team_single,killed,request grid: answer differs
+7aec0444d7869591,S2,policy_analysis_team_single,killed,request grid: answer differs
+e25631a1718efc75,S2,policy_analysis_team_single,killed,request grid: answer differs
+cb942392a6f68e48,S2,policy_analysis_team_single,killed,request grid: answer differs
+011458800ccaa4b0,S2,policy_analysis_team_single,killed,request grid: answer differs
+64002060e7cb554e,S2,policy_analysis_team_single,killed,request grid: answer differs
+ffd53aa640665baf,S2,policy_analysis_team_single,killed,request grid: answer differs
+47ff827cbec48d28,S2,policy_analysis_team_single,killed,request grid: answer differs
+364bcdbc8fd6b514,S2,policy_analysis_team_single,killed,request grid: answer differs
+5ee276c7eb0a47b3,S2,policy_analysis_team_single,killed,request grid: answer differs
+bdd600c2bfa821e1,S2,policy_analysis_team_single,killed,request grid: step refused
+ed736dfe512a64fa,S2,policy_analysis_team_single,killed,request grid: answer differs
+f2e7db8da80d4ca1,S2,policy_analysis_team_single,killed,request grid: step refused
+21aa0885b5a2df28,S2,policy_analysis_team_single,killed,request grid: step refused
+72465faadfa61443,S2,policy_analysis_team_single,killed,request grid: step refused
+5ec3350cfa602218,S2,policy_analysis_team_single,killed,request grid: step refused
+166cdf77d04ac402,S2,policy_analysis_team_single,killed,request grid: step refused
+64670e6c27f3ac4c,S2,policy_analysis_team_single,killed,request grid: step refused
+a2cdac45239f604b,S2,policy_analysis_team_single,killed,crash on the mutant only (a creation step the original accepts is refused)
+80f2260e8a61ab29,S2,policy_analysis_team_single,killed,request grid: answer differs
+7a9b99438f4f6d4f,S2,policy_analysis_team_single,killed,request grid: answer differs
+ee6705639c946125,S2,policy_analysis_team_single,killed,request grid: answer differs
+94f3cf5d3558a59b,S2,policy_analysis_team_single,killed,request grid: answer differs
+f41278551bdb2afe,S2,policy_analysis_team_single,killed,request grid: answer differs
+4cccfa37273b4653,S2,policy_analysis_team_single,killed,request grid: answer differs
+23ba6e36003e7210,S2,policy_analysis_team_single,killed,request grid: answer differs
+31cfa91ccf488838,S2,policy_analysis_team_single,killed,request grid: step refused
+75236ebead09c833,S2,regulation_single,killed,request grid: step refused
+7d86334946f7cb73,S2,regulation_single,killed,request grid: step refused
+2bae8d6cab932229,S2,regulation_single,killed,request grid: step refused
+3d390171e5a8eb21,S2,regulation_single,killed,request grid: step refused
+058d481372ab75cc,S2,regulation_single,killed,request grid: step refused
+947914f0604b9d2f,S2,regulation_single,killed,request grid: step refused
+9748315a025f34b6,S2,regulation_single,killed,request grid: step refused
+2a0d4488345b99ca,S2,regulation_single,killed,request grid: step refused
+83471523b92d15fd,S2,regulation_single,killed,request grid: step refused
+4afff8f6f3497dc7,S2,regulation_single,killed,request grid: step refused
+9e9d4351e5a89202,S2,regulation_single,killed,request grid: step refused
+c0c0c947b8681a31,S2,regulation_single,killed,request grid: step refused
+5b63f7e35bf3669f,S2,regulation_single,killed,request grid: step refused
+c990c9f1c1333860,S2,regulation_single,killed,"further walk sets (standard, variants, returns, mixed)"
+27ba522d4879ef1b,S2,regulation_single,killed,crash on the mutant only (a creation step the original accepts is refused)
+d3b0cf86014ebf7d,S2,regulation_single,killed,"further walk sets (standard, variants, returns, mixed)"
+a93ceb535b62d671,S2,regulation_single,killed,request grid: answer differs
+c4b213ccf7bbd8c3,S2,regulation_single,killed,request grid: answer differs
+4625a0eae6e62b5b,S2,regulation_single,killed,request grid: answer differs
+a8ac3887ab5904e0,S2,regulation_single,killed,request grid: answer differs
+76a2c2982c22319d,S2,regulation_single,killed,request grid: answer differs
+92352ca4beef9c20,S2,regulation_single,killed,request grid: answer differs
+978efe5119bc6c69,S2,regulation_single,killed,request grid: answer differs
+c5fd2c0792b9906d,S2,regulation_single,killed,request grid: answer differs
+e0aa31c21da020b5,S2,regulation_single,killed,request grid: answer differs
+6ba22af0f17faadd,S2,regulation_single,killed,request grid: step refused
+dc0c756c0b5eca80,S2,regulation_single,killed,request grid: step refused
+ac59ff10b46bdde5,S2,regulation_single,killed,request grid: answer differs
+e4db97583eb4971a,S2,regulation_single,killed,request grid: answer differs
+83e653bbeb200d55,S2,regulation_single,killed,request grid: answer differs
+f2a82d7a7186480a,S2,regulation_single,killed,request grid: answer differs
+5ac2d0e8993875ca,S2,regulation_single,killed,request grid: answer differs
+a6ff4f836b40f7f7,S2,regulation_single,killed,request grid: answer differs
+9bda1f01c145fe36,S2,regulation_single,killed,request grid: answer differs
+484799eed10363f0,S2,regulation_single,killed,request grid: answer differs
+e60d59c3d60804bc,S2,regulation_single,killed,request grid: answer differs
+ed5ad3017af7efa1,S2,regulation_single,killed,request grid: step refused
+0ab0ef7abedab464,S2E,card2_policy_analysis_individual,survived,
+a07062bd8a40a1c3,S2E,card5_policy_analysis_sensitive,survived,
+4e2564b4bb6ccb9f,S2E,card7_official_document,survived,
+aa0f565b418874ec,S2E,card7_official_document,survived,
+c106758ac165c73a,S2E,card7_official_document,survived,
+d0e8093e984020d8,S2E,knowledge_asset,survived,
+9dd03c4160022bfc,S2E,knowledge_asset,survived,
+411b70bd95d021b6,S2E,knowledge_asset,survived,
+51e5381cabfc7109,S2E,knowledge_asset,survived,
+fe4f39b471f0e2d1,S2E,knowledge_asset,survived,
+28f5c346e3b89b81,S2E,knowledge_asset,survived,
+e4aed1008f34b0c2,S2E,knowledge_asset,survived,
+ed5e70021a76bc7f,S2E,knowledge_asset,survived,
+076c334c990b135c,S2E,knowledge_asset,survived,
+eb93a01c6898f6d4,S2E,policy_analysis_other_unit_single,survived,
+e5949945883b1778,S2E,policy_analysis_team_single,survived,
+6c66c7500a413215,S2E,regulation_single,survived,

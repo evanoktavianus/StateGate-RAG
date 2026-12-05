@@ -1,3 +1,23 @@
 workflow: card2_policy_analysis_individual
 scenario: scenarios/card2_policy_analysis_individual.yml
-document: { id: d, owner: an, creator: lead, assign: { analyst: [an] }, attrs: { group: [g1, g2] } }
+document: { id: d, owner: an, creator: lead, assign: { analyst: [an] }, attrs: { group: [g1, g2, none] } }
+
+# A variant whose assigned person is not the author, and people who move.
+coverage:
+  people: { au: { org: O1, unit: U1 } }
+  variants:
+    author_apart: { owner: au, assign: { analyst: [an] } }   # the author of the document is not the analyst assigned to it
+    added_checks:                                            # creations the original refuses: two analysts in a slot of at most one; an analyst of another unit
+      in_blind_sample: false
+      checks:
+        - { create: two_analysts,          by: lead, assign: { analyst: [an, au] } }
+        - { create: analyst_of_other_unit, by: lead, assign: { analyst: [z_same_org_other_unit] } }
+  moves:
+    - { name: analyst_leaves,        person: an,                          unit: ZU }                              # the named analyst moves out
+    - { name: leader_leaves,         person: lead,                        unit: ZU }                              # unit leadership moves out
+    - { name: leader_arrives,        person: z_pos_leadership_other_unit, unit: U1 }                              # a leader of another unit moves in
+    - { name: promoted,              person: staff,                       positions: [group_head], groups: [g1] } # a position change: staff becomes group head of g1
+    - { name: group_head_demoted,    person: gh,                          positions: [] }                         # the group head loses the position
+    - { name: group_head_regrouped,  person: gh,                          groups: [g2] }                          # the group head moves to another group
+    - { name: analyst_leaves_apart,  person: an,                          unit: ZU, variant: author_apart }
+    - { name: author_leaves_apart,   person: au,                          unit: ZU, variant: author_apart }

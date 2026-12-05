@@ -2,3 +2,10 @@
 workflow: card1_policy_analysis_simple
 scenario: scenarios/card1_policy_analysis_simple.yml
 document: { id: d, owner: analyst }
+
+# People who move (a unit change) partway through the walks. See evalkit/coverage/spec.py.
+coverage:
+  moves:
+    - { name: author_leaves,    person: analyst, unit: U2 }   # the author, named on the document, moves to another unit
+    - { name: member_leaves,    person: staff,   unit: U2 }   # an unnamed member of the owning unit moves out
+    - { name: outsider_arrives, person: other,   unit: U1 }   # a person of another unit moves into the owning unit

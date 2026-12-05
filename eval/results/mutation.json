@@ -1,0 +1,1582 @@
+{
+  "study": "mutation",
+  "setup": {
+    "store": "in-memory",
+    "killed_by": "request grid, then further walk sets (standard, variants, returns, mixed) and person-move walk sets on the survivors"
+  },
+  "configurations": [
+    {
+      "set": "sample",
+      "mutants": 451,
+      "workflows": 8,
+      "what": "sampled mutants: all loadable mutants of the simple workflow, 60 per other workflow file, across the twelve operators"
+    },
+    {
+      "set": "S1",
+      "mutants": 239,
+      "workflows": 6,
+      "what": "the twelve operators at every site of the elements added or changed after the sample was drawn"
+    },
+    {
+      "set": "S2",
+      "mutants": 327,
+      "workflows": 8,
+      "what": "new operators (approval passes, slots, guidance, outside events)"
+    },
+    {
+      "set": "S2E",
+      "mutants": 17,
+      "workflows": 7,
+      "what": "new-operator mutants the language makes equivalent by construction (run as a check)"
+    }
+  ],
+  "results": {
+    "sample": {
+      "card1_policy_analysis_simple": {
+        "mutants": {
+          "unit": "count",
+          "value": 31
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 28,
+          "of": 31
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 1,
+          "of": 31
+        },
+        "killed": {
+          "unit": "count",
+          "value": 29,
+          "of": 31
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 2,
+          "of": 31
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 0.935484,
+          "n": 31
+        },
+        "score_without_claimed_equivalent": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 29
+        }
+      },
+      "card2_policy_analysis_individual": {
+        "mutants": {
+          "unit": "count",
+          "value": 60
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 47,
+          "of": 60
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 1,
+          "of": 60
+        },
+        "killed": {
+          "unit": "count",
+          "value": 48,
+          "of": 60
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 12,
+          "of": 60
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 0.8,
+          "n": 60
+        },
+        "score_without_claimed_equivalent": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 48
+        }
+      },
+      "card5_policy_analysis_sensitive": {
+        "mutants": {
+          "unit": "count",
+          "value": 60
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 47,
+          "of": 60
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 0,
+          "of": 60
+        },
+        "killed": {
+          "unit": "count",
+          "value": 47,
+          "of": 60
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 13,
+          "of": 60
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 0.783333,
+          "n": 60
+        },
+        "score_without_claimed_equivalent": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 47
+        }
+      },
+      "card7_official_document": {
+        "mutants": {
+          "unit": "count",
+          "value": 60
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 47,
+          "of": 60
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 3,
+          "of": 60
+        },
+        "killed": {
+          "unit": "count",
+          "value": 50,
+          "of": 60
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 10,
+          "of": 60
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 0.833333,
+          "n": 60
+        },
+        "score_without_claimed_equivalent": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 50
+        }
+      },
+      "knowledge_asset": {
+        "mutants": {
+          "unit": "count",
+          "value": 60
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 41,
+          "of": 60
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 3,
+          "of": 60
+        },
+        "killed": {
+          "unit": "count",
+          "value": 44,
+          "of": 60
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 16,
+          "of": 60
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 0.733333,
+          "n": 60
+        },
+        "score_without_claimed_equivalent": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 44
+        }
+      },
+      "policy_analysis_other_unit_single": {
+        "mutants": {
+          "unit": "count",
+          "value": 60
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 47,
+          "of": 60
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 1,
+          "of": 60
+        },
+        "killed": {
+          "unit": "count",
+          "value": 48,
+          "of": 60
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 12,
+          "of": 60
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 0.8,
+          "n": 60
+        },
+        "score_without_claimed_equivalent": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 48
+        }
+      },
+      "policy_analysis_team_single": {
+        "mutants": {
+          "unit": "count",
+          "value": 60
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 51,
+          "of": 60
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 0,
+          "of": 60
+        },
+        "killed": {
+          "unit": "count",
+          "value": 51,
+          "of": 60
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 9,
+          "of": 60
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 0.85,
+          "n": 60
+        },
+        "score_without_claimed_equivalent": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 51
+        }
+      },
+      "regulation_single": {
+        "mutants": {
+          "unit": "count",
+          "value": 60
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 37,
+          "of": 60
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 2,
+          "of": 60
+        },
+        "killed": {
+          "unit": "count",
+          "value": 39,
+          "of": 60
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 21,
+          "of": 60
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 0.65,
+          "n": 60
+        },
+        "score_without_claimed_equivalent": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 39
+        }
+      },
+      "all workflows": {
+        "mutants": {
+          "unit": "count",
+          "value": 451
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 345,
+          "of": 451
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 11,
+          "of": 451
+        },
+        "killed": {
+          "unit": "count",
+          "value": 356,
+          "of": 451
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 95,
+          "of": 451
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 0.789357,
+          "n": 451
+        },
+        "score_without_claimed_equivalent": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 356
+        }
+      }
+    },
+    "S1": {
+      "card2_policy_analysis_individual": {
+        "mutants": {
+          "unit": "count",
+          "value": 8
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 6,
+          "of": 8
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 2,
+          "of": 8
+        },
+        "killed": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 8
+        },
+        "score_without_claimed_equivalent": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 8
+        }
+      },
+      "card5_policy_analysis_sensitive": {
+        "mutants": {
+          "unit": "count",
+          "value": 10
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 8,
+          "of": 10
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 2,
+          "of": 10
+        },
+        "killed": {
+          "unit": "count",
+          "value": 10,
+          "of": 10
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 0,
+          "of": 10
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 10
+        },
+        "score_without_claimed_equivalent": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 10
+        }
+      },
+      "card7_official_document": {
+        "mutants": {
+          "unit": "count",
+          "value": 29
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 17,
+          "of": 29
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 0,
+          "of": 29
+        },
+        "killed": {
+          "unit": "count",
+          "value": 17,
+          "of": 29
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 12,
+          "of": 29
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 0.586207,
+          "n": 29
+        },
+        "score_without_claimed_equivalent": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 17
+        }
+      },
+      "knowledge_asset": {
+        "mutants": {
+          "unit": "count",
+          "value": 157
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 120,
+          "of": 157
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 4,
+          "of": 157
+        },
+        "killed": {
+          "unit": "count",
+          "value": 124,
+          "of": 157
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 33,
+          "of": 157
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 0.789809,
+          "n": 157
+        },
+        "score_without_claimed_equivalent": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 124
+        }
+      },
+      "policy_analysis_other_unit_single": {
+        "mutants": {
+          "unit": "count",
+          "value": 27
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 18,
+          "of": 27
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 2,
+          "of": 27
+        },
+        "killed": {
+          "unit": "count",
+          "value": 20,
+          "of": 27
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 7,
+          "of": 27
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 0.740741,
+          "n": 27
+        },
+        "score_without_claimed_equivalent": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 20
+        }
+      },
+      "policy_analysis_team_single": {
+        "mutants": {
+          "unit": "count",
+          "value": 8
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 6,
+          "of": 8
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 2,
+          "of": 8
+        },
+        "killed": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 8
+        },
+        "score_without_claimed_equivalent": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 8
+        }
+      },
+      "all workflows": {
+        "mutants": {
+          "unit": "count",
+          "value": 239
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 175,
+          "of": 239
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 12,
+          "of": 239
+        },
+        "killed": {
+          "unit": "count",
+          "value": 187,
+          "of": 239
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 52,
+          "of": 239
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 0.782427,
+          "n": 239
+        },
+        "score_without_claimed_equivalent": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 187
+        }
+      }
+    },
+    "S2": {
+      "card1_policy_analysis_simple": {
+        "mutants": {
+          "unit": "count",
+          "value": 2
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 2,
+          "of": 2
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 0,
+          "of": 2
+        },
+        "killed": {
+          "unit": "count",
+          "value": 2,
+          "of": 2
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 0,
+          "of": 2
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 2
+        },
+        "score_without_claimed_equivalent": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 2
+        }
+      },
+      "card2_policy_analysis_individual": {
+        "mutants": {
+          "unit": "count",
+          "value": 44
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 39,
+          "of": 44
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 5,
+          "of": 44
+        },
+        "killed": {
+          "unit": "count",
+          "value": 44,
+          "of": 44
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 0,
+          "of": 44
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 44
+        },
+        "score_without_claimed_equivalent": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 44
+        }
+      },
+      "card5_policy_analysis_sensitive": {
+        "mutants": {
+          "unit": "count",
+          "value": 47
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 44,
+          "of": 47
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 3,
+          "of": 47
+        },
+        "killed": {
+          "unit": "count",
+          "value": 47,
+          "of": 47
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 0,
+          "of": 47
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 47
+        },
+        "score_without_claimed_equivalent": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 47
+        }
+      },
+      "card7_official_document": {
+        "mutants": {
+          "unit": "count",
+          "value": 32
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 29,
+          "of": 32
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 3,
+          "of": 32
+        },
+        "killed": {
+          "unit": "count",
+          "value": 32,
+          "of": 32
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 0,
+          "of": 32
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 32
+        },
+        "score_without_claimed_equivalent": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 32
+        }
+      },
+      "knowledge_asset": {
+        "mutants": {
+          "unit": "count",
+          "value": 56
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 52,
+          "of": 56
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 4,
+          "of": 56
+        },
+        "killed": {
+          "unit": "count",
+          "value": 56,
+          "of": 56
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 0,
+          "of": 56
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 56
+        },
+        "score_without_claimed_equivalent": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 56
+        }
+      },
+      "policy_analysis_other_unit_single": {
+        "mutants": {
+          "unit": "count",
+          "value": 58
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 53,
+          "of": 58
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 5,
+          "of": 58
+        },
+        "killed": {
+          "unit": "count",
+          "value": 58,
+          "of": 58
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 0,
+          "of": 58
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 58
+        },
+        "score_without_claimed_equivalent": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 58
+        }
+      },
+      "policy_analysis_team_single": {
+        "mutants": {
+          "unit": "count",
+          "value": 51
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 44,
+          "of": 51
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 7,
+          "of": 51
+        },
+        "killed": {
+          "unit": "count",
+          "value": 51,
+          "of": 51
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 0,
+          "of": 51
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 51
+        },
+        "score_without_claimed_equivalent": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 51
+        }
+      },
+      "regulation_single": {
+        "mutants": {
+          "unit": "count",
+          "value": 37
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 35,
+          "of": 37
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 2,
+          "of": 37
+        },
+        "killed": {
+          "unit": "count",
+          "value": 37,
+          "of": 37
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 0,
+          "of": 37
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 37
+        },
+        "score_without_claimed_equivalent": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 37
+        }
+      },
+      "all workflows": {
+        "mutants": {
+          "unit": "count",
+          "value": 327
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 298,
+          "of": 327
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 29,
+          "of": 327
+        },
+        "killed": {
+          "unit": "count",
+          "value": 327,
+          "of": 327
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 0,
+          "of": 327
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 327
+        },
+        "score_without_claimed_equivalent": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 327
+        }
+      }
+    },
+    "S2E": {
+      "card2_policy_analysis_individual": {
+        "mutants": {
+          "unit": "count",
+          "value": 1
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 1
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 0,
+          "of": 1
+        },
+        "killed": {
+          "unit": "count",
+          "value": 0,
+          "of": 1
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 0.0,
+          "n": 1
+        }
+      },
+      "card5_policy_analysis_sensitive": {
+        "mutants": {
+          "unit": "count",
+          "value": 1
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 1
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 0,
+          "of": 1
+        },
+        "killed": {
+          "unit": "count",
+          "value": 0,
+          "of": 1
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 0.0,
+          "n": 1
+        }
+      },
+      "card7_official_document": {
+        "mutants": {
+          "unit": "count",
+          "value": 3
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 3
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 0,
+          "of": 3
+        },
+        "killed": {
+          "unit": "count",
+          "value": 0,
+          "of": 3
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 3,
+          "of": 3
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 0.0,
+          "n": 3
+        }
+      },
+      "knowledge_asset": {
+        "mutants": {
+          "unit": "count",
+          "value": 9
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 9
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 0,
+          "of": 9
+        },
+        "killed": {
+          "unit": "count",
+          "value": 0,
+          "of": 9
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 9,
+          "of": 9
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 0.0,
+          "n": 9
+        }
+      },
+      "policy_analysis_other_unit_single": {
+        "mutants": {
+          "unit": "count",
+          "value": 1
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 1
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 0,
+          "of": 1
+        },
+        "killed": {
+          "unit": "count",
+          "value": 0,
+          "of": 1
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 0.0,
+          "n": 1
+        }
+      },
+      "policy_analysis_team_single": {
+        "mutants": {
+          "unit": "count",
+          "value": 1
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 1
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 0,
+          "of": 1
+        },
+        "killed": {
+          "unit": "count",
+          "value": 0,
+          "of": 1
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 0.0,
+          "n": 1
+        }
+      },
+      "regulation_single": {
+        "mutants": {
+          "unit": "count",
+          "value": 1
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 1
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 0,
+          "of": 1
+        },
+        "killed": {
+          "unit": "count",
+          "value": 0,
+          "of": 1
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 0.0,
+          "n": 1
+        }
+      },
+      "all workflows": {
+        "mutants": {
+          "unit": "count",
+          "value": 17
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 0,
+          "of": 17
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 0,
+          "of": 17
+        },
+        "killed": {
+          "unit": "count",
+          "value": 0,
+          "of": 17
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 17,
+          "of": 17
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 0.0,
+          "n": 17
+        }
+      }
+    },
+    "all sets": {
+      "card1_policy_analysis_simple": {
+        "mutants": {
+          "unit": "count",
+          "value": 33
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 30,
+          "of": 33
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 1,
+          "of": 33
+        },
+        "killed": {
+          "unit": "count",
+          "value": 31,
+          "of": 33
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 2,
+          "of": 33
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 0.939394,
+          "n": 33
+        },
+        "score_without_claimed_equivalent": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 31
+        }
+      },
+      "card2_policy_analysis_individual": {
+        "mutants": {
+          "unit": "count",
+          "value": 113
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 92,
+          "of": 113
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 8,
+          "of": 113
+        },
+        "killed": {
+          "unit": "count",
+          "value": 100,
+          "of": 113
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 13,
+          "of": 113
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 0.884956,
+          "n": 113
+        },
+        "score_without_claimed_equivalent": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 100
+        }
+      },
+      "card5_policy_analysis_sensitive": {
+        "mutants": {
+          "unit": "count",
+          "value": 118
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 99,
+          "of": 118
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 5,
+          "of": 118
+        },
+        "killed": {
+          "unit": "count",
+          "value": 104,
+          "of": 118
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 14,
+          "of": 118
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 0.881356,
+          "n": 118
+        },
+        "score_without_claimed_equivalent": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 104
+        }
+      },
+      "card7_official_document": {
+        "mutants": {
+          "unit": "count",
+          "value": 124
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 93,
+          "of": 124
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 6,
+          "of": 124
+        },
+        "killed": {
+          "unit": "count",
+          "value": 99,
+          "of": 124
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 25,
+          "of": 124
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 0.798387,
+          "n": 124
+        },
+        "score_without_claimed_equivalent": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 99
+        }
+      },
+      "knowledge_asset": {
+        "mutants": {
+          "unit": "count",
+          "value": 282
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 213,
+          "of": 282
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 11,
+          "of": 282
+        },
+        "killed": {
+          "unit": "count",
+          "value": 224,
+          "of": 282
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 58,
+          "of": 282
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 0.794326,
+          "n": 282
+        },
+        "score_without_claimed_equivalent": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 224
+        }
+      },
+      "policy_analysis_other_unit_single": {
+        "mutants": {
+          "unit": "count",
+          "value": 146
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 118,
+          "of": 146
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 8,
+          "of": 146
+        },
+        "killed": {
+          "unit": "count",
+          "value": 126,
+          "of": 146
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 20,
+          "of": 146
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 0.863014,
+          "n": 146
+        },
+        "score_without_claimed_equivalent": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 126
+        }
+      },
+      "policy_analysis_team_single": {
+        "mutants": {
+          "unit": "count",
+          "value": 120
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 101,
+          "of": 120
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 9,
+          "of": 120
+        },
+        "killed": {
+          "unit": "count",
+          "value": 110,
+          "of": 120
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 10,
+          "of": 120
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 0.916667,
+          "n": 120
+        },
+        "score_without_claimed_equivalent": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 110
+        }
+      },
+      "regulation_single": {
+        "mutants": {
+          "unit": "count",
+          "value": 98
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 72,
+          "of": 98
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 4,
+          "of": 98
+        },
+        "killed": {
+          "unit": "count",
+          "value": 76,
+          "of": 98
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 22,
+          "of": 98
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 0.77551,
+          "n": 98
+        },
+        "score_without_claimed_equivalent": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 76
+        }
+      },
+      "all workflows": {
+        "mutants": {
+          "unit": "count",
+          "value": 1034
+        },
+        "killed_by_request_grid": {
+          "unit": "count",
+          "value": 818,
+          "of": 1034
+        },
+        "killed_by_walk_sets": {
+          "unit": "count",
+          "value": 52,
+          "of": 1034
+        },
+        "killed": {
+          "unit": "count",
+          "value": 870,
+          "of": 1034
+        },
+        "claimed_equivalent": {
+          "unit": "count",
+          "value": 164,
+          "of": 1034
+        },
+        "raw_score": {
+          "unit": "share",
+          "value": 0.841393,
+          "n": 1034
+        },
+        "score_without_claimed_equivalent": {
+          "unit": "share",
+          "value": 1.0,
+          "n": 870
+        }
+      }
+    },
+    "S1+S2": {
+      "card1_policy_analysis_simple": {
+        "new_or_changed_elements_touched": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        }
+      },
+      "card2_policy_analysis_individual": {
+        "new_or_changed_elements_touched": {
+          "unit": "count",
+          "value": 5,
+          "of": 5
+        }
+      },
+      "card5_policy_analysis_sensitive": {
+        "new_or_changed_elements_touched": {
+          "unit": "count",
+          "value": 5,
+          "of": 5
+        }
+      },
+      "card7_official_document": {
+        "new_or_changed_elements_touched": {
+          "unit": "count",
+          "value": 8,
+          "of": 8
+        }
+      },
+      "knowledge_asset": {
+        "new_or_changed_elements_touched": {
+          "unit": "count",
+          "value": 12,
+          "of": 12
+        }
+      },
+      "policy_analysis_other_unit_single": {
+        "new_or_changed_elements_touched": {
+          "unit": "count",
+          "value": 6,
+          "of": 6
+        }
+      },
+      "policy_analysis_team_single": {
+        "new_or_changed_elements_touched": {
+          "unit": "count",
+          "value": 5,
+          "of": 5
+        }
+      },
+      "regulation_single": {
+        "new_or_changed_elements_touched": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        }
+      },
+      "all workflows": {
+        "new_or_changed_elements_touched": {
+          "unit": "count",
+          "value": 43,
+          "of": 43
+        }
+      }
+    }
+  }
+}

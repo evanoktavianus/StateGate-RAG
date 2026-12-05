@@ -11,6 +11,7 @@
 
 name: Report
 initial: draft
+default_access: own        # a person no rule covers who has standing (a role, invited, the author or a current slot holder) reads the latest version (the language's default is deny)
 
 states:
   draft:

@@ -1,0 +1,165 @@
+workflow,id,set,equivalence_reason
+card1_policy_analysis_simple,9d5a043c37b62704,sample,"Proof: as d09a38765d5cc677, for `find`. The search found no difference either."
+card1_policy_analysis_simple,d09a38765d5cc677,sample,"Proof: finalized: `on: {}`; the reference: `on` is ""the actions this state accepts; any other action is refused"", so no upload happens after the document last arrived in finalized; `latest` and `from: finalized` therefore name the same version in every situation in which the document is in finalized. The search found no difference either."
+card2_policy_analysis_individual,4d05bcadd78b116b,sample,"Proof: group_head_review accepts only request_revision and pass_to_leadership (no upload), so the newest version is the version the document had when it last arrived in group_head_review. The search found no difference either."
+card2_policy_analysis_individual,ecaa6856ecc0080b,sample,"Proof: as 4d05bcadd78b116b, for `serve`. The search found no difference either."
+card2_policy_analysis_individual,d46f0c7524d24c9c,sample,"Proof: rules 0 and 1 of submitted differ only in `who` (both serve and find `from: submitted`, no role, no `when`, no guidance). The search found no difference either."
+card2_policy_analysis_individual,89a667978a3c1ae7,sample,"Proof: the group is set only at creation (`create.set: [group]`; no action chooses it). With group ≠ none, submitted can be entered only by pass_to_leadership from group_head_review (submit_without_group needs `when: {group: none}`), and neither state accepts an upload, so `from: submitted` = `from: group_head_review`. With group = none, rule 1 (`all: [position: group_head, same: {group: group}]`) covers nobody: the reference says ""no person is in a group called none""; such a person reaches rule 2 or no rule under both files. The search found no difference either."
+card2_policy_analysis_individual,062565c2b19276aa,sample,Proof: submitted accepts no upload. The search found no difference either.
+card2_policy_analysis_individual,fd0015754099059f,sample,"Proof: submitted accepts only return and hand_over (no upload), so `latest` = `from: submitted`. The search found no difference either."
+card2_policy_analysis_individual,dc150bd8f45a4b36,sample,"Proof: rules 1 and 2 of handed_over differ only in `who`: same serve, same find, no role, no `when`, no guidance of their own; whichever covers a person first, the answer is the same. The search found no difference either."
+card2_policy_analysis_individual,ed99920e325b9982,sample,"Proof: as fde2ce7c4b9c1f68, for `find`. The search found no difference either."
+card2_policy_analysis_individual,7625005d5faba813,sample,"Proof: handed_over: `on: {}`; no upload after the last arrival, so `latest` = `from: handed_over`. The search found no difference either."
+card2_policy_analysis_individual,f15282cb956ac3c0,sample,Proof: handed_over: `on: {}`. The search found no difference either.
+card2_policy_analysis_individual,fde2ce7c4b9c1f68,sample,"Proof: handed_over is entered only by hand_over from submitted and is never left (`on: {}`); submitted accepts no upload, so the version as of the last arrival in submitted is the version as of the arrival in handed_over. The search found no difference either."
+card2_policy_analysis_individual,c3410d07807ef047,sample,Proof: handed_over: `on: {}`. The search found no difference either.
+card5_policy_analysis_sensitive,3b0e0e40fda792b1,sample,Proof: group_head_review accepts no upload. The search found no difference either.
+card5_policy_analysis_sensitive,626143406a26b229,sample,Proof: group_head_review accepts no upload. The search found no difference either.
+card5_policy_analysis_sensitive,15e66e9d49c0c192,sample,Proof: as 89a667978a3c1ae7 (card5 has the same routes into submitted and the same rule 1). The search found no difference either.
+card5_policy_analysis_sensitive,60aac74a7714bc70,sample,Proof: submitted accepts no upload. The search found no difference either.
+card5_policy_analysis_sensitive,8483578c24727314,sample,Proof: submitted accepts only return and decide (no upload). The search found no difference either.
+card5_policy_analysis_sensitive,839edd4beb37ab8c,sample,"Proof: rules 0 and 1 of decision_taken differ only in `who` (both `from: decision_taken`, no role, no `when`, no guidance). The search found no difference either."
+card5_policy_analysis_sensitive,caacd5383d0b9fdd,sample,Proof: decision_taken accepts only release (no upload). The search found no difference either.
+card5_policy_analysis_sensitive,58bc5e3c7de1fb80,sample,"Proof: as 5e77d0650c9baa8f, for `find`. The search found no difference either."
+card5_policy_analysis_sensitive,5e77d0650c9baa8f,sample,"Proof: decision_taken is entered only by decide from submitted; submitted and decision_taken accept no upload; decision_taken is left only to released_to_unit, which is never left, so in decision_taken the last arrival in submitted and in decision_taken carry the same version. The search found no difference either."
+card5_policy_analysis_sensitive,fb3f64ad6da31d18,sample,Proof: released_to_unit: `on: {}`. The search found no difference either.
+card5_policy_analysis_sensitive,c6ec2ebd91807764,sample,Proof: released_to_unit: `on: {}`. The search found no difference either.
+card5_policy_analysis_sensitive,158d4a22d3439714,sample,"Proof: as 86b4d74ceb7a9237, for `find`. The search found no difference either."
+card5_policy_analysis_sensitive,86b4d74ceb7a9237,sample,"Proof: released_to_unit is entered only by release from decision_taken, which accepts no upload, and is never left. The search found no difference either."
+card7_official_document,919841ccd5d547be,sample,Proof: under_approval accepts only approve and return (no upload; an approval adds no version). The search found no difference either.
+card7_official_document,b87c566f4a0f1792,sample,"Proof: rules 0 and 1 of signed give the same serve and find (`from: signed`), no role, no guidance; rule 1 has `when: {secrecy: B}`, which only decides whether it can cover; whichever rule covers a person first, the answer is the same. The search found no difference either."
+card7_official_document,fe49e4ab5e738590,sample,"Proof: signed is entered only by sign from approved, which accepts no upload (a signature adds no version): `from: approved` = `from: signed` in signed. The search found no difference either."
+card7_official_document,691427b77d20883d,sample,"Proof: as b2460b032402c4bd, in signed, for `find`. The search found no difference either."
+card7_official_document,dbb510f1fbea8ff6,sample,"Proof: signed accepts only file (no upload), so in signed `latest` = `from: signed`. The search found no difference either."
+card7_official_document,432a5e15767b59aa,sample,Proof: as 35c5bcb902253074 (rule 0). The search found no difference either.
+card7_official_document,b2460b032402c4bd,sample,"Proof: signed is entered only by sign from approved, approved only by approve from under_approval; under_approval and approved accept no upload (their other action, return, goes to draft, from which the document must pass under_approval again); signed and stored accept no upload. So in stored, `from: under_approval` = `from: signed`. Approvals and signatures add no version. The search found no difference either."
+card7_official_document,ec09f0e50513616e,sample,"Proof: as fe49e4ab5e738590, in stored (stored is entered only from signed). The search found no difference either."
+card7_official_document,35c5bcb902253074,sample,Proof: stored is entered only by file from signed and never left; signed accepts only file; uploads are accepted only in draft; so in stored the newest version is the version as of the arrival in signed. The search found no difference either.
+card7_official_document,ecefd2f4894e6394,sample,"Proof: stored is entered only from signed, which accepts no upload, and is never left: `from: stored` = `from: signed`. The search found no difference either."
+knowledge_asset,21dbc8320ac01aaf,sample,"the rule serves `nothing`: with role none the person gets nothing, with contributor the selector `nothing` gives nothing (reference: serve ""latest, nothing, or { from: <state> }""); no guidance is given without a version; the role is read nowhere else. The search found no difference either."
+knowledge_asset,6c9d4b590da798d6,sample,as 54485ad9258fe441 (viewer -> editor). The search found no difference either.
+knowledge_asset,a34d5a830923f603,sample,"as 21dbc8320ac01aaf (none -> contributor, serve nothing). The search found no difference either."
+knowledge_asset,5bbf7b2b05a4f2fc,sample,"Proof: rule 5 (`who: [everyone, public], role: none, serve: nothing`) is the last rule; a person the mutant's rule no longer covers (public) is covered by no rule, and under `default_access: deny` ""a person no rule covers gets nothing"" - the same nothing rule 5 gives. The search found no difference either."
+knowledge_asset,fb59b71919a13eec,sample,"Proof: as 43140af446c6767e (quality_assurance rule 5, [everyone, public]). The search found no difference either."
+knowledge_asset,9eaf8ed268ed1553,sample,"rules 0 and 1 of disseminated give the same serve (`from: disseminated`), the same find (absent = serve) and no guidance; they differ in `who`, rule 1's `when` and role (none written vs viewer), and the role is not observable (see 54485ad9258fe441). The search found no difference either."
+knowledge_asset,1bd71c5a7e21b58d,sample,Proof: as dc1653c4032916db (rule 0). The search found no difference either.
+knowledge_asset,54485ad9258fe441,sample,"the rule's role changes from viewer to editor. The reference gives `role` as ""the role they have here: editor, contributor, viewer or none""; no answer of the oracle (opened version, found version, guidance, decisions) and no answer of the engine (access.py: `rule.role` is read only as `== ""none""`; resolve() is used only for guidance) reads a role other than none. Actions are decided by `by` alone under `default_access: deny`. No situation can differ in what is opened, found, guided or allowed; the role is not observable. The search found no difference either."
+knowledge_asset,dc1653c4032916db,sample,"Proof: disseminated is entered only by approve from quality_assurance; quality_assurance and awaiting_committee accept no upload, and set_level stays in its state (no new arrival); the document leaves disseminated only by start_update to working and must pass quality_assurance again to return. So in disseminated `from: quality_assurance` = `from: disseminated`. The search found no difference either."
+knowledge_asset,018ed34befe469ea,sample,as 54485ad9258fe441 (viewer -> contributor). The search found no difference either.
+knowledge_asset,71fef73e9d1c7be3,sample,"Proof: as 7b6fd4d4e4f76a4e; the rule's `find` is absent (= serve, `from: disseminated`), the mutant's is `latest`. The search found no difference either."
+knowledge_asset,7b6fd4d4e4f76a4e,sample,Proof: disseminated accepts only start_update and set_level (no upload): `latest` = `from: disseminated`. The search found no difference either.
+knowledge_asset,9b24120fce61ba5d,sample,as 54485ad9258fe441 (viewer -> editor). The search found no difference either.
+knowledge_asset,23a52e668beb0c8b,sample,Proof: as 43140af446c6767e (adding organization). The search found no difference either.
+knowledge_asset,43140af446c6767e,sample,"Proof: rule 4's who is [everyone, public]: `everyone` is ""anyone with a role on the document"" and `public` ""anyone signed in with no role"", so it already covers every signed-in person; adding `unit` adds nobody. The search found no difference either."
+knowledge_asset,7eb3ecb674bfb8c3,sample,"as 21dbc8320ac01aaf (none -> viewer, serve nothing). The search found no difference either."
+policy_analysis_other_unit_single,4c32e37072826afc,sample,Proof: group_head_review accepts no upload. The search found no difference either.
+policy_analysis_other_unit_single,7eec29f2d21f9b59,sample,Proof: group_head_review accepts no upload. The search found no difference either.
+policy_analysis_other_unit_single,c8399a975a8a8dd8,sample,Proof: rules 0 and 1 of handed_over differ only in `who` (both `from: handed_over`). The search found no difference either.
+policy_analysis_other_unit_single,e763534064fecec4,sample,Proof: handed_over accepts only share (no upload). The search found no difference either.
+policy_analysis_other_unit_single,2272fa15de7009e4,sample,Proof: handed_over accepts no upload. The search found no difference either.
+policy_analysis_other_unit_single,63fd4c6d23acd2a6,sample,"Proof: rules 2 and 3 of shared_with_requesting_unit differ only in `who` (both `from: handed_over`, no role, no `when`, no guidance). The search found no difference either."
+policy_analysis_other_unit_single,42142055c8bd48b1,sample,Proof: shared_with_requesting_unit is entered only by share from handed_over and never left; handed_over (entered only from submitted) and submitted accept no upload; so `latest` = `from: handed_over` there. The search found no difference either.
+policy_analysis_other_unit_single,98bee3e9e29fca60,sample,"Proof: as 42142055c8bd48b1, for `serve`. The search found no difference either."
+policy_analysis_other_unit_single,afc38eaf8ef070b6,sample,"Proof: as f933924f3f2af2c7, for rule 0 `serve`. The search found no difference either."
+policy_analysis_other_unit_single,126cae240f8ee3f1,sample,Proof: as 42142055c8bd48b1 (rule 1). The search found no difference either.
+policy_analysis_other_unit_single,1fd7f6196d3503ce,sample,"Proof: shared is entered once, from handed_over, which accepts no upload: `from: shared_with_requesting_unit` = `from: handed_over`. The search found no difference either."
+policy_analysis_other_unit_single,f933924f3f2af2c7,sample,"Proof: handed_over is entered only by hand_over from submitted, and submitted accepts no upload; shared is entered only from handed_over: `from: submitted` = `from: handed_over`. The search found no difference either."
+policy_analysis_team_single,46b8bb15c5f8825e,sample,Proof: rules 0 and 1 of group_head_review differ only in `who` (both `from: group_head_review`). The search found no difference either.
+policy_analysis_team_single,4759c887292b80b3,sample,Proof: group_head_review accepts no upload. The search found no difference either.
+policy_analysis_team_single,47103500ed4c64e7,sample,Proof: as 89a667978a3c1ae7 (team version: the same routes into submitted and the same rule 1). The search found no difference either.
+policy_analysis_team_single,7d4d9744a3256c77,sample,Proof: submitted accepts no upload. The search found no difference either.
+policy_analysis_team_single,06fab75b1edd52a4,sample,Proof: submitted accepts only return and hand_over. The search found no difference either.
+policy_analysis_team_single,cf09de7e1f4dcbad,sample,Proof: rules 2 and 3 of handed_over differ only in `who`. The search found no difference either.
+policy_analysis_team_single,1240d2573048e07b,sample,Proof: handed_over: `on: {}`. The search found no difference either.
+policy_analysis_team_single,4d14530bb67b9686,sample,Proof: handed_over: `on: {}`. The search found no difference either.
+policy_analysis_team_single,fd8980a1752517af,sample,Proof: handed_over: `on: {}`. The search found no difference either.
+regulation_single,1b965c2fb66acb87,sample,"Proof: as 8f8a768af3208313, for `find`. The search found no difference either."
+regulation_single,8f8a768af3208313,sample,Proof: review accepts only request_revision and the promulgate event (no upload). The search found no difference either.
+regulation_single,d29c1fd157d1ce7a,sample,Proof: in_force accepts only the events amend and repeal (no upload). The search found no difference either.
+regulation_single,2b11682722d5cf61,sample,"Proof: as 304b516182c3ed7c, `find` in in_force. The search found no difference either."
+regulation_single,86ac759261ce911a,sample,"Proof: as d29c1fd157d1ce7a, for `serve`. The search found no difference either."
+regulation_single,40ac2e2e6dcab412,sample,"Proof: as 304b516182c3ed7c, in in_force. The search found no difference either."
+regulation_single,7e41b877ccdf2650,sample,Proof: as a491b1072a8687e3. The search found no difference either.
+regulation_single,1760bcdc1c6bcf4e,sample,Proof: as a491b1072a8687e3. The search found no difference either.
+regulation_single,f9e8c8bd76403090,sample,Proof: as a491b1072a8687e3. The search found no difference either.
+regulation_single,483dd0f32eb49532,sample,"Proof: as 8709a0d53a3c5f24, `find`. The search found no difference either."
+regulation_single,7769df560e4af2e1,sample,"Proof: amended is entered from in_force (or from amended, a stay with no new arrival); no upload after in_force: `from: amended` = `from: in_force`. The search found no difference either."
+regulation_single,8709a0d53a3c5f24,sample,"Proof: uploads are accepted only in working_draft; in_force, amended and repealed are reached by outside events only and never lead back; so after the arrival in in_force no version is added: `latest` = `from: in_force` in amended. The search found no difference either."
+regulation_single,adc22173a5d15b99,sample,"Proof: as 304b516182c3ed7c, in amended. The search found no difference either."
+regulation_single,9a3b7433417cd521,sample,Proof: as a491b1072a8687e3. The search found no difference either.
+regulation_single,03c7957752cf2079,sample,Proof: as a491b1072a8687e3. The search found no difference either.
+regulation_single,625266303976c5ca,sample,"Proof: as 8709a0d53a3c5f24, in repealed, `find`. The search found no difference either."
+regulation_single,cc5eb3b38063ff9b,sample,"Proof: as 8709a0d53a3c5f24, in repealed. The search found no difference either."
+regulation_single,304b516182c3ed7c,sample,"Proof: in_force is entered only by the promulgated event from review; review accepts no upload (its other action returns to working_draft, from which review must be entered again): `from: review` = `from: in_force` in every state after in_force. The search found no difference either."
+regulation_single,a491b1072a8687e3,sample,"Proof: the rule's who is `anyone`: ""anyone at all, with a role on the document or not""; adding everyone adds nobody. The search found no difference either."
+regulation_single,ab729e517033b83e,sample,Proof: as a491b1072a8687e3. The search found no difference either.
+regulation_single,d6910c59df75cd9a,sample,Proof: as a491b1072a8687e3. The search found no difference either.
+card7_official_document,c96acf5ee57cda7c,S1,"as e08288c692a35ee2, for `find`."
+card7_official_document,d07c91b5d2315ce3,S1,"as 62a4b4a1387dcea6 (approved), for `find`."
+card7_official_document,92a6cd7e35128f28,S1,"as 62a4b4a1387dcea6, for `find`."
+card7_official_document,e08288c692a35ee2,S1,"signed accepts only `file` (no upload), and `on` lists the only actions a state accepts, so while the document is in signed its newest version is the version it had when it last arrived in signed: `latest` and `from: signed` name the same version."
+card7_official_document,62a4b4a1387dcea6,S1,"the only route into signed is approve (under_approval -> approved) then sign (approved -> signed); neither state accepts an upload, and a return goes back to draft, so the version at the last arrival in under_approval, in approved and in signed is the same."
+card7_official_document,6f547d57946f62e9,S1,"stored accepts nothing and is reached from signed with no upload, so `latest` is the version as of signed."
+card7_official_document,d0c2a82bfe1bacf0,S1,"as 5c2924948dbd60e8, for `find`."
+card7_official_document,0ff941ae497059c3,S1,"as a1868b58b8d98a0a, for `find`."
+card7_official_document,833eba6055787baa,S1,"as 5c2924948dbd60e8 (under_approval), for `find`."
+card7_official_document,5c2924948dbd60e8,S1,"stored is reached only by `file` from signed and accepts nothing (`on: {}`); with the route argument of 62a4b4a1387dcea6 the versions at the last arrival in approved, signed and stored are the same."
+card7_official_document,a1868b58b8d98a0a,S1,"stored is reached only by `file` from signed, with no upload between, and accepts nothing, so `from: stored` and `from: signed` name the same version."
+card7_official_document,bc9daad26ba1fd67,S1,"stored.access[0] and [1] serve and find the same version (`from: signed`), have no role of their own other than the default and no guidance; whichever covers a person first, the answer is the same."
+knowledge_asset,c28c2c6ea13f6f7e,S1,"as fba4ddd91c922ecc, for `find`."
+knowledge_asset,fba4ddd91c922ecc,S1,"awaiting_committee accepts only form_committee (no upload), so `latest` is the version the document had when it last arrived in awaiting_committee."
+knowledge_asset,a6bf9857914f3cc3,S1,"only the role; no answer (opened version, found version, guidance, action decision) reads a role other than `none`, in the oracle and in the engine (`rule.role` is read only as == ""none""); the language reference does not say a role has no other effect, so this stays reasoning. (same reasoning as 1d1b519b9c8cd6be)"
+knowledge_asset,1d1b519b9c8cd6be,S1,"only the role; no answer (opened version, found version, guidance, action decision) reads a role other than `none`, in the oracle and in the engine (`rule.role` is read only as == ""none""); the language reference does not say a role has no other effect, so this stays reasoning."
+knowledge_asset,5e4b6578f7341707,S1,"rules 1 and 2 have exclusive `when` (level named / level unit): at most one of them applies to a document, so their order does not matter."
+knowledge_asset,019080622553cf3d,S1,"only the role; no answer (opened version, found version, guidance, action decision) reads a role other than `none`, in the oracle and in the engine (`rule.role` is read only as == ""none""); the language reference does not say a role has no other effect, so this stays reasoning. (same reasoning as 1d1b519b9c8cd6be)"
+knowledge_asset,dc93270b8ed10422,S1,"only the role; no answer (opened version, found version, guidance, action decision) reads a role other than `none`, in the oracle and in the engine (`rule.role` is read only as == ""none""); the language reference does not say a role has no other effect, so this stays reasoning. (same reasoning as 1d1b519b9c8cd6be)"
+knowledge_asset,f0ef6a4e3203d212,S1,as 5e4b6578f7341707 (level unit / organization).
+knowledge_asset,8047dc0db72eeecd,S1,"only the role; no answer (opened version, found version, guidance, action decision) reads a role other than `none`, in the oracle and in the engine (`rule.role` is read only as == ""none""); the language reference does not say a role has no other effect, so this stays reasoning. (same reasoning as 1d1b519b9c8cd6be)"
+knowledge_asset,5f1e4f6dea6de41c,S1,"only the role; no answer (opened version, found version, guidance, action decision) reads a role other than `none`, in the oracle and in the engine (`rule.role` is read only as == ""none""); the language reference does not say a role has no other effect, so this stays reasoning. (same reasoning as 1d1b519b9c8cd6be)"
+knowledge_asset,78be1adfbb259b23,S1,as 5e4b6578f7341707 (level organization / public).
+knowledge_asset,3f0e32d3475f934c,S1,"only the role; no answer (opened version, found version, guidance, action decision) reads a role other than `none`, in the oracle and in the engine (`rule.role` is read only as == ""none""); the language reference does not say a role has no other effect, so this stays reasoning. (same reasoning as 1d1b519b9c8cd6be)"
+knowledge_asset,79033054538b4e4c,S1,"only the role; no answer (opened version, found version, guidance, action decision) reads a role other than `none`, in the oracle and in the engine (`rule.role` is read only as == ""none""); the language reference does not say a role has no other effect, so this stays reasoning. (same reasoning as 1d1b519b9c8cd6be)"
+knowledge_asset,18d715f8a1dafadc,S1,"as 933cf40a1c6d2061, adding `organization`."
+knowledge_asset,933cf40a1c6d2061,S1,rule 4 (`when: public`) already covers every signed-in person: `everyone` (with a role) and `public` (no role); adding `unit` covers nobody new.
+knowledge_asset,4c413432411e451a,S1,"as f65f32fefce41b12, for `find`."
+knowledge_asset,2e295f1e254a60cf,S1,"as f65f32fefce41b12, for `find`."
+knowledge_asset,2730e361049dbb92,S1,"as f65f32fefce41b12, for `find`."
+knowledge_asset,e2d679f788ebed54,S1,"as f65f32fefce41b12, for `find`."
+knowledge_asset,92bf8b871a0cba0d,S1,"as f65f32fefce41b12, for `find`."
+knowledge_asset,f65f32fefce41b12,S1,"rule 5 has `role: none`, which gives the person nothing whatever the rule serves (reference: role none; oracle Doc.access returns nothing before reading serve); the serve is never read."
+knowledge_asset,c86399fe9b7c24a4,S1,"rule 5 has `role: none`, which gives the person nothing whatever the rule serves (reference: role none; oracle Doc.access returns nothing before reading serve); the serve is never read. (same reasoning as f65f32fefce41b12)"
+knowledge_asset,6a41b537c0725098,S1,"rule 5 has `role: none`, which gives the person nothing whatever the rule serves (reference: role none; oracle Doc.access returns nothing before reading serve); the serve is never read. (same reasoning as f65f32fefce41b12)"
+knowledge_asset,8c6c2a46fd2f8fae,S1,"rule 5 has `role: none`, which gives the person nothing whatever the rule serves (reference: role none; oracle Doc.access returns nothing before reading serve); the serve is never read. (same reasoning as f65f32fefce41b12)"
+knowledge_asset,c269daf4b621d704,S1,"rule 5 has `role: none`, which gives the person nothing whatever the rule serves (reference: role none; oracle Doc.access returns nothing before reading serve); the serve is never read. (same reasoning as f65f32fefce41b12)"
+knowledge_asset,35052db6b3647603,S1,"as 7ffbdf176a6baba3: without rule 5 every person it covered falls to `default_access: deny`, the same nothing."
+knowledge_asset,24ded727ea61d17f,S1,"rule 5 serves `nothing` and has no `find` (find = serve); with role viewer the person still gets no version, and guidance goes out only with a version. (same reasoning as cd66d9148b20518c)"
+knowledge_asset,2c85a3a16e082fc9,S1,"rule 5 serves `nothing` and has no `find` (find = serve); with role viewer the person still gets no version, and guidance goes out only with a version. (same reasoning as cd66d9148b20518c)"
+knowledge_asset,cd66d9148b20518c,S1,"rule 5 serves `nothing` and has no `find` (find = serve); with role viewer the person still gets no version, and guidance goes out only with a version."
+knowledge_asset,7ffbdf176a6baba3,S1,"rule 5 has `role: none` and serves nothing; a person it no longer covers falls to `default_access: deny`, which gives the same nothing (no version, no guidance)."
+knowledge_asset,afeccc8a8e4afbc3,S1,"rule 5 has `role: none` and serves nothing; a person it no longer covers falls to `default_access: deny`, which gives the same nothing (no version, no guidance). (same reasoning as 7ffbdf176a6baba3)"
+knowledge_asset,b40f673d0a0ed34e,S1,"as 4365ec45205ff0a5, adding `organization`."
+knowledge_asset,4365ec45205ff0a5,S1,"rule 5 already covers every signed-in person (`everyone`, `public`); adding `unit` covers nobody new."
+policy_analysis_other_unit_single,b1dc9036313cf839,S1,"rules 3 and 4 serve and find the same version (`from: handed_over`), with no role and no guidance; the order does not change any answer."
+policy_analysis_other_unit_single,3181d4cae23a715e,S1,"as cce20078dfa6ae9b, for `find`."
+policy_analysis_other_unit_single,9d9222ebdc8cab78,S1,"as cce20078dfa6ae9b, for `find`."
+policy_analysis_other_unit_single,465a5c702b4a341a,S1,"as cce20078dfa6ae9b, for `find`."
+policy_analysis_other_unit_single,cce20078dfa6ae9b,S1,"shared_with_requesting_unit accepts nothing and handed_over accepts only `share`; uploads happen only in working_document, and every route to shared passes submitted -> handed_over -> shared with no upload, so `latest`, `from: submitted`, `from: handed_over` and `from: shared_with_requesting_unit` name the same version."
+policy_analysis_other_unit_single,3968b98b0254a587,S1,"shared_with_requesting_unit accepts nothing and handed_over accepts only `share`; uploads happen only in working_document, and every route to shared passes submitted -> handed_over -> shared with no upload, so `latest`, `from: submitted`, `from: handed_over` and `from: shared_with_requesting_unit` name the same version. (same reasoning as cce20078dfa6ae9b)"
+policy_analysis_other_unit_single,6cf72a572824c654,S1,"shared_with_requesting_unit accepts nothing and handed_over accepts only `share`; uploads happen only in working_document, and every route to shared passes submitted -> handed_over -> shared with no upload, so `latest`, `from: submitted`, `from: handed_over` and `from: shared_with_requesting_unit` name the same version. (same reasoning as cce20078dfa6ae9b)"
+card2_policy_analysis_individual,0ab0ef7abedab464,S2E,"the language reference: `min` is ""at least this many (default 1)""; removing `min: 1` leaves the default 1."
+card5_policy_analysis_sensitive,a07062bd8a40a1c3,S2E,"the language reference: `min` is ""at least this many (default 1)""; removing `min: 1` leaves the default 1. (same reasoning as 0ab0ef7abedab464)"
+card7_official_document,aa0f565b418874ec,S2E,"the language reference: `min` is ""at least this many (default 1)""; removing `min: 1` leaves the default 1. (same reasoning as 0ab0ef7abedab464)"
+card7_official_document,c106758ac165c73a,S2E,"the language reference: `min` is ""at least this many (default 1)""; removing `min: 1` leaves the default 1. (same reasoning as 0ab0ef7abedab464)"
+card7_official_document,4e2564b4bb6ccb9f,S2E,"`by: { assigned: signer }` with signer `max: 1` (and min 1): exactly one person is asked, so `all` (every person `by` covers) and `any` both need one signature."
+knowledge_asset,d0e8093e984020d8,S2E,"rule 5 serves nothing with `role: none`; guidance goes out only with a document a person can open or find, so the copied guidance never reaches anyone."
+knowledge_asset,9dd03c4160022bfc,S2E,"rule 5 serves nothing with `role: none`; guidance goes out only with a document a person can open or find, so the copied guidance never reaches anyone. (same reasoning as d0e8093e984020d8)"
+knowledge_asset,411b70bd95d021b6,S2E,"rule 5 serves nothing with `role: none`; guidance goes out only with a document a person can open or find, so the copied guidance never reaches anyone. (same reasoning as d0e8093e984020d8)"
+knowledge_asset,51e5381cabfc7109,S2E,"the copied text (""Approved asset; mention its level ({level})."" ) is the guidance disseminated already gives for a rule without its own."
+knowledge_asset,fe4f39b471f0e2d1,S2E,"the copied text (""Approved asset; mention its level ({level})."" ) is the guidance disseminated already gives for a rule without its own. (same reasoning as 51e5381cabfc7109)"
+knowledge_asset,28f5c346e3b89b81,S2E,"the copied text (""Approved asset; mention its level ({level})."" ) is the guidance disseminated already gives for a rule without its own. (same reasoning as 51e5381cabfc7109)"
+knowledge_asset,e4aed1008f34b0c2,S2E,"the copied text (""Approved asset; mention its level ({level})."" ) is the guidance disseminated already gives for a rule without its own. (same reasoning as 51e5381cabfc7109)"
+knowledge_asset,ed5e70021a76bc7f,S2E,"the copied text (""Approved asset; mention its level ({level})."" ) is the guidance disseminated already gives for a rule without its own. (same reasoning as 51e5381cabfc7109)"
+knowledge_asset,076c334c990b135c,S2E,as 51e5381cabfc7109; rule 5 also serves nothing with role none.
+policy_analysis_other_unit_single,eb93a01c6898f6d4,S2E,"the language reference: `min` is ""at least this many (default 1)""; removing `min: 1` leaves the default 1. (same reasoning as 0ab0ef7abedab464)"
+policy_analysis_team_single,e5949945883b1778,S2E,"the language reference: `min` is ""at least this many (default 1)""; removing `min: 1` leaves the default 1. (same reasoning as 0ab0ef7abedab464)"
+regulation_single,6c66c7500a413215,S2E,"the language reference: `min` is ""at least this many (default 1)""; removing `min: 1` leaves the default 1. (same reasoning as 0ab0ef7abedab464)"

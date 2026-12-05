@@ -14,6 +14,7 @@
     2,
     2
    ],
+   "excluded_pairs": [],
    "options": [
     0,
     0
@@ -29,7 +30,7 @@
     "pairs": [],
     "options": []
    },
-   "seconds": 0.01
+   "seconds": 0.07
   },
   {
    "workflow": "card2_policy_analysis_individual",
@@ -38,81 +39,34 @@
     4
    ],
    "edges": [
-    6,
-    6
-   ],
-   "edge_pairs": [
-    10,
-    10
-   ],
-   "options": [
-    0,
-    0
-   ],
-   "paths": 8,
-   "steps": 32,
-   "situations": 40,
-   "uncoverable_edges": [],
-   "limits": [],
-   "uncoverable_pairs": [],
-   "unexplained": {
-    "edges": [],
-    "pairs": [],
-    "options": []
-   },
-   "seconds": 0.02
-  },
-  {
-   "workflow": "policy_analysis_team_single",
-   "states": [
-    4,
-    4
-   ],
-   "edges": [
-    6,
-    6
-   ],
-   "edge_pairs": [
-    10,
-    10
-   ],
-   "options": [
-    0,
-    0
-   ],
-   "paths": 8,
-   "steps": 32,
-   "situations": 40,
-   "uncoverable_edges": [],
-   "limits": [],
-   "uncoverable_pairs": [],
-   "unexplained": {
-    "edges": [],
-    "pairs": [],
-    "options": []
-   },
-   "seconds": 0.03
-  },
-  {
-   "workflow": "policy_analysis_other_unit_single",
-   "states": [
-    5,
-    5
-   ],
-   "edges": [
     7,
     7
    ],
    "edge_pairs": [
-    11,
-    11
+    14,
+    14
+   ],
+   "excluded_pairs": [
+    {
+     "pair": [
+      [
+       "group_head_review",
+       "request_revision"
+      ],
+      [
+       "working_document",
+       "submit_without_group"
+      ]
+     ],
+     "reason": "no document meets the `when`/`unless` of both group_head_review --request_revision--> working_document and working_document --submit_without_group--> submitted"
+    }
    ],
    "options": [
     0,
     0
    ],
-   "paths": 9,
-   "steps": 41,
+   "paths": 11,
+   "steps": 39,
    "situations": 50,
    "uncoverable_edges": [],
    "limits": [],
@@ -122,7 +76,99 @@
     "pairs": [],
     "options": []
    },
-   "seconds": 0.03
+   "seconds": 0.85
+  },
+  {
+   "workflow": "policy_analysis_team_single",
+   "states": [
+    4,
+    4
+   ],
+   "edges": [
+    7,
+    7
+   ],
+   "edge_pairs": [
+    14,
+    14
+   ],
+   "excluded_pairs": [
+    {
+     "pair": [
+      [
+       "group_head_review",
+       "request_revision"
+      ],
+      [
+       "working_document",
+       "submit_without_group"
+      ]
+     ],
+     "reason": "no document meets the `when`/`unless` of both group_head_review --request_revision--> working_document and working_document --submit_without_group--> submitted"
+    }
+   ],
+   "options": [
+    0,
+    0
+   ],
+   "paths": 11,
+   "steps": 39,
+   "situations": 50,
+   "uncoverable_edges": [],
+   "limits": [],
+   "uncoverable_pairs": [],
+   "unexplained": {
+    "edges": [],
+    "pairs": [],
+    "options": []
+   },
+   "seconds": 1.04
+  },
+  {
+   "workflow": "policy_analysis_other_unit_single",
+   "states": [
+    5,
+    5
+   ],
+   "edges": [
+    8,
+    8
+   ],
+   "edge_pairs": [
+    15,
+    15
+   ],
+   "excluded_pairs": [
+    {
+     "pair": [
+      [
+       "group_head_review",
+       "request_revision"
+      ],
+      [
+       "working_document",
+       "submit_without_group"
+      ]
+     ],
+     "reason": "no document meets the `when`/`unless` of both group_head_review --request_revision--> working_document and working_document --submit_without_group--> submitted"
+    }
+   ],
+   "options": [
+    0,
+    0
+   ],
+   "paths": 12,
+   "steps": 49,
+   "situations": 61,
+   "uncoverable_edges": [],
+   "limits": [],
+   "uncoverable_pairs": [],
+   "unexplained": {
+    "edges": [],
+    "pairs": [],
+    "options": []
+   },
+   "seconds": 1.31
   },
   {
    "workflow": "card5_policy_analysis_sensitive",
@@ -131,20 +177,35 @@
     5
    ],
    "edges": [
-    7,
-    7
+    8,
+    8
    ],
    "edge_pairs": [
-    11,
-    11
+    15,
+    15
+   ],
+   "excluded_pairs": [
+    {
+     "pair": [
+      [
+       "group_head_review",
+       "request_revision"
+      ],
+      [
+       "working_document",
+       "submit_without_group"
+      ]
+     ],
+     "reason": "no document meets the `when`/`unless` of both group_head_review --request_revision--> working_document and working_document --submit_without_group--> submitted"
+    }
    ],
    "options": [
     0,
     0
    ],
-   "paths": 8,
-   "steps": 37,
-   "situations": 45,
+   "paths": 11,
+   "steps": 45,
+   "situations": 56,
    "uncoverable_edges": [],
    "limits": [],
    "uncoverable_pairs": [],
@@ -153,29 +214,30 @@
     "pairs": [],
     "options": []
    },
-   "seconds": 0.02
+   "seconds": 1.04
   },
   {
    "workflow": "knowledge_asset",
    "states": [
-    3,
-    3
+    4,
+    4
    ],
    "edges": [
-    7,
-    7
+    8,
+    8
    ],
    "edge_pairs": [
-    16,
-    16
+    17,
+    17
    ],
+   "excluded_pairs": [],
    "options": [
     8,
     8
    ],
    "paths": 15,
-   "steps": 91,
-   "situations": 106,
+   "steps": 109,
+   "situations": 124,
    "uncoverable_edges": [],
    "limits": [],
    "uncoverable_pairs": [],
@@ -184,7 +246,7 @@
     "pairs": [],
     "options": []
    },
-   "seconds": 0.06
+   "seconds": 0.18
   },
   {
    "workflow": "card7_official_document",
@@ -200,6 +262,7 @@
     11,
     11
    ],
+   "excluded_pairs": [],
    "options": [
     0,
     0
@@ -215,7 +278,7 @@
     "pairs": [],
     "options": []
    },
-   "seconds": 0.04
+   "seconds": 0.08
   },
   {
    "workflow": "regulation_single",
@@ -231,6 +294,7 @@
     12,
     12
    ],
+   "excluded_pairs": [],
    "options": [
     0,
     0
@@ -246,7 +310,7 @@
     "pairs": [],
     "options": []
    },
-   "seconds": 0.02
+   "seconds": 0.04
   }
  ],
  "paths": {
@@ -356,7 +420,7 @@
   ],
   "card2_policy_analysis_individual": [
    {
-    "id": "card2_policy_analysis_individual#006",
+    "id": "card2_policy_analysis_individual#007",
     "attrs": {
      "group": "g1"
     },
@@ -412,7 +476,7 @@
     ]
    },
    {
-    "id": "card2_policy_analysis_individual#007",
+    "id": "card2_policy_analysis_individual#008",
     "attrs": {
      "group": "g1"
     },
@@ -454,6 +518,88 @@
    },
    {
     "id": "card2_policy_analysis_individual#010",
+    "attrs": {
+     "group": "none"
+    },
+    "why": "pair working_document --upload--> working_document then working_document --submit_without_group--> submitted",
+    "steps": [
+     {
+      "actor": "an",
+      "action": "upload",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "an",
+      "action": "submit_without_group",
+      "input": {},
+      "event": null
+     }
+    ],
+    "firings": [
+     {
+      "edge": [
+       "working_document",
+       "upload"
+      ],
+      "before": "working_document",
+      "after": "working_document",
+      "option": null
+     },
+     {
+      "edge": [
+       "working_document",
+       "submit_without_group"
+      ],
+      "before": "working_document",
+      "after": "submitted",
+      "option": null
+     }
+    ]
+   },
+   {
+    "id": "card2_policy_analysis_individual#012",
+    "attrs": {
+     "group": "none"
+    },
+    "why": "pair working_document --submit_without_group--> submitted then submitted --hand_over--> handed_over",
+    "steps": [
+     {
+      "actor": "an",
+      "action": "submit_without_group",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "an",
+      "action": "hand_over",
+      "input": {},
+      "event": null
+     }
+    ],
+    "firings": [
+     {
+      "edge": [
+       "working_document",
+       "submit_without_group"
+      ],
+      "before": "working_document",
+      "after": "submitted",
+      "option": null
+     },
+     {
+      "edge": [
+       "submitted",
+       "hand_over"
+      ],
+      "before": "submitted",
+      "after": "handed_over",
+      "option": null
+     }
+    ]
+   },
+   {
+    "id": "card2_policy_analysis_individual#014",
     "attrs": {
      "group": "g1"
     },
@@ -509,7 +655,7 @@
     ]
    },
    {
-    "id": "card2_policy_analysis_individual#012",
+    "id": "card2_policy_analysis_individual#016",
     "attrs": {
      "group": "g1"
     },
@@ -580,7 +726,63 @@
     ]
    },
    {
-    "id": "card2_policy_analysis_individual#013",
+    "id": "card2_policy_analysis_individual#017",
+    "attrs": {
+     "group": "none"
+    },
+    "why": "pair submitted --return--> working_document then working_document --submit_without_group--> submitted",
+    "steps": [
+     {
+      "actor": "an",
+      "action": "submit_without_group",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "lead",
+      "action": "return",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "an",
+      "action": "submit_without_group",
+      "input": {},
+      "event": null
+     }
+    ],
+    "firings": [
+     {
+      "edge": [
+       "working_document",
+       "submit_without_group"
+      ],
+      "before": "working_document",
+      "after": "submitted",
+      "option": null
+     },
+     {
+      "edge": [
+       "submitted",
+       "return"
+      ],
+      "before": "submitted",
+      "after": "working_document",
+      "option": null
+     },
+     {
+      "edge": [
+       "working_document",
+       "submit_without_group"
+      ],
+      "before": "working_document",
+      "after": "submitted",
+      "option": null
+     }
+    ]
+   },
+   {
+    "id": "card2_policy_analysis_individual#018",
     "attrs": {
      "group": "g2"
     },
@@ -636,7 +838,7 @@
     ]
    },
    {
-    "id": "card2_policy_analysis_individual#014",
+    "id": "card2_policy_analysis_individual#020",
     "attrs": {
      "group": "g1"
     },
@@ -707,7 +909,7 @@
     ]
    },
    {
-    "id": "card2_policy_analysis_individual#015",
+    "id": "card2_policy_analysis_individual#021",
     "attrs": {
      "group": "g1"
     },
@@ -808,7 +1010,7 @@
     ]
    },
    {
-    "id": "card2_policy_analysis_individual#016",
+    "id": "card2_policy_analysis_individual#022",
     "attrs": {
      "group": "g1"
     },
@@ -926,7 +1128,7 @@
   ],
   "policy_analysis_team_single": [
    {
-    "id": "policy_analysis_team_single#006",
+    "id": "policy_analysis_team_single#007",
     "attrs": {
      "group": "g1"
     },
@@ -982,7 +1184,7 @@
     ]
    },
    {
-    "id": "policy_analysis_team_single#007",
+    "id": "policy_analysis_team_single#008",
     "attrs": {
      "group": "g1"
     },
@@ -1024,6 +1226,88 @@
    },
    {
     "id": "policy_analysis_team_single#010",
+    "attrs": {
+     "group": "none"
+    },
+    "why": "pair working_document --upload--> working_document then working_document --submit_without_group--> submitted",
+    "steps": [
+     {
+      "actor": "chair",
+      "action": "upload",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "chair",
+      "action": "submit_without_group",
+      "input": {},
+      "event": null
+     }
+    ],
+    "firings": [
+     {
+      "edge": [
+       "working_document",
+       "upload"
+      ],
+      "before": "working_document",
+      "after": "working_document",
+      "option": null
+     },
+     {
+      "edge": [
+       "working_document",
+       "submit_without_group"
+      ],
+      "before": "working_document",
+      "after": "submitted",
+      "option": null
+     }
+    ]
+   },
+   {
+    "id": "policy_analysis_team_single#012",
+    "attrs": {
+     "group": "none"
+    },
+    "why": "pair working_document --submit_without_group--> submitted then submitted --hand_over--> handed_over",
+    "steps": [
+     {
+      "actor": "chair",
+      "action": "submit_without_group",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "chair",
+      "action": "hand_over",
+      "input": {},
+      "event": null
+     }
+    ],
+    "firings": [
+     {
+      "edge": [
+       "working_document",
+       "submit_without_group"
+      ],
+      "before": "working_document",
+      "after": "submitted",
+      "option": null
+     },
+     {
+      "edge": [
+       "submitted",
+       "hand_over"
+      ],
+      "before": "submitted",
+      "after": "handed_over",
+      "option": null
+     }
+    ]
+   },
+   {
+    "id": "policy_analysis_team_single#014",
     "attrs": {
      "group": "g1"
     },
@@ -1079,7 +1363,7 @@
     ]
    },
    {
-    "id": "policy_analysis_team_single#012",
+    "id": "policy_analysis_team_single#016",
     "attrs": {
      "group": "g1"
     },
@@ -1150,7 +1434,63 @@
     ]
    },
    {
-    "id": "policy_analysis_team_single#013",
+    "id": "policy_analysis_team_single#017",
+    "attrs": {
+     "group": "none"
+    },
+    "why": "pair submitted --return--> working_document then working_document --submit_without_group--> submitted",
+    "steps": [
+     {
+      "actor": "chair",
+      "action": "submit_without_group",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "lead",
+      "action": "return",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "chair",
+      "action": "submit_without_group",
+      "input": {},
+      "event": null
+     }
+    ],
+    "firings": [
+     {
+      "edge": [
+       "working_document",
+       "submit_without_group"
+      ],
+      "before": "working_document",
+      "after": "submitted",
+      "option": null
+     },
+     {
+      "edge": [
+       "submitted",
+       "return"
+      ],
+      "before": "submitted",
+      "after": "working_document",
+      "option": null
+     },
+     {
+      "edge": [
+       "working_document",
+       "submit_without_group"
+      ],
+      "before": "working_document",
+      "after": "submitted",
+      "option": null
+     }
+    ]
+   },
+   {
+    "id": "policy_analysis_team_single#018",
     "attrs": {
      "group": "g2"
     },
@@ -1206,7 +1546,7 @@
     ]
    },
    {
-    "id": "policy_analysis_team_single#014",
+    "id": "policy_analysis_team_single#020",
     "attrs": {
      "group": "g1"
     },
@@ -1277,7 +1617,7 @@
     ]
    },
    {
-    "id": "policy_analysis_team_single#015",
+    "id": "policy_analysis_team_single#021",
     "attrs": {
      "group": "g1"
     },
@@ -1378,7 +1718,7 @@
     ]
    },
    {
-    "id": "policy_analysis_team_single#016",
+    "id": "policy_analysis_team_single#022",
     "attrs": {
      "group": "g1"
     },
@@ -1496,7 +1836,7 @@
   ],
   "policy_analysis_other_unit_single": [
    {
-    "id": "policy_analysis_other_unit_single#007",
+    "id": "policy_analysis_other_unit_single#008",
     "attrs": {
      "group": "g1",
      "requesting_unit": "REQ"
@@ -1568,7 +1908,7 @@
     ]
    },
    {
-    "id": "policy_analysis_other_unit_single#008",
+    "id": "policy_analysis_other_unit_single#009",
     "attrs": {
      "group": "g1",
      "requesting_unit": "REQ"
@@ -1611,6 +1951,48 @@
    },
    {
     "id": "policy_analysis_other_unit_single#011",
+    "attrs": {
+     "group": "none",
+     "requesting_unit": "REQ"
+    },
+    "why": "pair working_document --upload--> working_document then working_document --submit_without_group--> submitted",
+    "steps": [
+     {
+      "actor": "an",
+      "action": "upload",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "an",
+      "action": "submit_without_group",
+      "input": {},
+      "event": null
+     }
+    ],
+    "firings": [
+     {
+      "edge": [
+       "working_document",
+       "upload"
+      ],
+      "before": "working_document",
+      "after": "working_document",
+      "option": null
+     },
+     {
+      "edge": [
+       "working_document",
+       "submit_without_group"
+      ],
+      "before": "working_document",
+      "after": "submitted",
+      "option": null
+     }
+    ]
+   },
+   {
+    "id": "policy_analysis_other_unit_single#015",
     "attrs": {
      "group": "g1",
      "requesting_unit": "REQ"
@@ -1667,7 +2049,7 @@
     ]
    },
    {
-    "id": "policy_analysis_other_unit_single#013",
+    "id": "policy_analysis_other_unit_single#017",
     "attrs": {
      "group": "g1",
      "requesting_unit": "REQ"
@@ -1739,7 +2121,64 @@
     ]
    },
    {
-    "id": "policy_analysis_other_unit_single#014",
+    "id": "policy_analysis_other_unit_single#018",
+    "attrs": {
+     "group": "none",
+     "requesting_unit": "REQ"
+    },
+    "why": "pair submitted --return--> working_document then working_document --submit_without_group--> submitted",
+    "steps": [
+     {
+      "actor": "an",
+      "action": "submit_without_group",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "lead",
+      "action": "return",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "an",
+      "action": "submit_without_group",
+      "input": {},
+      "event": null
+     }
+    ],
+    "firings": [
+     {
+      "edge": [
+       "working_document",
+       "submit_without_group"
+      ],
+      "before": "working_document",
+      "after": "submitted",
+      "option": null
+     },
+     {
+      "edge": [
+       "submitted",
+       "return"
+      ],
+      "before": "submitted",
+      "after": "working_document",
+      "option": null
+     },
+     {
+      "edge": [
+       "working_document",
+       "submit_without_group"
+      ],
+      "before": "working_document",
+      "after": "submitted",
+      "option": null
+     }
+    ]
+   },
+   {
+    "id": "policy_analysis_other_unit_single#019",
     "attrs": {
      "group": "g2",
      "requesting_unit": "REQ"
@@ -1811,7 +2250,64 @@
     ]
    },
    {
-    "id": "policy_analysis_other_unit_single#015",
+    "id": "policy_analysis_other_unit_single#020",
+    "attrs": {
+     "group": "none",
+     "requesting_unit": "REQ"
+    },
+    "why": "attributes {'group': 'none', 'requesting_unit': 'REQ'}",
+    "steps": [
+     {
+      "actor": "an",
+      "action": "submit_without_group",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "an",
+      "action": "hand_over",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "lead",
+      "action": "share",
+      "input": {},
+      "event": null
+     }
+    ],
+    "firings": [
+     {
+      "edge": [
+       "working_document",
+       "submit_without_group"
+      ],
+      "before": "working_document",
+      "after": "submitted",
+      "option": null
+     },
+     {
+      "edge": [
+       "submitted",
+       "hand_over"
+      ],
+      "before": "submitted",
+      "after": "handed_over",
+      "option": null
+     },
+     {
+      "edge": [
+       "handed_over",
+       "share"
+      ],
+      "before": "handed_over",
+      "after": "shared_with_requesting_unit",
+      "option": null
+     }
+    ]
+   },
+   {
+    "id": "policy_analysis_other_unit_single#021",
     "attrs": {
      "group": "g1",
      "requesting_unit": "OTHERREQ"
@@ -1883,7 +2379,7 @@
     ]
    },
    {
-    "id": "policy_analysis_other_unit_single#016",
+    "id": "policy_analysis_other_unit_single#022",
     "attrs": {
      "group": "g1",
      "requesting_unit": "REQ"
@@ -1970,7 +2466,7 @@
     ]
    },
    {
-    "id": "policy_analysis_other_unit_single#017",
+    "id": "policy_analysis_other_unit_single#023",
     "attrs": {
      "group": "g1",
      "requesting_unit": "REQ"
@@ -2087,7 +2583,7 @@
     ]
    },
    {
-    "id": "policy_analysis_other_unit_single#018",
+    "id": "policy_analysis_other_unit_single#024",
     "attrs": {
      "group": "g1",
      "requesting_unit": "REQ"
@@ -2221,7 +2717,7 @@
   ],
   "card5_policy_analysis_sensitive": [
    {
-    "id": "card5_policy_analysis_sensitive#007",
+    "id": "card5_policy_analysis_sensitive#008",
     "attrs": {
      "group": "g1"
     },
@@ -2292,7 +2788,7 @@
     ]
    },
    {
-    "id": "card5_policy_analysis_sensitive#008",
+    "id": "card5_policy_analysis_sensitive#009",
     "attrs": {
      "group": "g1"
     },
@@ -2334,6 +2830,47 @@
    },
    {
     "id": "card5_policy_analysis_sensitive#011",
+    "attrs": {
+     "group": "none"
+    },
+    "why": "pair working_document --upload--> working_document then working_document --submit_without_group--> submitted",
+    "steps": [
+     {
+      "actor": "t1",
+      "action": "upload",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "t1",
+      "action": "submit_without_group",
+      "input": {},
+      "event": null
+     }
+    ],
+    "firings": [
+     {
+      "edge": [
+       "working_document",
+       "upload"
+      ],
+      "before": "working_document",
+      "after": "working_document",
+      "option": null
+     },
+     {
+      "edge": [
+       "working_document",
+       "submit_without_group"
+      ],
+      "before": "working_document",
+      "after": "submitted",
+      "option": null
+     }
+    ]
+   },
+   {
+    "id": "card5_policy_analysis_sensitive#015",
     "attrs": {
      "group": "g1"
     },
@@ -2389,7 +2926,7 @@
     ]
    },
    {
-    "id": "card5_policy_analysis_sensitive#013",
+    "id": "card5_policy_analysis_sensitive#017",
     "attrs": {
      "group": "g1"
     },
@@ -2460,7 +2997,63 @@
     ]
    },
    {
-    "id": "card5_policy_analysis_sensitive#014",
+    "id": "card5_policy_analysis_sensitive#018",
+    "attrs": {
+     "group": "none"
+    },
+    "why": "pair submitted --return--> working_document then working_document --submit_without_group--> submitted",
+    "steps": [
+     {
+      "actor": "t1",
+      "action": "submit_without_group",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "lead",
+      "action": "return",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "t1",
+      "action": "submit_without_group",
+      "input": {},
+      "event": null
+     }
+    ],
+    "firings": [
+     {
+      "edge": [
+       "working_document",
+       "submit_without_group"
+      ],
+      "before": "working_document",
+      "after": "submitted",
+      "option": null
+     },
+     {
+      "edge": [
+       "submitted",
+       "return"
+      ],
+      "before": "submitted",
+      "after": "working_document",
+      "option": null
+     },
+     {
+      "edge": [
+       "working_document",
+       "submit_without_group"
+      ],
+      "before": "working_document",
+      "after": "submitted",
+      "option": null
+     }
+    ]
+   },
+   {
+    "id": "card5_policy_analysis_sensitive#019",
     "attrs": {
      "group": "g2"
     },
@@ -2531,7 +3124,63 @@
     ]
    },
    {
-    "id": "card5_policy_analysis_sensitive#015",
+    "id": "card5_policy_analysis_sensitive#020",
+    "attrs": {
+     "group": "none"
+    },
+    "why": "attributes {'group': 'none'}",
+    "steps": [
+     {
+      "actor": "t1",
+      "action": "submit_without_group",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "lead",
+      "action": "decide",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "lead",
+      "action": "release",
+      "input": {},
+      "event": null
+     }
+    ],
+    "firings": [
+     {
+      "edge": [
+       "working_document",
+       "submit_without_group"
+      ],
+      "before": "working_document",
+      "after": "submitted",
+      "option": null
+     },
+     {
+      "edge": [
+       "submitted",
+       "decide"
+      ],
+      "before": "submitted",
+      "after": "decision_taken",
+      "option": null
+     },
+     {
+      "edge": [
+       "decision_taken",
+       "release"
+      ],
+      "before": "decision_taken",
+      "after": "released_to_unit",
+      "option": null
+     }
+    ]
+   },
+   {
+    "id": "card5_policy_analysis_sensitive#021",
     "attrs": {
      "group": "g1"
     },
@@ -2617,7 +3266,7 @@
     ]
    },
    {
-    "id": "card5_policy_analysis_sensitive#016",
+    "id": "card5_policy_analysis_sensitive#022",
     "attrs": {
      "group": "g1"
     },
@@ -2733,7 +3382,7 @@
     ]
    },
    {
-    "id": "card5_policy_analysis_sensitive#017",
+    "id": "card5_policy_analysis_sensitive#023",
     "attrs": {
      "group": "g1"
     },
@@ -2866,7 +3515,7 @@
   ],
   "knowledge_asset": [
    {
-    "id": "knowledge_asset#008",
+    "id": "knowledge_asset#009",
     "attrs": {},
     "why": "pair working --upload--> working then working --upload--> working",
     "steps": [
@@ -2905,13 +3554,19 @@
     ]
    },
    {
-    "id": "knowledge_asset#010",
+    "id": "knowledge_asset#011",
     "attrs": {},
-    "why": "pair working --submit--> quality_assurance then quality_assurance --approve--> disseminated",
+    "why": "pair awaiting_committee --form_committee--> quality_assurance then quality_assurance --approve--> disseminated",
     "steps": [
      {
       "actor": "ann",
       "action": "submit",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "km",
+      "action": "form_committee",
       "input": {
        "committee": [
         "c1",
@@ -2939,8 +3594,20 @@
       "event": null
      },
      {
+      "actor": "c2",
+      "action": "request_changes",
+      "input": {},
+      "event": null
+     },
+     {
       "actor": "ann",
       "action": "submit",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "km",
+      "action": "form_committee",
       "input": {
        "committee": [
         "c1",
@@ -2961,12 +3628,6 @@
       "action": "approve",
       "input": {},
       "event": null
-     },
-     {
-      "actor": "c3",
-      "action": "approve",
-      "input": {},
-      "event": null
      }
     ],
     "firings": [
@@ -2976,6 +3637,15 @@
        "submit"
       ],
       "before": "working",
+      "after": "awaiting_committee",
+      "option": null
+     },
+     {
+      "edge": [
+       "awaiting_committee",
+       "form_committee"
+      ],
+      "before": "awaiting_committee",
       "after": "quality_assurance",
       "option": null
      },
@@ -3003,6 +3673,15 @@
        "submit"
       ],
       "before": "working",
+      "after": "awaiting_committee",
+      "option": null
+     },
+     {
+      "edge": [
+       "awaiting_committee",
+       "form_committee"
+      ],
+      "before": "awaiting_committee",
       "after": "quality_assurance",
       "option": null
      },
@@ -3018,236 +3697,30 @@
     ]
    },
    {
-    "id": "knowledge_asset#011",
+    "id": "knowledge_asset#012",
     "attrs": {},
     "why": "pair quality_assurance --set_level--> quality_assurance then quality_assurance --set_level--> quality_assurance",
     "steps": [
      {
       "actor": "ann",
       "action": "submit",
-      "input": {
-       "committee": [
-        "c1",
-        "c2",
-        "c3"
-       ]
-      },
-      "event": null
-     },
-     {
-      "actor": "c1",
-      "action": "set_level",
-      "input": {
-       "readers": [
-        "m2"
-       ],
-       "level": "named"
-      },
-      "event": null
-     },
-     {
-      "actor": "c1",
-      "action": "set_level",
-      "input": {
-       "readers": [
-        "m2"
-       ],
-       "level": "named"
-      },
-      "event": null
-     }
-    ],
-    "firings": [
-     {
-      "edge": [
-       "working",
-       "submit"
-      ],
-      "before": "working",
-      "after": "quality_assurance",
-      "option": null
-     },
-     {
-      "edge": [
-       "quality_assurance",
-       "set_level"
-      ],
-      "before": "quality_assurance",
-      "after": "quality_assurance",
-      "option": "named"
-     },
-     {
-      "edge": [
-       "quality_assurance",
-       "set_level"
-      ],
-      "before": "quality_assurance",
-      "after": "quality_assurance",
-      "option": "named"
-     }
-    ]
-   },
-   {
-    "id": "knowledge_asset#014",
-    "attrs": {},
-    "why": "pair disseminated --start_update--> working then working --submit--> quality_assurance",
-    "steps": [
-     {
-      "actor": "ann",
-      "action": "submit",
-      "input": {
-       "committee": [
-        "c1",
-        "c2",
-        "c3"
-       ]
-      },
-      "event": null
-     },
-     {
-      "actor": "c1",
-      "action": "set_level",
-      "input": {
-       "readers": [
-        "m2"
-       ],
-       "level": "named"
-      },
-      "event": null
-     },
-     {
-      "actor": "c1",
-      "action": "approve",
-      "input": {},
-      "event": null
-     },
-     {
-      "actor": "c2",
-      "action": "approve",
-      "input": {},
-      "event": null
-     },
-     {
-      "actor": "c3",
-      "action": "approve",
-      "input": {},
-      "event": null
-     },
-     {
-      "actor": "ann",
-      "action": "start_update",
-      "input": {},
-      "event": null
-     },
-     {
-      "actor": "ann",
-      "action": "submit",
-      "input": {
-       "committee": [
-        "c1",
-        "c2",
-        "c3"
-       ]
-      },
-      "event": null
-     }
-    ],
-    "firings": [
-     {
-      "edge": [
-       "working",
-       "submit"
-      ],
-      "before": "working",
-      "after": "quality_assurance",
-      "option": null
-     },
-     {
-      "edge": [
-       "quality_assurance",
-       "set_level"
-      ],
-      "before": "quality_assurance",
-      "after": "quality_assurance",
-      "option": "named"
-     },
-     {
-      "edge": [
-       "quality_assurance",
-       "approve"
-      ],
-      "before": "quality_assurance",
-      "after": "disseminated",
-      "option": null
-     },
-     {
-      "edge": [
-       "disseminated",
-       "start_update"
-      ],
-      "before": "disseminated",
-      "after": "working",
-      "option": null
-     },
-     {
-      "edge": [
-       "working",
-       "submit"
-      ],
-      "before": "working",
-      "after": "quality_assurance",
-      "option": null
-     }
-    ]
-   },
-   {
-    "id": "knowledge_asset#015",
-    "attrs": {},
-    "why": "pair disseminated --set_level--> disseminated then disseminated --start_update--> working",
-    "steps": [
-     {
-      "actor": "ann",
-      "action": "submit",
-      "input": {
-       "committee": [
-        "c1",
-        "c2",
-        "c3"
-       ]
-      },
-      "event": null
-     },
-     {
-      "actor": "c1",
-      "action": "set_level",
-      "input": {
-       "readers": [
-        "m2"
-       ],
-       "level": "named"
-      },
-      "event": null
-     },
-     {
-      "actor": "c1",
-      "action": "approve",
-      "input": {},
-      "event": null
-     },
-     {
-      "actor": "c2",
-      "action": "approve",
-      "input": {},
-      "event": null
-     },
-     {
-      "actor": "c3",
-      "action": "approve",
       "input": {},
       "event": null
      },
      {
       "actor": "km",
+      "action": "form_committee",
+      "input": {
+       "committee": [
+        "c1",
+        "c2",
+        "c3"
+       ]
+      },
+      "event": null
+     },
+     {
+      "actor": "c1",
       "action": "set_level",
       "input": {
        "readers": [
@@ -3258,9 +3731,14 @@
       "event": null
      },
      {
-      "actor": "ann",
-      "action": "start_update",
-      "input": {},
+      "actor": "c1",
+      "action": "set_level",
+      "input": {
+       "readers": [
+        "m2"
+       ],
+       "level": "named"
+      },
       "event": null
      }
     ],
@@ -3271,6 +3749,15 @@
        "submit"
       ],
       "before": "working",
+      "after": "awaiting_committee",
+      "option": null
+     },
+     {
+      "edge": [
+       "awaiting_committee",
+       "form_committee"
+      ],
+      "before": "awaiting_committee",
       "after": "quality_assurance",
       "option": null
      },
@@ -3286,40 +3773,28 @@
      {
       "edge": [
        "quality_assurance",
-       "approve"
-      ],
-      "before": "quality_assurance",
-      "after": "disseminated",
-      "option": null
-     },
-     {
-      "edge": [
-       "disseminated",
        "set_level"
       ],
-      "before": "disseminated",
-      "after": "disseminated",
+      "before": "quality_assurance",
+      "after": "quality_assurance",
       "option": "named"
-     },
-     {
-      "edge": [
-       "disseminated",
-       "start_update"
-      ],
-      "before": "disseminated",
-      "after": "working",
-      "option": null
      }
     ]
    },
    {
     "id": "knowledge_asset#016",
     "attrs": {},
-    "why": "pair disseminated --set_level--> disseminated then disseminated --set_level--> disseminated",
+    "why": "pair disseminated --set_level--> disseminated then disseminated --start_update--> working",
     "steps": [
      {
       "actor": "ann",
       "action": "submit",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "km",
+      "action": "form_committee",
       "input": {
        "committee": [
         "c1",
@@ -3353,13 +3828,7 @@
       "event": null
      },
      {
-      "actor": "c3",
-      "action": "approve",
-      "input": {},
-      "event": null
-     },
-     {
-      "actor": "km",
+      "actor": "c1",
       "action": "set_level",
       "input": {
        "readers": [
@@ -3370,7 +3839,128 @@
       "event": null
      },
      {
+      "actor": "ann",
+      "action": "start_update",
+      "input": {},
+      "event": null
+     }
+    ],
+    "firings": [
+     {
+      "edge": [
+       "working",
+       "submit"
+      ],
+      "before": "working",
+      "after": "awaiting_committee",
+      "option": null
+     },
+     {
+      "edge": [
+       "awaiting_committee",
+       "form_committee"
+      ],
+      "before": "awaiting_committee",
+      "after": "quality_assurance",
+      "option": null
+     },
+     {
+      "edge": [
+       "quality_assurance",
+       "set_level"
+      ],
+      "before": "quality_assurance",
+      "after": "quality_assurance",
+      "option": "named"
+     },
+     {
+      "edge": [
+       "quality_assurance",
+       "approve"
+      ],
+      "before": "quality_assurance",
+      "after": "disseminated",
+      "option": null
+     },
+     {
+      "edge": [
+       "disseminated",
+       "set_level"
+      ],
+      "before": "disseminated",
+      "after": "disseminated",
+      "option": "named"
+     },
+     {
+      "edge": [
+       "disseminated",
+       "start_update"
+      ],
+      "before": "disseminated",
+      "after": "working",
+      "option": null
+     }
+    ]
+   },
+   {
+    "id": "knowledge_asset#017",
+    "attrs": {},
+    "why": "pair disseminated --set_level--> disseminated then disseminated --set_level--> disseminated",
+    "steps": [
+     {
+      "actor": "ann",
+      "action": "submit",
+      "input": {},
+      "event": null
+     },
+     {
       "actor": "km",
+      "action": "form_committee",
+      "input": {
+       "committee": [
+        "c1",
+        "c2",
+        "c3"
+       ]
+      },
+      "event": null
+     },
+     {
+      "actor": "c1",
+      "action": "set_level",
+      "input": {
+       "readers": [
+        "m2"
+       ],
+       "level": "named"
+      },
+      "event": null
+     },
+     {
+      "actor": "c1",
+      "action": "approve",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "c2",
+      "action": "approve",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "c1",
+      "action": "set_level",
+      "input": {
+       "readers": [
+        "m2"
+       ],
+       "level": "named"
+      },
+      "event": null
+     },
+     {
+      "actor": "c1",
       "action": "set_level",
       "input": {
        "readers": [
@@ -3388,6 +3978,15 @@
        "submit"
       ],
       "before": "working",
+      "after": "awaiting_committee",
+      "option": null
+     },
+     {
+      "edge": [
+       "awaiting_committee",
+       "form_committee"
+      ],
+      "before": "awaiting_committee",
       "after": "quality_assurance",
       "option": null
      },
@@ -3430,13 +4029,19 @@
     ]
    },
    {
-    "id": "knowledge_asset#017",
+    "id": "knowledge_asset#018",
     "attrs": {},
     "why": "option unit of quality_assurance --set_level--> quality_assurance",
     "steps": [
      {
       "actor": "ann",
       "action": "submit",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "km",
+      "action": "form_committee",
       "input": {
        "committee": [
         "c1",
@@ -3462,6 +4067,18 @@
       "action": "request_changes",
       "input": {},
       "event": null
+     },
+     {
+      "actor": "c2",
+      "action": "request_changes",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "ann",
+      "action": "submit",
+      "input": {},
+      "event": null
      }
     ],
     "firings": [
@@ -3471,6 +4088,15 @@
        "submit"
       ],
       "before": "working",
+      "after": "awaiting_committee",
+      "option": null
+     },
+     {
+      "edge": [
+       "awaiting_committee",
+       "form_committee"
+      ],
+      "before": "awaiting_committee",
       "after": "quality_assurance",
       "option": null
      },
@@ -3491,17 +4117,32 @@
       "before": "quality_assurance",
       "after": "working",
       "option": null
+     },
+     {
+      "edge": [
+       "working",
+       "submit"
+      ],
+      "before": "working",
+      "after": "awaiting_committee",
+      "option": null
      }
     ]
    },
    {
-    "id": "knowledge_asset#018",
+    "id": "knowledge_asset#019",
     "attrs": {},
     "why": "option organization of quality_assurance --set_level--> quality_assurance",
     "steps": [
      {
       "actor": "ann",
       "action": "submit",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "km",
+      "action": "form_committee",
       "input": {
        "committee": [
         "c1",
@@ -3527,6 +4168,18 @@
       "action": "request_changes",
       "input": {},
       "event": null
+     },
+     {
+      "actor": "c2",
+      "action": "request_changes",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "ann",
+      "action": "submit",
+      "input": {},
+      "event": null
      }
     ],
     "firings": [
@@ -3536,6 +4189,15 @@
        "submit"
       ],
       "before": "working",
+      "after": "awaiting_committee",
+      "option": null
+     },
+     {
+      "edge": [
+       "awaiting_committee",
+       "form_committee"
+      ],
+      "before": "awaiting_committee",
       "after": "quality_assurance",
       "option": null
      },
@@ -3556,17 +4218,32 @@
       "before": "quality_assurance",
       "after": "working",
       "option": null
+     },
+     {
+      "edge": [
+       "working",
+       "submit"
+      ],
+      "before": "working",
+      "after": "awaiting_committee",
+      "option": null
      }
     ]
    },
    {
-    "id": "knowledge_asset#019",
+    "id": "knowledge_asset#020",
     "attrs": {},
     "why": "option public of quality_assurance --set_level--> quality_assurance",
     "steps": [
      {
       "actor": "ann",
       "action": "submit",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "km",
+      "action": "form_committee",
       "input": {
        "committee": [
         "c1",
@@ -3592,6 +4269,18 @@
       "action": "request_changes",
       "input": {},
       "event": null
+     },
+     {
+      "actor": "c2",
+      "action": "request_changes",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "ann",
+      "action": "submit",
+      "input": {},
+      "event": null
      }
     ],
     "firings": [
@@ -3601,6 +4290,15 @@
        "submit"
       ],
       "before": "working",
+      "after": "awaiting_committee",
+      "option": null
+     },
+     {
+      "edge": [
+       "awaiting_committee",
+       "form_committee"
+      ],
+      "before": "awaiting_committee",
       "after": "quality_assurance",
       "option": null
      },
@@ -3621,17 +4319,32 @@
       "before": "quality_assurance",
       "after": "working",
       "option": null
+     },
+     {
+      "edge": [
+       "working",
+       "submit"
+      ],
+      "before": "working",
+      "after": "awaiting_committee",
+      "option": null
      }
     ]
    },
    {
-    "id": "knowledge_asset#020",
+    "id": "knowledge_asset#021",
     "attrs": {},
     "why": "option unit of disseminated --set_level--> disseminated",
     "steps": [
      {
       "actor": "ann",
       "action": "submit",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "km",
+      "action": "form_committee",
       "input": {
        "committee": [
         "c1",
@@ -3665,13 +4378,7 @@
       "event": null
      },
      {
-      "actor": "c3",
-      "action": "approve",
-      "input": {},
-      "event": null
-     },
-     {
-      "actor": "km",
+      "actor": "c1",
       "action": "set_level",
       "input": {
        "readers": [
@@ -3690,6 +4397,12 @@
      {
       "actor": "ann",
       "action": "submit",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "km",
+      "action": "form_committee",
       "input": {
        "committee": [
         "c1",
@@ -3707,6 +4420,15 @@
        "submit"
       ],
       "before": "working",
+      "after": "awaiting_committee",
+      "option": null
+     },
+     {
+      "edge": [
+       "awaiting_committee",
+       "form_committee"
+      ],
+      "before": "awaiting_committee",
       "after": "quality_assurance",
       "option": null
      },
@@ -3752,139 +4474,15 @@
        "submit"
       ],
       "before": "working",
-      "after": "quality_assurance",
-      "option": null
-     }
-    ]
-   },
-   {
-    "id": "knowledge_asset#021",
-    "attrs": {},
-    "why": "option organization of disseminated --set_level--> disseminated",
-    "steps": [
-     {
-      "actor": "ann",
-      "action": "submit",
-      "input": {
-       "committee": [
-        "c1",
-        "c2",
-        "c3"
-       ]
-      },
-      "event": null
-     },
-     {
-      "actor": "c1",
-      "action": "set_level",
-      "input": {
-       "readers": [
-        "m2"
-       ],
-       "level": "named"
-      },
-      "event": null
-     },
-     {
-      "actor": "c1",
-      "action": "approve",
-      "input": {},
-      "event": null
-     },
-     {
-      "actor": "c2",
-      "action": "approve",
-      "input": {},
-      "event": null
-     },
-     {
-      "actor": "c3",
-      "action": "approve",
-      "input": {},
-      "event": null
-     },
-     {
-      "actor": "km",
-      "action": "set_level",
-      "input": {
-       "readers": [
-        "m2"
-       ],
-       "level": "organization"
-      },
-      "event": null
-     },
-     {
-      "actor": "ann",
-      "action": "start_update",
-      "input": {},
-      "event": null
-     },
-     {
-      "actor": "ann",
-      "action": "submit",
-      "input": {
-       "committee": [
-        "c1",
-        "c2",
-        "c3"
-       ]
-      },
-      "event": null
-     }
-    ],
-    "firings": [
-     {
-      "edge": [
-       "working",
-       "submit"
-      ],
-      "before": "working",
-      "after": "quality_assurance",
+      "after": "awaiting_committee",
       "option": null
      },
      {
       "edge": [
-       "quality_assurance",
-       "set_level"
+       "awaiting_committee",
+       "form_committee"
       ],
-      "before": "quality_assurance",
-      "after": "quality_assurance",
-      "option": "named"
-     },
-     {
-      "edge": [
-       "quality_assurance",
-       "approve"
-      ],
-      "before": "quality_assurance",
-      "after": "disseminated",
-      "option": null
-     },
-     {
-      "edge": [
-       "disseminated",
-       "set_level"
-      ],
-      "before": "disseminated",
-      "after": "disseminated",
-      "option": "organization"
-     },
-     {
-      "edge": [
-       "disseminated",
-       "start_update"
-      ],
-      "before": "disseminated",
-      "after": "working",
-      "option": null
-     },
-     {
-      "edge": [
-       "working",
-       "submit"
-      ],
-      "before": "working",
+      "before": "awaiting_committee",
       "after": "quality_assurance",
       "option": null
      }
@@ -3893,11 +4491,17 @@
    {
     "id": "knowledge_asset#022",
     "attrs": {},
-    "why": "option public of disseminated --set_level--> disseminated",
+    "why": "option organization of disseminated --set_level--> disseminated",
     "steps": [
      {
       "actor": "ann",
       "action": "submit",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "km",
+      "action": "form_committee",
       "input": {
        "committee": [
         "c1",
@@ -3931,13 +4535,164 @@
       "event": null
      },
      {
-      "actor": "c3",
-      "action": "approve",
+      "actor": "c1",
+      "action": "set_level",
+      "input": {
+       "readers": [
+        "m2"
+       ],
+       "level": "organization"
+      },
+      "event": null
+     },
+     {
+      "actor": "ann",
+      "action": "start_update",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "ann",
+      "action": "submit",
       "input": {},
       "event": null
      },
      {
       "actor": "km",
+      "action": "form_committee",
+      "input": {
+       "committee": [
+        "c1",
+        "c2",
+        "c3"
+       ]
+      },
+      "event": null
+     }
+    ],
+    "firings": [
+     {
+      "edge": [
+       "working",
+       "submit"
+      ],
+      "before": "working",
+      "after": "awaiting_committee",
+      "option": null
+     },
+     {
+      "edge": [
+       "awaiting_committee",
+       "form_committee"
+      ],
+      "before": "awaiting_committee",
+      "after": "quality_assurance",
+      "option": null
+     },
+     {
+      "edge": [
+       "quality_assurance",
+       "set_level"
+      ],
+      "before": "quality_assurance",
+      "after": "quality_assurance",
+      "option": "named"
+     },
+     {
+      "edge": [
+       "quality_assurance",
+       "approve"
+      ],
+      "before": "quality_assurance",
+      "after": "disseminated",
+      "option": null
+     },
+     {
+      "edge": [
+       "disseminated",
+       "set_level"
+      ],
+      "before": "disseminated",
+      "after": "disseminated",
+      "option": "organization"
+     },
+     {
+      "edge": [
+       "disseminated",
+       "start_update"
+      ],
+      "before": "disseminated",
+      "after": "working",
+      "option": null
+     },
+     {
+      "edge": [
+       "working",
+       "submit"
+      ],
+      "before": "working",
+      "after": "awaiting_committee",
+      "option": null
+     },
+     {
+      "edge": [
+       "awaiting_committee",
+       "form_committee"
+      ],
+      "before": "awaiting_committee",
+      "after": "quality_assurance",
+      "option": null
+     }
+    ]
+   },
+   {
+    "id": "knowledge_asset#023",
+    "attrs": {},
+    "why": "option public of disseminated --set_level--> disseminated",
+    "steps": [
+     {
+      "actor": "ann",
+      "action": "submit",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "km",
+      "action": "form_committee",
+      "input": {
+       "committee": [
+        "c1",
+        "c2",
+        "c3"
+       ]
+      },
+      "event": null
+     },
+     {
+      "actor": "c1",
+      "action": "set_level",
+      "input": {
+       "readers": [
+        "m2"
+       ],
+       "level": "named"
+      },
+      "event": null
+     },
+     {
+      "actor": "c1",
+      "action": "approve",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "c2",
+      "action": "approve",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "c1",
       "action": "set_level",
       "input": {
        "readers": [
@@ -3956,6 +4711,12 @@
      {
       "actor": "ann",
       "action": "submit",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "km",
+      "action": "form_committee",
       "input": {
        "committee": [
         "c1",
@@ -3973,6 +4734,15 @@
        "submit"
       ],
       "before": "working",
+      "after": "awaiting_committee",
+      "option": null
+     },
+     {
+      "edge": [
+       "awaiting_committee",
+       "form_committee"
+      ],
+      "before": "awaiting_committee",
       "after": "quality_assurance",
       "option": null
      },
@@ -4018,13 +4788,22 @@
        "submit"
       ],
       "before": "working",
+      "after": "awaiting_committee",
+      "option": null
+     },
+     {
+      "edge": [
+       "awaiting_committee",
+       "form_committee"
+      ],
+      "before": "awaiting_committee",
       "after": "quality_assurance",
       "option": null
      }
     ]
    },
    {
-    "id": "knowledge_asset#023",
+    "id": "knowledge_asset#024",
     "attrs": {},
     "why": "upload in working after creation",
     "steps": [
@@ -4037,6 +4816,12 @@
      {
       "actor": "ann",
       "action": "submit",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "km",
+      "action": "form_committee",
       "input": {
        "committee": [
         "c1",
@@ -4068,12 +4853,6 @@
       "action": "approve",
       "input": {},
       "event": null
-     },
-     {
-      "actor": "c3",
-      "action": "approve",
-      "input": {},
-      "event": null
      }
     ],
     "firings": [
@@ -4092,134 +4871,15 @@
        "submit"
       ],
       "before": "working",
-      "after": "quality_assurance",
+      "after": "awaiting_committee",
       "option": null
      },
      {
       "edge": [
-       "quality_assurance",
-       "set_level"
+       "awaiting_committee",
+       "form_committee"
       ],
-      "before": "quality_assurance",
-      "after": "quality_assurance",
-      "option": "named"
-     },
-     {
-      "edge": [
-       "quality_assurance",
-       "approve"
-      ],
-      "before": "quality_assurance",
-      "after": "disseminated",
-      "option": null
-     }
-    ]
-   },
-   {
-    "id": "knowledge_asset#024",
-    "attrs": {},
-    "why": "upload in working after quality_assurance --request_changes--> working",
-    "steps": [
-     {
-      "actor": "ann",
-      "action": "submit",
-      "input": {
-       "committee": [
-        "c1",
-        "c2",
-        "c3"
-       ]
-      },
-      "event": null
-     },
-     {
-      "actor": "c1",
-      "action": "request_changes",
-      "input": {},
-      "event": null
-     },
-     {
-      "actor": "ann",
-      "action": "upload",
-      "input": {},
-      "event": null
-     },
-     {
-      "actor": "ann",
-      "action": "submit",
-      "input": {
-       "committee": [
-        "c1",
-        "c2",
-        "c3"
-       ]
-      },
-      "event": null
-     },
-     {
-      "actor": "c1",
-      "action": "set_level",
-      "input": {
-       "readers": [
-        "m2"
-       ],
-       "level": "named"
-      },
-      "event": null
-     },
-     {
-      "actor": "c1",
-      "action": "approve",
-      "input": {},
-      "event": null
-     },
-     {
-      "actor": "c2",
-      "action": "approve",
-      "input": {},
-      "event": null
-     },
-     {
-      "actor": "c3",
-      "action": "approve",
-      "input": {},
-      "event": null
-     }
-    ],
-    "firings": [
-     {
-      "edge": [
-       "working",
-       "submit"
-      ],
-      "before": "working",
-      "after": "quality_assurance",
-      "option": null
-     },
-     {
-      "edge": [
-       "quality_assurance",
-       "request_changes"
-      ],
-      "before": "quality_assurance",
-      "after": "working",
-      "option": null
-     },
-     {
-      "edge": [
-       "working",
-       "upload"
-      ],
-      "before": "working",
-      "after": "working",
-      "option": null
-     },
-     {
-      "edge": [
-       "working",
-       "submit"
-      ],
-      "before": "working",
+      "before": "awaiting_committee",
       "after": "quality_assurance",
       "option": null
      },
@@ -4246,11 +4906,175 @@
    {
     "id": "knowledge_asset#025",
     "attrs": {},
+    "why": "upload in working after quality_assurance --request_changes--> working",
+    "steps": [
+     {
+      "actor": "ann",
+      "action": "submit",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "km",
+      "action": "form_committee",
+      "input": {
+       "committee": [
+        "c1",
+        "c2",
+        "c3"
+       ]
+      },
+      "event": null
+     },
+     {
+      "actor": "c1",
+      "action": "request_changes",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "c2",
+      "action": "request_changes",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "ann",
+      "action": "upload",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "ann",
+      "action": "submit",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "km",
+      "action": "form_committee",
+      "input": {
+       "committee": [
+        "c1",
+        "c2",
+        "c3"
+       ]
+      },
+      "event": null
+     },
+     {
+      "actor": "c1",
+      "action": "set_level",
+      "input": {
+       "readers": [
+        "m2"
+       ],
+       "level": "named"
+      },
+      "event": null
+     },
+     {
+      "actor": "c1",
+      "action": "approve",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "c2",
+      "action": "approve",
+      "input": {},
+      "event": null
+     }
+    ],
+    "firings": [
+     {
+      "edge": [
+       "working",
+       "submit"
+      ],
+      "before": "working",
+      "after": "awaiting_committee",
+      "option": null
+     },
+     {
+      "edge": [
+       "awaiting_committee",
+       "form_committee"
+      ],
+      "before": "awaiting_committee",
+      "after": "quality_assurance",
+      "option": null
+     },
+     {
+      "edge": [
+       "quality_assurance",
+       "request_changes"
+      ],
+      "before": "quality_assurance",
+      "after": "working",
+      "option": null
+     },
+     {
+      "edge": [
+       "working",
+       "upload"
+      ],
+      "before": "working",
+      "after": "working",
+      "option": null
+     },
+     {
+      "edge": [
+       "working",
+       "submit"
+      ],
+      "before": "working",
+      "after": "awaiting_committee",
+      "option": null
+     },
+     {
+      "edge": [
+       "awaiting_committee",
+       "form_committee"
+      ],
+      "before": "awaiting_committee",
+      "after": "quality_assurance",
+      "option": null
+     },
+     {
+      "edge": [
+       "quality_assurance",
+       "set_level"
+      ],
+      "before": "quality_assurance",
+      "after": "quality_assurance",
+      "option": "named"
+     },
+     {
+      "edge": [
+       "quality_assurance",
+       "approve"
+      ],
+      "before": "quality_assurance",
+      "after": "disseminated",
+      "option": null
+     }
+    ]
+   },
+   {
+    "id": "knowledge_asset#026",
+    "attrs": {},
     "why": "upload in working after disseminated --start_update--> working",
     "steps": [
      {
       "actor": "ann",
       "action": "submit",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "km",
+      "action": "form_committee",
       "input": {
        "committee": [
         "c1",
@@ -4284,12 +5108,6 @@
       "event": null
      },
      {
-      "actor": "c3",
-      "action": "approve",
-      "input": {},
-      "event": null
-     },
-     {
       "actor": "ann",
       "action": "start_update",
       "input": {},
@@ -4304,6 +5122,12 @@
      {
       "actor": "ann",
       "action": "submit",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "km",
+      "action": "form_committee",
       "input": {
        "committee": [
         "c1",
@@ -4324,12 +5148,6 @@
       "action": "approve",
       "input": {},
       "event": null
-     },
-     {
-      "actor": "c3",
-      "action": "approve",
-      "input": {},
-      "event": null
      }
     ],
     "firings": [
@@ -4339,6 +5157,15 @@
        "submit"
       ],
       "before": "working",
+      "after": "awaiting_committee",
+      "option": null
+     },
+     {
+      "edge": [
+       "awaiting_committee",
+       "form_committee"
+      ],
+      "before": "awaiting_committee",
       "after": "quality_assurance",
       "option": null
      },
@@ -4384,6 +5211,15 @@
        "submit"
       ],
       "before": "working",
+      "after": "awaiting_committee",
+      "option": null
+     },
+     {
+      "edge": [
+       "awaiting_committee",
+       "form_committee"
+      ],
+      "before": "awaiting_committee",
       "after": "quality_assurance",
       "option": null
      },
@@ -4397,13 +5233,152 @@
       "option": null
      }
     ]
+   },
+   {
+    "id": "knowledge_asset#028",
+    "attrs": {},
+    "why": "pair disseminated --start_update--> working then working --submit--> awaiting_committee, carried on to awaiting_committee --form_committee--> quality_assurance",
+    "steps": [
+     {
+      "actor": "ann",
+      "action": "submit",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "km",
+      "action": "form_committee",
+      "input": {
+       "committee": [
+        "c1",
+        "c2",
+        "c3"
+       ]
+      },
+      "event": null
+     },
+     {
+      "actor": "c1",
+      "action": "set_level",
+      "input": {
+       "readers": [
+        "m2"
+       ],
+       "level": "named"
+      },
+      "event": null
+     },
+     {
+      "actor": "c1",
+      "action": "approve",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "c2",
+      "action": "approve",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "ann",
+      "action": "start_update",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "ann",
+      "action": "submit",
+      "input": {},
+      "event": null
+     },
+     {
+      "actor": "km",
+      "action": "form_committee",
+      "input": {
+       "committee": [
+        "c1",
+        "c2",
+        "c3"
+       ]
+      },
+      "event": null
+     }
+    ],
+    "firings": [
+     {
+      "edge": [
+       "working",
+       "submit"
+      ],
+      "before": "working",
+      "after": "awaiting_committee",
+      "option": null
+     },
+     {
+      "edge": [
+       "awaiting_committee",
+       "form_committee"
+      ],
+      "before": "awaiting_committee",
+      "after": "quality_assurance",
+      "option": null
+     },
+     {
+      "edge": [
+       "quality_assurance",
+       "set_level"
+      ],
+      "before": "quality_assurance",
+      "after": "quality_assurance",
+      "option": "named"
+     },
+     {
+      "edge": [
+       "quality_assurance",
+       "approve"
+      ],
+      "before": "quality_assurance",
+      "after": "disseminated",
+      "option": null
+     },
+     {
+      "edge": [
+       "disseminated",
+       "start_update"
+      ],
+      "before": "disseminated",
+      "after": "working",
+      "option": null
+     },
+     {
+      "edge": [
+       "working",
+       "submit"
+      ],
+      "before": "working",
+      "after": "awaiting_committee",
+      "option": null
+     },
+     {
+      "edge": [
+       "awaiting_committee",
+       "form_committee"
+      ],
+      "before": "awaiting_committee",
+      "after": "quality_assurance",
+      "option": null
+     }
+    ]
    }
   ],
   "card7_official_document": [
    {
     "id": "card7_official_document#007",
     "attrs": {
-     "secrecy": "B"
+     "secrecy": "B",
+     "recipient_post": "kepala_bagian",
+     "recipient_unit": "R1"
     },
     "why": "edge signed --file--> stored",
     "steps": [
@@ -4431,7 +5406,7 @@
       "input": {
        "signature": {
         "ref": "sig-evalkit",
-        "digest": "d@1"
+        "digest": "6683f71e37e053581b5be43f864f4ec13d720838daea6b73eed30d6b2767ad81"
        }
       },
       "event": null
@@ -4485,7 +5460,9 @@
    {
     "id": "card7_official_document#008",
     "attrs": {
-     "secrecy": "B"
+     "secrecy": "B",
+     "recipient_post": "kepala_bagian",
+     "recipient_unit": "R1"
     },
     "why": "pair draft --upload--> draft then draft --upload--> draft",
     "steps": [
@@ -4526,7 +5503,9 @@
    {
     "id": "card7_official_document#011",
     "attrs": {
-     "secrecy": "B"
+     "secrecy": "B",
+     "recipient_post": "kepala_bagian",
+     "recipient_unit": "R1"
     },
     "why": "pair under_approval --return--> draft then draft --submit--> under_approval",
     "steps": [
@@ -4582,7 +5561,9 @@
    {
     "id": "card7_official_document#013",
     "attrs": {
-     "secrecy": "B"
+     "secrecy": "B",
+     "recipient_post": "kepala_bagian",
+     "recipient_unit": "R1"
     },
     "why": "pair approved --return--> draft then draft --submit--> under_approval",
     "steps": [
@@ -4659,9 +5640,11 @@
    {
     "id": "card7_official_document#014",
     "attrs": {
-     "secrecy": "SR"
+     "secrecy": "SR",
+     "recipient_post": "kepala_bagian",
+     "recipient_unit": "R1"
     },
-    "why": "attributes {'secrecy': 'SR'}",
+    "why": "attributes {'secrecy': 'SR', 'recipient_post': 'kepala_bagian', 'recipient_unit': 'R1'}",
     "steps": [
      {
       "actor": "drafter",
@@ -4687,7 +5670,7 @@
       "input": {
        "signature": {
         "ref": "sig-evalkit",
-        "digest": "d@1"
+        "digest": "6683f71e37e053581b5be43f864f4ec13d720838daea6b73eed30d6b2767ad81"
        }
       },
       "event": null
@@ -4741,9 +5724,11 @@
    {
     "id": "card7_official_document#015",
     "attrs": {
-     "secrecy": "R"
+     "secrecy": "R",
+     "recipient_post": "kepala_bagian",
+     "recipient_unit": "R1"
     },
-    "why": "attributes {'secrecy': 'R'}",
+    "why": "attributes {'secrecy': 'R', 'recipient_post': 'kepala_bagian', 'recipient_unit': 'R1'}",
     "steps": [
      {
       "actor": "drafter",
@@ -4769,7 +5754,7 @@
       "input": {
        "signature": {
         "ref": "sig-evalkit",
-        "digest": "d@1"
+        "digest": "6683f71e37e053581b5be43f864f4ec13d720838daea6b73eed30d6b2767ad81"
        }
       },
       "event": null
@@ -4823,9 +5808,11 @@
    {
     "id": "card7_official_document#016",
     "attrs": {
-     "secrecy": "T"
+     "secrecy": "T",
+     "recipient_post": "kepala_bagian",
+     "recipient_unit": "R1"
     },
-    "why": "attributes {'secrecy': 'T'}",
+    "why": "attributes {'secrecy': 'T', 'recipient_post': 'kepala_bagian', 'recipient_unit': 'R1'}",
     "steps": [
      {
       "actor": "drafter",
@@ -4851,7 +5838,7 @@
       "input": {
        "signature": {
         "ref": "sig-evalkit",
-        "digest": "d@1"
+        "digest": "6683f71e37e053581b5be43f864f4ec13d720838daea6b73eed30d6b2767ad81"
        }
       },
       "event": null
@@ -4905,7 +5892,9 @@
    {
     "id": "card7_official_document#017",
     "attrs": {
-     "secrecy": "B"
+     "secrecy": "B",
+     "recipient_post": "kepala_bagian",
+     "recipient_unit": "R1"
     },
     "why": "upload in draft after creation",
     "steps": [
@@ -4939,7 +5928,7 @@
       "input": {
        "signature": {
         "ref": "sig-evalkit",
-        "digest": "d@2"
+        "digest": "c440a53201f6b795b6f6858bd442b504ef0fe913264dca128da3b2feb5af523c"
        }
       },
       "event": null
@@ -5002,7 +5991,9 @@
    {
     "id": "card7_official_document#018",
     "attrs": {
-     "secrecy": "B"
+     "secrecy": "B",
+     "recipient_post": "kepala_bagian",
+     "recipient_unit": "R1"
     },
     "why": "upload in draft after under_approval --return--> draft",
     "steps": [
@@ -5048,7 +6039,7 @@
       "input": {
        "signature": {
         "ref": "sig-evalkit",
-        "digest": "d@2"
+        "digest": "c440a53201f6b795b6f6858bd442b504ef0fe913264dca128da3b2feb5af523c"
        }
       },
       "event": null
@@ -5129,7 +6120,9 @@
    {
     "id": "card7_official_document#019",
     "attrs": {
-     "secrecy": "B"
+     "secrecy": "B",
+     "recipient_post": "kepala_bagian",
+     "recipient_unit": "R1"
     },
     "why": "upload in draft after approved --return--> draft",
     "steps": [
@@ -5187,7 +6180,7 @@
       "input": {
        "signature": {
         "ref": "sig-evalkit",
-        "digest": "d@2"
+        "digest": "c440a53201f6b795b6f6858bd442b504ef0fe913264dca128da3b2feb5af523c"
        }
       },
       "event": null

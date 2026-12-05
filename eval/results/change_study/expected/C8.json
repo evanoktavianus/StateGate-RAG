@@ -1,0 +1,10 @@
+[
+{"state":"disseminated","where":{"level":"public"},"persons":["ALL"],"what":"open","before":"latest","after":"none"}
+,{"state":"disseminated","where":{"level":"public"},"persons":["ALL"],"what":"find","before":"latest","after":"none"}
+,{"state":"disseminated","where":{"level":"organization"},"persons":["ORG:O1","AUTHOR","INVITED"],"what":"open","before":"latest","after":"none"}
+,{"state":"disseminated","where":{"level":"organization"},"persons":["ORG:O1","AUTHOR","INVITED"],"what":"find","before":"latest","after":"none"}
+,{"state":"disseminated","where":{"level":"unit"},"persons":["AUTHOR","INVITED","UNIT:@doc"],"what":"open","before":"latest","after":"none"}
+,{"state":"disseminated","where":{"level":"unit"},"persons":["AUTHOR","INVITED","UNIT:@doc"],"what":"find","before":"latest","after":"none"}
+,{"state":"disseminated","where":{"level":"named"},"persons":["AUTHOR","INVITED","ASSIGNED:readers"],"what":"open","before":"latest","after":"none"}
+,{"state":"disseminated","where":{"level":"named"},"persons":["AUTHOR","INVITED","ASSIGNED:readers"],"what":"find","before":"latest","after":"none"}
+]

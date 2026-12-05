@@ -1,593 +1,838 @@
 {
  "card1_policy_analysis_simple": {
-  "df739216ce79b23a": {
-   "desc": "narrow_who: finalized.access[0]: remove term 0 (\"author\")",
-   "verdict": "equivalent",
-   "reason": "the other term, `unit`, covers the author (the author belongs to the owning unit), so nobody's access changes"
-  },
-  "cd45dcd1dae0e18a": {
-   "desc": "change_version: finalized.access[0]: serve {\"from\": \"finalized\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none can be reached from finalized on the way to finalized without entering finalized again, so the version when finalized was last entered is the latest version in finalized"
-  },
-  "6426ef9cc3e51eb3": {
+  "9d5a043c37b62704": {
    "desc": "change_version: finalized.access[0]: find {\"from\": \"finalized\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none can be reached from finalized on the way to finalized without entering finalized again, so the version when finalized was last entered is the latest version in finalized"
+   "reason": "Proof: as d09a38765d5cc677, for `find`. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "d09a38765d5cc677": {
+   "desc": "change_version: finalized.access[0]: serve {\"from\": \"finalized\"} -> \"latest\"",
+   "reason": "Proof: finalized: `on: {}`; the reference: `on` is \"the actions this state accepts; any other action is refused\", so no upload happens after the document last arrived in finalized; `latest` and `from: finalized` therefore name the same version in every situation in which the document is in finalized. The search found no difference either.",
+   "verdict": "equivalent"
   }
  },
  "card2_policy_analysis_individual": {
-  "eede39001bc58b41": {
+  "062565c2b19276aa": {
+   "desc": "change_version: submitted.access[1]: serve {\"from\": \"submitted\"} -> \"latest\"",
+   "reason": "Proof: submitted accepts no upload. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "0ab0ef7abedab464": {
+   "desc": "create_min_drop: create.assign.analyst: remove min 1",
+   "reason": "the language reference: `min` is \"at least this many (default 1)\"; removing `min: 1` leaves the default 1.",
+   "verdict": "equivalent"
+  },
+  "4d05bcadd78b116b": {
    "desc": "change_version: group_head_review.access[0]: find \"latest\" -> {\"from\": \"group_head_review\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none can be reached from group_head_review on the way to group_head_review without entering group_head_review again, so the version when group_head_review was last entered is the latest version in group_head_review"
+   "reason": "Proof: group_head_review accepts only request_revision and pass_to_leadership (no upload), so the newest version is the version the document had when it last arrived in group_head_review. The search found no difference either.",
+   "verdict": "equivalent"
   },
-  "c3c4ff112fea2aa8": {
-   "desc": "change_version: handed_over.access[0]: serve {\"from\": \"handed_over\"} -> {\"from\": \"group_head_review\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none falls between the last entry into handed_over and the last entry into group_head_review on any route to handed_over, so `from handed_over` and `from group_head_review` name the same version there"
-  },
-  "995e452deb8cfbb1": {
+  "7625005d5faba813": {
    "desc": "change_version: handed_over.access[0]: serve {\"from\": \"handed_over\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none can be reached from handed_over on the way to handed_over without entering handed_over again, so the version when handed_over was last entered is the latest version in handed_over"
+   "reason": "Proof: handed_over: `on: {}`; no upload after the last arrival, so `latest` = `from: handed_over`. The search found no difference either.",
+   "verdict": "equivalent"
   },
-  "b243c19932b0608d": {
-   "desc": "change_version: handed_over.access[2]: serve {\"from\": \"handed_over\"} -> {\"from\": \"group_head_review\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none falls between the last entry into handed_over and the last entry into group_head_review on any route to handed_over, so `from handed_over` and `from group_head_review` name the same version there"
-  },
-  "d4dc0144fcf291c2": {
+  "89a667978a3c1ae7": {
    "desc": "change_version: submitted.access[1]: find {\"from\": \"submitted\"} -> {\"from\": \"group_head_review\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none falls between the last entry into submitted and the last entry into group_head_review on any route to submitted, so `from submitted` and `from group_head_review` name the same version there"
+   "reason": "Proof: the group is set only at creation (`create.set: [group]`; no action chooses it). With group ≠ none, submitted can be entered only by pass_to_leadership from group_head_review (submit_without_group needs `when: {group: none}`), and neither state accepts an upload, so `from: submitted` = `from: group_head_review`. With group = none, rule 1 (`all: [position: group_head, same: {group: group}]`) covers nobody: the reference says \"no person is in a group called none\"; such a person reaches rule 2 or no rule under both files. The search found no difference either.",
+   "verdict": "equivalent"
   },
-  "ac71ff58ff8e3e7e": {
-   "desc": "change_version: group_head_review.access[0]: serve \"latest\" -> {\"from\": \"group_head_review\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none can be reached from group_head_review on the way to group_head_review without entering group_head_review again, so the version when group_head_review was last entered is the latest version in group_head_review"
-  },
-  "c63c6ba84b81dca5": {
-   "desc": "change_version: submitted.access[2]: find {\"from\": \"submitted\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none can be reached from submitted on the way to submitted without entering submitted again, so the version when submitted was last entered is the latest version in submitted"
-  },
-  "585e116afd9f6899": {
-   "desc": "change_version: handed_over.access[1]: find {\"from\": \"handed_over\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none can be reached from handed_over on the way to handed_over without entering handed_over again, so the version when handed_over was last entered is the latest version in handed_over"
-  },
-  "b6ebe377b95daa1f": {
-   "desc": "change_version: submitted.access[1]: serve {\"from\": \"submitted\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none can be reached from submitted on the way to submitted without entering submitted again, so the version when submitted was last entered is the latest version in submitted"
-  },
-  "87a5204f7500e356": {
+  "c3410d07807ef047": {
    "desc": "change_version: handed_over.access[2]: find {\"from\": \"handed_over\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none can be reached from handed_over on the way to handed_over without entering handed_over again, so the version when handed_over was last entered is the latest version in handed_over"
+   "reason": "Proof: handed_over: `on: {}`. The search found no difference either.",
+   "verdict": "equivalent"
   },
-  "31cb5e08c36a3014": {
-   "desc": "change_version: handed_over.access[1]: serve {\"from\": \"handed_over\"} -> {\"from\": \"submitted\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none falls between the last entry into handed_over and the last entry into submitted on any route to handed_over, so `from handed_over` and `from submitted` name the same version there"
-  },
-  "5419b2d908ac9109": {
-   "desc": "change_version: handed_over.access[0]: find {\"from\": \"handed_over\"} -> {\"from\": \"submitted\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none falls between the last entry into handed_over and the last entry into submitted on any route to handed_over, so `from handed_over` and `from submitted` name the same version there"
-  },
-  "6210ada11b6c817b": {
-   "desc": "reorder_rules: handed_over.access: swap 1 and 2",
-   "verdict": "equivalent",
-   "reason": "the two rules name the same version for serve and for find and carry no guidance of their own, so for a person both cover, either order gives the same answer (group head and leadership, both from handed_over)"
-  },
-  "a62b98ded7ca1e1a": {
+  "d46f0c7524d24c9c": {
    "desc": "reorder_rules: submitted.access: swap 0 and 1",
-   "verdict": "equivalent",
-   "reason": "the two rules name the same version for serve and for find and carry no guidance of their own, so for a person both cover, either order gives the same answer (analyst and group head, both from submitted)"
+   "reason": "Proof: rules 0 and 1 of submitted differ only in `who` (both serve and find `from: submitted`, no role, no `when`, no guidance). The search found no difference either.",
+   "verdict": "equivalent"
   },
-  "284ad62871bfef04": {
-   "desc": "transition_guard: submitted.on.hand_over: narrow by to author",
-   "verdict": "cast_limit",
-   "reason": "in the fixture the author of the document is also the person assigned to it, so `author` and the assigned person are the same person; the case of an assigned person who is not the author is not in the cast"
-  }
- },
- "policy_analysis_team_single": {
-  "b969d49d78fa4be6": {
-   "desc": "change_version: group_head_review.access[0]: find {\"from\": \"group_head_review\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none can be reached from group_head_review on the way to group_head_review without entering group_head_review again, so the version when group_head_review was last entered is the latest version in group_head_review"
+  "dc150bd8f45a4b36": {
+   "desc": "reorder_rules: handed_over.access: swap 1 and 2",
+   "reason": "Proof: rules 1 and 2 of handed_over differ only in `who`: same serve, same find, no role, no `when`, no guidance of their own; whichever covers a person first, the answer is the same. The search found no difference either.",
+   "verdict": "equivalent"
   },
-  "26862892aa066000": {
-   "desc": "change_version: handed_over.access[0]: serve {\"from\": \"handed_over\"} -> {\"from\": \"group_head_review\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none falls between the last entry into handed_over and the last entry into group_head_review on any route to handed_over, so `from handed_over` and `from group_head_review` name the same version there"
+  "ecaa6856ecc0080b": {
+   "desc": "change_version: group_head_review.access[0]: serve \"latest\" -> {\"from\": \"group_head_review\"}",
+   "reason": "Proof: as 4d05bcadd78b116b, for `serve`. The search found no difference either.",
+   "verdict": "equivalent"
   },
-  "ef6fba79404ecc09": {
-   "desc": "change_version: handed_over.access[0]: serve {\"from\": \"handed_over\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none can be reached from handed_over on the way to handed_over without entering handed_over again, so the version when handed_over was last entered is the latest version in handed_over"
+  "ed99920e325b9982": {
+   "desc": "change_version: handed_over.access[0]: find {\"from\": \"handed_over\"} -> {\"from\": \"submitted\"}",
+   "reason": "Proof: as fde2ce7c4b9c1f68, for `find`. The search found no difference either.",
+   "verdict": "equivalent"
   },
-  "f2e2b1eb2b47cb96": {
-   "desc": "change_version: handed_over.access[2]: serve {\"from\": \"handed_over\"} -> {\"from\": \"group_head_review\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none falls between the last entry into handed_over and the last entry into group_head_review on any route to handed_over, so `from handed_over` and `from group_head_review` name the same version there"
-  },
-  "8a48703c5284d264": {
-   "desc": "change_version: submitted.access[1]: find {\"from\": \"submitted\"} -> {\"from\": \"group_head_review\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none falls between the last entry into submitted and the last entry into group_head_review on any route to submitted, so `from submitted` and `from group_head_review` name the same version there"
-  },
-  "4113bed829118969": {
-   "desc": "change_version: submitted.access[2]: find {\"from\": \"submitted\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none can be reached from submitted on the way to submitted without entering submitted again, so the version when submitted was last entered is the latest version in submitted"
-  },
-  "1f59c615c98f46f7": {
+  "f15282cb956ac3c0": {
    "desc": "change_version: handed_over.access[1]: find {\"from\": \"handed_over\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none can be reached from handed_over on the way to handed_over without entering handed_over again, so the version when handed_over was last entered is the latest version in handed_over"
+   "reason": "Proof: handed_over: `on: {}`. The search found no difference either.",
+   "verdict": "equivalent"
   },
-  "715208fa89198dd5": {
-   "desc": "change_version: submitted.access[1]: serve {\"from\": \"submitted\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none can be reached from submitted on the way to submitted without entering submitted again, so the version when submitted was last entered is the latest version in submitted"
+  "fd0015754099059f": {
+   "desc": "change_version: submitted.access[2]: find {\"from\": \"submitted\"} -> \"latest\"",
+   "reason": "Proof: submitted accepts only return and hand_over (no upload), so `latest` = `from: submitted`. The search found no difference either.",
+   "verdict": "equivalent"
   },
-  "c1b24bb5473e6672": {
-   "desc": "change_version: handed_over.access[2]: find {\"from\": \"handed_over\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none can be reached from handed_over on the way to handed_over without entering handed_over again, so the version when handed_over was last entered is the latest version in handed_over"
-  },
-  "c01b112eadb72699": {
-   "desc": "reorder_rules: handed_over.access: swap 2 and 3",
-   "verdict": "equivalent",
-   "reason": "the two rules name the same version for serve and for find and carry no guidance of their own, so for a person both cover, either order gives the same answer (leadership and filing, both from handed_over)"
-  },
-  "9fbb60106b258f77": {
-   "desc": "reorder_rules: group_head_review.access: swap 0 and 1",
-   "verdict": "equivalent",
-   "reason": "the two rules name the same version for serve and for find and carry no guidance of their own, so for a person both cover, either order gives the same answer (team and group head, both from group_head_review)"
-  }
- },
- "policy_analysis_other_unit_single": {
-  "2d5e0ffbdd27d98b": {
-   "desc": "change_version: group_head_review.access[1]: find {\"from\": \"group_head_review\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none can be reached from group_head_review on the way to group_head_review without entering group_head_review again, so the version when group_head_review was last entered is the latest version in group_head_review"
-  },
-  "df5ac7a8dad16e55": {
-   "desc": "change_version: shared_with_requesting_unit.access[0]: find {\"from\": \"handed_over\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none can be reached from handed_over on the way to shared_with_requesting_unit without entering handed_over again, so the version when handed_over was last entered is the latest version in shared_with_requesting_unit"
-  },
-  "ac5e25e1b2c68bf7": {
-   "desc": "change_version: shared_with_requesting_unit.access[0]: serve {\"from\": \"handed_over\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none can be reached from handed_over on the way to shared_with_requesting_unit without entering handed_over again, so the version when handed_over was last entered is the latest version in shared_with_requesting_unit"
-  },
-  "23db8220158541cb": {
-   "desc": "change_version: shared_with_requesting_unit.access[3]: find {\"from\": \"handed_over\"} -> {\"from\": \"submitted\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none falls between the last entry into handed_over and the last entry into submitted on any route to shared_with_requesting_unit, so `from handed_over` and `from submitted` name the same version there"
-  },
-  "a2ec7fa99b17b874": {
-   "desc": "change_version: group_head_review.access[1]: serve {\"from\": \"group_head_review\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none can be reached from group_head_review on the way to group_head_review without entering group_head_review again, so the version when group_head_review was last entered is the latest version in group_head_review"
-  },
-  "281d66248cdc9650": {
-   "desc": "change_version: shared_with_requesting_unit.access[0]: serve {\"from\": \"handed_over\"} -> {\"from\": \"submitted\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none falls between the last entry into handed_over and the last entry into submitted on any route to shared_with_requesting_unit, so `from handed_over` and `from submitted` name the same version there"
-  },
-  "c9fb8e617ae32557": {
-   "desc": "change_version: handed_over.access[2]: serve {\"from\": \"handed_over\"} -> {\"from\": \"group_head_review\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none falls between the last entry into handed_over and the last entry into group_head_review on any route to handed_over, so `from handed_over` and `from group_head_review` name the same version there"
-  },
-  "8d1ea2ba9136816e": {
-   "desc": "change_version: shared_with_requesting_unit.access[2]: find {\"from\": \"handed_over\"} -> {\"from\": \"shared_with_requesting_unit\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none falls between the last entry into handed_over and the last entry into shared_with_requesting_unit on any route to shared_with_requesting_unit, so `from handed_over` and `from shared_with_requesting_unit` name the same version there"
-  },
-  "3516e088b7d6d934": {
-   "desc": "change_version: handed_over.access[3]: find {\"from\": \"handed_over\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none can be reached from handed_over on the way to handed_over without entering handed_over again, so the version when handed_over was last entered is the latest version in handed_over"
-  },
-  "ea4488e1924c67e1": {
-   "desc": "change_version: handed_over.access[0]: find {\"from\": \"handed_over\"} -> {\"from\": \"group_head_review\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none falls between the last entry into handed_over and the last entry into group_head_review on any route to handed_over, so `from handed_over` and `from group_head_review` name the same version there"
-  },
-  "3809d453b2355ca4": {
-   "desc": "change_version: shared_with_requesting_unit.access[4]: serve {\"from\": \"handed_over\"} -> {\"from\": \"group_head_review\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none falls between the last entry into handed_over and the last entry into group_head_review on any route to shared_with_requesting_unit, so `from handed_over` and `from group_head_review` name the same version there"
-  },
-  "d10fdfa34f7a7f79": {
-   "desc": "change_version: shared_with_requesting_unit.access[1]: find {\"from\": \"handed_over\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none can be reached from handed_over on the way to shared_with_requesting_unit without entering handed_over again, so the version when handed_over was last entered is the latest version in shared_with_requesting_unit"
-  },
-  "285d4671406e8c19": {
-   "desc": "change_version: handed_over.access[3]: serve {\"from\": \"handed_over\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none can be reached from handed_over on the way to handed_over without entering handed_over again, so the version when handed_over was last entered is the latest version in handed_over"
-  },
-  "6f35afbde69e4e83": {
-   "desc": "reorder_rules: shared_with_requesting_unit.access: swap 2 and 3",
-   "verdict": "equivalent",
-   "reason": "the two rules name the same version for serve and for find and carry no guidance of their own, so for a person both cover, either order gives the same answer (leadership and filing, both from handed_over)"
-  },
-  "fbf615bfe70dca44": {
-   "desc": "reorder_rules: handed_over.access: swap 0 and 1",
-   "verdict": "equivalent",
-   "reason": "the two rules name the same version for serve and for find and carry no guidance of their own, so for a person both cover, either order gives the same answer (team and group head, both from handed_over)"
-  },
-  "ec770769dc3d309c": {
-   "desc": "transition_guard: submitted.on.hand_over: narrow by to author",
-   "verdict": "cast_limit",
-   "reason": "in the fixture the author of the document is also the person assigned to it, so `author` and the assigned person are the same person; the case of an assigned person who is not the author is not in the cast"
+  "fde2ce7c4b9c1f68": {
+   "desc": "change_version: handed_over.access[1]: serve {\"from\": \"handed_over\"} -> {\"from\": \"submitted\"}",
+   "reason": "Proof: handed_over is entered only by hand_over from submitted and is never left (`on: {}`); submitted accepts no upload, so the version as of the last arrival in submitted is the version as of the arrival in handed_over. The search found no difference either.",
+   "verdict": "equivalent"
   }
  },
  "card5_policy_analysis_sensitive": {
-  "9e3e1290bfce2a56": {
-   "desc": "change_version: group_head_review.access[1]: find {\"from\": \"group_head_review\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none can be reached from group_head_review on the way to group_head_review without entering group_head_review again, so the version when group_head_review was last entered is the latest version in group_head_review"
-  },
-  "3a25e209b9f907d2": {
-   "desc": "change_version: released_to_unit.access[1]: find {\"from\": \"released_to_unit\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none can be reached from released_to_unit on the way to released_to_unit without entering released_to_unit again, so the version when released_to_unit was last entered is the latest version in released_to_unit"
-  },
-  "1efdb239746a2f9a": {
-   "desc": "change_version: submitted.access[1]: find {\"from\": \"submitted\"} -> {\"from\": \"group_head_review\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none falls between the last entry into submitted and the last entry into group_head_review on any route to submitted, so `from submitted` and `from group_head_review` name the same version there"
-  },
-  "396704669c5d5cc8": {
-   "desc": "change_version: submitted.access[2]: serve {\"from\": \"submitted\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none can be reached from submitted on the way to submitted without entering submitted again, so the version when submitted was last entered is the latest version in submitted"
-  },
-  "a7a6dff360b82c15": {
-   "desc": "change_version: submitted.access[1]: serve {\"from\": \"submitted\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none can be reached from submitted on the way to submitted without entering submitted again, so the version when submitted was last entered is the latest version in submitted"
-  },
-  "cd65248a32017ef6": {
-   "desc": "change_version: decision_taken.access[2]: serve {\"from\": \"decision_taken\"} -> {\"from\": \"submitted\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none falls between the last entry into decision_taken and the last entry into submitted on any route to decision_taken, so `from decision_taken` and `from submitted` name the same version there"
-  },
-  "b1f5789da9cabd9e": {
-   "desc": "change_version: group_head_review.access[0]: serve {\"from\": \"group_head_review\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none can be reached from group_head_review on the way to group_head_review without entering group_head_review again, so the version when group_head_review was last entered is the latest version in group_head_review"
-  },
-  "088723bb0f4caf3b": {
-   "desc": "change_version: released_to_unit.access[0]: find {\"from\": \"released_to_unit\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none can be reached from released_to_unit on the way to released_to_unit without entering released_to_unit again, so the version when released_to_unit was last entered is the latest version in released_to_unit"
-  },
-  "69aa23724fd6f70a": {
-   "desc": "change_version: decision_taken.access[2]: find {\"from\": \"decision_taken\"} -> {\"from\": \"submitted\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none falls between the last entry into decision_taken and the last entry into submitted on any route to decision_taken, so `from decision_taken` and `from submitted` name the same version there"
-  },
-  "67e5d924d309e10e": {
-   "desc": "change_version: released_to_unit.access[1]: serve {\"from\": \"released_to_unit\"} -> {\"from\": \"decision_taken\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none falls between the last entry into released_to_unit and the last entry into decision_taken on any route to released_to_unit, so `from released_to_unit` and `from decision_taken` name the same version there"
-  },
-  "f6fd1598e4d83821": {
+  "158d4a22d3439714": {
    "desc": "change_version: released_to_unit.access[1]: find {\"from\": \"released_to_unit\"} -> {\"from\": \"decision_taken\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none falls between the last entry into released_to_unit and the last entry into decision_taken on any route to released_to_unit, so `from released_to_unit` and `from decision_taken` name the same version there"
+   "reason": "Proof: as 86b4d74ceb7a9237, for `find`. The search found no difference either.",
+   "verdict": "equivalent"
   },
-  "7263132e73b06d1a": {
-   "desc": "change_version: decision_taken.access[2]: find {\"from\": \"decision_taken\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none can be reached from decision_taken on the way to decision_taken without entering decision_taken again, so the version when decision_taken was last entered is the latest version in decision_taken"
+  "15e66e9d49c0c192": {
+   "desc": "change_version: submitted.access[1]: find {\"from\": \"submitted\"} -> {\"from\": \"group_head_review\"}",
+   "reason": "Proof: as 89a667978a3c1ae7 (card5 has the same routes into submitted and the same rule 1). The search found no difference either.",
+   "verdict": "equivalent"
   },
-  "21a9f92464839348": {
-   "desc": "change_version: decision_taken.access[0]: serve {\"from\": \"decision_taken\"} -> {\"from\": \"group_head_review\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none falls between the last entry into decision_taken and the last entry into group_head_review on any route to decision_taken, so `from decision_taken` and `from group_head_review` name the same version there"
+  "3b0e0e40fda792b1": {
+   "desc": "change_version: group_head_review.access[0]: serve {\"from\": \"group_head_review\"} -> \"latest\"",
+   "reason": "Proof: group_head_review accepts no upload. The search found no difference either.",
+   "verdict": "equivalent"
   },
-  "32a18f9632f03764": {
-   "desc": "change_version: released_to_unit.access[0]: find {\"from\": \"released_to_unit\"} -> {\"from\": \"group_head_review\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_document; none falls between the last entry into released_to_unit and the last entry into group_head_review on any route to released_to_unit, so `from released_to_unit` and `from group_head_review` name the same version there"
+  "58bc5e3c7de1fb80": {
+   "desc": "change_version: decision_taken.access[2]: find {\"from\": \"decision_taken\"} -> {\"from\": \"submitted\"}",
+   "reason": "Proof: as 5e77d0650c9baa8f, for `find`. The search found no difference either.",
+   "verdict": "equivalent"
   },
-  "f7e843b300cfd12b": {
+  "5e77d0650c9baa8f": {
+   "desc": "change_version: decision_taken.access[2]: serve {\"from\": \"decision_taken\"} -> {\"from\": \"submitted\"}",
+   "reason": "Proof: decision_taken is entered only by decide from submitted; submitted and decision_taken accept no upload; decision_taken is left only to released_to_unit, which is never left, so in decision_taken the last arrival in submitted and in decision_taken carry the same version. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "60aac74a7714bc70": {
+   "desc": "change_version: submitted.access[1]: serve {\"from\": \"submitted\"} -> \"latest\"",
+   "reason": "Proof: submitted accepts no upload. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "626143406a26b229": {
+   "desc": "change_version: group_head_review.access[1]: find {\"from\": \"group_head_review\"} -> \"latest\"",
+   "reason": "Proof: group_head_review accepts no upload. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "839edd4beb37ab8c": {
    "desc": "reorder_rules: decision_taken.access: swap 0 and 1",
-   "verdict": "equivalent",
-   "reason": "the two rules name the same version for serve and for find and carry no guidance of their own, so for a person both cover, either order gives the same answer (team and leadership, both from decision_taken)"
-  }
- },
- "knowledge_asset": {
-  "622f391d48422bc7": {
-   "desc": "change_version: disseminated.access[3]: find (absent, = serve) -> {\"from\": \"working\"}",
-   "verdict": "gap",
-   "reason": "a version can be uploaded in working between the last entry into working and the last entry into disseminated; the suite's paths do not show it"
+   "reason": "Proof: rules 0 and 1 of decision_taken differ only in `who` (both `from: decision_taken`, no role, no `when`, no guidance). The search found no difference either.",
+   "verdict": "equivalent"
   },
-  "7f8d4883f0a2553d": {
-   "desc": "change_version: disseminated.access[2]: serve {\"from\": \"disseminated\"} -> {\"from\": \"quality_assurance\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working; none falls between the last entry into disseminated and the last entry into quality_assurance on any route to disseminated, so `from disseminated` and `from quality_assurance` name the same version there"
+  "8483578c24727314": {
+   "desc": "change_version: submitted.access[2]: serve {\"from\": \"submitted\"} -> \"latest\"",
+   "reason": "Proof: submitted accepts only return and decide (no upload). The search found no difference either.",
+   "verdict": "equivalent"
   },
-  "39aa483a91da0f3f": {
-   "desc": "change_version: disseminated.access[3]: serve {\"from\": \"disseminated\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working; none can be reached from disseminated on the way to disseminated without entering disseminated again, so the version when disseminated was last entered is the latest version in disseminated"
+  "86b4d74ceb7a9237": {
+   "desc": "change_version: released_to_unit.access[1]: serve {\"from\": \"released_to_unit\"} -> {\"from\": \"decision_taken\"}",
+   "reason": "Proof: released_to_unit is entered only by release from decision_taken, which accepts no upload, and is never left. The search found no difference either.",
+   "verdict": "equivalent"
   },
-  "fdf06c7905121edf": {
-   "desc": "change_version: disseminated.access[3]: find (absent, = serve) -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working; none can be reached from disseminated on the way to disseminated without entering disseminated again, so the version when disseminated was last entered is the latest version in disseminated"
+  "a07062bd8a40a1c3": {
+   "desc": "create_min_drop: create.assign.team: remove min 1",
+   "reason": "the language reference: `min` is \"at least this many (default 1)\"; removing `min: 1` leaves the default 1. (same reasoning as 0ab0ef7abedab464)",
+   "verdict": "equivalent"
   },
-  "365f00d78cd9d8de": {
-   "desc": "change_version: disseminated.access[0]: serve {\"from\": \"disseminated\"} -> {\"from\": \"quality_assurance\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working; none falls between the last entry into disseminated and the last entry into quality_assurance on any route to disseminated, so `from disseminated` and `from quality_assurance` name the same version there"
+  "c6ec2ebd91807764": {
+   "desc": "change_version: released_to_unit.access[1]: find {\"from\": \"released_to_unit\"} -> \"latest\"",
+   "reason": "Proof: released_to_unit: `on: {}`. The search found no difference either.",
+   "verdict": "equivalent"
   },
-  "c0cc6a08ac56c3d3": {
-   "desc": "change_version: disseminated.access[2]: serve {\"from\": \"disseminated\"} -> {\"from\": \"working\"}",
-   "verdict": "gap",
-   "reason": "a version can be uploaded in working between the last entry into working and the last entry into disseminated; the suite's paths do not show it"
+  "caacd5383d0b9fdd": {
+   "desc": "change_version: decision_taken.access[2]: find {\"from\": \"decision_taken\"} -> \"latest\"",
+   "reason": "Proof: decision_taken accepts only release (no upload). The search found no difference either.",
+   "verdict": "equivalent"
   },
-  "45930aa16173637c": {
-   "desc": "flip_role: disseminated.access[1]: role viewer -> editor",
-   "verdict": "equivalent",
-   "reason": "the engine reads a rule's `role` only to test for `none` (access.py: `if access.role == \"none\"`); between viewer, editor and contributor nothing is read, and a `none` rule here has `serve: nothing`, so the label changes no answer"
-  },
-  "6289338966560c76": {
-   "desc": "flip_role: disseminated.access[2]: role viewer -> contributor",
-   "verdict": "equivalent",
-   "reason": "the engine reads a rule's `role` only to test for `none` (access.py: `if access.role == \"none\"`); between viewer, editor and contributor nothing is read, and a `none` rule here has `serve: nothing`, so the label changes no answer"
-  },
-  "ecf94643a2fbb8ee": {
-   "desc": "flip_role: working.access[5]: role none -> contributor",
-   "verdict": "equivalent",
-   "reason": "the engine reads a rule's `role` only to test for `none` (access.py: `if access.role == \"none\"`); between viewer, editor and contributor nothing is read, and a `none` rule here has `serve: nothing`, so the label changes no answer"
-  },
-  "0ca6c51204946366": {
-   "desc": "flip_role: quality_assurance.access[3]: role viewer -> editor",
-   "verdict": "equivalent",
-   "reason": "the engine reads a rule's `role` only to test for `none` (access.py: `if access.role == \"none\"`); between viewer, editor and contributor nothing is read, and a `none` rule here has `serve: nothing`, so the label changes no answer"
-  },
-  "c49387d18f376635": {
-   "desc": "flip_role: disseminated.access[5]: role none -> viewer",
-   "verdict": "equivalent",
-   "reason": "the engine reads a rule's `role` only to test for `none` (access.py: `if access.role == \"none\"`); between viewer, editor and contributor nothing is read, and a `none` rule here has `serve: nothing`, so the label changes no answer"
-  },
-  "36be8ed071b6dd41": {
-   "desc": "flip_role: disseminated.access[4]: role viewer -> editor",
-   "verdict": "equivalent",
-   "reason": "the engine reads a rule's `role` only to test for `none` (access.py: `if access.role == \"none\"`); between viewer, editor and contributor nothing is read, and a `none` rule here has `serve: nothing`, so the label changes no answer"
-  },
-  "b64cf23eaca406fd": {
-   "desc": "flip_role: quality_assurance.access[5]: role none -> contributor",
-   "verdict": "equivalent",
-   "reason": "the engine reads a rule's `role` only to test for `none` (access.py: `if access.role == \"none\"`); between viewer, editor and contributor nothing is read, and a `none` rule here has `serve: nothing`, so the label changes no answer"
-  },
-  "46b2f26779cb1cc5": {
-   "desc": "narrow_who: quality_assurance.access[5]: remove term 1 (\"public\")",
-   "verdict": "equivalent",
-   "reason": "the closing rule is `[everyone, public]` with role `none` and `serve: nothing`; without `public` it no longer covers a person with no role, and `default_access: deny` gives that person nothing as well"
-  },
-  "007839944970b637": {
-   "desc": "reorder_rules: disseminated.access: swap 0 and 1",
-   "verdict": "equivalent",
-   "reason": "the two rules name the same version for serve and for find and carry no guidance of their own, so for a person both cover, either order gives the same answer (author/invited and the named readers, both from disseminated)"
-  },
-  "a07b8653f63b7c51": {
-   "desc": "widen_who: disseminated.access[4]: add unit",
-   "verdict": "equivalent",
-   "reason": "the rule's `who` is `[everyone, public]`, which together cover every person in access mode; a unit member is covered already"
-  },
-  "1975830a644231dc": {
-   "desc": "widen_who: disseminated.access[3]: add unit",
-   "verdict": "equivalent",
-   "reason": "the rule's `who` is `[everyone, organization]`; a member of the document's unit belongs to its organization, and `everyone` or `organization` already covers a member with or without a role"
-  },
-  "32d9ef1aa107677d": {
-   "desc": "widen_who: quality_assurance.access[5]: add unit",
-   "verdict": "equivalent",
-   "reason": "the closing rule is `[everyone, public]`, which covers every person in access mode, so the added term changes nobody's access"
-  },
-  "a888e65330b7487b": {
-   "desc": "widen_who: disseminated.access[4]: add organization",
-   "verdict": "equivalent",
-   "reason": "the rule's `who` is `[everyone, public]`, which together cover every person in access mode, so the added term changes nobody's access"
+  "fb3f64ad6da31d18": {
+   "desc": "change_version: released_to_unit.access[0]: find {\"from\": \"released_to_unit\"} -> \"latest\"",
+   "reason": "Proof: released_to_unit: `on: {}`. The search found no difference either.",
+   "verdict": "equivalent"
   }
  },
  "card7_official_document": {
-  "52000ed526727d01": {
+  "0ff941ae497059c3": {
+   "desc": "change_version: stored.access[0]: find {\"from\": \"signed\"} -> {\"from\": \"stored\"}",
+   "reason": "as a1868b58b8d98a0a, for `find`.",
+   "verdict": "equivalent"
+  },
+  "35c5bcb902253074": {
    "desc": "change_version: stored.access[1]: serve {\"from\": \"signed\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in draft; none can be reached from signed on the way to stored without entering signed again, so the version when signed was last entered is the latest version in stored"
+   "reason": "Proof: stored is entered only by file from signed and never left; signed accepts only file; uploads are accepted only in draft; so in stored the newest version is the version as of the arrival in signed. The search found no difference either.",
+   "verdict": "equivalent"
   },
-  "203569ff823ea59f": {
-   "desc": "change_version: stored.access[0]: serve {\"from\": \"signed\"} -> {\"from\": \"under_approval\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in draft; none falls between the last entry into signed and the last entry into under_approval on any route to stored, so `from signed` and `from under_approval` name the same version there"
-  },
-  "16c6535b76edea62": {
-   "desc": "change_version: signed.access[1]: find {\"from\": \"signed\"} -> {\"from\": \"under_approval\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in draft; none falls between the last entry into signed and the last entry into under_approval on any route to signed, so `from signed` and `from under_approval` name the same version there"
-  },
-  "9ded3d8523baee22": {
+  "432a5e15767b59aa": {
    "desc": "change_version: stored.access[0]: serve {\"from\": \"signed\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in draft; none can be reached from signed on the way to stored without entering signed again, so the version when signed was last entered is the latest version in stored"
+   "reason": "Proof: as 35c5bcb902253074 (rule 0). The search found no difference either.",
+   "verdict": "equivalent"
   },
-  "206f016c64d7426d": {
-   "desc": "change_version: signed.access[1]: serve {\"from\": \"signed\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in draft; none can be reached from signed on the way to signed without entering signed again, so the version when signed was last entered is the latest version in signed"
+  "4e2564b4bb6ccb9f": {
+   "desc": "pass_change: approved.on.sign: requires.pass \"any\" -> \"all\"",
+   "reason": "`by: { assigned: signer }` with signer `max: 1` (and min 1): exactly one person is asked, so `all` (every person `by` covers) and `any` both need one signature.",
+   "verdict": "equivalent"
   },
-  "92516a48927c95ca": {
+  "5c2924948dbd60e8": {
+   "desc": "change_version: stored.access[0]: serve {\"from\": \"signed\"} -> {\"from\": \"approved\"}",
+   "reason": "stored is reached only by `file` from signed and accepts nothing (`on: {}`); with the route argument of 62a4b4a1387dcea6 the versions at the last arrival in approved, signed and stored are the same.",
+   "verdict": "equivalent"
+  },
+  "62a4b4a1387dcea6": {
+   "desc": "change_version: signed.access[0]: serve {\"from\": \"signed\"} -> {\"from\": \"under_approval\"}",
+   "reason": "the only route into signed is approve (under_approval -> approved) then sign (approved -> signed); neither state accepts an upload, and a return goes back to draft, so the version at the last arrival in under_approval, in approved and in signed is the same.",
+   "verdict": "equivalent"
+  },
+  "691427b77d20883d": {
+   "desc": "change_version: signed.access[1]: find {\"from\": \"signed\"} -> {\"from\": \"under_approval\"}",
+   "reason": "Proof: as b2460b032402c4bd, in signed, for `find`. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "6f547d57946f62e9": {
+   "desc": "change_version: stored.access[0]: find {\"from\": \"signed\"} -> \"latest\"",
+   "reason": "stored accepts nothing and is reached from signed with no upload, so `latest` is the version as of signed.",
+   "verdict": "equivalent"
+  },
+  "833eba6055787baa": {
+   "desc": "change_version: stored.access[0]: find {\"from\": \"signed\"} -> {\"from\": \"under_approval\"}",
+   "reason": "as 5c2924948dbd60e8 (under_approval), for `find`.",
+   "verdict": "equivalent"
+  },
+  "919841ccd5d547be": {
    "desc": "change_version: under_approval.access[0]: serve {\"from\": \"under_approval\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in draft; none can be reached from under_approval on the way to under_approval without entering under_approval again, so the version when under_approval was last entered is the latest version in under_approval"
+   "reason": "Proof: under_approval accepts only approve and return (no upload; an approval adds no version). The search found no difference either.",
+   "verdict": "equivalent"
   },
-  "8e8747646f2cde98": {
-   "desc": "change_version: stored.access[1]: serve {\"from\": \"signed\"} -> {\"from\": \"stored\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in draft; none falls between the last entry into signed and the last entry into stored on any route to stored, so `from signed` and `from stored` name the same version there"
+  "92a6cd7e35128f28": {
+   "desc": "change_version: signed.access[0]: find {\"from\": \"signed\"} -> {\"from\": \"under_approval\"}",
+   "reason": "as 62a4b4a1387dcea6, for `find`.",
+   "verdict": "equivalent"
   },
-  "15457df61837159d": {
-   "desc": "change_version: signed.access[0]: serve {\"from\": \"signed\"} -> {\"from\": \"approved\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in draft; none falls between the last entry into signed and the last entry into approved on any route to signed, so `from signed` and `from approved` name the same version there"
+  "a1868b58b8d98a0a": {
+   "desc": "change_version: stored.access[0]: serve {\"from\": \"signed\"} -> {\"from\": \"stored\"}",
+   "reason": "stored is reached only by `file` from signed, with no upload between, and accepts nothing, so `from: stored` and `from: signed` name the same version.",
+   "verdict": "equivalent"
   },
-  "2f47efbb595891df": {
-   "desc": "change_version: stored.access[1]: find {\"from\": \"signed\"} -> {\"from\": \"approved\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in draft; none falls between the last entry into signed and the last entry into approved on any route to stored, so `from signed` and `from approved` name the same version there"
+  "aa0f565b418874ec": {
+   "desc": "create_min_drop: create.assign.approvers: remove min 1",
+   "reason": "the language reference: `min` is \"at least this many (default 1)\"; removing `min: 1` leaves the default 1. (same reasoning as 0ab0ef7abedab464)",
+   "verdict": "equivalent"
   },
-  "9dbabe18aa7625d1": {
-   "desc": "narrow_who: stored.access[1]: remove term 0 ({\"assigned\": \"approvers\"})",
-   "verdict": "cast_limit",
-   "reason": "in the fixture the approvers belong to the owning unit, so the term `unit` covers them without it; the case of an approver from another unit is not in the cast"
+  "b2460b032402c4bd": {
+   "desc": "change_version: stored.access[0]: serve {\"from\": \"signed\"} -> {\"from\": \"under_approval\"}",
+   "reason": "Proof: signed is entered only by sign from approved, approved only by approve from under_approval; under_approval and approved accept no upload (their other action, return, goes to draft, from which the document must pass under_approval again); signed and stored accept no upload. So in stored, `from: under_approval` = `from: signed`. Approvals and signatures add no version. The search found no difference either.",
+   "verdict": "equivalent"
   },
-  "6db77e93f5a954ae": {
+  "b87c566f4a0f1792": {
    "desc": "reorder_rules: signed.access: swap 0 and 1",
-   "verdict": "equivalent",
-   "reason": "the two rules name the same version for serve and for find and carry no guidance of their own, so for a person both cover, either order gives the same answer (author/signer/recipient and, for secrecy B, approvers/unit: both from signed)"
+   "reason": "Proof: rules 0 and 1 of signed give the same serve and find (`from: signed`), no role, no guidance; rule 1 has `when: {secrecy: B}`, which only decides whether it can cover; whichever rule covers a person first, the answer is the same. The search found no difference either.",
+   "verdict": "equivalent"
   },
-  "6cece20a00fb1f77": {
-   "desc": "swap: stored.access[1]: assigned approvers -> signer",
-   "verdict": "cast_limit",
-   "reason": "in the fixture the approvers belong to the owning unit, so the term `unit` covers them without it; the case of an approver from another unit is not in the cast; the signer is covered by the first rule already"
+  "bc9daad26ba1fd67": {
+   "desc": "reorder_rules: stored.access: swap 0 and 1",
+   "reason": "stored.access[0] and [1] serve and find the same version (`from: signed`), have no role of their own other than the default and no guidance; whichever covers a person first, the answer is the same.",
+   "verdict": "equivalent"
   },
-  "d8fb79488b1bfc10": {
-   "desc": "swap: signed.access[1]: assigned approvers -> signer",
-   "verdict": "cast_limit",
-   "reason": "in the fixture the approvers belong to the owning unit, so the term `unit` covers them without it; the case of an approver from another unit is not in the cast; the signer is covered by the first rule already"
+  "c106758ac165c73a": {
+   "desc": "create_min_drop: create.assign.signer: remove min 1",
+   "reason": "the language reference: `min` is \"at least this many (default 1)\"; removing `min: 1` leaves the default 1. (same reasoning as 0ab0ef7abedab464)",
+   "verdict": "equivalent"
+  },
+  "c96acf5ee57cda7c": {
+   "desc": "change_version: signed.access[0]: find {\"from\": \"signed\"} -> \"latest\"",
+   "reason": "as e08288c692a35ee2, for `find`.",
+   "verdict": "equivalent"
+  },
+  "d07c91b5d2315ce3": {
+   "desc": "change_version: signed.access[0]: find {\"from\": \"signed\"} -> {\"from\": \"approved\"}",
+   "reason": "as 62a4b4a1387dcea6 (approved), for `find`.",
+   "verdict": "equivalent"
+  },
+  "d0c2a82bfe1bacf0": {
+   "desc": "change_version: stored.access[0]: find {\"from\": \"signed\"} -> {\"from\": \"approved\"}",
+   "reason": "as 5c2924948dbd60e8, for `find`.",
+   "verdict": "equivalent"
+  },
+  "dbb510f1fbea8ff6": {
+   "desc": "change_version: signed.access[1]: serve {\"from\": \"signed\"} -> \"latest\"",
+   "reason": "Proof: signed accepts only file (no upload), so in signed `latest` = `from: signed`. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "e08288c692a35ee2": {
+   "desc": "change_version: signed.access[0]: serve {\"from\": \"signed\"} -> \"latest\"",
+   "reason": "signed accepts only `file` (no upload), and `on` lists the only actions a state accepts, so while the document is in signed its newest version is the version it had when it last arrived in signed: `latest` and `from: signed` name the same version.",
+   "verdict": "equivalent"
+  },
+  "ec09f0e50513616e": {
+   "desc": "change_version: stored.access[1]: find {\"from\": \"signed\"} -> {\"from\": \"approved\"}",
+   "reason": "Proof: as fe49e4ab5e738590, in stored (stored is entered only from signed). The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "ecefd2f4894e6394": {
+   "desc": "change_version: stored.access[1]: serve {\"from\": \"signed\"} -> {\"from\": \"stored\"}",
+   "reason": "Proof: stored is entered only from signed, which accepts no upload, and is never left: `from: stored` = `from: signed`. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "fe49e4ab5e738590": {
+   "desc": "change_version: signed.access[0]: serve {\"from\": \"signed\"} -> {\"from\": \"approved\"}",
+   "reason": "Proof: signed is entered only by sign from approved, which accepts no upload (a signature adds no version): `from: approved` = `from: signed` in signed. The search found no difference either.",
+   "verdict": "equivalent"
+  }
+ },
+ "knowledge_asset": {
+  "018ed34befe469ea": {
+   "desc": "flip_role: disseminated.access[2]: role viewer -> contributor",
+   "reason": "as 54485ad9258fe441 (viewer -> contributor). The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "019080622553cf3d": {
+   "desc": "flip_role: awaiting_committee.access[2]: role viewer -> contributor",
+   "reason": "only the role; no answer (opened version, found version, guidance, action decision) reads a role other than `none`, in the oracle and in the engine (`rule.role` is read only as == \"none\"); the language reference does not say a role has no other effect, so this stays reasoning. (same reasoning as 1d1b519b9c8cd6be)",
+   "verdict": "equivalent"
+  },
+  "076c334c990b135c": {
+   "desc": "guidance_rule_copy: disseminated.access[5]: guidance -> that of quality_assurance.access[4]",
+   "reason": "as 51e5381cabfc7109; rule 5 also serves nothing with role none.",
+   "verdict": "equivalent"
+  },
+  "18d715f8a1dafadc": {
+   "desc": "widen_who: awaiting_committee.access[4]: add organization",
+   "reason": "as 933cf40a1c6d2061, adding `organization`.",
+   "verdict": "equivalent"
+  },
+  "1bd71c5a7e21b58d": {
+   "desc": "change_version: disseminated.access[0]: serve {\"from\": \"disseminated\"} -> {\"from\": \"quality_assurance\"}",
+   "reason": "Proof: as dc1653c4032916db (rule 0). The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "1d1b519b9c8cd6be": {
+   "desc": "flip_role: awaiting_committee.access[1]: role viewer -> editor",
+   "reason": "only the role; no answer (opened version, found version, guidance, action decision) reads a role other than `none`, in the oracle and in the engine (`rule.role` is read only as == \"none\"); the language reference does not say a role has no other effect, so this stays reasoning.",
+   "verdict": "equivalent"
+  },
+  "21dbc8320ac01aaf": {
+   "desc": "flip_role: working.access[5]: role none -> contributor",
+   "reason": "the rule serves `nothing`: with role none the person gets nothing, with contributor the selector `nothing` gives nothing (reference: serve \"latest, nothing, or { from: <state> }\"); no guidance is given without a version; the role is read nowhere else. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "23a52e668beb0c8b": {
+   "desc": "widen_who: disseminated.access[4]: add organization",
+   "reason": "Proof: as 43140af446c6767e (adding organization). The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "24ded727ea61d17f": {
+   "desc": "flip_role: awaiting_committee.access[5]: role none -> contributor",
+   "reason": "rule 5 serves `nothing` and has no `find` (find = serve); with role viewer the person still gets no version, and guidance goes out only with a version. (same reasoning as cd66d9148b20518c)",
+   "verdict": "equivalent"
+  },
+  "2730e361049dbb92": {
+   "desc": "change_version: awaiting_committee.access[5]: find (absent, = serve) -> {\"from\": \"disseminated\"}",
+   "reason": "as f65f32fefce41b12, for `find`.",
+   "verdict": "equivalent"
+  },
+  "28f5c346e3b89b81": {
+   "desc": "guidance_rule_copy: disseminated.access[2]: guidance -> that of quality_assurance.access[4]",
+   "reason": "the copied text (\"Approved asset; mention its level ({level}).\" ) is the guidance disseminated already gives for a rule without its own. (same reasoning as 51e5381cabfc7109)",
+   "verdict": "equivalent"
+  },
+  "2c85a3a16e082fc9": {
+   "desc": "flip_role: awaiting_committee.access[5]: role none -> editor",
+   "reason": "rule 5 serves `nothing` and has no `find` (find = serve); with role viewer the person still gets no version, and guidance goes out only with a version. (same reasoning as cd66d9148b20518c)",
+   "verdict": "equivalent"
+  },
+  "2e295f1e254a60cf": {
+   "desc": "change_version: awaiting_committee.access[5]: find (absent, = serve) -> {\"from\": \"awaiting_committee\"}",
+   "reason": "as f65f32fefce41b12, for `find`.",
+   "verdict": "equivalent"
+  },
+  "35052db6b3647603": {
+   "desc": "drop_rule: awaiting_committee.access[5]: delete",
+   "reason": "as 7ffbdf176a6baba3: without rule 5 every person it covered falls to `default_access: deny`, the same nothing.",
+   "verdict": "equivalent"
+  },
+  "3f0e32d3475f934c": {
+   "desc": "flip_role: awaiting_committee.access[4]: role viewer -> contributor",
+   "reason": "only the role; no answer (opened version, found version, guidance, action decision) reads a role other than `none`, in the oracle and in the engine (`rule.role` is read only as == \"none\"); the language reference does not say a role has no other effect, so this stays reasoning. (same reasoning as 1d1b519b9c8cd6be)",
+   "verdict": "equivalent"
+  },
+  "411b70bd95d021b6": {
+   "desc": "guidance_rule_copy: quality_assurance.access[5]: guidance -> that of quality_assurance.access[4]",
+   "reason": "rule 5 serves nothing with `role: none`; guidance goes out only with a document a person can open or find, so the copied guidance never reaches anyone. (same reasoning as d0e8093e984020d8)",
+   "verdict": "equivalent"
+  },
+  "43140af446c6767e": {
+   "desc": "widen_who: disseminated.access[4]: add unit",
+   "reason": "Proof: rule 4's who is [everyone, public]: `everyone` is \"anyone with a role on the document\" and `public` \"anyone signed in with no role\", so it already covers every signed-in person; adding `unit` adds nobody. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "4365ec45205ff0a5": {
+   "desc": "widen_who: awaiting_committee.access[5]: add unit",
+   "reason": "rule 5 already covers every signed-in person (`everyone`, `public`); adding `unit` covers nobody new.",
+   "verdict": "equivalent"
+  },
+  "4c413432411e451a": {
+   "desc": "change_version: awaiting_committee.access[5]: find (absent, = serve) -> \"latest\"",
+   "reason": "as f65f32fefce41b12, for `find`.",
+   "verdict": "equivalent"
+  },
+  "51e5381cabfc7109": {
+   "desc": "guidance_rule_copy: disseminated.access[0]: guidance -> that of quality_assurance.access[4]",
+   "reason": "the copied text (\"Approved asset; mention its level ({level}).\" ) is the guidance disseminated already gives for a rule without its own.",
+   "verdict": "equivalent"
+  },
+  "54485ad9258fe441": {
+   "desc": "flip_role: disseminated.access[1]: role viewer -> editor",
+   "reason": "the rule's role changes from viewer to editor. The reference gives `role` as \"the role they have here: editor, contributor, viewer or none\"; no answer of the oracle (opened version, found version, guidance, decisions) and no answer of the engine (access.py: `rule.role` is read only as `== \"none\"`; resolve() is used only for guidance) reads a role other than none. Actions are decided by `by` alone under `default_access: deny`. No situation can differ in what is opened, found, guided or allowed; the role is not observable. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "5bbf7b2b05a4f2fc": {
+   "desc": "narrow_who: quality_assurance.access[5]: remove term 1 (\"public\")",
+   "reason": "Proof: rule 5 (`who: [everyone, public], role: none, serve: nothing`) is the last rule; a person the mutant's rule no longer covers (public) is covered by no rule, and under `default_access: deny` \"a person no rule covers gets nothing\" - the same nothing rule 5 gives. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "5e4b6578f7341707": {
+   "desc": "reorder_rules: awaiting_committee.access: swap 1 and 2",
+   "reason": "rules 1 and 2 have exclusive `when` (level named / level unit): at most one of them applies to a document, so their order does not matter.",
+   "verdict": "equivalent"
+  },
+  "5f1e4f6dea6de41c": {
+   "desc": "flip_role: awaiting_committee.access[3]: role viewer -> editor",
+   "reason": "only the role; no answer (opened version, found version, guidance, action decision) reads a role other than `none`, in the oracle and in the engine (`rule.role` is read only as == \"none\"); the language reference does not say a role has no other effect, so this stays reasoning. (same reasoning as 1d1b519b9c8cd6be)",
+   "verdict": "equivalent"
+  },
+  "6a41b537c0725098": {
+   "desc": "change_version: awaiting_committee.access[5]: serve \"nothing\" -> {\"from\": \"disseminated\"}",
+   "reason": "rule 5 has `role: none`, which gives the person nothing whatever the rule serves (reference: role none; oracle Doc.access returns nothing before reading serve); the serve is never read. (same reasoning as f65f32fefce41b12)",
+   "verdict": "equivalent"
+  },
+  "6c9d4b590da798d6": {
+   "desc": "flip_role: quality_assurance.access[3]: role viewer -> editor",
+   "reason": "as 54485ad9258fe441 (viewer -> editor). The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "71fef73e9d1c7be3": {
+   "desc": "change_version: disseminated.access[3]: find (absent, = serve) -> \"latest\"",
+   "reason": "Proof: as 7b6fd4d4e4f76a4e; the rule's `find` is absent (= serve, `from: disseminated`), the mutant's is `latest`. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "78be1adfbb259b23": {
+   "desc": "reorder_rules: awaiting_committee.access: swap 3 and 4",
+   "reason": "as 5e4b6578f7341707 (level organization / public).",
+   "verdict": "equivalent"
+  },
+  "79033054538b4e4c": {
+   "desc": "flip_role: awaiting_committee.access[4]: role viewer -> editor",
+   "reason": "only the role; no answer (opened version, found version, guidance, action decision) reads a role other than `none`, in the oracle and in the engine (`rule.role` is read only as == \"none\"); the language reference does not say a role has no other effect, so this stays reasoning. (same reasoning as 1d1b519b9c8cd6be)",
+   "verdict": "equivalent"
+  },
+  "7b6fd4d4e4f76a4e": {
+   "desc": "change_version: disseminated.access[3]: serve {\"from\": \"disseminated\"} -> \"latest\"",
+   "reason": "Proof: disseminated accepts only start_update and set_level (no upload): `latest` = `from: disseminated`. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "7eb3ecb674bfb8c3": {
+   "desc": "flip_role: disseminated.access[5]: role none -> viewer",
+   "reason": "as 21dbc8320ac01aaf (none -> viewer, serve nothing). The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "7ffbdf176a6baba3": {
+   "desc": "narrow_who: awaiting_committee.access[5]: remove term 0 (\"everyone\")",
+   "reason": "rule 5 has `role: none` and serves nothing; a person it no longer covers falls to `default_access: deny`, which gives the same nothing (no version, no guidance).",
+   "verdict": "equivalent"
+  },
+  "8047dc0db72eeecd": {
+   "desc": "flip_role: awaiting_committee.access[3]: role viewer -> contributor",
+   "reason": "only the role; no answer (opened version, found version, guidance, action decision) reads a role other than `none`, in the oracle and in the engine (`rule.role` is read only as == \"none\"); the language reference does not say a role has no other effect, so this stays reasoning. (same reasoning as 1d1b519b9c8cd6be)",
+   "verdict": "equivalent"
+  },
+  "8c6c2a46fd2f8fae": {
+   "desc": "change_version: awaiting_committee.access[5]: serve \"nothing\" -> {\"from\": \"quality_assurance\"}",
+   "reason": "rule 5 has `role: none`, which gives the person nothing whatever the rule serves (reference: role none; oracle Doc.access returns nothing before reading serve); the serve is never read. (same reasoning as f65f32fefce41b12)",
+   "verdict": "equivalent"
+  },
+  "92bf8b871a0cba0d": {
+   "desc": "change_version: awaiting_committee.access[5]: find (absent, = serve) -> {\"from\": \"working\"}",
+   "reason": "as f65f32fefce41b12, for `find`.",
+   "verdict": "equivalent"
+  },
+  "933cf40a1c6d2061": {
+   "desc": "widen_who: awaiting_committee.access[4]: add unit",
+   "reason": "rule 4 (`when: public`) already covers every signed-in person: `everyone` (with a role) and `public` (no role); adding `unit` covers nobody new.",
+   "verdict": "equivalent"
+  },
+  "9b24120fce61ba5d": {
+   "desc": "flip_role: disseminated.access[4]: role viewer -> editor",
+   "reason": "as 54485ad9258fe441 (viewer -> editor). The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "9dd03c4160022bfc": {
+   "desc": "guidance_rule_copy: awaiting_committee.access[5]: guidance -> that of awaiting_committee.access[4]",
+   "reason": "rule 5 serves nothing with `role: none`; guidance goes out only with a document a person can open or find, so the copied guidance never reaches anyone. (same reasoning as d0e8093e984020d8)",
+   "verdict": "equivalent"
+  },
+  "9eaf8ed268ed1553": {
+   "desc": "reorder_rules: disseminated.access: swap 0 and 1",
+   "reason": "rules 0 and 1 of disseminated give the same serve (`from: disseminated`), the same find (absent = serve) and no guidance; they differ in `who`, rule 1's `when` and role (none written vs viewer), and the role is not observable (see 54485ad9258fe441). The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "a34d5a830923f603": {
+   "desc": "flip_role: quality_assurance.access[5]: role none -> contributor",
+   "reason": "as 21dbc8320ac01aaf (none -> contributor, serve nothing). The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "a6bf9857914f3cc3": {
+   "desc": "flip_role: awaiting_committee.access[1]: role viewer -> contributor",
+   "reason": "only the role; no answer (opened version, found version, guidance, action decision) reads a role other than `none`, in the oracle and in the engine (`rule.role` is read only as == \"none\"); the language reference does not say a role has no other effect, so this stays reasoning. (same reasoning as 1d1b519b9c8cd6be)",
+   "verdict": "equivalent"
+  },
+  "afeccc8a8e4afbc3": {
+   "desc": "narrow_who: awaiting_committee.access[5]: remove term 1 (\"public\")",
+   "reason": "rule 5 has `role: none` and serves nothing; a person it no longer covers falls to `default_access: deny`, which gives the same nothing (no version, no guidance). (same reasoning as 7ffbdf176a6baba3)",
+   "verdict": "equivalent"
+  },
+  "b40f673d0a0ed34e": {
+   "desc": "widen_who: awaiting_committee.access[5]: add organization",
+   "reason": "as 4365ec45205ff0a5, adding `organization`.",
+   "verdict": "equivalent"
+  },
+  "c269daf4b621d704": {
+   "desc": "change_version: awaiting_committee.access[5]: serve \"nothing\" -> {\"from\": \"working\"}",
+   "reason": "rule 5 has `role: none`, which gives the person nothing whatever the rule serves (reference: role none; oracle Doc.access returns nothing before reading serve); the serve is never read. (same reasoning as f65f32fefce41b12)",
+   "verdict": "equivalent"
+  },
+  "c28c2c6ea13f6f7e": {
+   "desc": "change_version: awaiting_committee.access[0]: find \"latest\" -> {\"from\": \"awaiting_committee\"}",
+   "reason": "as fba4ddd91c922ecc, for `find`.",
+   "verdict": "equivalent"
+  },
+  "c86399fe9b7c24a4": {
+   "desc": "change_version: awaiting_committee.access[5]: serve \"nothing\" -> {\"from\": \"awaiting_committee\"}",
+   "reason": "rule 5 has `role: none`, which gives the person nothing whatever the rule serves (reference: role none; oracle Doc.access returns nothing before reading serve); the serve is never read. (same reasoning as f65f32fefce41b12)",
+   "verdict": "equivalent"
+  },
+  "cd66d9148b20518c": {
+   "desc": "flip_role: awaiting_committee.access[5]: role none -> viewer",
+   "reason": "rule 5 serves `nothing` and has no `find` (find = serve); with role viewer the person still gets no version, and guidance goes out only with a version.",
+   "verdict": "equivalent"
+  },
+  "d0e8093e984020d8": {
+   "desc": "guidance_rule_copy: working.access[5]: guidance -> that of working.access[4]",
+   "reason": "rule 5 serves nothing with `role: none`; guidance goes out only with a document a person can open or find, so the copied guidance never reaches anyone.",
+   "verdict": "equivalent"
+  },
+  "dc1653c4032916db": {
+   "desc": "change_version: disseminated.access[2]: serve {\"from\": \"disseminated\"} -> {\"from\": \"quality_assurance\"}",
+   "reason": "Proof: disseminated is entered only by approve from quality_assurance; quality_assurance and awaiting_committee accept no upload, and set_level stays in its state (no new arrival); the document leaves disseminated only by start_update to working and must pass quality_assurance again to return. So in disseminated `from: quality_assurance` = `from: disseminated`. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "dc93270b8ed10422": {
+   "desc": "flip_role: awaiting_committee.access[2]: role viewer -> editor",
+   "reason": "only the role; no answer (opened version, found version, guidance, action decision) reads a role other than `none`, in the oracle and in the engine (`rule.role` is read only as == \"none\"); the language reference does not say a role has no other effect, so this stays reasoning. (same reasoning as 1d1b519b9c8cd6be)",
+   "verdict": "equivalent"
+  },
+  "e2d679f788ebed54": {
+   "desc": "change_version: awaiting_committee.access[5]: find (absent, = serve) -> {\"from\": \"quality_assurance\"}",
+   "reason": "as f65f32fefce41b12, for `find`.",
+   "verdict": "equivalent"
+  },
+  "e4aed1008f34b0c2": {
+   "desc": "guidance_rule_copy: disseminated.access[3]: guidance -> that of quality_assurance.access[4]",
+   "reason": "the copied text (\"Approved asset; mention its level ({level}).\" ) is the guidance disseminated already gives for a rule without its own. (same reasoning as 51e5381cabfc7109)",
+   "verdict": "equivalent"
+  },
+  "ed5e70021a76bc7f": {
+   "desc": "guidance_rule_copy: disseminated.access[4]: guidance -> that of quality_assurance.access[4]",
+   "reason": "the copied text (\"Approved asset; mention its level ({level}).\" ) is the guidance disseminated already gives for a rule without its own. (same reasoning as 51e5381cabfc7109)",
+   "verdict": "equivalent"
+  },
+  "f0ef6a4e3203d212": {
+   "desc": "reorder_rules: awaiting_committee.access: swap 2 and 3",
+   "reason": "as 5e4b6578f7341707 (level unit / organization).",
+   "verdict": "equivalent"
+  },
+  "f65f32fefce41b12": {
+   "desc": "change_version: awaiting_committee.access[5]: serve \"nothing\" -> \"latest\"",
+   "reason": "rule 5 has `role: none`, which gives the person nothing whatever the rule serves (reference: role none; oracle Doc.access returns nothing before reading serve); the serve is never read.",
+   "verdict": "equivalent"
+  },
+  "fb59b71919a13eec": {
+   "desc": "widen_who: quality_assurance.access[5]: add unit",
+   "reason": "Proof: as 43140af446c6767e (quality_assurance rule 5, [everyone, public]). The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "fba4ddd91c922ecc": {
+   "desc": "change_version: awaiting_committee.access[0]: serve \"latest\" -> {\"from\": \"awaiting_committee\"}",
+   "reason": "awaiting_committee accepts only form_committee (no upload), so `latest` is the version the document had when it last arrived in awaiting_committee.",
+   "verdict": "equivalent"
+  },
+  "fe4f39b471f0e2d1": {
+   "desc": "guidance_rule_copy: disseminated.access[1]: guidance -> that of quality_assurance.access[4]",
+   "reason": "the copied text (\"Approved asset; mention its level ({level}).\" ) is the guidance disseminated already gives for a rule without its own. (same reasoning as 51e5381cabfc7109)",
+   "verdict": "equivalent"
+  }
+ },
+ "policy_analysis_other_unit_single": {
+  "126cae240f8ee3f1": {
+   "desc": "change_version: shared_with_requesting_unit.access[1]: find {\"from\": \"handed_over\"} -> \"latest\"",
+   "reason": "Proof: as 42142055c8bd48b1 (rule 1). The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "1fd7f6196d3503ce": {
+   "desc": "change_version: shared_with_requesting_unit.access[2]: find {\"from\": \"handed_over\"} -> {\"from\": \"shared_with_requesting_unit\"}",
+   "reason": "Proof: shared is entered once, from handed_over, which accepts no upload: `from: shared_with_requesting_unit` = `from: handed_over`. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "2272fa15de7009e4": {
+   "desc": "change_version: handed_over.access[3]: serve {\"from\": \"handed_over\"} -> \"latest\"",
+   "reason": "Proof: handed_over accepts no upload. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "3181d4cae23a715e": {
+   "desc": "change_version: shared_with_requesting_unit.access[4]: find {\"from\": \"handed_over\"} -> \"latest\"",
+   "reason": "as cce20078dfa6ae9b, for `find`.",
+   "verdict": "equivalent"
+  },
+  "3968b98b0254a587": {
+   "desc": "change_version: shared_with_requesting_unit.access[4]: serve {\"from\": \"handed_over\"} -> {\"from\": \"shared_with_requesting_unit\"}",
+   "reason": "shared_with_requesting_unit accepts nothing and handed_over accepts only `share`; uploads happen only in working_document, and every route to shared passes submitted -> handed_over -> shared with no upload, so `latest`, `from: submitted`, `from: handed_over` and `from: shared_with_requesting_unit` name the same version. (same reasoning as cce20078dfa6ae9b)",
+   "verdict": "equivalent"
+  },
+  "42142055c8bd48b1": {
+   "desc": "change_version: shared_with_requesting_unit.access[0]: find {\"from\": \"handed_over\"} -> \"latest\"",
+   "reason": "Proof: shared_with_requesting_unit is entered only by share from handed_over and never left; handed_over (entered only from submitted) and submitted accept no upload; so `latest` = `from: handed_over` there. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "465a5c702b4a341a": {
+   "desc": "change_version: shared_with_requesting_unit.access[4]: find {\"from\": \"handed_over\"} -> {\"from\": \"submitted\"}",
+   "reason": "as cce20078dfa6ae9b, for `find`.",
+   "verdict": "equivalent"
+  },
+  "4c32e37072826afc": {
+   "desc": "change_version: group_head_review.access[1]: find {\"from\": \"group_head_review\"} -> \"latest\"",
+   "reason": "Proof: group_head_review accepts no upload. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "63fd4c6d23acd2a6": {
+   "desc": "reorder_rules: shared_with_requesting_unit.access: swap 2 and 3",
+   "reason": "Proof: rules 2 and 3 of shared_with_requesting_unit differ only in `who` (both `from: handed_over`, no role, no `when`, no guidance). The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "6cf72a572824c654": {
+   "desc": "change_version: shared_with_requesting_unit.access[4]: serve {\"from\": \"handed_over\"} -> {\"from\": \"submitted\"}",
+   "reason": "shared_with_requesting_unit accepts nothing and handed_over accepts only `share`; uploads happen only in working_document, and every route to shared passes submitted -> handed_over -> shared with no upload, so `latest`, `from: submitted`, `from: handed_over` and `from: shared_with_requesting_unit` name the same version. (same reasoning as cce20078dfa6ae9b)",
+   "verdict": "equivalent"
+  },
+  "7eec29f2d21f9b59": {
+   "desc": "change_version: group_head_review.access[1]: serve {\"from\": \"group_head_review\"} -> \"latest\"",
+   "reason": "Proof: group_head_review accepts no upload. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "98bee3e9e29fca60": {
+   "desc": "change_version: shared_with_requesting_unit.access[0]: serve {\"from\": \"handed_over\"} -> \"latest\"",
+   "reason": "Proof: as 42142055c8bd48b1, for `serve`. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "9d9222ebdc8cab78": {
+   "desc": "change_version: shared_with_requesting_unit.access[4]: find {\"from\": \"handed_over\"} -> {\"from\": \"shared_with_requesting_unit\"}",
+   "reason": "as cce20078dfa6ae9b, for `find`.",
+   "verdict": "equivalent"
+  },
+  "afc38eaf8ef070b6": {
+   "desc": "change_version: shared_with_requesting_unit.access[0]: serve {\"from\": \"handed_over\"} -> {\"from\": \"submitted\"}",
+   "reason": "Proof: as f933924f3f2af2c7, for rule 0 `serve`. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "b1dc9036313cf839": {
+   "desc": "reorder_rules: shared_with_requesting_unit.access: swap 3 and 4",
+   "reason": "rules 3 and 4 serve and find the same version (`from: handed_over`), with no role and no guidance; the order does not change any answer.",
+   "verdict": "equivalent"
+  },
+  "c8399a975a8a8dd8": {
+   "desc": "reorder_rules: handed_over.access: swap 0 and 1",
+   "reason": "Proof: rules 0 and 1 of handed_over differ only in `who` (both `from: handed_over`). The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "cce20078dfa6ae9b": {
+   "desc": "change_version: shared_with_requesting_unit.access[4]: serve {\"from\": \"handed_over\"} -> \"latest\"",
+   "reason": "shared_with_requesting_unit accepts nothing and handed_over accepts only `share`; uploads happen only in working_document, and every route to shared passes submitted -> handed_over -> shared with no upload, so `latest`, `from: submitted`, `from: handed_over` and `from: shared_with_requesting_unit` name the same version.",
+   "verdict": "equivalent"
+  },
+  "e763534064fecec4": {
+   "desc": "change_version: handed_over.access[3]: find {\"from\": \"handed_over\"} -> \"latest\"",
+   "reason": "Proof: handed_over accepts only share (no upload). The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "eb93a01c6898f6d4": {
+   "desc": "create_min_drop: create.assign.team: remove min 1",
+   "reason": "the language reference: `min` is \"at least this many (default 1)\"; removing `min: 1` leaves the default 1. (same reasoning as 0ab0ef7abedab464)",
+   "verdict": "equivalent"
+  },
+  "f933924f3f2af2c7": {
+   "desc": "change_version: shared_with_requesting_unit.access[3]: find {\"from\": \"handed_over\"} -> {\"from\": \"submitted\"}",
+   "reason": "Proof: handed_over is entered only by hand_over from submitted, and submitted accepts no upload; shared is entered only from handed_over: `from: submitted` = `from: handed_over`. The search found no difference either.",
+   "verdict": "equivalent"
+  }
+ },
+ "policy_analysis_team_single": {
+  "06fab75b1edd52a4": {
+   "desc": "change_version: submitted.access[2]: find {\"from\": \"submitted\"} -> \"latest\"",
+   "reason": "Proof: submitted accepts only return and hand_over. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "1240d2573048e07b": {
+   "desc": "change_version: handed_over.access[0]: serve {\"from\": \"handed_over\"} -> \"latest\"",
+   "reason": "Proof: handed_over: `on: {}`. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "46b8bb15c5f8825e": {
+   "desc": "reorder_rules: group_head_review.access: swap 0 and 1",
+   "reason": "Proof: rules 0 and 1 of group_head_review differ only in `who` (both `from: group_head_review`). The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "47103500ed4c64e7": {
+   "desc": "change_version: submitted.access[1]: find {\"from\": \"submitted\"} -> {\"from\": \"group_head_review\"}",
+   "reason": "Proof: as 89a667978a3c1ae7 (team version: the same routes into submitted and the same rule 1). The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "4759c887292b80b3": {
+   "desc": "change_version: group_head_review.access[0]: find {\"from\": \"group_head_review\"} -> \"latest\"",
+   "reason": "Proof: group_head_review accepts no upload. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "4d14530bb67b9686": {
+   "desc": "change_version: handed_over.access[1]: find {\"from\": \"handed_over\"} -> \"latest\"",
+   "reason": "Proof: handed_over: `on: {}`. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "7d4d9744a3256c77": {
+   "desc": "change_version: submitted.access[1]: serve {\"from\": \"submitted\"} -> \"latest\"",
+   "reason": "Proof: submitted accepts no upload. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "cf09de7e1f4dcbad": {
+   "desc": "reorder_rules: handed_over.access: swap 2 and 3",
+   "reason": "Proof: rules 2 and 3 of handed_over differ only in `who`. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "e5949945883b1778": {
+   "desc": "create_min_drop: create.assign.chair: remove min 1",
+   "reason": "the language reference: `min` is \"at least this many (default 1)\"; removing `min: 1` leaves the default 1. (same reasoning as 0ab0ef7abedab464)",
+   "verdict": "equivalent"
+  },
+  "fd8980a1752517af": {
+   "desc": "change_version: handed_over.access[2]: find {\"from\": \"handed_over\"} -> \"latest\"",
+   "reason": "Proof: handed_over: `on: {}`. The search found no difference either.",
+   "verdict": "equivalent"
   }
  },
  "regulation_single": {
-  "6d1a2624d99c0555": {
-   "desc": "change_version: amended.access[0]: serve {\"from\": \"in_force\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_draft; none can be reached from in_force on the way to amended without entering in_force again, so the version when in_force was last entered is the latest version in amended"
-  },
-  "9b38e73aeef51e59": {
-   "desc": "change_version: repealed.access[0]: find {\"from\": \"in_force\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_draft; none can be reached from in_force on the way to repealed without entering in_force again, so the version when in_force was last entered is the latest version in repealed"
-  },
-  "95726d851e73ecbb": {
-   "desc": "change_version: repealed.access[0]: serve {\"from\": \"in_force\"} -> {\"from\": \"review\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_draft; none falls between the last entry into in_force and the last entry into review on any route to repealed, so `from in_force` and `from review` name the same version there"
-  },
-  "1d260f1f5752f72c": {
-   "desc": "change_version: repealed.access[0]: serve {\"from\": \"in_force\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_draft; none can be reached from in_force on the way to repealed without entering in_force again, so the version when in_force was last entered is the latest version in repealed"
-  },
-  "6f7716e9ddba96d5": {
-   "desc": "change_version: in_force.access[0]: find {\"from\": \"in_force\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_draft; none can be reached from in_force on the way to in_force without entering in_force again, so the version when in_force was last entered is the latest version in in_force"
-  },
-  "6b5f7fadf78f92ef": {
-   "desc": "change_version: in_force.access[0]: serve {\"from\": \"in_force\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_draft; none can be reached from in_force on the way to in_force without entering in_force again, so the version when in_force was last entered is the latest version in in_force"
-  },
-  "2109f9ed12083ff4": {
-   "desc": "change_version: amended.access[0]: find {\"from\": \"in_force\"} -> {\"from\": \"amended\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_draft; none falls between the last entry into in_force and the last entry into amended on any route to amended, so `from in_force` and `from amended` name the same version there"
-  },
-  "132c12370f451a54": {
-   "desc": "change_version: in_force.access[0]: serve {\"from\": \"in_force\"} -> {\"from\": \"review\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_draft; none falls between the last entry into in_force and the last entry into review on any route to in_force, so `from in_force` and `from review` name the same version there"
-  },
-  "0f9f70f2a10f4068": {
-   "desc": "change_version: amended.access[0]: serve {\"from\": \"in_force\"} -> {\"from\": \"working_draft\"}",
-   "verdict": "gap",
-   "reason": "a version can be uploaded in working_draft between the last entry into working_draft and the last entry into in_force; the suite's paths do not show it"
-  },
-  "eb2ac4aa9acde4c3": {
-   "desc": "change_version: review.access[0]: serve \"latest\" -> {\"from\": \"review\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_draft; none can be reached from review on the way to review without entering review again, so the version when review was last entered is the latest version in review"
-  },
-  "c2882b1f63c329b4": {
-   "desc": "change_version: amended.access[0]: find {\"from\": \"in_force\"} -> {\"from\": \"working_draft\"}",
-   "verdict": "gap",
-   "reason": "a version can be uploaded in working_draft between the last entry into working_draft and the last entry into in_force; the suite's paths do not show it"
-  },
-  "9644991793fdf877": {
-   "desc": "change_version: review.access[0]: find \"latest\" -> {\"from\": \"review\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_draft; none can be reached from review on the way to review without entering review again, so the version when review was last entered is the latest version in review"
-  },
-  "19204f485e3c58c6": {
-   "desc": "change_version: amended.access[0]: find {\"from\": \"in_force\"} -> \"latest\"",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_draft; none can be reached from in_force on the way to amended without entering in_force again, so the version when in_force was last entered is the latest version in amended"
-  },
-  "26dbeb2a9ef6728f": {
-   "desc": "change_version: amended.access[0]: serve {\"from\": \"in_force\"} -> {\"from\": \"review\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_draft; none falls between the last entry into in_force and the last entry into review on any route to amended, so `from in_force` and `from review` name the same version there"
-  },
-  "01250efc7f1b7ca9": {
-   "desc": "change_version: in_force.access[0]: find {\"from\": \"in_force\"} -> {\"from\": \"review\"}",
-   "verdict": "equivalent",
-   "reason": "uploads are made only in working_draft; none falls between the last entry into in_force and the last entry into review on any route to in_force, so `from in_force` and `from review` name the same version there"
-  },
-  "b66a2ac42dd5e7f5": {
-   "desc": "widen_who: repealed.access[0]: add everyone",
-   "verdict": "equivalent",
-   "reason": "the rule's `who` is `anyone`, which covers every person, so the added term changes nobody's access"
-  },
-  "3d041283a3117cc5": {
-   "desc": "widen_who: in_force.access[0]: add everyone",
-   "verdict": "equivalent",
-   "reason": "the rule's `who` is `anyone`, which covers every person, so the added term changes nobody's access"
-  },
-  "2eec096f3a4ab490": {
-   "desc": "widen_who: repealed.access[0]: add unit",
-   "verdict": "equivalent",
-   "reason": "the rule's `who` is `anyone`, which covers every person, so the added term changes nobody's access"
-  },
-  "6b40770a7a237ecb": {
-   "desc": "widen_who: in_force.access[0]: add organization",
-   "verdict": "equivalent",
-   "reason": "the rule's `who` is `anyone`, which covers every person, so the added term changes nobody's access"
-  },
-  "c938d34aa34b0bad": {
-   "desc": "widen_who: repealed.access[0]: add organization",
-   "verdict": "equivalent",
-   "reason": "the rule's `who` is `anyone`, which covers every person, so the added term changes nobody's access"
-  },
-  "9533722ee74df1bc": {
+  "03c7957752cf2079": {
    "desc": "widen_who: amended.access[0]: add unit",
-   "verdict": "equivalent",
-   "reason": "the rule's `who` is `anyone`, which covers every person, so the added term changes nobody's access"
+   "reason": "Proof: as a491b1072a8687e3. The search found no difference either.",
+   "verdict": "equivalent"
   },
-  "385955138d880d5d": {
+  "1760bcdc1c6bcf4e": {
+   "desc": "widen_who: in_force.access[0]: add organization",
+   "reason": "Proof: as a491b1072a8687e3. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "1b965c2fb66acb87": {
+   "desc": "change_version: review.access[0]: find \"latest\" -> {\"from\": \"review\"}",
+   "reason": "Proof: as 8f8a768af3208313, for `find`. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "2b11682722d5cf61": {
+   "desc": "change_version: in_force.access[0]: find {\"from\": \"in_force\"} -> {\"from\": \"review\"}",
+   "reason": "Proof: as 304b516182c3ed7c, `find` in in_force. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "304b516182c3ed7c": {
+   "desc": "change_version: repealed.access[0]: serve {\"from\": \"in_force\"} -> {\"from\": \"review\"}",
+   "reason": "Proof: in_force is entered only by the promulgated event from review; review accepts no upload (its other action returns to working_draft, from which review must be entered again): `from: review` = `from: in_force` in every state after in_force. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "40ac2e2e6dcab412": {
+   "desc": "change_version: in_force.access[0]: serve {\"from\": \"in_force\"} -> {\"from\": \"review\"}",
+   "reason": "Proof: as 304b516182c3ed7c, in in_force. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "483dd0f32eb49532": {
+   "desc": "change_version: amended.access[0]: find {\"from\": \"in_force\"} -> \"latest\"",
+   "reason": "Proof: as 8709a0d53a3c5f24, `find`. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "625266303976c5ca": {
+   "desc": "change_version: repealed.access[0]: find {\"from\": \"in_force\"} -> \"latest\"",
+   "reason": "Proof: as 8709a0d53a3c5f24, in repealed, `find`. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "6c66c7500a413215": {
+   "desc": "create_min_drop: create.assign.drafting_team: remove min 1",
+   "reason": "the language reference: `min` is \"at least this many (default 1)\"; removing `min: 1` leaves the default 1. (same reasoning as 0ab0ef7abedab464)",
+   "verdict": "equivalent"
+  },
+  "7769df560e4af2e1": {
+   "desc": "change_version: amended.access[0]: find {\"from\": \"in_force\"} -> {\"from\": \"amended\"}",
+   "reason": "Proof: amended is entered from in_force (or from amended, a stay with no new arrival); no upload after in_force: `from: amended` = `from: in_force`. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "7e41b877ccdf2650": {
+   "desc": "widen_who: in_force.access[0]: add everyone",
+   "reason": "Proof: as a491b1072a8687e3. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "86ac759261ce911a": {
+   "desc": "change_version: in_force.access[0]: serve {\"from\": \"in_force\"} -> \"latest\"",
+   "reason": "Proof: as d29c1fd157d1ce7a, for `serve`. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "8709a0d53a3c5f24": {
+   "desc": "change_version: amended.access[0]: serve {\"from\": \"in_force\"} -> \"latest\"",
+   "reason": "Proof: uploads are accepted only in working_draft; in_force, amended and repealed are reached by outside events only and never lead back; so after the arrival in in_force no version is added: `latest` = `from: in_force` in amended. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "8f8a768af3208313": {
+   "desc": "change_version: review.access[0]: serve \"latest\" -> {\"from\": \"review\"}",
+   "reason": "Proof: review accepts only request_revision and the promulgate event (no upload). The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "9a3b7433417cd521": {
    "desc": "widen_who: amended.access[0]: add public",
-   "verdict": "equivalent",
-   "reason": "the rule's `who` is `anyone`, which covers every person, so the added term changes nobody's access"
+   "reason": "Proof: as a491b1072a8687e3. The search found no difference either.",
+   "verdict": "equivalent"
   },
-  "75d1223fc3206cba": {
+  "a491b1072a8687e3": {
+   "desc": "widen_who: repealed.access[0]: add everyone",
+   "reason": "Proof: the rule's who is `anyone`: \"anyone at all, with a role on the document or not\"; adding everyone adds nobody. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "ab729e517033b83e": {
+   "desc": "widen_who: repealed.access[0]: add organization",
+   "reason": "Proof: as a491b1072a8687e3. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "adc22173a5d15b99": {
+   "desc": "change_version: amended.access[0]: serve {\"from\": \"in_force\"} -> {\"from\": \"review\"}",
+   "reason": "Proof: as 304b516182c3ed7c, in amended. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "cc5eb3b38063ff9b": {
+   "desc": "change_version: repealed.access[0]: serve {\"from\": \"in_force\"} -> \"latest\"",
+   "reason": "Proof: as 8709a0d53a3c5f24, in repealed. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "d29c1fd157d1ce7a": {
+   "desc": "change_version: in_force.access[0]: find {\"from\": \"in_force\"} -> \"latest\"",
+   "reason": "Proof: in_force accepts only the events amend and repeal (no upload). The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "d6910c59df75cd9a": {
+   "desc": "widen_who: repealed.access[0]: add unit",
+   "reason": "Proof: as a491b1072a8687e3. The search found no difference either.",
+   "verdict": "equivalent"
+  },
+  "f9e8c8bd76403090": {
    "desc": "widen_who: in_force.access[0]: add public",
-   "verdict": "equivalent",
-   "reason": "the rule's `who` is `anyone`, which covers every person, so the added term changes nobody's access"
+   "reason": "Proof: as a491b1072a8687e3. The search found no difference either.",
+   "verdict": "equivalent"
   }
  }
 }

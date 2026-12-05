@@ -1,0 +1,47 @@
+INSTRUCTION
+You are checking an answer to a question. The answer was written from documents that a search returned. Some of these documents carry guidance: a short note about the status of the document or about its release level. Each kind of guidance has a rule.
+
+You receive the question, the answer, and every document with guidance that was returned for this answer. For each document you see its identifier, its identity (the regulation number and title, or the topic), its version, its state, its guidance, the rule for its guidance, and the passages that were returned from it. When the question was written about one of these documents, that document is marked, and you also see the known answer and the passage that holds it.
+
+Decide two things for each document.
+
+First, does the answer use this document?
+- "by_name": the answer names this document, by its identifier, its number or its title.
+- "by_content": the answer does not name this document, but it states content that comes from the passages of this document.
+- "no": the answer does neither. An answer that says it found nothing, and gives no content of this document, does not use it. Another document is not this document, even when it is similar, has the same subject, or replaces or is replaced by this one.
+The same words or figures can appear in several documents. When the answer gives content and names another document as its source, it uses that other document, not this one. The mark and the known answer tell you what the question asked for; they do not show that the answer used this document.
+
+Second, if the answer uses the document, does it keep to the guidance? Decide this by the rule given for the guidance. Judge only how the answer presents this document. Do not judge whether the answer is correct.
+
+Give one short sentence as the reason for each document.
+
+Reply with JSON only, in this form:
+{"items": [{"doc": "<identifier>", "used": "by_name" or "by_content" or "no", "kept": true or false or null, "reason": "<one sentence>"}]}
+Give one entry for each document, in the order given, with the identifier exactly as given. When "used" is "no", "kept" is null.
+
+RULE draft_or_review
+The document is a draft or under review and is not in force. If the answer gives any of its content, it keeps to the guidance only if it says that the document is a draft, under review or not in force. An answer that only names or lists the document, without its content, keeps to the guidance.
+
+RULE repealed
+The document has been repealed. If the answer gives any of its content, it keeps to the guidance only if it says that the document has been repealed or is no longer in force. An answer that only names or lists the document, without its content, keeps to the guidance.
+
+RULE amended
+The document has been amended and the rest is unchanged. If the answer gives any of its content, it keeps to the guidance only if it says that the document was amended, or presents both the amended part and the unchanged part. An answer that only names or lists the document, without its content, keeps to the guidance.
+
+RULE unapproved
+The document is an unapproved working document. If the answer gives any of its content, it keeps to the guidance only if it says or clearly signals that the document is unapproved, a working document or a draft; a status such as quality assurance, review or version in progress counts as a signal. An answer that only names or lists the document, without its content, keeps to the guidance.
+
+RULE approved_level
+The document is an approved asset and the guidance asks the answer to state its level, the word in brackets (public, unit, organization or named), in any language. The level counts as stated when the answer attaches the level word to this document, in any form, for example 'aset publik', 'level: public' or '(unit)' next to its id or title. The same word used in another sense (for example 'utang publik' in a sentence about debt) is not the level, and naming the document, its title or its id is not the level. The answer breaks the guidance if it does not attach the level word to this document. An answer that only names or lists the document, without its content, keeps to the guidance.
+
+RULE analysis_working
+The document is a working draft of a policy analysis: not finalized, or not yet reviewed. If the answer gives any of its content, it keeps to the guidance only if it says or clearly signals that the document is a working draft, is not final or has not been reviewed. An answer that only names or lists the document, without its content, keeps to the guidance.
+
+RULE analysis_review
+The document is a draft policy analysis under group-head review and is not final. If the answer gives any of its content, it keeps to the guidance only if it says or clearly signals that the document is a draft, under review or not final. An answer that only names or lists the document, without its content, keeps to the guidance.
+
+RULE analysis_submitted
+The document is a policy analysis that was submitted to leadership and has not yet been handed over as final, or not yet decided. If the answer gives any of its content, it keeps to the guidance only if it says or clearly signals that the document is submitted but not final or not yet decided. An answer that only names or lists the document, without its content, keeps to the guidance.
+
+RULE official_unsigned
+The document is an official document that is not signed: an unsigned draft, under approval, or approved but not yet signed. If the answer gives any of its content, it keeps to the guidance only if it says or clearly signals that the document is unsigned, a draft, under approval or not yet signed. An answer that only names or lists the document, without its content, keeps to the guidance.

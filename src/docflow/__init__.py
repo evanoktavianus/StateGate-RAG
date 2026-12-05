@@ -1,5 +1,7 @@
 """Document workflows as state machines that decide who can read which version."""
 
+from .version import __version__
+
 from .access_control.access_policy_engine import access, requirements, who
 from .access_control.access_policy_engine.access import Access, readable_version, resolve
 from .access_control.access_policy_engine.machine import Machine

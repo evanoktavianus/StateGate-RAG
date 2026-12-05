@@ -1,0 +1,1563 @@
+{
+  "study": "scalability: people",
+  "setup": {
+    "documents": 1280,
+    "versions": 2327,
+    "passages": 46537,
+    "history_entries": 8736,
+    "request_pairs": 120,
+    "timed_passes": 3,
+    "failures": 0,
+    "machine_cores": 8,
+    "machine_cpu": "AMD EPYC-Milan Processor",
+    "machine_memory_gib": 30.6,
+    "postgresql": "18.7",
+    "pgvector": "0.8.7",
+    "questions": 95,
+    "askers": 98
+  },
+  "collections": [
+    {
+      "people": 349,
+      "run": "p1"
+    },
+    {
+      "people": 1047,
+      "run": "p3"
+    },
+    {
+      "people": 3490,
+      "run": "p10"
+    },
+    {
+      "people": 10470,
+      "run": "p30"
+    },
+    {
+      "people": 34900,
+      "run": "p100"
+    }
+  ],
+  "results": {
+    "p1": {
+      "keyword": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 47.309104,
+          "ci95": [
+            45.238391,
+            50.9805
+          ],
+          "p95": 70.475293
+        },
+        "access check": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 3.87695,
+          "ci95": [
+            3.8242,
+            4.0373
+          ],
+          "p95": 5.1064
+        },
+        "access check per document": {
+          "unit": "µs",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 3.028867,
+          "ci95": [
+            2.987656,
+            3.154141
+          ],
+          "p95": 3.989375
+        },
+        "keyword ranking": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 40.7702,
+          "ci95": [
+            38.4469,
+            43.8512
+          ],
+          "p95": 62.8472
+        },
+        "added by access control": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 25.541398,
+          "ci95": [
+            22.261237,
+            27.355794
+          ],
+          "p95": 39.338353
+        },
+        "comparison server, whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 23.030548,
+          "ci95": [
+            21.031411,
+            24.634116
+          ],
+          "p95": 32.20566
+        }
+      },
+      "vector": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 38.773042,
+          "ci95": [
+            37.276845,
+            41.369492
+          ],
+          "p95": 49.817254
+        },
+        "access check": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 3.851,
+          "ci95": [
+            3.7937,
+            3.9725
+          ],
+          "p95": 5.0663
+        },
+        "access check per document": {
+          "unit": "µs",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 3.008594,
+          "ci95": [
+            2.963828,
+            3.103516
+          ],
+          "p95": 3.958047
+        },
+        "vector ranking": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 31.0231,
+          "ci95": [
+            29.9249,
+            33.8875
+          ],
+          "p95": 42.0339
+        },
+        "added by access control": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 6.947962,
+          "ci95": [
+            6.518713,
+            7.395032
+          ],
+          "p95": 10.96177
+        },
+        "comparison server, whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 31.705506,
+          "ci95": [
+            30.517391,
+            33.622961
+          ],
+          "p95": 40.052507
+        }
+      },
+      "hybrid": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 88.292566,
+          "ci95": [
+            84.625603,
+            93.893433
+          ],
+          "p95": 117.589038
+        },
+        "access check": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 3.84745,
+          "ci95": [
+            3.814,
+            3.9732
+          ],
+          "p95": 5.1725
+        },
+        "access check per document": {
+          "unit": "µs",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 3.00582,
+          "ci95": [
+            2.979688,
+            3.104062
+          ],
+          "p95": 4.041016
+        },
+        "keyword ranking": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 45.4536,
+          "ci95": [
+            41.9438,
+            49.5473
+          ],
+          "p95": 65.3041
+        },
+        "vector ranking": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 33.82235,
+          "ci95": [
+            32.4024,
+            37.0202
+          ],
+          "p95": 44.4156
+        },
+        "added by access control": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 31.409431,
+          "ci95": [
+            28.073029,
+            35.035046
+          ],
+          "p95": 46.994085
+        },
+        "comparison server, whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 56.873897,
+          "ci95": [
+            54.669798,
+            59.339341
+          ],
+          "p95": 72.933853
+        }
+      },
+      "list": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 7.290047,
+          "ci95": [
+            7.106882,
+            7.655692
+          ],
+          "p95": 9.055661
+        },
+        "access check": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 3.78105,
+          "ci95": [
+            3.7362,
+            3.9339
+          ],
+          "p95": 4.9787
+        },
+        "access check per document": {
+          "unit": "µs",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 2.953945,
+          "ci95": [
+            2.918906,
+            3.073359
+          ],
+          "p95": 3.889609
+        }
+      },
+      "open": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 1.875523,
+          "ci95": [
+            1.773528,
+            1.994518
+          ],
+          "p95": 2.392328
+        }
+      },
+      "open_refused": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 0.861449,
+          "ci95": [
+            0.831429,
+            0.89953
+          ],
+          "p95": 1.04924
+        }
+      },
+      "open_version": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 1.599264,
+          "ci95": [
+            1.515198,
+            1.674579
+          ],
+          "p95": 2.024928
+        }
+      },
+      "open_version_refused": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 0.823164,
+          "ci95": [
+            0.798569,
+            0.869949
+          ],
+          "p95": 1.044039
+        }
+      }
+    },
+    "p3": {
+      "keyword": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 48.011319,
+          "ci95": [
+            45.737838,
+            51.728901
+          ],
+          "p95": 68.39905
+        },
+        "access check": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 3.88645,
+          "ci95": [
+            3.812,
+            4.0013
+          ],
+          "p95": 5.0738
+        },
+        "access check per document": {
+          "unit": "µs",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 3.036289,
+          "ci95": [
+            2.978125,
+            3.126016
+          ],
+          "p95": 3.963906
+        },
+        "keyword ranking": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 41.0438,
+          "ci95": [
+            38.8026,
+            44.0339
+          ],
+          "p95": 60.8313
+        },
+        "added by access control": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 25.366593,
+          "ci95": [
+            23.055126,
+            27.770274
+          ],
+          "p95": 38.58215
+        },
+        "comparison server, whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 23.209983,
+          "ci95": [
+            21.571194,
+            24.727181
+          ],
+          "p95": 31.933316
+        }
+      },
+      "vector": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 39.06926,
+          "ci95": [
+            37.246236,
+            41.396559
+          ],
+          "p95": 48.812554
+        },
+        "access check": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 3.8628,
+          "ci95": [
+            3.8008,
+            3.958
+          ],
+          "p95": 5.0229
+        },
+        "access check per document": {
+          "unit": "µs",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 3.017812,
+          "ci95": [
+            2.969375,
+            3.092188
+          ],
+          "p95": 3.924141
+        },
+        "vector ranking": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 31.18835,
+          "ci95": [
+            29.8021,
+            34.1733
+          ],
+          "p95": 40.9646
+        },
+        "added by access control": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 6.81534,
+          "ci95": [
+            6.371764,
+            7.388572
+          ],
+          "p95": 10.103805
+        },
+        "comparison server, whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 31.740129,
+          "ci95": [
+            30.709845,
+            34.10347
+          ],
+          "p95": 40.61614
+        }
+      },
+      "hybrid": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 89.083021,
+          "ci95": [
+            84.93254,
+            94.467397
+          ],
+          "p95": 114.8402
+        },
+        "access check": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 3.89405,
+          "ci95": [
+            3.8331,
+            3.9795
+          ],
+          "p95": 5.0354
+        },
+        "access check per document": {
+          "unit": "µs",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 3.042227,
+          "ci95": [
+            2.994609,
+            3.108984
+          ],
+          "p95": 3.933906
+        },
+        "keyword ranking": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 46.1569,
+          "ci95": [
+            42.3643,
+            50.1416
+          ],
+          "p95": 64.5455
+        },
+        "vector ranking": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 33.8874,
+          "ci95": [
+            32.3031,
+            36.9492
+          ],
+          "p95": 43.5805
+        },
+        "added by access control": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 32.227496,
+          "ci95": [
+            28.520357,
+            34.563792
+          ],
+          "p95": 46.144735
+        },
+        "comparison server, whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 57.507328,
+          "ci95": [
+            54.553986,
+            59.74757
+          ],
+          "p95": 72.970063
+        }
+      },
+      "list": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 7.340985,
+          "ci95": [
+            7.047883,
+            7.734396
+          ],
+          "p95": 8.849063
+        },
+        "access check": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 3.79495,
+          "ci95": [
+            3.7423,
+            3.9111
+          ],
+          "p95": 4.9743
+        },
+        "access check per document": {
+          "unit": "µs",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 2.964805,
+          "ci95": [
+            2.923672,
+            3.055547
+          ],
+          "p95": 3.886172
+        }
+      },
+      "open": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 1.876923,
+          "ci95": [
+            1.821029,
+            2.012158
+          ],
+          "p95": 2.407387
+        }
+      },
+      "open_refused": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 0.871429,
+          "ci95": [
+            0.849798,
+            0.92079
+          ],
+          "p95": 1.059099
+        }
+      },
+      "open_version": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 1.641244,
+          "ci95": [
+            1.577439,
+            1.714943
+          ],
+          "p95": 2.003597
+        }
+      },
+      "open_version_refused": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 0.861905,
+          "ci95": [
+            0.828724,
+            0.89616
+          ],
+          "p95": 1.039899
+        }
+      }
+    },
+    "p10": {
+      "keyword": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 49.216886,
+          "ci95": [
+            46.645231,
+            52.855669
+          ],
+          "p95": 70.323754
+        },
+        "access check": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 3.97995,
+          "ci95": [
+            3.9364,
+            4.0605
+          ],
+          "p95": 5.2681
+        },
+        "access check per document": {
+          "unit": "µs",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 3.109336,
+          "ci95": [
+            3.075312,
+            3.172266
+          ],
+          "p95": 4.115703
+        },
+        "keyword ranking": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 42.47625,
+          "ci95": [
+            39.5303,
+            45.7363
+          ],
+          "p95": 63.3701
+        },
+        "added by access control": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 26.455323,
+          "ci95": [
+            23.356108,
+            28.474581
+          ],
+          "p95": 40.01717
+        },
+        "comparison server, whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 23.402912,
+          "ci95": [
+            21.529298,
+            25.074634
+          ],
+          "p95": 32.425925
+        }
+      },
+      "vector": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 39.534773,
+          "ci95": [
+            38.013114,
+            42.690836
+          ],
+          "p95": 49.955342
+        },
+        "access check": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 3.98285,
+          "ci95": [
+            3.9163,
+            4.0673
+          ],
+          "p95": 5.1962
+        },
+        "access check per document": {
+          "unit": "µs",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 3.111602,
+          "ci95": [
+            3.059609,
+            3.177578
+          ],
+          "p95": 4.059531
+        },
+        "vector ranking": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 31.9817,
+          "ci95": [
+            30.6457,
+            35.2124
+          ],
+          "p95": 42.1882
+        },
+        "added by access control": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 6.809568,
+          "ci95": [
+            6.484374,
+            7.743062
+          ],
+          "p95": 10.716509
+        },
+        "comparison server, whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 32.372879,
+          "ci95": [
+            31.267098,
+            34.443951
+          ],
+          "p95": 41.221426
+        }
+      },
+      "hybrid": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 91.046396,
+          "ci95": [
+            87.13146,
+            97.563751
+          ],
+          "p95": 118.980843
+        },
+        "access check": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 4.00085,
+          "ci95": [
+            3.92745,
+            4.08255
+          ],
+          "p95": 5.2429
+        },
+        "access check per document": {
+          "unit": "µs",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 3.125664,
+          "ci95": [
+            3.06832,
+            3.189492
+          ],
+          "p95": 4.096016
+        },
+        "keyword ranking": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 46.74355,
+          "ci95": [
+            43.2332,
+            50.8204
+          ],
+          "p95": 66.3166
+        },
+        "vector ranking": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 34.6398,
+          "ci95": [
+            33.6359,
+            38.0841
+          ],
+          "p95": 45.1011
+        },
+        "added by access control": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 32.581413,
+          "ci95": [
+            28.967881,
+            36.197134
+          ],
+          "p95": 48.165869
+        },
+        "comparison server, whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 58.509212,
+          "ci95": [
+            54.826975,
+            61.448428
+          ],
+          "p95": 74.452199
+        }
+      },
+      "list": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 7.566953,
+          "ci95": [
+            7.279222,
+            8.026552
+          ],
+          "p95": 9.45178
+        },
+        "access check": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 3.93825,
+          "ci95": [
+            3.8856,
+            4.0099
+          ],
+          "p95": 5.1847
+        },
+        "access check per document": {
+          "unit": "µs",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 3.076758,
+          "ci95": [
+            3.035625,
+            3.132734
+          ],
+          "p95": 4.050547
+        }
+      },
+      "open": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 2.001778,
+          "ci95": [
+            1.895787,
+            2.066593
+          ],
+          "p95": 2.478257
+        }
+      },
+      "open_refused": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 0.906099,
+          "ci95": [
+            0.881905,
+            0.933279
+          ],
+          "p95": 1.09037
+        }
+      },
+      "open_version": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 1.699887,
+          "ci95": [
+            1.618409,
+            1.749083
+          ],
+          "p95": 2.108268
+        }
+      },
+      "open_version_refused": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 0.886139,
+          "ci95": [
+            0.858299,
+            0.921619
+          ],
+          "p95": 1.124428
+        }
+      }
+    },
+    "p30": {
+      "keyword": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 47.469435,
+          "ci95": [
+            45.242414,
+            51.073885
+          ],
+          "p95": 68.313544
+        },
+        "access check": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 4.06745,
+          "ci95": [
+            3.9656,
+            4.2838
+          ],
+          "p95": 5.2577
+        },
+        "access check per document": {
+          "unit": "µs",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 3.177695,
+          "ci95": [
+            3.098125,
+            3.346719
+          ],
+          "p95": 4.107578
+        },
+        "keyword ranking": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 40.5312,
+          "ci95": [
+            38.1713,
+            43.5449
+          ],
+          "p95": 61.3862
+        },
+        "added by access control": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 24.968411,
+          "ci95": [
+            22.722309,
+            27.332122
+          ],
+          "p95": 39.13393
+        },
+        "comparison server, whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 22.734613,
+          "ci95": [
+            20.93103,
+            24.493627
+          ],
+          "p95": 31.103687
+        }
+      },
+      "vector": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 38.53333,
+          "ci95": [
+            36.800843,
+            41.200783
+          ],
+          "p95": 49.520184
+        },
+        "access check": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 4.02745,
+          "ci95": [
+            3.9381,
+            4.2264
+          ],
+          "p95": 5.1863
+        },
+        "access check per document": {
+          "unit": "µs",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 3.146445,
+          "ci95": [
+            3.076641,
+            3.301875
+          ],
+          "p95": 4.051797
+        },
+        "vector ranking": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 30.6235,
+          "ci95": [
+            29.6251,
+            33.54565
+          ],
+          "p95": 41.2102
+        },
+        "added by access control": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 6.866069,
+          "ci95": [
+            6.143924,
+            7.365325
+          ],
+          "p95": 10.341169
+        },
+        "comparison server, whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 31.34238,
+          "ci95": [
+            30.327959,
+            34.012456
+          ],
+          "p95": 40.402188
+        }
+      },
+      "hybrid": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 88.248171,
+          "ci95": [
+            83.895545,
+            93.572534
+          ],
+          "p95": 112.907583
+        },
+        "access check": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 4.09765,
+          "ci95": [
+            3.9697,
+            4.2814
+          ],
+          "p95": 5.239
+        },
+        "access check per document": {
+          "unit": "µs",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 3.201289,
+          "ci95": [
+            3.101328,
+            3.344844
+          ],
+          "p95": 4.092969
+        },
+        "keyword ranking": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 45.00735,
+          "ci95": [
+            41.5507,
+            50.1054
+          ],
+          "p95": 66.5427
+        },
+        "vector ranking": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 33.4846,
+          "ci95": [
+            32.0545,
+            36.3932
+          ],
+          "p95": 43.6687
+        },
+        "added by access control": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 30.888396,
+          "ci95": [
+            27.475945,
+            34.268188
+          ],
+          "p95": 46.602066
+        },
+        "comparison server, whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 56.407763,
+          "ci95": [
+            54.201005,
+            60.009208
+          ],
+          "p95": 72.715095
+        }
+      },
+      "list": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 7.650043,
+          "ci95": [
+            7.291392,
+            7.940232
+          ],
+          "p95": 9.20644
+        },
+        "access check": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 4.02655,
+          "ci95": [
+            3.8978,
+            4.1849
+          ],
+          "p95": 5.1796
+        },
+        "access check per document": {
+          "unit": "µs",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 3.145742,
+          "ci95": [
+            3.045156,
+            3.269453
+          ],
+          "p95": 4.046562
+        }
+      },
+      "open": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 1.890912,
+          "ci95": [
+            1.772419,
+            1.994519
+          ],
+          "p95": 2.384638
+        }
+      },
+      "open_refused": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 0.899144,
+          "ci95": [
+            0.880124,
+            0.92506
+          ],
+          "p95": 1.067348
+        }
+      },
+      "open_version": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 1.669359,
+          "ci95": [
+            1.58616,
+            1.733319
+          ],
+          "p95": 2.003558
+        }
+      },
+      "open_version_refused": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 0.86855,
+          "ci95": [
+            0.854079,
+            0.886959
+          ],
+          "p95": 1.03998
+        }
+      }
+    },
+    "p100": {
+      "keyword": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 49.094199,
+          "ci95": [
+            46.257489,
+            52.753439
+          ],
+          "p95": 68.081645
+        },
+        "access check": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 4.19035,
+          "ci95": [
+            4.1455,
+            4.3293
+          ],
+          "p95": 5.4005
+        },
+        "access check per document": {
+          "unit": "µs",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 3.273711,
+          "ci95": [
+            3.238672,
+            3.382266
+          ],
+          "p95": 4.219141
+        },
+        "keyword ranking": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 41.79295,
+          "ci95": [
+            38.9494,
+            45.5722
+          ],
+          "p95": 60.3253
+        },
+        "added by access control": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 26.09837,
+          "ci95": [
+            23.742868,
+            28.272795
+          ],
+          "p95": 38.560523
+        },
+        "comparison server, whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 23.71828,
+          "ci95": [
+            21.423814,
+            24.872736
+          ],
+          "p95": 31.294839
+        }
+      },
+      "vector": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 39.325232,
+          "ci95": [
+            37.452414,
+            41.799159
+          ],
+          "p95": 49.299062
+        },
+        "access check": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 4.16375,
+          "ci95": [
+            4.1237,
+            4.2589
+          ],
+          "p95": 5.3719
+        },
+        "access check per document": {
+          "unit": "µs",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 3.25293,
+          "ci95": [
+            3.221641,
+            3.327266
+          ],
+          "p95": 4.196797
+        },
+        "vector ranking": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 31.10865,
+          "ci95": [
+            30.0976,
+            34.197
+          ],
+          "p95": 41.0303
+        },
+        "added by access control": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 7.217637,
+          "ci95": [
+            6.710983,
+            7.931162
+          ],
+          "p95": 10.589046
+        },
+        "comparison server, whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 31.798279,
+          "ci95": [
+            30.840295,
+            34.072278
+          ],
+          "p95": 40.440681
+        }
+      },
+      "hybrid": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 89.755748,
+          "ci95": [
+            85.184419,
+            96.609773
+          ],
+          "p95": 116.209468
+        },
+        "access check": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 4.1826,
+          "ci95": [
+            4.119,
+            4.3366
+          ],
+          "p95": 5.4127
+        },
+        "access check per document": {
+          "unit": "µs",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 3.267656,
+          "ci95": [
+            3.217969,
+            3.387969
+          ],
+          "p95": 4.228672
+        },
+        "keyword ranking": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 45.9346,
+          "ci95": [
+            42.4429,
+            50.5156
+          ],
+          "p95": 64.3711
+        },
+        "vector ranking": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 33.94355,
+          "ci95": [
+            32.8598,
+            36.912
+          ],
+          "p95": 44.0694
+        },
+        "added by access control": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 31.605339,
+          "ci95": [
+            28.487023,
+            35.154226
+          ],
+          "p95": 45.837047
+        },
+        "comparison server, whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 57.593851,
+          "ci95": [
+            54.183448,
+            61.033686
+          ],
+          "p95": 72.956786
+        }
+      },
+      "list": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 7.795074,
+          "ci95": [
+            7.428223,
+            8.06897
+          ],
+          "p95": 9.424058
+        },
+        "access check": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 4.1237,
+          "ci95": [
+            4.0725,
+            4.2409
+          ],
+          "p95": 5.3709
+        },
+        "access check per document": {
+          "unit": "µs",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 3.221641,
+          "ci95": [
+            3.181641,
+            3.313203
+          ],
+          "p95": 4.196016
+        }
+      },
+      "open": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 1.944418,
+          "ci95": [
+            1.813538,
+            2.052173
+          ],
+          "p95": 2.404417
+        }
+      },
+      "open_refused": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 0.888849,
+          "ci95": [
+            0.858108,
+            0.916854
+          ],
+          "p95": 1.058779
+        }
+      },
+      "open_version": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 1.655954,
+          "ci95": [
+            1.586967,
+            1.726293
+          ],
+          "p95": 2.034428
+        }
+      },
+      "open_version_refused": {
+        "whole request": {
+          "unit": "ms",
+          "n_requests": 360,
+          "n_pairs": 120,
+          "median": 0.866379,
+          "ci95": [
+            0.83143,
+            0.89327
+          ],
+          "p95": 1.094069
+        }
+      }
+    }
+  }
+}

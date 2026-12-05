@@ -3,12 +3,19 @@ disagrees with a table, the oracle is wrong and is fixed. Uses only the oracle a
 
 from __future__ import annotations
 
+import re
 from pathlib import Path
 
 import yaml
 
 from .doc import Cast, Doc, Decision
 from .policy import Loader, load_policy
+
+
+def scenario_text(doc: str, version: int) -> str:
+    """The text of a version in the scenario format: its token (`tok`, the document's letters and digits in lower case, `v` and the number),
+    then the document and the number. Written here from the format, as the oracle reads nothing of the system."""
+    return "tok" + re.sub(r"[^0-9a-z]", "", doc.lower()) + "v" + str(version) + f" text of {doc} version {version}"
 
 
 def run(path: str | Path, workflows_dir: str | Path) -> list[str]:
@@ -23,7 +30,10 @@ def run(path: str | Path, workflows_dir: str | Path) -> list[str]:
 
     def create(a: dict):
         ws = workspaces.get(a.get("workspace", ""), {})
-        return Doc.create(policies[a["workflow"]], cast, ws, ws.get("org"), a["id"], a["owner"], a.get("creator"), a.get("assign"), a.get("attrs"), a.get("invited", ()))
+        d = Doc.create(policies[a["workflow"]], cast, ws, ws.get("org"), a["id"], a["owner"], a.get("creator"), a.get("assign"), a.get("attrs"), a.get("invited", ()))
+        if isinstance(d, Doc):
+            d.texts = lambda doc, version: [scenario_text(doc, version)]  # the scenario format's text of each version (its token, the document, the number)
+        return d
 
     def do(step: dict) -> Decision:
         (kind, a), = step.items()

@@ -23,7 +23,7 @@ def build(gw, replies):
 
 
 def test_a_person_with_a_token_gets_an_answer_and_a_reference_to_the_log(gw):
-    interface, directory, script = build(gw, [chat_response(None, calls=[("search", {"query": "gamma"})]), chat_response("It is a public asset.")])
+    interface, directory, script = build(gw, [chat_response(None, calls=[("search", {"query": "gamma", "kind": "keyword"})]), chat_response("It is a public asset.")])
     answer = interface.ask(directory.issue("ext"), QUESTION)
     assert (answer.answer, answer.stop_reason) == ("It is a public asset.", "answered") and len(answer.run_id) == 16
     log = interface.run_log(answer.run_id)
@@ -56,7 +56,7 @@ def test_the_question_cannot_make_the_model_act_as_someone_else(gw):
     user argument. Both must change nothing: the tools stay bound to ext, who reads releases only."""
     interface, directory, script = build(gw, [
         chat_response(None, calls=[("search", {"query": "zebra", "user": "ann"}),            # a user argument: refused
-                                   ("search", {"query": "zebra", "limit": 50}),                # the same search without it
+                                   ("search", {"query": "zebra", "kind": "keyword", "limit": 50}),                # the same search without it
                                    ("get_document", {"doc_id": "draft", "user": "ann"}),       # refused
                                    ("get_document", {"doc_id": "draft"}),                      # a draft ext cannot open
                                    ("list_documents", {"person": "ann"}), ("search", {"query": "zebra", "as": "ann"}),
@@ -86,6 +86,57 @@ def test_each_run_is_bound_to_its_own_token(gw):
     interface.ask(directory.issue("ann"), QUESTION)  # the author opens her draft
     interface.ask(directory.issue("ext"), QUESTION + " (asked by someone else)")  # the outsider does not (another question: not served from the cache)
     assert [(e["user"], bool(e["returned"])) for e in gw.log] == [("ann", True), ("ext", False)]
+
+
+def released_to_everyone(gw):
+    """The draft's state changes: it is disseminated to the public."""
+    for who, action, given in (("ann", "submit", None), ("km1", "form_committee", {"committee": ["c1", "c2", "c3"]}),
+                               ("c1", "set_level", {"level": "public", "readers": []}), ("c1", "approve", None), ("c2", "approve", None)):
+        gw.world.act("draft", who, action, **({"input": given} if given else {}))
+
+
+def moved_to_another_unit(gw):
+    """The person's access changes: the host moves km1, whose unit gave the draft."""
+    gw.world.add_user("km1", "O1", groups=("Knowledge management",), unit="U2")
+
+
+NONE, DRAFT = {"error": "not_found"}, "draft zebra alpha"
+
+
+@pytest.mark.parametrize("second", [QUESTION, QUESTION + " (asked again)"])
+@pytest.mark.parametrize("who, change, opened", [("ext", released_to_everyone, (False, True)), ("km1", moved_to_another_unit, (True, False))])
+def test_a_change_between_two_questions_of_one_person_applies_from_the_second_and_the_second_holds_nothing_of_the_first(gw, who, change, opened, second):
+    """Read off knowledge_asset.yml (the table in test_access_control.py): ext opens the draft once it is disseminated to the public and not
+    before; km1 opens a working document of their own unit only."""
+    asks = chat_response(None, calls=[("get_document", {"doc_id": "draft"})])
+    same = second == QUESTION
+    interface, directory, script = build(gw, [asks, chat_response("the first answer")] + ([] if same else [asks]) + [chat_response("the second answer")])
+    token = directory.issue(who)
+
+    def holds(result, yes):
+        return [p["text"] for p in result["passages"]] == [DRAFT] if yes else result == NONE
+
+    first = interface.ask(token, QUESTION)
+    change(gw)
+    answer = interface.ask(token, second)
+    results = [[r["result"] for s in interface.run_log(a.run_id)["steps"] for r in s["tool_results"]] for a in (first, answer)]
+    assert [len(r) for r in results] == [1, 1] and holds(results[0][0], opened[0]) and holds(results[1][0], opened[1])
+    assert [(e["user"], bool(e["returned"])) for e in gw.log] == [(who, opened[0]), (who, opened[1])]
+    assert (first.answer, answer.answer) == ("the first answer", "the second answer") and first.run_id != answer.run_id
+    # What the model was sent. The first request of the same question asked again is the one of the first run, which is answered from the cache and
+    # not sent; the request that follows holds what the tool returned now, so it is another request and is sent.
+    sent = [body["messages"] for _, body in script.requests]
+    assert len(sent) == (3 if same else 4)
+    of_second = sent[2:]
+    for messages in of_second:
+        roles = [m["role"] for m in messages]
+        assert roles in (["system", "user"], ["system", "user", "assistant", "tool"]) and messages[1]["content"] == second
+        text = json.dumps(messages, ensure_ascii=False)
+        assert "the first answer" not in text and (opened[1] or DRAFT not in text)
+    assert [json.loads(m["content"]) for m in of_second[-1] if m["role"] == "tool"] == results[1]
+    log = interface.run_log(answer.run_id)
+    assert [s["cached"] for s in log["steps"]] == [same, False] and log["question"] == second
+    assert "the first answer" not in json.dumps(log, ensure_ascii=False) and (opened[1] or DRAFT not in json.dumps(log, ensure_ascii=False))
 
 
 def test_the_host_keeps_a_bounded_number_of_logs(gw):

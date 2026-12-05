@@ -1,4 +1,4 @@
-# Card 7 (JSON is YAML).
+# Card 7 (JSON is YAML). The recipient is a post: the document names the position and the unit (PMK 164/PMK.01/2021 Lampiran I.D.6.a); recip holds it, recip2 is in that unit without it, recipx holds it in another unit.
 {
  "name": "Card 7, official document (secrecy level, approval, certified signature)",
  "workflows": [
@@ -23,7 +23,10 @@
   },
   "recip": {
    "org": "O2",
-   "unit": "R1"
+   "unit": "R1",
+   "positions": [
+    "kepala_bagian"
+   ]
   },
   "staff": {
    "org": "O1",
@@ -34,6 +37,17 @@
    "unit": "U1",
    "positions": [
     "filing"
+   ]
+  },
+  "recip2": {
+   "org": "O2",
+   "unit": "R1"
+  },
+  "recipx": {
+   "org": "O2",
+   "unit": "R2",
+   "positions": [
+    "kepala_bagian"
    ]
   }
  },
@@ -57,13 +71,12 @@
      ],
      "signer": [
       "signer"
-     ],
-     "recipient": [
-      "recip"
      ]
     },
     "attrs": {
-     "secrecy": "SR"
+     "secrecy": "SR",
+     "recipient_post": "kepala_bagian",
+     "recipient_unit": "R1"
     }
    }
   },
@@ -81,13 +94,12 @@
      ],
      "signer": [
       "signer"
-     ],
-     "recipient": [
-      "recip"
      ]
     },
     "attrs": {
-     "secrecy": "R"
+     "secrecy": "R",
+     "recipient_post": "kepala_bagian",
+     "recipient_unit": "R1"
     }
    }
   },
@@ -105,13 +117,12 @@
      ],
      "signer": [
       "signer"
-     ],
-     "recipient": [
-      "recip"
      ]
     },
     "attrs": {
-     "secrecy": "T"
+     "secrecy": "T",
+     "recipient_post": "kepala_bagian",
+     "recipient_unit": "R1"
     }
    }
   },
@@ -129,18 +140,23 @@
      ],
      "signer": [
       "signer"
-     ],
-     "recipient": [
-      "recip"
      ]
     },
     "attrs": {
-     "secrecy": "B"
+     "secrecy": "B",
+     "recipient_post": "kepala_bagian",
+     "recipient_unit": "R1"
     }
    }
   },
   {
    "expect_access": {
+    "guidance": {
+     "SR": "Unsigned draft; not an official document.",
+     "R": "Unsigned draft; not an official document.",
+     "T": "Unsigned draft; not an official document.",
+     "B": "Unsigned draft; not an official document."
+    },
     "docs": {
      "SR": "d-sr",
      "R": "d-r",
@@ -169,7 +185,9 @@
      "signer": [],
      "recip": [],
      "staff": [],
-     "fil": []
+     "fil": [],
+     "recip2": [],
+     "recipx": []
     }
    }
   },
@@ -188,13 +206,12 @@
        ],
        "signer": [
         "signer"
-       ],
-       "recipient": [
-        "recip"
        ]
       },
       "attrs": {
-       "secrecy": "TOP"
+       "secrecy": "TOP",
+       "recipient_post": "kepala_bagian",
+       "recipient_unit": "R1"
       }
      }
     },
@@ -211,7 +228,7 @@
       "input": {
        "signature": {
         "ref": "c",
-        "digest": "d-r@1"
+        "digest": "0b817a0ebc13022638e8a13347094ba0cdb2666bc8710771858495f9ef18ad6e"
        }
       }
      }
@@ -309,6 +326,12 @@
   },
   {
    "expect_access": {
+    "guidance": {
+     "SR": "Under approval, not signed; not an official document.",
+     "R": "Under approval, not signed; not an official document.",
+     "T": "Under approval, not signed; not an official document.",
+     "B": "Under approval, not signed; not an official document."
+    },
     "docs": {
      "SR": "d-sr",
      "R": "d-r",
@@ -337,7 +360,9 @@
      "signer": [],
      "recip": [],
      "staff": [],
-     "fil": []
+     "fil": [],
+     "recip2": [],
+     "recipx": []
     },
     "versions": {
      "SR": 1,
@@ -411,6 +436,9 @@
   },
   {
    "expect_access": {
+    "guidance": {
+     "R": "Unsigned draft; not an official document."
+    },
     "docs": {
      "R": "d-r"
     },
@@ -426,7 +454,9 @@
      ],
      "signer": [],
      "recip": [],
-     "staff": []
+     "staff": [],
+     "recip2": [],
+     "recipx": []
     },
     "versions": {
      "R": 1
@@ -547,6 +577,12 @@
   },
   {
    "expect_access": {
+    "guidance": {
+     "SR": "Approved, not yet signed; not an official document.",
+     "R": "Approved, not yet signed; not an official document.",
+     "T": "Approved, not yet signed; not an official document.",
+     "B": "Approved, not yet signed; not an official document."
+    },
     "docs": {
      "SR": "d-sr",
      "R": "d-r",
@@ -580,7 +616,9 @@
      ],
      "recip": [],
      "staff": [],
-     "fil": []
+     "fil": [],
+     "recip2": [],
+     "recipx": []
     },
     "versions": {
      "SR": 1,
@@ -670,7 +708,7 @@
       "input": {
        "signature": {
         "ref": "c",
-        "digest": "d-sr@9"
+        "digest": "f465f86e7b1c7c9a85175ac63a2df47c79b1cbd644f144eb7bc47b2699cfc839"
        }
       }
      }
@@ -688,7 +726,7 @@
       "input": {
        "signature": {
         "ref": "c",
-        "digest": "d-sr@1"
+        "digest": "035f1ab3770e13cf4417db2109a5e333e441feaf0fd8fc9de6ab78f641d44900"
        }
       }
      }
@@ -704,7 +742,7 @@
     "input": {
      "signature": {
       "ref": "cert-SR",
-      "digest": "d-sr@1"
+      "digest": "035f1ab3770e13cf4417db2109a5e333e441feaf0fd8fc9de6ab78f641d44900"
      }
     }
    }
@@ -717,7 +755,7 @@
     "input": {
      "signature": {
       "ref": "cert-R",
-      "digest": "d-r@2"
+      "digest": "b5dec8f40fade30e6ef53123a94d4d0f7e9532256842af870e0724592c45d6d4"
      }
     }
    }
@@ -730,7 +768,7 @@
     "input": {
      "signature": {
       "ref": "cert-T",
-      "digest": "d-t@1"
+      "digest": "ff8ce4b880e8c2f861c91519f7690b8cd52d6e9437c416ea535aa33cec8719d9"
      }
     }
    }
@@ -743,13 +781,19 @@
     "input": {
      "signature": {
       "ref": "cert-B",
-      "digest": "d-b@1"
+      "digest": "464ad39570b0a18a9860c952ba9c99a84daca9ad74bd8ea5e2c168816aa90528"
      }
     }
    }
   },
   {
    "expect_access": {
+    "guidance": {
+     "SR": null,
+     "R": null,
+     "T": null,
+     "B": null
+    },
     "docs": {
      "SR": "d-sr",
      "R": "d-r",
@@ -786,7 +830,9 @@
      ],
      "fil": [
       "B"
-     ]
+     ],
+     "recip2": [],
+     "recipx": []
     }
    }
   },
@@ -832,6 +878,12 @@
   },
   {
    "expect_access": {
+    "guidance": {
+     "SR": null,
+     "R": null,
+     "T": null,
+     "B": null
+    },
     "docs": {
      "SR": "d-sr",
      "R": "d-r",
@@ -868,7 +920,9 @@
      ],
      "fil": [
       "B"
-     ]
+     ],
+     "recip2": [],
+     "recipx": []
     },
     "versions": {
      "SR": 1,

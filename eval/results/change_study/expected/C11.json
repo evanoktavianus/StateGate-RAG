@@ -1,0 +1,6 @@
+[
+{"state":"signed","where":{"secrecy":"R"},"persons":["ASSIGNED:approvers&!AUTHOR&!ASSIGNED:signer&!ASSIGNED:recipient","UNIT:@doc&!AUTHOR&!ASSIGNED:signer&!ASSIGNED:recipient"],"what":"open","before":"none","after":"latest"}
+,{"state":"signed","where":{"secrecy":"R"},"persons":["ASSIGNED:approvers&!AUTHOR&!ASSIGNED:signer&!ASSIGNED:recipient","UNIT:@doc&!AUTHOR&!ASSIGNED:signer&!ASSIGNED:recipient"],"what":"find","before":"none","after":"latest"}
+,{"state":"stored","where":{"secrecy":"R"},"persons":["ASSIGNED:approvers&!AUTHOR&!ASSIGNED:signer&!ASSIGNED:recipient","UNIT:@doc&!AUTHOR&!ASSIGNED:signer&!ASSIGNED:recipient"],"what":"open","before":"none","after":"latest"}
+,{"state":"stored","where":{"secrecy":"R"},"persons":["ASSIGNED:approvers&!AUTHOR&!ASSIGNED:signer&!ASSIGNED:recipient","UNIT:@doc&!AUTHOR&!ASSIGNED:signer&!ASSIGNED:recipient"],"what":"find","before":"none","after":"latest"}
+]

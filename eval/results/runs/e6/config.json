@@ -1,0 +1,90 @@
+{
+ "_config_sha": "config_sha is the sha256 of this file without cap_usd, cap_slices and concurrency, so a change of cap_usd (the cost target) keeps the finished runs; every other key, the judges section included, is in the sha",
+ "answer_now": true,
+ "answer_now_message_sha256": "bf0a1da5c33f56468b99efdbda0d84d817dbb9a3c6d216165f2a76a997fb2651",
+ "cap_usd": 40,
+ "_cap_usd": "cap_usd is the cost TARGET of the run, 28 USD; the estimates add up to about 16.1 (the main model at USD 0.0007 a run, measured on Relace), so the headroom is large. Reaching it (the spend, or the spend projected from the runs still to do, at or above the target: >=) only warns: the runner, the no-state arm and each judge print a warning (once) and write TARGET_PASSED.json into the run folder, and the stage report has a 'target passed' line; the run goes on and nothing stops on cost. cap_usd is outside the config sha, so changing it keeps the finished runs. The gate needs it set, above 0 and at most --max-cap (28), the largest target it accepts",
+ "_cap_slices": "cap_slices (USD) are ESTIMATES of what each source will spend, reported in the stage report and as a warning in the runner, no-state and judge logs when a source passes its estimate; they are not limits and never stop a source. Every estimate is above 0; the gate and the stage report warn when they add up to more than 90% of cap_usd, the cost target. Each estimate is rounded up to one decimal. Runner: 11,007 runs of the main model at USD 0.0007 (7.70; measured on Relace, 0.000693 a run on 21 runs of the pilot plan) and 3,195 of the second model at 0.0010 (3.20: 355 runs per condition x 3 conditions x 3 runs; DeepSeek-V4.1-Flash measured USD 0.00063 to 0.00086 a run in the pilot of 1 December 2026) = 10.90, estimate 10.9. No-state: 1,332 no-state runs (677 guided pairs of the final 1,066 questions at repeat 0, counted from the shipped answers, + 5 x 131 pairs of the stratified questions): 1,332 x 0.0007 = 0.93, and the second model's pairs, 3 x 131 x 0.0007 = 0.28 more = 1.21, estimate 1.3. About 10,551 judge calls a judge (re-judged replies add calls) = 2,031 rows of the main set at repeat 0 (677 guided pairs x 3 rows) + 5 repeats x 355 guided runs x 3 rows (guided, control, no-state) = 5,325 + the second model's 3 runs x 355 x 3 = 3,195 (the guided share of the second model is taken as the main model's); at the stored cost per call, muse 10,551 x 0.00028 = 2.95 and glm 10,551 x 0.00008 = 0.84: estimates 3.0 and 0.9. The total of the estimates is 10.9 + 1.3 + 3.0 + 0.9 = 16.1 USD (15.90 before rounding up). A pilot confirms the row count and the cost per call before the full run",
+ "cap_slices": {
+  "runner": 14.0,
+  "nostate": 4.0,
+  "judges": {
+   "muse": 5.0,
+   "glm": 1.0
+  }
+ },
+ "keep_answers": true,
+ "cost_factor": 1.5,
+ "attempts": 3,
+ "refusal_attempts": 6,
+ "concurrency": {
+  "start": 60,
+  "step": 30,
+  "max": 120,
+  "seconds": 30
+ },
+ "error_rate": 0.02,
+ "guidance_texts_sha256": "7f89d3148d90d33480f127aae2e8333288bab5faac905aac97a3f2ee0414e3a0",
+ "judge_rules_digest": "542a41ae7c28",
+ "_judges_estimate": "estimate_usd_per_call is an estimate of the cost of one judge call in USD (GLM 0.0001, Muse 0.0004: about 1.3 times the cost per call of the stored judging, USD 0.25 and 0.85 for 3,000 calls); it is the judge's estimate for one call, reported in the stage report (cost per call against it; a ratio above 1.5 fails the report)",
+ "_fallback_provider": "fallback_provider of the GLM model: the providers asked, in this order, when Relace has failed a call after its tries (each one pinned alone, with fresh tries; evalkit.e6.client.HttpTransport). They are every provider of the OpenRouter endpoint list for z-ai/glm-5.3-flash on 1 December 2026 whose price at the mix of the runs (98.1% input tokens) is within 25% of the price of Relace (Relace 0.0365, Pareto Inference 0.0392 (+7%), the Wafer endpoint wafer/us 0.0447 (+23%) USD per million tokens) and that takes tools, seed and 4,000 output tokens; wafer/us is an endpoint tag, so that the other, dearer Wafer endpoint is never used. The GLM judge falls back to Pareto Inference only: as the judge, the replies served by wafer/us did not keep the document ids the judge prompt asks for, so their verdicts could not be read. The endpoint list of that day is in the evidence of the run. Every call records the provider that served it; the release step reports the share of each provider per model and arm (providers.json)",
+ "judges": {
+  "glm": {
+   "model": "z-ai/glm-5.3-flash",
+   "provider": "Relace",
+   "fallback_provider": [
+    "Pareto Inference"
+   ],
+   "max_tokens": 1500,
+   "reasoning_effort": "medium",
+   "temperature": 0,
+   "estimate_usd_per_call": 0.0001
+  },
+  "muse": {
+   "model": "meta/muse-spark-1.3-contributor",
+   "provider": "Meta",
+   "max_tokens": 6000,
+   "reasoning_effort": "medium",
+   "temperature": 0,
+   "estimate_usd_per_call": 0.0004
+  }
+ },
+ "models": {
+  "deepseek/deepseek-v4.1-flash-1017": {
+   "provider": "Sail Research",
+   "max_tokens": 8000,
+   "temperature": 0,
+   "seed": 20261121,
+   "estimate_usd_per_run": 0.001,
+   "repeats": 2
+  },
+  "z-ai/glm-5.3-flash": {
+   "provider": "Relace",
+   "fallback_provider": [
+    "Pareto Inference",
+    "wafer/us"
+   ],
+   "max_tokens": 4000,
+   "temperature": 0,
+   "seed": 20261121,
+   "estimate_usd_per_run": 0.0007,
+   "repeats": 5
+  }
+ },
+ "reasoning_effort": "medium",
+ "_search_tool": "the agent's search tool takes a kind, keyword, semantic or hybrid, and a search that names none is refused: no kind is the default. Every record keeps the kind of each search (search_kind), and the release step reports the share of each kind per model and condition",
+ "search_kinds": [
+  "keyword",
+  "semantic",
+  "hybrid"
+ ],
+ "search_kind_required": true,
+ "_query_embedder": "a semantic or hybrid search embeds its query with the model the corpus was embedded with, through OpenRouter; each call is logged under calls/embeddings-SOURCE-<pid>.jsonl with its cost (the reply's cost, else the tokens at usd_per_million), its vector is kept for the replay (evalkit.e6.query_vectors), and the run's record counts it in cost",
+ "query_embedder": {
+  "model": "openai/text-embedding-3-small",
+  "usd_per_million": 0.02
+ },
+ "step_limit": 8,
+ "system_prompt_sha256": "44e1a34c1750c17286825fb0ce5418ac38ecca358967c9cfc40ece9736a9768e",
+ "window": 100
+}

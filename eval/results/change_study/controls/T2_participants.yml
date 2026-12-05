@@ -1,0 +1,32 @@
+# Meeting minutes. Leadership creates the minutes, names a notetaker of the unit and the participants.
+name: Meeting minutes
+initial: draft
+default_access: deny
+
+create:
+  by: { position: leadership }
+  assign:
+    notetaker: { from: unit, min: 1, max: 1 }
+    participants: { from: organization, min: 0 }
+
+states:
+  draft:
+    guidance: "Draft minutes; not circulated."
+    access:
+      - { who: { assigned: notetaker }, serve: latest, find: latest }
+    on:
+      upload: { to: draft, by: { assigned: notetaker } }
+      circulate: { to: circulated, by: { assigned: notetaker } }
+
+  circulated:
+    guidance: "Circulated for correction; not approved."
+    access:
+      - { who: [{ assigned: notetaker }, author, { assigned: participants }], serve: { from: circulated }, find: { from: circulated } }
+    on:
+      correct: { to: draft, by: [author, { assigned: participants }] }
+      approve: { to: approved, by: author }
+
+  approved:
+    access:
+      - { who: [{ assigned: notetaker }, author, { assigned: participants }, unit], serve: { from: approved }, find: { from: approved } }
+    on: {}

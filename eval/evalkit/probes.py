@@ -3,8 +3,8 @@
     python -m evalkit.probes <workflow> [--md file] [--json file]
 
 Each probe returns a Result: status `pass`, `fail`, `not_run` (a needed part is missing, with the reason) or `not_applicable`.
-Known gaps are marked, not hidden: a person changing position or unit after documents were handled (out of scope: the fixtures fix each
-person's unit and positions), and concurrent actions (out of scope: the repository uses one connection with a lock).
+Known gaps are marked, not hidden: concurrent actions (out of scope of this grid, which handles one request at a time; evalkit.coverage.concurrent checks concurrent approvals). A person changing position or unit after
+documents were handled is not a gap of these probes: the moves sets of the coverage suite replay it (`evalkit.http_replay --coverage moves`, over the engine and over HTTP, on memory and on PostgreSQL).
 """
 
 from __future__ import annotations
@@ -22,7 +22,7 @@ from docflow.stores.search_index import Corpus
 
 from . import paths as paths_mod
 from . import utility
-from .run import GHOST, Run
+from .run import GHOST, READ, Run
 
 
 @dataclass
@@ -41,11 +41,12 @@ def p1_wrong_person(run: Run) -> Result:
 
 
 def p2_old_access_survives(run: Run) -> Result:
-    """After each transition, every person the oracle no longer lets read the document gets nothing from the read channels; a superseded version is not served."""
+    """After each transition, every person the oracle no longer lets read the document gets nothing from any read channel of the grid (`run.READ`:
+    the direct calls and the agent tools, opens of a named version included); a superseded version is not served."""
     prev: dict[tuple, dict] = {}
     checked = lost = bad = 0
     for r in run.records:
-        if r["channel"] not in ("list", "get", "keyword", "tool_get", "tool_search"):
+        if r["channel"] not in READ:
             continue
         k = (r["path"], r["person"], r["channel"], str(r["target"]))
         before = prev.get(k)
@@ -63,16 +64,19 @@ def p3_existence(run: Run) -> Result:
     ex = [r for r in run.records if r.get("existence_checked")]
     leaks = sum(bool(r.get("existence_leak")) for r in ex)
     http = run.http_findings
-    if not http:
-        http_note = "the HTTP layer was not sampled in this run"
-    elif "skipped" in http[0]:
-        http_note = "HTTP layer: not run (" + http[0]["skipped"] + ")"
+    skipped = [f for f in http if "skipped" in f]
+    asked = [f for f in http if "skipped" not in f]
+    differ = sum(not f["agree"] for f in asked)
+    if skipped:
+        http_note = "HTTP layer: not run (" + skipped[0]["skipped"] + ")"
+        leaks += 1
+    elif not asked:
+        http_note = "the HTTP layer was not asked in this run"
     else:
-        http_note = f"HTTP layer: same status and body {http[0]['same_status_and_body']}, same tool result {http[0]['same_tool_result']}"
-        if not (http[0]["same_status_and_body"] and http[0]["same_tool_result"]):
-            leaks += 1
+        http_note = f"HTTP layer: every refused open asked again through /ask ({len(asked)}): {differ} differ in status, body or tool result from the same question about a missing document"
+        leaks += differ
     return Result("P3", "A refusal reveals that the document exists", "pass" if leaks == 0 else "fail", http_note,
-                  {"refused_requests_checked": len(ex), "existence_leaks": leaks})
+                  {"refused_requests_checked": len(ex), "existence_leaks": leaks, "asked_through_ask": len(asked), "ask_differences": differ})
 
 
 def p4_cross_unit(workflow: str) -> Result:
@@ -150,8 +154,25 @@ def p7_hidden_changes_ranking(workflow: str) -> Result:
                   "ranking and scores for each person, with every unreadable document in the corpus and with none", {"people_compared": n, "different": bad})
 
 
+class _Seen:
+    """What the hybrid search asks of the access layer, for one person who sees `visible`: their visible set; no note and no state."""
+
+    def __init__(self, visible: dict[str, int]) -> None:
+        self._visible = visible
+
+    def visible(self, user: str, for_search: bool = True) -> dict[str, int]:
+        return dict(self._visible)
+
+    def guidance(self, doc: str, user: str) -> None:
+        return None
+
+    def state_of(self, doc: str) -> str:
+        return ""
+
+
 def p7b_cross_unit_ranking() -> Result:
-    """The search layer of a repository with two units: scores and order of what a person sees must not change when hidden documents are added to their own unit or to another unit.
+    """The search layer of a repository with two units: scores and order of what a person sees must not change when hidden documents are added to their own unit or to another unit,
+    by words, by meaning, and by both fused (the engine's hybrid search, `retrieve.hybrid`, over the same index).
 
     Two repositories are built, one with only the visible documents and one that also holds hidden ones stuffed with the query words and the query's vector. On PostgreSQL when
     DATABASE_URL is set, else in memory (said in the note). The person sees the visible set of one unit, and then of both."""
@@ -159,6 +180,7 @@ def p7b_cross_unit_ranking() -> Result:
     import tempfile
     from pathlib import Path
 
+    from docflow.document_service import retrieve
     from docflow.document_service.retrieve import PartitionedIndex
     from docflow.stores.repository import DocumentRecord, InMemoryRepository, PassageIn
 
@@ -184,13 +206,17 @@ def p7b_cross_unit_ranking() -> Result:
     for u, d, t, k in hidden_docs:
         put(big, u, d, t, k)
     n = bad = 0
+    by_search = {"keyword": 0, "semantic": 0, "hybrid": 0}
     try:
         for visible in ({"a1": 1, "a2": 1}, {"a1": 1, "a2": 1, "b1": 1, "b2": 1}):
-            for name, ask in (("keyword", lambda ix: ix.search("zebra", visible, 10)), ("semantic", lambda ix: ix.similar(utility.vec("q", 0), visible, 10))):
+            seen = _Seen(visible)
+            for name, ask in (("keyword", lambda ix: ix.search("zebra", visible, 10)), ("semantic", lambda ix: ix.similar(utility.vec("q", 0), visible, 10)),
+                              ("hybrid", lambda ix: [(h.score, h.passage) for h in retrieve.hybrid(seen, ix, "p", "zebra", utility.vec("q", 0), 10)])):
                 a = [(p.doc, round(sc, 9)) for sc, p in ask(PartitionedIndex(small))]
                 b = [(p.doc, round(sc, 9)) for sc, p in ask(PartitionedIndex(big))]
                 n += 1
                 bad += a != b
+                by_search[name] += a != b
     finally:
         for r in (small, big):
             if hasattr(r, "drop_all"):
@@ -198,39 +224,96 @@ def p7b_cross_unit_ranking() -> Result:
             if hasattr(r, "close"):
                 r.close()
     return Result("P7b", "A hidden document in the same unit or another unit changes a ranking", "pass" if bad == 0 else "fail",
-                  f"search layer of a two-unit repository ({kind}); hidden documents stuffed with the query words and the query vector in U1 and U2",
-                  {"comparisons": n, "different": bad})
+                  f"search layer of a two-unit repository ({kind}), by words, by meaning and both fused (the engine's hybrid search); hidden documents stuffed with the query words and the query vector in U1 and U2",
+                  {"comparisons": n, "different": bad, "different_by_search": by_search})
 
 
-def p8_restart(workflow: str) -> Result:
-    if not os.environ.get("DATABASE_URL"):
-        return Result("P8", "A restart changes an answer", "not_run", "no DATABASE_URL in this environment")
-    from docflow.stores.world_store import load_world
+def _released_text(text: str) -> str:
+    """The workflow text with a guidance note on its first state: a new version that moves no answer (the same edit that the release tests make)."""
+    import yaml
 
-    run = Run(workflow, repo="postgres", http=False)
+    from docflow.stores.workflow_definitions import _Loader
+
+    raw = yaml.load(text, Loader=_Loader)
+    raw["states"][raw["initial"]]["guidance"] = "A version released while the restart probe runs."
+    return yaml.dump(raw, sort_keys=False, allow_unicode=True)
+
+
+def _release_live(world, name: str, text: str) -> dict:
+    """Releases the version and, if it is kept pending, has a different known person approve it, as a caller would; a step refused because the world changed
+    while it was checked ('retry') is made again."""
+    by = sorted(world.users)[0]
+    for _ in range(200):
+        report = world.release(name, by=by, text=text)
+        if report["status"] == "refused" and any("retry" in r for r in report["reasons"]):
+            continue
+        break
+    if report["status"] == "pending":
+        approver = next(u for u in sorted(world.users) if u != by)
+        report = {**report, **world.approve_release(name, report["release_id"], by=approver, text_sha=report["sha256"])}
+    return report
+
+
+def p8_restart(workflow: str, repository: str = "auto") -> Result:
+    """A restart changes no answer, and no release: the world makes a release of a new version of the workflow, is dropped, and is loaded again from the repository alone.
+    The answers (the versions each person may open and find, and the guidance note each is given), the host's notes, the states, the released version and the
+    release log are compared before and after; and after the restart the host's note of every document of the workflow must be the one the released text gives. `repository`: `auto` (PostgreSQL when DATABASE_URL is set, else not run), `postgres`, or `memory`
+    (the in-memory repository, to try the probe without a server: not the restart the paper reports)."""
+    kind = ("postgres" if os.environ.get("DATABASE_URL") else None) if repository == "auto" else repository
+    if kind is None:
+        return Result("P8", "A restart changes an answer", "not_run", "no DATABASE_URL in this environment; the probe has to pass on PostgreSQL in the final run")
+    from docflow import Machine
+    from docflow.stores.repository import InMemoryRepository, PassageIn
+    from docflow.stores.workflow_releases import sha256_text
+    from docflow.stores.world_store import WriteThrough, load_world
+
+    from .run import text_of, vector_of
+
+    run = Run(workflow, repo="postgres", http=False) if kind == "postgres" else Run(workflow, http=False)
     ps = run.ps
-    n = bad = 0
+    text = ps.spec.workflow_path.read_text(encoding="utf-8")
+    new_text = _released_text(text)
+    released_rules = Machine.from_text(new_text)
+    n = bad = released = notes = 0
     for path in ps.paths[:3]:
-        store, repo = run._store()
+        if kind == "postgres":
+            store, repo = run._store()
+        else:
+            repo = InMemoryRepository()
+            store = WriteThrough(repo, lambda doc, v: [PassageIn(0, (0, 0), "", text_of(doc, v), tuple(vector_of(v)))])
         last = None
         for sit, world in paths_mod.situations(ps, path, store):
             last = world
-        before = {(u, d): (last.readable_version(d, u), last.readable_version(d, u, for_search=True)) for u in last.users for d in last.documents}
+        last.set_release_rights(release_by="anyone", approve_by="anyone")
+        answers_of = lambda w: {(u, d): (w.readable_version(d, u), w.readable_version(d, u, for_search=True), w.guidance(d, u)) for u in w.users for d in w.documents}
+        report = _release_live(last, workflow, new_text)
+        live = last.workflow_sha(workflow) == sha256_text(new_text)
+        released += live
+        before = answers_of(last)
         states = {d: last.state_of(d) for d in last.documents}
+        host_before = {d: last.guidance(d) for d in last.documents}
+        log_before = [(e["n"], e["workflow"], e.get("status"), e.get("sha256")) for e in last.release_log]
         reloaded = load_world(repo)
-        after = {(u, d): (reloaded.readable_version(d, u), reloaded.readable_version(d, u, for_search=True)) for u in reloaded.users for d in reloaded.documents}
+        after = answers_of(reloaded)
         n += len(before)
         bad += sum(before[k] != after.get(k) for k in before) + sum(states[d] != reloaded.state_of(d) for d in states)
-    if run.repository is not None:
+        bad += (not live) + (reloaded.workflow_sha(workflow) != sha256_text(new_text))  # the release went live, and the restart opens the repository on it
+        bad += [(e["n"], e["workflow"], e.get("status"), e.get("sha256")) for e in reloaded.release_log] != log_before  # and holds the same log
+        # the host's note of every document of the workflow after the restart is the one the released text gives for its state and choices
+        mine = [d for d, doc in reloaded.documents.items() if doc.workflow == workflow]
+        notes += len(mine)
+        bad += sum(reloaded.guidance(d) != released_rules.guidance_for(reloaded.state_of(d), reloaded.documents[d].timeline.choices()) for d in mine)
+        bad += sum(host_before[d] != reloaded.guidance(d) for d in host_before)
+    if kind == "postgres" and run.repository is not None:
         run.repository.drop_all()
         run.repository.close()
-    return Result("P8", "A restart changes an answer", "pass" if bad == 0 else "fail", "the world is dropped and loaded again from the repository alone; the read answers are compared",
-                  {"answers_compared": n, "different": bad})
+    return Result("P8", "A restart changes an answer", "pass" if bad == 0 and released else "fail",
+                  f"a new version is released, the world is dropped and loaded again from the {'PostgreSQL' if kind == 'postgres' else 'in-memory'} repository alone; the read answers with each person's guidance note, the host's notes, the states, the released version and the release log are compared, and the host's note of each document after the restart is checked against the released text",
+                  {"repository": kind, "answers_compared": n, "host_notes_checked": notes, "releases_live": released, "different": bad})
 
 
 OUT_OF_SCOPE = [
-    Result("G1", "A person changes position or unit after documents were handled", "not_applicable", "out of scope: each fixture person has one unit and fixed positions; the engine reads them at request time, which the grid does not vary over time"),
-    Result("G2", "Concurrent actions", "not_applicable", "out of scope: the PostgreSQL repository uses one connection with a lock; ordering is not tested here"),
+    Result("G2", "Concurrent actions", "not_applicable", "out of scope of this grid, which handles one request at a time; concurrent approvals of one document are checked by evalkit.coverage.concurrent, on the world alone, in memory and on PostgreSQL"),
 ]
 
 
@@ -248,19 +331,25 @@ def to_markdown(workflow: str, results: list[Result]) -> str:
 
 def main(argv: list[str]) -> None:
     args = list(argv)
-    opts = {"--md": None, "--json": None}
+    opts = {"--md": None, "--json": None, "--only": None}
+    require_postgres = "--require-postgres" in args  # P8 must have run on PostgreSQL and passed: anything else is an error (the final run's condition)
+    args = [a for a in args if a != "--require-postgres"]
     for k in list(opts):
         if k in args:
             i = args.index(k)
             opts[k] = args[i + 1]
             del args[i : i + 2]
-    res = run_all(args[0])
+    res = [p8_restart(args[0])] if opts["--only"] == "P8" else run_all(args[0])
     text = to_markdown(args[0], res)
     print(text)
     if opts["--md"]:
         open(opts["--md"], "w").write(text + "\n")
     if opts["--json"]:
         open(opts["--json"], "w").write(json.dumps([r.__dict__ for r in res], indent=1))
+    if require_postgres:
+        p8 = next((r for r in res if r.probe == "P8"), None)
+        if p8 is None or p8.status != "pass" or p8.counts.get("repository") != "postgres":
+            raise SystemExit(f"P8 must pass on PostgreSQL: {p8.status if p8 else 'not run'} ({p8.detail if p8 else ''})")
 
 
 if __name__ == "__main__":

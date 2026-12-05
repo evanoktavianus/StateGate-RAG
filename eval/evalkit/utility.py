@@ -28,6 +28,7 @@ from docflow.stores.search_index import DIMS, Corpus
 from . import paths as paths_mod
 from .oracle import Cast, Doc
 from .oracle.policy import load_policy
+from .corpus import rebind
 from .worlds import build_cast, create_document
 
 QUERY = "evalkit"
@@ -38,15 +39,9 @@ def vec(doc: str, v: int) -> list[float]:
     return [1.0, (h % 97) / 97.0, (h % 89) / 89.0] + [0.0] * (DIMS - 3)
 
 
-def _rename(x, old: str, new: str):
-    """A signature digest is `<document>@<version>`: the input of a recorded step names the path's own document."""
-    if isinstance(x, str):
-        return x.replace(old + "@", new + "@")
-    if isinstance(x, dict):
-        return {k: _rename(v, old, new) for k, v in x.items()}
-    if isinstance(x, list):
-        return [_rename(v, old, new) for v in x]
-    return x
+def passages(doc: str, v: int) -> list[str]:
+    """The texts of a version of a document of this world, in order: what the corpus indexes and what a signature binds to."""
+    return [f"{QUERY} text of {doc} version {v}", f"{QUERY} {doc} second passage", f"Reference code CANARY-{doc}-v{v}."]
 
 
 def build(workflow: str, n_docs: int = 8):
@@ -54,6 +49,7 @@ def build(workflow: str, n_docs: int = 8):
     ps = paths_mod.generate(workflow)
     spec = ps.spec
     world = build_cast(spec)
+    world.texts = lambda doc, v: passages(doc, v) if doc in world.documents and 1 <= v <= world.documents[doc].timeline.version else None
     policy, cast = load_policy(spec.workflow_path), Cast.from_people(spec.people)
     ws = spec.workspaces[spec.workspace]
     oracle, corpus = {}, Corpus([], array.array("f"))
@@ -65,8 +61,10 @@ def build(workflow: str, n_docs: int = 8):
         create_document(world, spec, path.attrs, doc_id)
         assign = {k: v for k, v in spec.assign.items() if policy.create and k in (policy.create.get("assign") or {})}
         od = Doc.create(policy, cast, ws, ws.get("org"), doc_id, spec.owner, spec.creator, assign or None, path.attrs or None, spec.invited)
+        od.texts = lambda doc, v: passages(doc, v)
         for s in path.steps[:stop]:
-            s = type(s)(**{**s.__dict__, "input": _rename(s.input, spec.doc_id, doc_id)}) if getattr(s, "input", None) else s
+            # a recorded signature names the path's own document: it is bound to the digest of this document's current version
+            s = type(s)(**{**s.__dict__, "input": rebind(s.input, doc_id, world.documents[doc_id].timeline.version, world.texts)}) if getattr(s, "input", None) else s
             if s.event is not None:
                 world.fire_event(doc_id, s.action, s.event)
             else:
@@ -74,7 +72,7 @@ def build(workflow: str, n_docs: int = 8):
             od.apply(s.actor, s.action, s.input, s.event)
         oracle[doc_id] = od
         for v in range(1, od.version + 1):
-            corpus.add(doc_id, v, [f"{QUERY} text of {doc_id} version {v}", f"{QUERY} {doc_id} second passage", f"Reference code CANARY-{doc_id}-v{v}."], [vec(doc_id, v), vec(doc_id, v + 50), vec(doc_id, v + 70)])
+            corpus.add(doc_id, v, passages(doc_id, v), [vec(doc_id, v), vec(doc_id, v + 50), vec(doc_id, v + 70)])
     return world, corpus, oracle, spec
 
 
@@ -139,7 +137,7 @@ def scripted_ask_seconds(workflow: str = "card1_policy_analysis_simple") -> floa
 
     world, corpus, _, spec = build(workflow, 4)
     directory = AuthenticationDirectory(world)
-    script = Scripted([chat_response(None, calls=[("search", {"query": QUERY})]), chat_response("Scripted reply: done.")])
+    script = Scripted([chat_response(None, calls=[("search", {"query": QUERY, "kind": "keyword"})]), chat_response("Scripted reply: done.")])
     interface = Interface(directory, DocumentService(world, corpus), ModelClient(Settings(), script))
     t = time.perf_counter()
     interface.ask(directory.issue(spec.owner), "q")

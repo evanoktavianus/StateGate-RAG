@@ -1,0 +1,480 @@
+# The knowledge asset's committee votes (JSON is YAML): a majority of an odd committee of three or five (PMK 226/PMK.011/2019 Pasal 18(3), 18(6)),
+# one vote per member in a round (a vote on the other side is not_applicable, the same vote again already_given); a round starts when the committee is formed and when the level is set.
+{
+ "name": "Card 6, knowledge asset: the committee's votes",
+ "workflows": [
+  "knowledge_asset"
+ ],
+ "people": {
+  "ann": {
+   "org": "O1",
+   "unit": "U1"
+  },
+  "km": {
+   "org": "O1",
+   "unit": "U1",
+   "groups": [
+    "Knowledge management"
+   ]
+  },
+  "c1": {
+   "org": "O1",
+   "unit": "U2",
+   "groups": [
+    "Committee"
+   ]
+  },
+  "c2": {
+   "org": "O1",
+   "unit": "U2",
+   "groups": [
+    "Committee"
+   ]
+  },
+  "c3": {
+   "org": "O1",
+   "unit": "U2",
+   "groups": [
+    "Committee"
+   ]
+  },
+  "c4": {
+   "org": "O1",
+   "unit": "U2",
+   "groups": [
+    "Committee"
+   ]
+  },
+  "c5": {
+   "org": "O1",
+   "unit": "U2",
+   "groups": [
+    "Committee"
+   ]
+  }
+ },
+ "workspaces": {
+  "w": {
+   "org": "O1"
+  }
+ },
+ "steps": [
+  {
+   "add_document": {
+    "id": "d-five",
+    "workspace": "w",
+    "owner": "ann",
+    "workflow": "knowledge_asset"
+   }
+  },
+  {
+   "act": {
+    "doc": "d-five",
+    "by": "ann",
+    "action": "submit"
+   }
+  },
+  {
+   "act": {
+    "doc": "d-five",
+    "by": "km",
+    "action": "form_committee",
+    "input": {
+     "committee": [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5"
+     ]
+    }
+   }
+  },
+  {
+   "act": {
+    "doc": "d-five",
+    "by": "c1",
+    "action": "set_level",
+    "input": {
+     "level": "unit",
+     "readers": []
+    }
+   }
+  },
+  {
+   "act": {
+    "doc": "d-five",
+    "by": "c1",
+    "action": "approve"
+   }
+  },
+  {
+   "act": {
+    "doc": "d-five",
+    "by": "c2",
+    "action": "approve"
+   }
+  },
+  {
+   "expect_state": {
+    "doc": "d-five",
+    "state": "quality_assurance"
+   }
+  },
+  {
+   "act": {
+    "doc": "d-five",
+    "by": "c3",
+    "action": "request_changes"
+   }
+  },
+  {
+   "act": {
+    "doc": "d-five",
+    "by": "c4",
+    "action": "request_changes"
+   }
+  },
+  {
+   "expect_state": {
+    "doc": "d-five",
+    "state": "quality_assurance"
+   }
+  },
+  {
+   "act": {
+    "doc": "d-five",
+    "by": "c5",
+    "action": "approve"
+   }
+  },
+  {
+   "expect_state": {
+    "doc": "d-five",
+    "state": "disseminated"
+   }
+  },
+  {
+   "add_document": {
+    "id": "d-five-back",
+    "workspace": "w",
+    "owner": "ann",
+    "workflow": "knowledge_asset"
+   }
+  },
+  {
+   "act": {
+    "doc": "d-five-back",
+    "by": "ann",
+    "action": "submit"
+   }
+  },
+  {
+   "act": {
+    "doc": "d-five-back",
+    "by": "km",
+    "action": "form_committee",
+    "input": {
+     "committee": [
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5"
+     ]
+    }
+   }
+  },
+  {
+   "act": {
+    "doc": "d-five-back",
+    "by": "c1",
+    "action": "set_level",
+    "input": {
+     "level": "unit",
+     "readers": []
+    }
+   }
+  },
+  {
+   "act": {
+    "doc": "d-five-back",
+    "by": "c1",
+    "action": "approve"
+   }
+  },
+  {
+   "act": {
+    "doc": "d-five-back",
+    "by": "c2",
+    "action": "request_changes"
+   }
+  },
+  {
+   "act": {
+    "doc": "d-five-back",
+    "by": "c3",
+    "action": "request_changes"
+   }
+  },
+  {
+   "expect_state": {
+    "doc": "d-five-back",
+    "state": "quality_assurance"
+   }
+  },
+  {
+   "act": {
+    "doc": "d-five-back",
+    "by": "c4",
+    "action": "request_changes"
+   }
+  },
+  {
+   "expect_state": {
+    "doc": "d-five-back",
+    "state": "working"
+   }
+  },
+  {
+   "add_document": {
+    "id": "d-twice",
+    "workspace": "w",
+    "owner": "ann",
+    "workflow": "knowledge_asset"
+   }
+  },
+  {
+   "act": {
+    "doc": "d-twice",
+    "by": "ann",
+    "action": "submit"
+   }
+  },
+  {
+   "act": {
+    "doc": "d-twice",
+    "by": "km",
+    "action": "form_committee",
+    "input": {
+     "committee": [
+      "c1",
+      "c2",
+      "c3"
+     ]
+    }
+   }
+  },
+  {
+   "act": {
+    "doc": "d-twice",
+    "by": "c1",
+    "action": "set_level",
+    "input": {
+     "level": "unit",
+     "readers": []
+    }
+   }
+  },
+  {
+   "act": {
+    "doc": "d-twice",
+    "by": "c1",
+    "action": "approve"
+   }
+  },
+  {
+   "expect_refused": {
+    "step": {
+     "act": {
+      "doc": "d-twice",
+      "by": "c1",
+      "action": "request_changes"
+     }
+    },
+    "reason": "not_applicable"
+   }
+  },
+  {
+   "expect_refused": {
+    "step": {
+     "act": {
+      "doc": "d-twice",
+      "by": "c1",
+      "action": "approve"
+     }
+    },
+    "reason": "already_given"
+   }
+  },
+  {
+   "act": {
+    "doc": "d-twice",
+    "by": "c2",
+    "action": "request_changes"
+   }
+  },
+  {
+   "expect_state": {
+    "doc": "d-twice",
+    "state": "quality_assurance"
+   }
+  },
+  {
+   "act": {
+    "doc": "d-twice",
+    "by": "c3",
+    "action": "request_changes"
+   }
+  },
+  {
+   "expect_state": {
+    "doc": "d-twice",
+    "state": "working"
+   }
+  },
+  {
+   "act": {
+    "doc": "d-twice",
+    "by": "ann",
+    "action": "submit"
+   }
+  },
+  {
+   "act": {
+    "doc": "d-twice",
+    "by": "km",
+    "action": "form_committee",
+    "input": {
+     "committee": [
+      "c1",
+      "c2",
+      "c3"
+     ]
+    }
+   }
+  },
+  {
+   "act": {
+    "doc": "d-twice",
+    "by": "c1",
+    "action": "set_level",
+    "input": {
+     "level": "unit",
+     "readers": []
+    }
+   }
+  },
+  {
+   "act": {
+    "doc": "d-twice",
+    "by": "c1",
+    "action": "request_changes"
+   }
+  },
+  {
+   "act": {
+    "doc": "d-twice",
+    "by": "c2",
+    "action": "request_changes"
+   }
+  },
+  {
+   "expect_state": {
+    "doc": "d-twice",
+    "state": "working"
+   }
+  },
+  {
+   "add_document": {
+    "id": "d-level",
+    "workspace": "w",
+    "owner": "ann",
+    "workflow": "knowledge_asset"
+   }
+  },
+  {
+   "act": {
+    "doc": "d-level",
+    "by": "ann",
+    "action": "submit"
+   }
+  },
+  {
+   "act": {
+    "doc": "d-level",
+    "by": "km",
+    "action": "form_committee",
+    "input": {
+     "committee": [
+      "c1",
+      "c2",
+      "c3"
+     ]
+    }
+   }
+  },
+  {
+   "act": {
+    "doc": "d-level",
+    "by": "c1",
+    "action": "set_level",
+    "input": {
+     "level": "unit",
+     "readers": []
+    }
+   }
+  },
+  {
+   "act": {
+    "doc": "d-level",
+    "by": "c1",
+    "action": "approve"
+   }
+  },
+  {
+   "act": {
+    "doc": "d-level",
+    "by": "c2",
+    "action": "set_level",
+    "input": {
+     "level": "organization",
+     "readers": []
+    }
+   }
+  },
+  {
+   "act": {
+    "doc": "d-level",
+    "by": "c1",
+    "action": "request_changes"
+   }
+  },
+  {
+   "act": {
+    "doc": "d-level",
+    "by": "c2",
+    "action": "approve"
+   }
+  },
+  {
+   "expect_state": {
+    "doc": "d-level",
+    "state": "quality_assurance"
+   }
+  },
+  {
+   "act": {
+    "doc": "d-level",
+    "by": "c3",
+    "action": "request_changes"
+   }
+  },
+  {
+   "expect_state": {
+    "doc": "d-level",
+    "state": "working"
+   }
+  }
+ ]
+}

@@ -17,7 +17,7 @@ ROOT = Path(__file__).parent.parent
 DATA = Path(os.environ.get("DOCFLOW_DATA", str(Path(__file__).parent.parent / "eval/data/documents")))
 
 
-def mini_docs(per_unit=120):
+def mini_docs(per_unit=150):  # more documents than cells in a unit (122 per unit), so the build without a placement fills every cell
     docs = []
     for u in C.DOC_UNITS:
         for i in range(per_unit):
@@ -47,7 +47,7 @@ def test_the_fixture_is_moved_into_a_unit_and_nobody_is_shared_between_units():
     assert {p["org"] for p in a.people.values() if p["org"]} == {"O1", "O2"}  # its own organization and the other
     assert a.people["U1.req"]["org"] == "O2" and a.people["U1.req"]["unit"] in C.UNITS["O2"]
     assert a.attrs["requesting_unit"] == [a.people["U1.req"]["unit"], a.people["U1.req2"]["unit"]]  # the attribute follows the units
-    assert a.attrs["group"] == ["g1-u1", "g2-u1"] and a.people["U1.gh"]["groups"] == ["g1-u1"]  # a group label belongs to its unit
+    assert a.attrs["group"] == ["g1-u1", "g2-u1", "none"] and a.people["U1.gh"]["groups"] == ["g1-u1"]  # a group label belongs to its unit
     u4 = C.unit_spec(spec, "U4")
     assert u4.people[u4.owner]["org"] == "O2" and u4.people["U4.req"]["org"] == "O1"
 
@@ -101,8 +101,9 @@ def test_the_oracle_gives_every_person_the_answer_the_replayed_world_gives(built
             ws = spec.workspaces[spec.workspace]
             create = {k: v for k, v in spec.assign.items() if policy.create and k in (policy.create.get("assign") or {})}
             od = Doc.create(policy, cast, ws, ws.get("org"), a["doc"], spec.owner, spec.creator, create or None, cell.attrs or None, spec.invited)
+            od.texts = world.texts  # the set's texts, the input both sides read
             for s in cell.path.steps[: cell.index]:
-                assert od.apply(s.actor, s.action, C.rebind(s.input, a["doc"], od.version), s.event).allowed, (a["doc"], s)
+                assert od.apply(s.actor, s.action, C.rebind(s.input, a["doc"], od.version, world.texts), s.event).allowed, (a["doc"], s)
             for person in cast:
                 for find in (False, True):
                     seen += 1
@@ -112,7 +113,7 @@ def test_the_oracle_gives_every_person_the_answer_the_replayed_world_gives(built
     assert seen > 5000 and not bad, bad[:5]
 
 
-@pytest.mark.skipif(not (DATA / "docs.json").exists() or not (DATA / "chunks.jsonl").exists(), reason="the synthetic set is not here (eval/data/documents)")
+@pytest.mark.skipif(not (DATA / "docs.json").exists() or not ((DATA / "chunks.jsonl").exists() or (DATA / "chunks.jsonl.gz").exists()), reason="the synthetic set is not here (eval/data/documents)")
 def test_the_real_set_is_replayed():
     docs = json.loads((DATA / "docs.json").read_text())["docs"]
     corpus = Corpus.load(DATA, embeddings=False)

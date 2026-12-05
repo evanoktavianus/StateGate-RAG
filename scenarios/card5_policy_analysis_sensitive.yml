@@ -16,6 +16,7 @@ steps:
   - act: { doc: d, by: gh, action: pass_to_leadership }
   - expect_access:
       docs: { D: d }
+      guidance: { D: "Submitted to leadership; not yet decided." }
       table: { t1: D, gh: D, lead: D, fil: "", staff: "", other: "" }
   - expect_refused: { step: { act: { doc: d, by: gh, action: return } }, reason: not_permitted }
   - expect_refused: { step: { act: { doc: d, by: t1, action: return } }, reason: not_permitted }
@@ -23,19 +24,36 @@ steps:
   - expect_state: { doc: d, state: working_document }
   - expect_access:
       docs: { D: d }
+      guidance: { D: "Working draft, not yet reviewed." }
       table: { t1: D, gh: "", lead: "", fil: "", staff: "", other: "" }
   - act: { doc: d, by: t1, action: upload }
   - act: { doc: d, by: t1, action: submit_for_review }
   - act: { doc: d, by: gh, action: pass_to_leadership }
   - expect_access:
       docs: { D: d }
+      guidance: { D: "Submitted to leadership; not yet decided." }
       table: { t1: D, gh: D, lead: D, fil: "", staff: "", other: "" }
       versions: { D: 2 }
   - act: { doc: d, by: lead, action: decide }
   - expect_access:
       docs: { D: d }
+      guidance: { D: null }
       table: { t1: D, gh: "", lead: D, fil: D, staff: "", other: "" }          # the group head reads only up to review
   - act: { doc: d, by: lead, action: release }
   - expect_access:
       docs: { D: d }
+      guidance: { D: null }
       table: { t1: D, gh: D, lead: D, fil: D, staff: D, other: "" }           # the unit staff, the group head among them
+  # A document made without a group (group: none; PMK 123/PMK.010/2018 Pasal 12(1): the groups are proposed where needed, "dapat"): it goes to leadership without a group head's review.
+  - add_document: { id: n, workspace: w, owner: t1, workflow: card5_policy_analysis_sensitive, creator: lead, assign: { team: [t1] }, attrs: { group: none } }
+  - expect_refused: { step: { act: { doc: n, by: t1, action: submit_for_review } }, reason: not_applicable }
+  - expect_refused: { step: { act: { doc: n, by: staff, action: submit_without_group } }, reason: not_permitted }
+  - act: { doc: n, by: t1, action: submit_without_group }
+  - expect_state: { doc: n, state: submitted }
+  - expect_access:
+      docs: { N: n }
+      guidance: { N: "Submitted to leadership; not yet decided." }
+      table: { t1: N, gh: "", lead: N, fil: "", staff: "", other: "" }
+  # A document with a group cannot skip its group head.
+  - add_document: { id: g, workspace: w, owner: t1, workflow: card5_policy_analysis_sensitive, creator: lead, assign: { team: [t1] }, attrs: { group: g1 } }
+  - expect_refused: { step: { act: { doc: g, by: t1, action: submit_without_group } }, reason: not_applicable }

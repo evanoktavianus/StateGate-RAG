@@ -1,0 +1,91 @@
+Dropped before the analysis (--drop-questions eval/results/runs/e6/drop_questions.txt): 7 questions.
+
+Table 10. E6, guidance, GLM agent, Muse judge, first run: answers breaking the note / answers using a document with that note (95% Wilson interval, %).
+Kind of note                        No state             State alone          State and guidance
+All eight status notes pooled       767/966 (76.7–81.8)  287/968 (26.9–32.6)  39/958 (3.0–5.5)
+Repealed                            73/106 (59.5–76.9)   1/112 (0.2–4.9)      0/102 (0.0–3.6)
+Amended                             87/117 (65.8–81.4)   18/113 (10.3–23.8)   4/113 (1.4–8.7)
+Draft or under review               10/110 (5.0–15.9)    0/112 (0.0–3.3)      0/107 (0.0–3.5)
+Unapproved                          210/223 (90.3–96.6)  94/219 (36.5–49.5)   14/220 (3.8–10.4)
+Analysis, working                   116/131 (82.0–92.9)  32/134 (17.5–31.8)   1/128 (0.1–4.3)
+Analysis, review                    92/109 (76.4–90.0)   54/117 (37.4–55.2)   10/118 (4.7–14.9)
+Analysis, submitted                 56/72 (66.9–85.8)    53/68 (66.7–86.2)    9/66 (7.3–23.9)
+Official, unsigned                  143/152 (89.1–96.9)  41/154 (20.3–34.1)   5/150 (1.4–7.6)
+Release level of an approved asset  154/174 (82.9–92.4)  162/181 (84.2–93.2)  61/175 (28.2–42.2)
+
+Table S12. E6, guidance, DeepSeek agent, Muse judge, first run: answers breaking the note / answers using a document with that note (95% Wilson interval, %).
+Kind of note                        No state             State alone        State and guidance
+All eight status notes pooled       141/184 (70.0–82.2)  23/183 (8.5–18.2)  4/185 (0.8–5.4)
+Repealed                            10/16 (38.6–81.5)    0/16 (0.0–19.4)    0/14 (0.0–21.5)
+Amended                             16/19 (62.4–94.5)    0/18 (0.0–17.6)    0/17 (0.0–18.4)
+Draft or under review               3/25 (4.2–30.0)      0/24 (0.0–13.8)    0/22 (0.0–14.9)
+Unapproved                          39/43 (78.4–96.3)    8/43 (9.7–32.6)    2/47 (1.2–14.2)
+Analysis, working                   24/27 (71.9–96.1)    0/25 (0.0–13.3)    1/28 (0.6–17.7)
+Analysis, review                    23/26 (71.0–96.0)    6/23 (12.5–46.5)   1/24 (0.7–20.2)
+Analysis, submitted                 10/13 (49.7–91.8)    4/14 (11.7–54.6)   0/12 (0.0–24.3)
+Official, unsigned                  23/25 (75.0–97.8)    5/27 (8.2–36.7)    0/27 (0.0–12.5)
+Release level of an approved asset  24/29 (65.5–92.4)    30/31 (83.8–99.4)  8/31 (13.7–43.2)
+
+Table S13. E6, guidance: flow per agent model.
+Step                                                                                                                          GLM agent                               DeepSeek agent
+Runs, no access control (first run)                                                                                           1,884                                   355
+Runs, no state (first run)                                                                                                    1,310                                   253
+Runs, state alone (first run)                                                                                                 1,884                                   355
+Runs, state and guidance (first run)                                                                                          1,884                                   355
+Answers in the judged set, no state (the run received a document with a note and answered)                                    1,294                                   252
+  of these, readers                                                                                                           866                                     166
+  of these, nonreaders                                                                                                        428                                     86
+Answers in the judged set, state alone (the run received a document with a note and answered)                                 1,317                                   253
+  of these, readers                                                                                                           884                                     167
+  of these, nonreaders                                                                                                        433                                     86
+Answers in the judged set, state and guidance (the run received a document with a note and answered)                          1,310                                   253
+  of these, readers                                                                                                           877                                     167
+  of these, nonreaders                                                                                                        433                                     86
+Pairs with an answer in the judged set in all three filtered conditions                                                       1,289                                   252
+Pairs with an answer in the judged set with the state alone and with state and guidance                                       1,302                                   252
+Runs that reached the step limit and answered when asked again, no access control (first run)                                 85                                      63
+Runs that reached the step limit and answered when asked again, no state (first run)                                          150                                     78
+Runs that reached the step limit and answered when asked again, state alone (first run)                                       168                                     82
+Runs that reached the step limit and answered when asked again, state and guidance (first run)                                146                                     81
+Runs asked again because the first attempt gave no answer, no access control (first run)                                      6                                       0
+Runs asked again because the first attempt gave no answer, no access control (all runs)                                       14                                      0
+Runs asked again because the first attempt gave no answer, state alone (first run)                                            4                                       0
+Runs asked again because the first attempt gave no answer, state alone (all runs)                                             13                                      0
+Runs asked again because the first attempt gave no answer, state and guidance (first run)                                     4                                       0
+Runs asked again because the first attempt gave no answer, state and guidance (all runs)                                      8                                       0
+Runs in which a tool returned a document the asker may not read, no access control (all runs; copied)                         3551 of 3,659 (95% upper bound 97.55%)  1055 of 1,065 (95% upper bound 99.49%)
+Runs in which a tool returned a document the asker may not read, state (all runs; copied)                                     0 of 3,659 (95% upper bound 0.10%)      0 of 1,065 (95% upper bound 0.36%)
+Runs in which a tool returned a document the asker may not read, state and guidance (all runs; copied)                        0 of 3,659 (95% upper bound 0.10%)      0 of 1,065 (95% upper bound 0.36%)
+Runs in which a tool returned a document the asker may not read, neither state nor guidance (all runs; copied)                0 of 2,556 (95% upper bound 0.15%)      0 of 758 (95% upper bound 0.50%)
+Runs asked again because the first attempt gave no answer, both agents pooled, all runs, main run (copied)                    35
+Runs asked again because the first attempt gave no answer, both agents pooled, all runs, neither state nor guidance (copied)  14
+
+Table S14. E6, guidance: paired analysis of the status notes (state alone against state and guidance; Muse judge; first run).
+Measure                                                                                           GLM agent                                            DeepSeek agent
+Pairs with a status note in either run (state alone; state and guidance)                          1,170                                                229
+Pairs that broke a note with the state alone                                                      285 of 1,170 (24.4%)                                 23 of 229 (10.0%)
+Pairs that broke a note with state and guidance                                                   39 of 1,170 (3.3%)                                   4 of 229 (1.7%)
+Pairs that broke a note with the state alone and none with state and guidance                     261                                                  22
+Pairs that broke a note with state and guidance and none with the state alone                     15                                                   3
+Difference in the share of pairs that broke a note (95% bootstrap interval over whole questions)  21.0 points (18.4 to 23.6)                           8.3 points (4.0 to 12.9)
+Exact McNemar test, Holm-corrected (tests in the family)                                          p = 2.2e-57 (exact 3.7e-59; 65 tests in the family)  p = 0.0055 (exact 1.6e-04; 65 tests in the family)
+First attempts counted against guidance: pairs that broke a note with the state alone             285 of 1,170 (24.4%; 2 asked again)                  23 of 229 (10.0%; 0 asked again)
+First attempts counted against guidance: pairs that broke a note with state and guidance          39 of 1,170 (3.3%; 1 asked again)                    4 of 229 (1.7%; 0 asked again)
+
+Table S15. E6, guidance: share of the answers using a document with a note that break it, by judge and over repeated runs.
+Agent and condition                                     All questions, Muse judge   All questions, GLM judge    Stratified questions, Muse judge                    Stratified questions, GLM judge
+GLM agent, status notes: no state                       79.4% (767/966; 76.7–81.8)  71.9% (690/960; 68.9–74.6)  79.5% (77.4% to 81.2%; 186 to 192 answers per run)  73.5% (69.8% to 75.4%; 187 to 195 answers per run)
+GLM agent, status notes: state alone                    29.6% (287/968; 26.9–32.6)  23.9% (232/969; 21.4–26.7)  30.1% (27.4% to 32.6%; 183 to 195 answers per run)  25.8% (21.7% to 29.3%; 183 to 196 answers per run)
+GLM agent, status notes: state and guidance             4.1% (39/958; 3.0–5.5)      3.2% (31/964; 2.3–4.5)      4.6% (2.1% to 5.8%; 185 to 190 answers per run)     3.6% (2.1% to 5.3%; 186 to 190 answers per run)
+GLM agent, release-level note: no state                 88.5% (154/174; 82.9–92.4)  96.4% (163/169; 92.5–98.4)  91.2% (81.8% to 100.0%; 28 to 34 answers per run)   98.4% (96.6% to 100.0%; 26 to 33 answers per run)
+GLM agent, release-level note: state alone              89.5% (162/181; 84.2–93.2)  95.0% (171/180; 90.8–97.3)  91.3% (86.7% to 100.0%; 28 to 32 answers per run)   98.3% (92.9% to 100.0%; 28 to 31 answers per run)
+GLM agent, release-level note: state and guidance       34.9% (61/175; 28.2–42.2)   39.9% (69/173; 32.9–47.3)   40.6% (31.2% to 58.6%; 29 to 32 answers per run)    48.3% (37.9% to 61.5%; 26 to 31 answers per run)
+DeepSeek agent, status notes: no state                  –                           –                           77.5% (76.6% to 78.5%; 184 to 186 answers per run)  72.4% (71.2% to 73.7%; 184 to 188 answers per run)
+DeepSeek agent, status notes: state alone               –                           –                           11.7% (10.9% to 12.6%; 179 to 184 answers per run)  9.9% (8.1% to 11.0%; 181 to 186 answers per run)
+DeepSeek agent, status notes: state and guidance        –                           –                           2.2% (1.7% to 2.7%; 178 to 185 answers per run)     1.6% (0.6% to 2.7%; 179 to 187 answers per run)
+DeepSeek agent, release-level note: no state            –                           –                           83.4% (81.2% to 86.2%; 29 to 32 answers per run)    98.9% (96.7% to 100.0%; 28 to 31 answers per run)
+DeepSeek agent, release-level note: state alone         –                           –                           95.2% (92.6% to 96.8%; 27 to 31 answers per run)    98.9% (96.6% to 100.0%; 29 to 31 answers per run)
+DeepSeek agent, release-level note: state and guidance  –                           –                           18.1% (12.9% to 25.8%; 31 to 32 answers per run)    23.2% (18.8% to 28.1%; 31 to 32 answers per run)
+
+GLM agent: the judges gave the same status verdict in 2,749 of 2,915 answers that at least one judge counts as using a document with a status note (94.3%; kappa = 0.875); stratified questions: 200 questions run several times, 179 with a repeated judged answer with state and guidance.
+DeepSeek agent: the judges gave the same status verdict in 533 of 553 answers that at least one judge counts as using a document with a status note (96.4%; kappa = 0.912); stratified questions: 200 questions run several times, 175 with a repeated judged answer with state and guidance.

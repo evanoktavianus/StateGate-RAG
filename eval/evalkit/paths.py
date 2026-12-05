@@ -45,6 +45,7 @@ class PathSet:
     paths: list[Path_] = field(default_factory=list)
     uncoverable_edges: dict[tuple, str] = field(default_factory=dict)
     uncoverable_pairs: dict[tuple, str] = field(default_factory=dict)
+    excluded_pairs: dict[tuple, str] = field(default_factory=dict)  # pairs no document can take: every variant of the attributes fails a `when` or `unless`
     limits: dict[str, str] = field(default_factory=dict)  # an attribute value whose document cannot be carried to the deepest state, and why
     seconds: float = 0.0
 
@@ -79,7 +80,8 @@ class PathSet:
             "workflow": self.workflow,
             "states": [len(self.states_covered() & set(m.states)), len(m.states)],
             "edges": [len(self.edges_covered()), len(m.edges)],
-            "edge_pairs": [len(self.pairs_covered() & pairs), len(pairs)],
+            "edge_pairs": [len(self.pairs_covered() & pairs), len(pairs - set(self.excluded_pairs))],  # a pair the guards exclude is not a pair any history has
+            "excluded_pairs": [{"pair": [list(a), list(b)], "reason": v} for (a, b), v in self.excluded_pairs.items()],
             "options": [len(self.options_covered()), len(self.options_total())],
             "paths": len(self.paths), "steps": sum(len(p.steps) for p in self.paths),
             "situations": sum(len(p.steps) + 1 for p in self.paths),
@@ -88,7 +90,7 @@ class PathSet:
             "uncoverable_pairs": [{"pair": [list(a), list(b)], "reason": v} for (a, b), v in self.uncoverable_pairs.items()],
             "unexplained": {
                 "edges": [list(e.key) for e in m.edges if e.key not in self.edges_covered() and e.key not in self.uncoverable_edges],
-                "pairs": [[list(k[0]), list(k[1])] for k in sorted(pairs - self.pairs_covered() - set(self.uncoverable_pairs))],
+                "pairs": [[list(k[0]), list(k[1])] for k in sorted(pairs - self.pairs_covered() - set(self.uncoverable_pairs) - set(self.excluded_pairs))],
                 "options": [[list(k), o] for k, o in sorted(self.options_total() - self.options_covered())
                             if (k, o) not in self.uncoverable_edges],
             },
@@ -118,6 +120,77 @@ def _first_success(spec, model, attrs, candidates: list[list[tuple[Edge, str | N
     return None, reason
 
 
+def _first_variant(spec, model, variants: list[dict], candidates, wanted=None) -> tuple[Sim | None, dict, str]:
+    """`_first_success` with each variant of the attributes set at creation, the first variant first: an action whose `when` or `unless` the first
+    variant does not meet (a document made without a group) is reached with a variant that meets it. Returns the run, its attributes and, if none
+    succeeds, the reason of the first variant."""
+    first_reason = ""
+    for i, attrs in enumerate(variants):
+        sim, reason = _first_success(spec, model, attrs, candidates, wanted)
+        if sim is not None:
+            return sim, attrs, ""
+        if i == 0:
+            first_reason = reason
+    return None, variants[0], first_reason
+
+
+def _carried(spec, model, attrs, candidates, wanted, out: Edge, sim: Sim) -> Sim:
+    """The run `_first_success` chose (the first candidate that succeeds and does what it was made for), with `out` fired after it; the run unchanged
+    when `out` cannot be fired then. The same prefix as before, so the walk only grows."""
+    for ops in candidates:
+        try:
+            first = _run(spec, model, attrs, ops)
+        except Unfireable:
+            continue
+        if not wanted(first):
+            continue
+        try:
+            longer = _run(spec, model, attrs, ops + [(out, None)])
+        except Unfireable:
+            return sim
+        return longer if wanted(longer) else sim
+    return sim
+
+
+def _excluded_by_guards(spec, model, variants, candidates, a: Edge, b: Edge) -> bool:
+    """Whether every candidate of every variant of the attributes fails because an action does not apply (`not_applicable`), never for another reason:
+    the guards then exclude the pair (a document that took `a` cannot meet `b`'s `when`/`unless`)."""
+    for attrs in variants:
+        for ops in candidates:
+            try:
+                _run(spec, model, attrs, ops)
+            except Unfireable as u:
+                if "not_applicable" not in u.reason:
+                    return False
+                continue
+            return False
+    return True
+
+
+def _never_both(model: Model, variants: list[dict], a: Edge, b: Edge) -> bool:
+    """Whether no walk of any length can take `a` and then `b`. The `when`/`unless` of the workflow must name only attributes set at creation,
+    which no action chooses, so a walk keeps the attributes it was created with. Then, for each variant of them, a walk can take only the
+    actions whose guards that variant meets, and reach only the states those actions lead to from the initial one; when, in every variant,
+    `a` or `b` is not among them or `a`'s state is not reached, every walk fails, and trying longer ones cannot change the result."""
+    m = model.machine
+    trans = {(e.state, e.action): m.states[e.state].get(e.action) for e in model.edges}  # None: an edge the model adds (no guard)
+    chosen = {n for acts in m.states.values() for t in acts.values() for n in t.choose}
+    if any(t is not None and chosen & {*t.when, *t.unless} for t in trans.values()):
+        return False
+    for attrs in variants:
+        ok = {k for k, t in trans.items() if t is None or t.applies(attrs)}
+        reached, todo = {model.initial}, [model.initial]
+        while todo:
+            u = todo.pop()
+            for e in model.edges:
+                if e.state == u and (e.state, e.action) in ok and e.to not in reached:
+                    reached.add(e.to)
+                    todo.append(e.to)
+        if a.state in reached and (a.state, a.action) in ok and (b.state, b.action) in ok:
+            return False
+    return True
+
+
 def _has_pair(a: Edge, b: Edge):
     def check(sim: Sim) -> bool:
         return any(x.after == y.before
@@ -129,14 +202,97 @@ def _routes_to(model: Model, state: str, k: int) -> list[list[Edge]]:
     return model.routes(model.initial, state, k)
 
 
+# ── the path sets, kept once made ──
+# A path set depends only on the workflow file, the fixture, the options and the code that makes it (this package's walk modules and the engine it
+# drives). It is kept under a key over all of these, in memory and in a directory outside the repository, and every call gets a fresh copy.
+# STATEGATE_PATHS_CACHE names the directory (default: $XDG_CACHE_HOME/stategate-paths, else ~/.cache/stategate-paths); `off` keeps nothing.
+_KEPT: dict[str, bytes] = {}
+_CODE: list[str] = []
+_CODE_FILES = ("paths.py", "replay.py", "model.py", "worlds.py", "people.py")
+
+
+def _code_sha() -> str:
+    """One hash over the source of the modules that make the walks and of the engine the walks drive, as imported (a copy of the engine with a
+    fault put in, as the system mutants run, has another hash), read once per process."""
+    if not _CODE:
+        import hashlib
+
+        import docflow
+
+        h = hashlib.sha256()
+        here = Path(__file__).resolve().parent
+        engine = Path(docflow.__file__).resolve().parent
+        for f in [*(here / n for n in _CODE_FILES), *sorted(engine.rglob("*.py"))]:
+            h.update((f.name if f.parent == here else str(f.relative_to(engine))).encode() + b"\0" + f.read_bytes() + b"\0")
+        _CODE.append(h.hexdigest())
+    return _CODE[0]
+
+
+def cache_key(name: str, spec: Spec, upload_rule: bool) -> str:
+    """The key of a path set: the workflow file's bytes, the fixture, the options and the code (`_code_sha`). The fixture keeps its order:
+    the order of the cast decides who acts first, so two casts that differ only in order make different sets."""
+    import dataclasses
+    import hashlib
+
+    fixture = {f.name: getattr(spec, f.name) for f in dataclasses.fields(spec)}
+    plain = json.dumps({"workflow": name, "upload_rule": upload_rule, "fixture": fixture,
+                        "workflow_file_sha256": hashlib.sha256(spec.workflow_path.read_bytes()).hexdigest(), "code": _code_sha()},
+                       default=str)
+    return hashlib.sha256(plain.encode()).hexdigest()
+
+
+def cache_dir() -> Path | None:
+    import os
+
+    where = os.environ.get("STATEGATE_PATHS_CACHE")
+    if where == "off":
+        return None
+    if where:
+        return Path(where)
+    return Path(os.environ.get("XDG_CACHE_HOME") or Path.home() / ".cache") / "stategate-paths"
+
+
 def generate(name: str, spec: Spec | None = None, upload_rule: bool = True) -> PathSet:
-    """`upload_rule=False` gives the path set without step 6; the corpus replay uses it, so the states it gives to the documents (and so the question set) are the ones recorded."""
+    """`upload_rule=False` gives the path set without step 6; the corpus replay uses it, so the states it gives to the documents (and so the question set) are the ones recorded.
+    A path set already made under the same key (`cache_key`) is given back as a fresh copy of it."""
+    import os
+    import pickle
+
+    spec = spec or load_spec(name)
+    d = cache_dir()
+    if d is None:
+        return _generate(name, spec, upload_rule)
+    key = cache_key(name, spec, upload_rule)
+    blob = _KEPT.get(key)
+    f = d / f"{key}.pickle"
+    if blob is None and f.exists():
+        try:
+            blob = f.read_bytes()
+            pickle.loads(blob)
+        except Exception:  # a broken file is made again
+            blob = None
+    if blob is None:
+        blob = pickle.dumps(_generate(name, spec, upload_rule))
+        try:
+            d.mkdir(parents=True, exist_ok=True)
+            tmp = d / f".{key}.{os.getpid()}.tmp"
+            tmp.write_bytes(blob)
+            tmp.replace(f)
+        except OSError:
+            pass  # a directory that cannot be written keeps the set in memory only
+    _KEPT[key] = blob
+    return pickle.loads(blob)
+
+
+def _generate(name: str, spec: Spec, upload_rule: bool) -> PathSet:
     t0 = time.time()
     spec = spec or load_spec(name)
     model = model_mod.from_machine(name, spec.machine())
     ps = PathSet(name, model, spec)
     base = spec.variants()[0]
+    variants = spec.variants()  # base first: a path that the first variant can take keeps it
     counter = [0]
+    carry: list = []  # the pair walks that end in a state with one way out, carried on after every other step
 
     def add(sim: Sim, attrs: dict, why: str) -> Path_:
         counter[0] += 1
@@ -150,11 +306,11 @@ def generate(name: str, spec: Spec | None = None, upload_rule: bool = True) -> P
             continue
         routes = _routes_to(model, e.state, 4)
         cands = [[(x, None) for x in r] + [(e, None)] for r in routes] or []
-        sim, reason = _first_success(spec, model, base, cands)
+        sim, attrs, reason = _first_variant(spec, model, variants, cands)
         if sim is None:
             ps.uncoverable_edges[e.key] = reason
         else:
-            add(sim, base, f"edge {e.label}")
+            add(sim, attrs, f"edge {e.label}")
     # 2. every state not reached by an edge (the initial one is reached by creating the document)
     # 3. every consecutive pair of transitions
     for a, b in model.pairs():
@@ -167,11 +323,23 @@ def generate(name: str, spec: Spec | None = None, upload_rule: bool = True) -> P
         prefixes = _routes_to(model, a.state, PAIR_ROUTES) + [w for w in model.walks(model.initial, a.state) if w not in _routes_to(model, a.state, PAIR_ROUTES)]
         for r in prefixes:
             cands.append([(x, None) for x in r] + [(a, None), (b, None)])
-        sim, reason = _first_success(spec, model, base, cands, _has_pair(a, b))
+        sim, attrs, reason = _first_variant(spec, model, variants, cands, _has_pair(a, b))
+        if sim is None and not _never_both(model, variants, a, b):  # longer walks to the first edge, tried only now, so a pair covered before keeps its walk: a choice made on an earlier pass (the level, set before a return) lets the second edge follow at once
+            longer = [[(x, None) for x in w] + [(a, None), (b, None)] for w in model.walks(model.initial, a.state, extra=6, k=200) if w not in prefixes]
+            sim, attrs, reason2 = _first_variant(spec, model, variants, longer, _has_pair(a, b))
         if sim is None:
-            ps.uncoverable_pairs[pk] = reason
-        else:
-            add(sim, base, f"pair {a.label} then {b.label}")
+            if _excluded_by_guards(spec, model, variants, cands, a, b):
+                ps.excluded_pairs[pk] = f"no document meets the `when`/`unless` of both {a.label} and {b.label}"
+            else:
+                ps.uncoverable_pairs[pk] = reason
+            continue
+        # a state with one way out and no upload (a committee to be formed, a decision to be released) is a stop on the way, not an end: the walk is
+        # carried through it as a path of its own (made at the end, so the paths above stay as they are), and the situation behind it is in the grid
+        # as well. This only adds situations.
+        add(sim, attrs, f"pair {a.label} then {b.label}")
+        outs = [x for x in model.edges_from(sim.state) if x.action != "upload"]
+        if len(outs) == 1 and len(model.edges_from(sim.state)) == 1:
+            carry.append((attrs, cands, _has_pair(a, b), outs[0], sim, f"pair {a.label} then {b.label}, carried on to {outs[0].label}"))
     # 4. every option of every choice, carried to the deepest state it reaches
     levels = model.levels()
     for e in model.edges:
@@ -184,11 +352,11 @@ def generate(name: str, spec: Spec | None = None, upload_rule: bool = True) -> P
                 tails = [r for r in model.routes(after, deepest, 2)] if deepest and _depth_from(model, after, deepest) > 0 else [[]]
                 cands = [[(x, None) for x in r] + [(e, option)] + [(x, None) for x in t]
                          for r in _routes_to(model, e.state, 2) for t in tails]
-                sim, reason = _first_success(spec, model, base, cands)
+                sim, attrs, reason = _first_variant(spec, model, variants, cands)
                 if sim is None:
                     ps.uncoverable_edges.setdefault((e.key, option), reason)  # type: ignore[arg-type]
                 else:
-                    add(sim, base, f"option {option} of {e.label}")
+                    add(sim, attrs, f"option {option} of {e.label}")
     # 5. every other value of every attribute set at creation, carried as far as it can go: the deepest state first, then the next
     for attrs in spec.variants()[1:]:
         reason, done = "", False
@@ -213,11 +381,15 @@ def generate(name: str, spec: Spec | None = None, upload_rule: bool = True) -> P
             heads = [[]] if entry is None else [[(x, None) for x in r] + [(entry, None)] for r in _routes_to(model, entry.state, 2)]
             tails = [[(x, None) for x in t] for t in model.routes(up.state, deepest, 2)] if deepest != up.state else []
             cands = [h + [(up, None)] + t for h in heads for t in tails] + [h + [(up, None)] for h in heads]
-            sim, reason = _first_success(spec, model, base, cands)
+            sim, attrs, reason = _first_variant(spec, model, variants, cands)
             if sim is None:
                 ps.uncoverable_edges.setdefault((up.key, "upload after " + (entry.label if entry else "creation")), reason)  # type: ignore[arg-type]
             else:
-                add(sim, base, f"upload in {up.state} after " + (entry.label if entry else "creation"))
+                add(sim, attrs, f"upload in {up.state} after " + (entry.label if entry else "creation"))
+    for attrs, cands, wanted, out, sim, why in carry:
+        longer = _carried(spec, model, attrs, cands, wanted, out, sim)
+        if longer is not sim:
+            add(longer, attrs, why)
     ps.paths = _drop_prefixes(ps.paths)
     # a state the document never reached is reported with the edges that lead to it
     ps.seconds = time.time() - t0
@@ -287,6 +459,9 @@ def report(sets: list[PathSet]) -> str:
 
 
 def main(argv: list[str]) -> None:
+    import os
+
+    os.environ["STATEGATE_PATHS_CACHE"] = "off"  # the stored table (eval/results/paths.json) holds the time each set takes to make, made afresh
     args = list(argv)
     opts = {}
     for flag in ("--json", "--md"):

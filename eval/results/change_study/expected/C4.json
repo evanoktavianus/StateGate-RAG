@@ -1,0 +1,5 @@
+[{"state":"working","where":{"level":"unit"},"if":["not_entered:disseminated"],"persons":["UNIT:@doc&!AUTHOR&!INVITED&!GROUP:knowledge management"],"what":"open","before":"none","after":"latest"},
+ {"state":"working","where":{"level":"unit"},"if":["not_entered:disseminated"],"persons":["UNIT:@doc&!AUTHOR&!INVITED&!GROUP:knowledge management"],"what":"find","before":"none","after":"latest"},
+ {"state":"working","where":{"level":"unit"},"if":["not_entered:disseminated"],"persons":["UNIT:@doc&!AUTHOR&!INVITED&!GROUP:knowledge management"],"what":"guidance(new reader)","before":"-","after":"Approved asset; mention its level (unit)."},
+ {"state":"working","where":{"level":"unit"},"if":["newer_than:disseminated"],"persons":["UNIT:@doc&!AUTHOR&!INVITED&!GROUP:knowledge management"],"what":"open","before":"asof:disseminated","after":"latest"},
+ {"state":"working","where":{"level":"unit"},"if":["newer_than:disseminated"],"persons":["UNIT:@doc&!AUTHOR&!INVITED&!GROUP:knowledge management"],"what":"find","before":"asof:disseminated","after":"latest"}]

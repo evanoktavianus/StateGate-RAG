@@ -25,7 +25,8 @@ def load(path: str | Path) -> tuple[list[dict], dict]:
     return data["docs"], data["identity"]
 
 
-def build_world(workflows, docs: list[dict], identity: dict, *, split_orgs: bool = True, workflow: str = "policy_analysis") -> World:
+def build_world(workflows, docs: list[dict], identity: dict, *, release_by, approve_by, split_orgs: bool = True, workflow: str = "policy_analysis") -> World:
+    """`release_by` and `approve_by` are the two rights of the world (`world.set_release_rights`); the caller names them."""
     world = World(workflows)
 
     def org_of(unit):
@@ -48,6 +49,8 @@ def build_world(workflows, docs: list[dict], identity: dict, *, split_orgs: bool
     for pw in identity["personal_workspaces"]:
         owner = next(u for u in identity["users"] if u["id"] == pw["owner"])
         world.add_workspace(pw["id"], org_of(owner["unit"]), {owner["id"]: "contributor"}, qa_roles)
+
+    world.set_release_rights(release_by=release_by, approve_by=approve_by)  # after the people: a `user` term must name an existing person
 
     qa_users = [u["id"] for u in identity["users"] if "qa_member" in u["roles"]]
     for doc in docs:

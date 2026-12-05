@@ -14,10 +14,12 @@ steps:
   - add_document: { id: d, workspace: w, owner: an, workflow: card2_policy_analysis_individual, creator: lead, assign: { analyst: [an] }, attrs: { group: g1 } }
   - expect_access:
       docs: { D: d }
+      guidance: { D: "Working draft, not yet reviewed." }
       table: { an: D, gh: "", gh2: "", lead: "", fil: "", staff: "" }
   - act: { doc: d, by: an, action: submit_for_review }
   - expect_access:
       docs: { D: d }
+      guidance: { D: "Draft under group-head review; not final." }
       table: { an: D, gh: D, gh2: "", lead: "", fil: "", staff: "" }
   - expect_refused: { step: { act: { doc: d, by: gh2, action: pass_to_leadership } }, reason: not_permitted }
   - act: { doc: d, by: gh, action: request_revision }
@@ -27,6 +29,7 @@ steps:
   - act: { doc: d, by: gh, action: pass_to_leadership }
   - expect_access:
       docs: { D: d }
+      guidance: { D: "Submitted to leadership; not yet handed over as final." }
       table: { an: D, gh: D, gh2: "", lead: D, fil: "", staff: "" }
       versions: { D: 2 }
   - expect_refused: { step: { act: { doc: d, by: gh, action: return } }, reason: not_permitted }
@@ -35,6 +38,7 @@ steps:
   - expect_state: { doc: d, state: working_document }
   - expect_access:
       docs: { D: d }
+      guidance: { D: "Working draft, not yet reviewed." }
       table: { an: D, gh: "", gh2: "", lead: "", fil: "", staff: "" }
       versions: { D: 2 }
   - act: { doc: d, by: an, action: upload }
@@ -42,10 +46,30 @@ steps:
   - act: { doc: d, by: gh, action: pass_to_leadership }
   - expect_access:
       docs: { D: d }
+      guidance: { D: "Submitted to leadership; not yet handed over as final." }
       table: { an: D, gh: D, gh2: "", lead: D, fil: "", staff: "" }
       versions: { D: 3 }
   - act: { doc: d, by: an, action: hand_over }
   - expect_access:
       docs: { D: d }
+      guidance: { D: null }
       table: { an: D, gh: D, gh2: "", lead: D, fil: D, staff: "" }
       versions: { D: 3 }
+  # A document made without a group (group: none; PMK 123/PMK.010/2018 Pasal 12(1): the groups are proposed where needed, "dapat"): it goes to leadership without a group head's review.
+  - add_document: { id: n, workspace: w, owner: an, workflow: card2_policy_analysis_individual, creator: lead, assign: { analyst: [an] }, attrs: { group: none } }
+  - expect_refused: { step: { act: { doc: n, by: an, action: submit_for_review } }, reason: not_applicable }
+  - expect_refused: { step: { act: { doc: n, by: staff, action: submit_without_group } }, reason: not_permitted }
+  - act: { doc: n, by: an, action: submit_without_group }
+  - expect_state: { doc: n, state: submitted }
+  - expect_access:
+      docs: { N: n }
+      guidance: { N: "Submitted to leadership; not yet handed over as final." }
+      table: { an: N, gh: "", gh2: "", lead: N, fil: "", staff: "" }
+  - act: { doc: n, by: an, action: hand_over }
+  - expect_access:
+      docs: { N: n }
+      guidance: { N: null }
+      table: { an: N, gh: "", gh2: "", lead: N, fil: N, staff: "" }
+  # A document with a group cannot skip its group head.
+  - add_document: { id: g, workspace: w, owner: an, workflow: card2_policy_analysis_individual, creator: lead, assign: { analyst: [an] }, attrs: { group: g1 } }
+  - expect_refused: { step: { act: { doc: g, by: an, action: submit_without_group } }, reason: not_applicable }

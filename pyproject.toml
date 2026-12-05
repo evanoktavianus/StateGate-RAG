@@ -1,6 +1,6 @@
 [project]
 name = "stategate"
-version = "0.1.0"
+version = "1.2.0"
 license = {text = "Apache-2.0"}
 description = "StateGate: document workflows as state machines that decide who can read which version"
 requires-python = ">=3.11"
@@ -9,8 +9,9 @@ dependencies = ["pyyaml>=6"]
 [project.optional-dependencies]
 dev = ["pytest>=8", "httpx>=0.28"]
 api = ["fastapi>=0.143,<1", "uvicorn>=0.54,<1"]
-db = ["psycopg>=3.3,<4"]
-eval = ["numpy>=1.26", "pytest>=8", "httpx>=0.28", "psycopg>=3.3,<4", "fastapi>=0.143,<1", "uvicorn>=0.54,<1"]  # what the evaluation in eval/evalkit/ needs
+db = ["psycopg>=3.3,<4", "psycopg_pool>=3.2,<4"]
+xlsx = ["openpyxl>=3.1"]
+eval = ["numpy>=1.26", "pytest>=8", "httpx>=0.28", "psycopg[binary]>=3.3,<4", "psycopg_pool>=3.2,<4", "pgvector>=0.4,<1", "fastapi>=0.143,<1", "uvicorn>=0.54,<1", "openpyxl>=3.1"]  # what the evaluation in eval/evalkit/ needs
 
 [build-system]
 requires = ["setuptools>=68"]

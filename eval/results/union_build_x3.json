@@ -1,0 +1,29 @@
+{
+  "size": 3,
+  "documents": 3840,
+  "generated_documents": 2560,
+  "documents_by_world": {
+    "card1_policy_analysis_simple": 240,
+    "card2_policy_analysis_individual": 420,
+    "card5_policy_analysis_sensitive": 441,
+    "card7_official_document": 543,
+    "knowledge_asset": 375,
+    "policy_analysis_other_unit_single": 501,
+    "policy_analysis_team_single": 420,
+    "regulation_single": 900
+  },
+  "people": 349,
+  "workspaces": 30,
+  "allocation_digest": "ffe7a6beddf4312197c16cbb4ab1e1b0146cccbbdcbbf5b46c0e68f9ab1228a6",
+  "world_digest": "ec51c08dc0bb4672858b2b73068d9c6513d77c8621286634ca92d46378fc42f4",
+  "db_digest": {
+    "digest": "0b3b211bbcbcd8cffdf15a6c0d9031c8406114829e1113c71d666b85ca3f0890",
+    "files": {
+      "count": 6981,
+      "sha256": "d17d25f9bbdaae69ba2ed18ca90751303fc0f8dfe7ae96f08ceb75130b8e32b8"
+    }
+  },
+  "latest": {
+    "content_digest": "f407ebbe72ecf1511157c8f20a0b1f62a506a2efcb437a3af2425a43f2374d89"
+  }
+}

@@ -1,0 +1,1909 @@
+{
+  "study": "change study",
+  "setup": {
+    "changes": "15 (C0-C14; C12 is a new workflow file)",
+    "controls": "14: 9 wrong versions, 5 edits without a stated effect",
+    "workflows": "card2_policy_analysis_individual, card7_official_document, knowledge_asset; meeting_minutes (new)",
+    "store": "in-memory"
+  },
+  "results": {
+    "walk histories": {
+      "coverage walks": {
+        "card2_policy_analysis_individual": {
+          "unit": "count",
+          "value": 419
+        },
+        "card7_official_document": {
+          "unit": "count",
+          "value": 772
+        },
+        "knowledge_asset": {
+          "unit": "count",
+          "value": 2446
+        },
+        "meeting_minutes": {
+          "unit": "count",
+          "value": 19
+        }
+      },
+      "request-grid walks": {
+        "card2_policy_analysis_individual": {
+          "unit": "count",
+          "value": 25
+        },
+        "card7_official_document": {
+          "unit": "count",
+          "value": 47
+        },
+        "knowledge_asset": {
+          "unit": "count",
+          "value": 51
+        },
+        "meeting_minutes": {
+          "unit": "count",
+          "value": 12
+        }
+      }
+    },
+    "all changes": {
+      "by_replay": {
+        "unit": "count",
+        "value": 14
+      },
+      "by_replay_and_table": {
+        "unit": "count",
+        "value": 2
+      },
+      "by_table_only": {
+        "unit": "count",
+        "value": 1
+      },
+      "coverage walks": {
+        "equal": {
+          "unit": "count",
+          "value": 15,
+          "of": 15
+        },
+        "src_lines_differing_max": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "edit_lines_max": {
+        "unit": "count",
+        "value": 6
+      },
+      "edit_lines_min": {
+        "unit": "count",
+        "value": 1
+      },
+      "new_file_lines": {
+        "unit": "count",
+        "value": 28
+      },
+      "request-grid walks": {
+        "equal": {
+          "unit": "count",
+          "value": 15,
+          "of": 15
+        },
+        "src_lines_differing_max": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "total": {
+        "unit": "count",
+        "value": 15
+      },
+      "workflows_edited": {
+        "unit": "count",
+        "value": 3
+      }
+    },
+    "all controls": {
+      "coverage walks": {
+        "detected": {
+          "unit": "count",
+          "value": 9,
+          "of": 9
+        },
+        "shown": {
+          "unit": "count",
+          "value": 5,
+          "of": 5
+        },
+        "with_expected": {
+          "unit": "count",
+          "value": 9
+        },
+        "without_expected": {
+          "unit": "count",
+          "value": 5
+        }
+      },
+      "request-grid walks": {
+        "detected": {
+          "unit": "count",
+          "value": 9,
+          "of": 9
+        },
+        "shown": {
+          "unit": "count",
+          "value": 5,
+          "of": 5
+        },
+        "with_expected": {
+          "unit": "count",
+          "value": 9
+        },
+        "without_expected": {
+          "unit": "count",
+          "value": 5
+        }
+      }
+    },
+    "C0 (card2_policy_analysis_individual)": {
+      "edit_lines_added": {
+        "unit": "count",
+        "value": 3
+      },
+      "edit_lines_removed": {
+        "unit": "count",
+        "value": 0
+      },
+      "request-grid walks": {
+        "validator": {
+          "unit": "text",
+          "value": "accepted"
+        },
+        "expected_rows": {
+          "unit": "count",
+          "value": 42
+        },
+        "measured_rows": {
+          "unit": "count",
+          "value": 42
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "rules": {
+          "unit": "count",
+          "value": 3
+        },
+        "rules_matching_no_history": {
+          "unit": "count",
+          "value": 0,
+          "of": 3
+        }
+      },
+      "coverage walks": {
+        "validator": {
+          "unit": "text",
+          "value": "accepted"
+        },
+        "expected_rows": {
+          "unit": "count",
+          "value": 687
+        },
+        "measured_rows": {
+          "unit": "count",
+          "value": 687
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "rules": {
+          "unit": "count",
+          "value": 3
+        },
+        "rules_matching_no_history": {
+          "unit": "count",
+          "value": 0,
+          "of": 3
+        }
+      }
+    },
+    "C1 (knowledge_asset)": {
+      "edit_lines_added": {
+        "unit": "count",
+        "value": 1
+      },
+      "edit_lines_removed": {
+        "unit": "count",
+        "value": 1
+      },
+      "request-grid walks": {
+        "validator": {
+          "unit": "text",
+          "value": "accepted"
+        },
+        "expected_rows": {
+          "unit": "count",
+          "value": 160
+        },
+        "measured_rows": {
+          "unit": "count",
+          "value": 160
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "rules": {
+          "unit": "count",
+          "value": 8
+        },
+        "rules_matching_no_history": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "coverage walks": {
+        "validator": {
+          "unit": "text",
+          "value": "accepted"
+        },
+        "expected_rows": {
+          "unit": "count",
+          "value": 6840
+        },
+        "measured_rows": {
+          "unit": "count",
+          "value": 6840
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "rules": {
+          "unit": "count",
+          "value": 8
+        },
+        "rules_matching_no_history": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      }
+    },
+    "C2 (card2_policy_analysis_individual)": {
+      "edit_lines_added": {
+        "unit": "count",
+        "value": 2
+      },
+      "edit_lines_removed": {
+        "unit": "count",
+        "value": 1
+      },
+      "request-grid walks": {
+        "validator": {
+          "unit": "text",
+          "value": "accepted"
+        },
+        "expected_rows": {
+          "unit": "count",
+          "value": 24
+        },
+        "measured_rows": {
+          "unit": "count",
+          "value": 24
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "rules": {
+          "unit": "count",
+          "value": 3
+        },
+        "rules_matching_no_history": {
+          "unit": "count",
+          "value": 0,
+          "of": 3
+        },
+        "table.mismatches": {
+          "unit": "count",
+          "value": 0
+        },
+        "table.equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        }
+      },
+      "coverage walks": {
+        "validator": {
+          "unit": "text",
+          "value": "accepted"
+        },
+        "expected_rows": {
+          "unit": "count",
+          "value": 492
+        },
+        "measured_rows": {
+          "unit": "count",
+          "value": 492
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "rules": {
+          "unit": "count",
+          "value": 3
+        },
+        "rules_matching_no_history": {
+          "unit": "count",
+          "value": 0,
+          "of": 3
+        },
+        "table.mismatches": {
+          "unit": "count",
+          "value": 0
+        },
+        "table.equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        }
+      }
+    },
+    "C3 (card2_policy_analysis_individual)": {
+      "edit_lines_added": {
+        "unit": "count",
+        "value": 1
+      },
+      "edit_lines_removed": {
+        "unit": "count",
+        "value": 0
+      },
+      "request-grid walks": {
+        "validator": {
+          "unit": "text",
+          "value": "accepted"
+        },
+        "expected_rows": {
+          "unit": "count",
+          "value": 30
+        },
+        "measured_rows": {
+          "unit": "count",
+          "value": 30
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "rules": {
+          "unit": "count",
+          "value": 2
+        },
+        "rules_matching_no_history": {
+          "unit": "count",
+          "value": 0,
+          "of": 2
+        }
+      },
+      "coverage walks": {
+        "validator": {
+          "unit": "text",
+          "value": "accepted"
+        },
+        "expected_rows": {
+          "unit": "count",
+          "value": 462
+        },
+        "measured_rows": {
+          "unit": "count",
+          "value": 462
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "rules": {
+          "unit": "count",
+          "value": 2
+        },
+        "rules_matching_no_history": {
+          "unit": "count",
+          "value": 0,
+          "of": 2
+        }
+      }
+    },
+    "C4 (knowledge_asset)": {
+      "edit_lines_added": {
+        "unit": "count",
+        "value": 1
+      },
+      "edit_lines_removed": {
+        "unit": "count",
+        "value": 1
+      },
+      "request-grid walks": {
+        "validator": {
+          "unit": "text",
+          "value": "accepted"
+        },
+        "expected_rows": {
+          "unit": "count",
+          "value": 9
+        },
+        "measured_rows": {
+          "unit": "count",
+          "value": 9
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "rules": {
+          "unit": "count",
+          "value": 5
+        },
+        "rules_matching_no_history": {
+          "unit": "count",
+          "value": 2,
+          "of": 5
+        }
+      },
+      "coverage walks": {
+        "validator": {
+          "unit": "text",
+          "value": "accepted"
+        },
+        "expected_rows": {
+          "unit": "count",
+          "value": 825
+        },
+        "measured_rows": {
+          "unit": "count",
+          "value": 825
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "rules": {
+          "unit": "count",
+          "value": 5
+        },
+        "rules_matching_no_history": {
+          "unit": "count",
+          "value": 0,
+          "of": 5
+        }
+      }
+    },
+    "C5 (card2_policy_analysis_individual)": {
+      "edit_lines_added": {
+        "unit": "count",
+        "value": 6
+      },
+      "edit_lines_removed": {
+        "unit": "count",
+        "value": 0
+      },
+      "request-grid walks": {
+        "validator": {
+          "unit": "text",
+          "value": "accepted"
+        },
+        "expected_rows": {
+          "unit": "count",
+          "value": 15
+        },
+        "measured_rows": {
+          "unit": "count",
+          "value": 15
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "rules": {
+          "unit": "count",
+          "value": 1
+        },
+        "rules_matching_no_history": {
+          "unit": "count",
+          "value": 0,
+          "of": 1
+        },
+        "table.mismatches": {
+          "unit": "count",
+          "value": 0
+        },
+        "table.equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        }
+      },
+      "coverage walks": {
+        "validator": {
+          "unit": "text",
+          "value": "accepted"
+        },
+        "expected_rows": {
+          "unit": "count",
+          "value": 198
+        },
+        "measured_rows": {
+          "unit": "count",
+          "value": 198
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "rules": {
+          "unit": "count",
+          "value": 1
+        },
+        "rules_matching_no_history": {
+          "unit": "count",
+          "value": 0,
+          "of": 1
+        },
+        "table.mismatches": {
+          "unit": "count",
+          "value": 0
+        },
+        "table.equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        }
+      }
+    },
+    "C6 (card2_policy_analysis_individual)": {
+      "edit_lines_added": {
+        "unit": "count",
+        "value": 1
+      },
+      "edit_lines_removed": {
+        "unit": "count",
+        "value": 1
+      },
+      "request-grid walks": {
+        "validator": {
+          "unit": "text",
+          "value": "accepted"
+        },
+        "expected_rows": {
+          "unit": "count",
+          "value": 7
+        },
+        "measured_rows": {
+          "unit": "count",
+          "value": 7
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "rules": {
+          "unit": "count",
+          "value": 1
+        },
+        "rules_matching_no_history": {
+          "unit": "count",
+          "value": 0,
+          "of": 1
+        }
+      },
+      "coverage walks": {
+        "validator": {
+          "unit": "text",
+          "value": "accepted"
+        },
+        "expected_rows": {
+          "unit": "count",
+          "value": 103
+        },
+        "measured_rows": {
+          "unit": "count",
+          "value": 103
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "rules": {
+          "unit": "count",
+          "value": 1
+        },
+        "rules_matching_no_history": {
+          "unit": "count",
+          "value": 0,
+          "of": 1
+        }
+      }
+    },
+    "C7 (card2_policy_analysis_individual)": {
+      "edit_lines_added": {
+        "unit": "count",
+        "value": 0
+      },
+      "edit_lines_removed": {
+        "unit": "count",
+        "value": 1
+      },
+      "request-grid walks": {
+        "validator": {
+          "unit": "text",
+          "value": "accepted"
+        },
+        "expected_rows": {
+          "unit": "count",
+          "value": 10
+        },
+        "measured_rows": {
+          "unit": "count",
+          "value": 10
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "rules": {
+          "unit": "count",
+          "value": 1
+        },
+        "rules_matching_no_history": {
+          "unit": "count",
+          "value": 0,
+          "of": 1
+        }
+      },
+      "coverage walks": {
+        "validator": {
+          "unit": "text",
+          "value": "accepted"
+        },
+        "expected_rows": {
+          "unit": "count",
+          "value": 154
+        },
+        "measured_rows": {
+          "unit": "count",
+          "value": 154
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "rules": {
+          "unit": "count",
+          "value": 1
+        },
+        "rules_matching_no_history": {
+          "unit": "count",
+          "value": 0,
+          "of": 1
+        }
+      }
+    },
+    "C8 (knowledge_asset)": {
+      "edit_lines_added": {
+        "unit": "count",
+        "value": 3
+      },
+      "edit_lines_removed": {
+        "unit": "count",
+        "value": 3
+      },
+      "request-grid walks": {
+        "validator": {
+          "unit": "text",
+          "value": "accepted"
+        },
+        "expected_rows": {
+          "unit": "count",
+          "value": 100
+        },
+        "measured_rows": {
+          "unit": "count",
+          "value": 100
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "rules": {
+          "unit": "count",
+          "value": 8
+        },
+        "rules_matching_no_history": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "coverage walks": {
+        "validator": {
+          "unit": "text",
+          "value": "accepted"
+        },
+        "expected_rows": {
+          "unit": "count",
+          "value": 7464
+        },
+        "measured_rows": {
+          "unit": "count",
+          "value": 7464
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "rules": {
+          "unit": "count",
+          "value": 8
+        },
+        "rules_matching_no_history": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      }
+    },
+    "C9 (card7_official_document)": {
+      "edit_lines_added": {
+        "unit": "count",
+        "value": 1
+      },
+      "edit_lines_removed": {
+        "unit": "count",
+        "value": 1
+      },
+      "request-grid walks": {
+        "validator": {
+          "unit": "text",
+          "value": "accepted"
+        },
+        "expected_rows": {
+          "unit": "count",
+          "value": 18
+        },
+        "measured_rows": {
+          "unit": "count",
+          "value": 18
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "rules": {
+          "unit": "count",
+          "value": 2
+        },
+        "rules_matching_no_history": {
+          "unit": "count",
+          "value": 1,
+          "of": 2
+        },
+        "compared_as.direct": {
+          "unit": "count",
+          "value": 40
+        },
+        "compared_as.after_replay": {
+          "unit": "count",
+          "value": 0
+        },
+        "compared_as.not_reachable": {
+          "unit": "count",
+          "value": 7
+        },
+        "compared_as.not_observable": {
+          "unit": "count",
+          "value": 0
+        },
+        "not_reachable_rows": {
+          "unit": "count",
+          "value": 7
+        },
+        "rows_checked_by_replay": {
+          "unit": "count",
+          "value": 7
+        },
+        "rows_declared_unreachable": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "coverage walks": {
+        "validator": {
+          "unit": "text",
+          "value": "accepted"
+        },
+        "expected_rows": {
+          "unit": "count",
+          "value": 290
+        },
+        "measured_rows": {
+          "unit": "count",
+          "value": 290
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "rules": {
+          "unit": "count",
+          "value": 2
+        },
+        "rules_matching_no_history": {
+          "unit": "count",
+          "value": 1,
+          "of": 2
+        },
+        "compared_as.direct": {
+          "unit": "count",
+          "value": 659
+        },
+        "compared_as.after_replay": {
+          "unit": "count",
+          "value": 0
+        },
+        "compared_as.not_reachable": {
+          "unit": "count",
+          "value": 113
+        },
+        "compared_as.not_observable": {
+          "unit": "count",
+          "value": 0
+        },
+        "not_reachable_rows": {
+          "unit": "count",
+          "value": 113
+        },
+        "rows_checked_by_replay": {
+          "unit": "count",
+          "value": 113
+        },
+        "rows_declared_unreachable": {
+          "unit": "count",
+          "value": 0
+        }
+      }
+    },
+    "C10 (card2_policy_analysis_individual)": {
+      "edit_lines_added": {
+        "unit": "count",
+        "value": 1
+      },
+      "edit_lines_removed": {
+        "unit": "count",
+        "value": 1
+      },
+      "request-grid walks": {
+        "validator": {
+          "unit": "text",
+          "value": "accepted"
+        },
+        "expected_rows": {
+          "unit": "count",
+          "value": 164
+        },
+        "measured_rows": {
+          "unit": "count",
+          "value": 164
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "rules": {
+          "unit": "count",
+          "value": 27
+        },
+        "rules_matching_no_history": {
+          "unit": "count",
+          "value": 0,
+          "of": 27
+        }
+      },
+      "coverage walks": {
+        "validator": {
+          "unit": "text",
+          "value": "accepted"
+        },
+        "expected_rows": {
+          "unit": "count",
+          "value": 2994
+        },
+        "measured_rows": {
+          "unit": "count",
+          "value": 2994
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "rules": {
+          "unit": "count",
+          "value": 27
+        },
+        "rules_matching_no_history": {
+          "unit": "count",
+          "value": 0,
+          "of": 27
+        }
+      }
+    },
+    "C11 (card7_official_document)": {
+      "edit_lines_added": {
+        "unit": "count",
+        "value": 2
+      },
+      "edit_lines_removed": {
+        "unit": "count",
+        "value": 2
+      },
+      "request-grid walks": {
+        "validator": {
+          "unit": "text",
+          "value": "accepted"
+        },
+        "expected_rows": {
+          "unit": "count",
+          "value": 32
+        },
+        "measured_rows": {
+          "unit": "count",
+          "value": 32
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "rules": {
+          "unit": "count",
+          "value": 4
+        },
+        "rules_matching_no_history": {
+          "unit": "count",
+          "value": 0,
+          "of": 4
+        }
+      },
+      "coverage walks": {
+        "validator": {
+          "unit": "text",
+          "value": "accepted"
+        },
+        "expected_rows": {
+          "unit": "count",
+          "value": 360
+        },
+        "measured_rows": {
+          "unit": "count",
+          "value": 360
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "rules": {
+          "unit": "count",
+          "value": 4
+        },
+        "rules_matching_no_history": {
+          "unit": "count",
+          "value": 0,
+          "of": 4
+        }
+      }
+    },
+    "C12 (meeting_minutes)": {
+      "edit_lines_added": {
+        "unit": "count",
+        "value": 28
+      },
+      "edit_lines_removed": {
+        "unit": "count",
+        "value": 0
+      },
+      "request-grid walks": {
+        "validator": {
+          "unit": "text",
+          "value": "accepted"
+        },
+        "equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "table.mismatches": {
+          "unit": "count",
+          "value": 0
+        },
+        "table.equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        }
+      },
+      "coverage walks": {
+        "validator": {
+          "unit": "text",
+          "value": "accepted"
+        },
+        "equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "table.mismatches": {
+          "unit": "count",
+          "value": 0
+        },
+        "table.equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        }
+      }
+    },
+    "C13 (card7_official_document)": {
+      "edit_lines_added": {
+        "unit": "count",
+        "value": 1
+      },
+      "edit_lines_removed": {
+        "unit": "count",
+        "value": 1
+      },
+      "request-grid walks": {
+        "validator": {
+          "unit": "text",
+          "value": "accepted"
+        },
+        "expected_rows": {
+          "unit": "count",
+          "value": 32
+        },
+        "measured_rows": {
+          "unit": "count",
+          "value": 32
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "rules": {
+          "unit": "count",
+          "value": 2
+        },
+        "rules_matching_no_history": {
+          "unit": "count",
+          "value": 0,
+          "of": 2
+        }
+      },
+      "coverage walks": {
+        "validator": {
+          "unit": "text",
+          "value": "accepted"
+        },
+        "expected_rows": {
+          "unit": "count",
+          "value": 516
+        },
+        "measured_rows": {
+          "unit": "count",
+          "value": 516
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "rules": {
+          "unit": "count",
+          "value": 2
+        },
+        "rules_matching_no_history": {
+          "unit": "count",
+          "value": 0,
+          "of": 2
+        }
+      }
+    },
+    "C14 (knowledge_asset)": {
+      "edit_lines_added": {
+        "unit": "count",
+        "value": 1
+      },
+      "edit_lines_removed": {
+        "unit": "count",
+        "value": 1
+      },
+      "request-grid walks": {
+        "validator": {
+          "unit": "text",
+          "value": "accepted"
+        },
+        "expected_rows": {
+          "unit": "count",
+          "value": 10
+        },
+        "measured_rows": {
+          "unit": "count",
+          "value": 10
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "rules": {
+          "unit": "count",
+          "value": 2
+        },
+        "rules_matching_no_history": {
+          "unit": "count",
+          "value": 1,
+          "of": 2
+        },
+        "compared_as.direct": {
+          "unit": "count",
+          "value": 41
+        },
+        "compared_as.after_replay": {
+          "unit": "count",
+          "value": 5
+        },
+        "compared_as.not_reachable": {
+          "unit": "count",
+          "value": 5
+        },
+        "compared_as.not_observable": {
+          "unit": "count",
+          "value": 0
+        },
+        "not_reachable_rows": {
+          "unit": "count",
+          "value": 10
+        },
+        "rows_checked_by_replay": {
+          "unit": "count",
+          "value": 5
+        },
+        "rows_declared_unreachable": {
+          "unit": "count",
+          "value": 5
+        }
+      },
+      "coverage walks": {
+        "validator": {
+          "unit": "text",
+          "value": "accepted"
+        },
+        "expected_rows": {
+          "unit": "count",
+          "value": 614
+        },
+        "measured_rows": {
+          "unit": "count",
+          "value": 614
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "equal": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "rules": {
+          "unit": "count",
+          "value": 2
+        },
+        "rules_matching_no_history": {
+          "unit": "count",
+          "value": 1,
+          "of": 2
+        },
+        "compared_as.direct": {
+          "unit": "count",
+          "value": 1832
+        },
+        "compared_as.after_replay": {
+          "unit": "count",
+          "value": 307
+        },
+        "compared_as.not_reachable": {
+          "unit": "count",
+          "value": 307
+        },
+        "compared_as.not_observable": {
+          "unit": "count",
+          "value": 0
+        },
+        "not_reachable_rows": {
+          "unit": "count",
+          "value": 614
+        },
+        "rows_checked_by_replay": {
+          "unit": "count",
+          "value": 307
+        },
+        "rows_declared_unreachable": {
+          "unit": "count",
+          "value": 307
+        }
+      }
+    },
+    "N1_create_by (card2_policy_analysis_individual)": {
+      "request-grid walks": {
+        "shown": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "differences": {
+          "unit": "count",
+          "value": 14
+        }
+      },
+      "coverage walks": {
+        "shown": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "differences": {
+          "unit": "count",
+          "value": 28
+        }
+      }
+    },
+    "N2_create_assign (card2_policy_analysis_individual)": {
+      "request-grid walks": {
+        "shown": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "differences": {
+          "unit": "count",
+          "value": 2
+        }
+      },
+      "coverage walks": {
+        "shown": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "differences": {
+          "unit": "count",
+          "value": 4
+        }
+      }
+    },
+    "N3_choose (knowledge_asset)": {
+      "request-grid walks": {
+        "shown": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "differences": {
+          "unit": "count",
+          "value": 260
+        }
+      },
+      "coverage walks": {
+        "shown": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "differences": {
+          "unit": "count",
+          "value": 13010
+        }
+      }
+    },
+    "N4_c3_wrong_note (card2_policy_analysis_individual)": {
+      "request-grid walks": {
+        "detected": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "differences": {
+          "unit": "count",
+          "value": 45
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 15
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "coverage walks": {
+        "detected": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "differences": {
+          "unit": "count",
+          "value": 693
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 231
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        }
+      }
+    },
+    "N5_committee_size (knowledge_asset)": {
+      "request-grid walks": {
+        "shown": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "differences": {
+          "unit": "count",
+          "value": 75
+        }
+      },
+      "coverage walks": {
+        "shown": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "differences": {
+          "unit": "count",
+          "value": 3460
+        }
+      }
+    },
+    "N6_c11_all_levels (card7_official_document)": {
+      "request-grid walks": {
+        "detected": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "differences": {
+          "unit": "count",
+          "value": 96
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 64
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "coverage walks": {
+        "detected": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "differences": {
+          "unit": "count",
+          "value": 1080
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 720
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        }
+      }
+    },
+    "N7_c14_pass3 (knowledge_asset)": {
+      "request-grid walks": {
+        "detected": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "differences": {
+          "unit": "count",
+          "value": 0
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 20
+        }
+      },
+      "coverage walks": {
+        "detected": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "differences": {
+          "unit": "count",
+          "value": 0
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 0
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 1228
+        }
+      }
+    },
+    "P1_version (card2_policy_analysis_individual)": {
+      "request-grid walks": {
+        "shown": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "differences": {
+          "unit": "count",
+          "value": 8
+        }
+      },
+      "coverage walks": {
+        "shown": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "differences": {
+          "unit": "count",
+          "value": 164
+        }
+      }
+    },
+    "T1_notetaker (meeting_minutes)": {
+      "request-grid walks": {
+        "detected": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "table.mismatches": {
+          "unit": "count",
+          "value": 1
+        }
+      },
+      "coverage walks": {
+        "detected": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "table.mismatches": {
+          "unit": "count",
+          "value": 1
+        }
+      }
+    },
+    "T2_participants (meeting_minutes)": {
+      "request-grid walks": {
+        "detected": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "table.mismatches": {
+          "unit": "count",
+          "value": 1
+        }
+      },
+      "coverage walks": {
+        "detected": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "table.mismatches": {
+          "unit": "count",
+          "value": 1
+        }
+      }
+    },
+    "W1 (card2_policy_analysis_individual)": {
+      "request-grid walks": {
+        "detected": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "differences": {
+          "unit": "count",
+          "value": 48
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 6
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "coverage walks": {
+        "detected": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "differences": {
+          "unit": "count",
+          "value": 699
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 12
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        }
+      }
+    },
+    "W2 (card7_official_document)": {
+      "request-grid walks": {
+        "detected": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "differences": {
+          "unit": "count",
+          "value": 60
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 28
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "coverage walks": {
+        "detected": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "differences": {
+          "unit": "count",
+          "value": 929
+        },
+        "unexpected_rows": {
+          "unit": "count",
+          "value": 413
+        },
+        "missing_rows": {
+          "unit": "count",
+          "value": 0
+        }
+      }
+    },
+    "W3 (meeting_minutes)": {
+      "request-grid walks": {
+        "detected": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "table.mismatches": {
+          "unit": "count",
+          "value": 6
+        }
+      },
+      "coverage walks": {
+        "detected": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "table.mismatches": {
+          "unit": "count",
+          "value": 6
+        }
+      }
+    },
+    "W4 (meeting_minutes)": {
+      "request-grid walks": {
+        "detected": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "table.mismatches": {
+          "unit": "count",
+          "value": 0
+        }
+      },
+      "coverage walks": {
+        "detected": {
+          "unit": "count",
+          "value": 1,
+          "of": 1
+        },
+        "table.mismatches": {
+          "unit": "count",
+          "value": 0
+        }
+      }
+    }
+  }
+}

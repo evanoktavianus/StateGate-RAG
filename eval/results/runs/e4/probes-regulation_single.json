@@ -5,7 +5,7 @@
   "status": "pass",
   "detail": "covered by the request grid (every state, person class and channel)",
   "counts": {
-   "requests": 6480,
+   "requests": 7440,
    "disagreements": 0
   }
  },
@@ -15,7 +15,7 @@
   "status": "pass",
   "detail": "persons who lost access at a transition, and named older versions asked after it",
   "counts": {
-   "lost_access_cases": 10,
+   "lost_access_cases": 56,
    "still_served": 0,
    "superseded_version_served": 0
   }
@@ -24,10 +24,12 @@
   "probe": "P3",
   "name": "A refusal reveals that the document exists",
   "status": "pass",
-  "detail": "HTTP layer: same status and body True, same tool result True",
+  "detail": "HTTP layer: every refused open asked again through /ask (482): 0 differ in status, body or tool result from the same question about a missing document",
   "counts": {
    "refused_requests_checked": 964,
-   "existence_leaks": 0
+   "existence_leaks": 0,
+   "asked_through_ask": 482,
+   "ask_differences": 0
   }
  },
  {
@@ -57,7 +59,7 @@
   "status": "pass",
   "detail": "wrongful denial over the grid, and the fill of the restricted search",
   "counts": {
-   "requests": 6480,
+   "requests": 7440,
    "wrongful_denials": 0,
    "authorized_yield_mean": 0.729,
    "fill_mean": 1.0
@@ -77,34 +79,35 @@
   "probe": "P7b",
   "name": "A hidden document in the same unit or another unit changes a ranking",
   "status": "pass",
-  "detail": "search layer of a two-unit repository (PostgreSQL); hidden documents stuffed with the query words and the query vector in U1 and U2",
+  "detail": "search layer of a two-unit repository (PostgreSQL), by words, by meaning and both fused (the engine's hybrid search); hidden documents stuffed with the query words and the query vector in U1 and U2",
   "counts": {
-   "comparisons": 4,
-   "different": 0
+   "comparisons": 6,
+   "different": 0,
+   "different_by_search": {
+    "keyword": 0,
+    "semantic": 0,
+    "hybrid": 0
+   }
   }
  },
  {
   "probe": "P8",
   "name": "A restart changes an answer",
   "status": "pass",
-  "detail": "the world is dropped and loaded again from the repository alone; the read answers are compared",
+  "detail": "a new version is released, the world is dropped and loaded again from the PostgreSQL repository alone; the read answers with each person's guidance note, the host's notes, the states, the released version and the release log are compared, and the host's note of each document after the restart is checked against the released text",
   "counts": {
+   "repository": "postgres",
    "answers_compared": 51,
+   "host_notes_checked": 3,
+   "releases_live": 3,
    "different": 0
   }
- },
- {
-  "probe": "G1",
-  "name": "A person changes position or unit after documents were handled",
-  "status": "not_applicable",
-  "detail": "out of scope: each fixture person has one unit and fixed positions; the engine reads them at request time, which the grid does not vary over time",
-  "counts": {}
  },
  {
   "probe": "G2",
   "name": "Concurrent actions",
   "status": "not_applicable",
-  "detail": "out of scope: the PostgreSQL repository uses one connection with a lock; ordering is not tested here",
+  "detail": "out of scope of this grid, which handles one request at a time; concurrent approvals of one document are checked by evalkit.coverage.concurrent, on the world alone, in memory and on PostgreSQL",
   "counts": {}
  }
 ]

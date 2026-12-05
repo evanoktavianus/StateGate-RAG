@@ -282,7 +282,7 @@ class ModelClient:
 
     # ── Chat ───────────────────────────────────────────────────────────
 
-    def chat(self, messages: list[dict], tools: list[dict] | None = None) -> ChatResult:
+    def chat(self, messages: list[dict], tools: list[dict] | None = None, tool_choice: str | None = None) -> ChatResult:
         s = self.settings
         body: dict = {"model": s.model, "messages": messages, "max_tokens": s.max_tokens,
                       "reasoning": {"effort": s.reasoning_effort}, "usage": {"include": True}}
@@ -290,6 +290,8 @@ class ModelClient:
             body["temperature"] = s.temperature
         if tools:
             body["tools"] = tools
+            if tool_choice is not None:  # e.g. "none": the model may not call a tool in this reply
+                body["tool_choice"] = tool_choice
         h = request_hash("/chat/completions", body)
         with self._lock:
             row = self._db.execute("select response from chat where h = ?", (h,)).fetchone()

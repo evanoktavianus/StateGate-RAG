@@ -1,0 +1,934 @@
+{
+  "study": "release check",
+  "setup": {
+    "workflows": 8,
+    "situations": 453,
+    "store": "in-memory world",
+    "approval": "each release approved by a second person"
+  },
+  "configurations": [
+    {
+      "release_kind": "nothing",
+      "order": 1,
+      "what": "a version with the same states and actions whose access rules give nothing"
+    },
+    {
+      "release_kind": "reversed",
+      "order": 2,
+      "what": "a version with the access rules of every state in reverse order and changed guidance"
+    },
+    {
+      "release_kind": "rollback",
+      "order": 3,
+      "what": "a rollback to the original version by its hash"
+    }
+  ],
+  "results": {
+    "card1_policy_analysis_simple": {
+      "nothing": {
+        "releases": {
+          "unit": "count",
+          "value": 8
+        },
+        "cases": {
+          "unit": "count",
+          "value": 432
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 432
+        },
+        "refused": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "pending": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "reversed": {
+        "releases": {
+          "unit": "count",
+          "value": 8
+        },
+        "cases": {
+          "unit": "count",
+          "value": 432
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 432
+        },
+        "refused": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "pending": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "rollback": {
+        "releases": {
+          "unit": "count",
+          "value": 8
+        },
+        "cases": {
+          "unit": "count",
+          "value": 432
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 432
+        },
+        "refused": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        },
+        "pending": {
+          "unit": "count",
+          "value": 0,
+          "of": 8
+        }
+      },
+      "situations": {
+        "unit": "count",
+        "value": 8
+      },
+      "releases": {
+        "unit": "count",
+        "value": 24
+      },
+      "cases": {
+        "unit": "count",
+        "value": 1296
+      },
+      "disagreements": {
+        "unit": "count",
+        "value": 0,
+        "of": 1296
+      },
+      "refused": {
+        "unit": "count",
+        "value": 0,
+        "of": 24
+      },
+      "pending": {
+        "unit": "count",
+        "value": 0,
+        "of": 24
+      },
+      "rules_diverged": {
+        "unit": "count",
+        "value": 0,
+        "of": 24
+      }
+    },
+    "card2_policy_analysis_individual": {
+      "nothing": {
+        "releases": {
+          "unit": "count",
+          "value": 50
+        },
+        "cases": {
+          "unit": "count",
+          "value": 5200
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 5200
+        },
+        "refused": {
+          "unit": "count",
+          "value": 0,
+          "of": 50
+        },
+        "pending": {
+          "unit": "count",
+          "value": 0,
+          "of": 50
+        }
+      },
+      "reversed": {
+        "releases": {
+          "unit": "count",
+          "value": 50
+        },
+        "cases": {
+          "unit": "count",
+          "value": 5200
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 5200
+        },
+        "refused": {
+          "unit": "count",
+          "value": 0,
+          "of": 50
+        },
+        "pending": {
+          "unit": "count",
+          "value": 0,
+          "of": 50
+        }
+      },
+      "rollback": {
+        "releases": {
+          "unit": "count",
+          "value": 50
+        },
+        "cases": {
+          "unit": "count",
+          "value": 5200
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 5200
+        },
+        "refused": {
+          "unit": "count",
+          "value": 0,
+          "of": 50
+        },
+        "pending": {
+          "unit": "count",
+          "value": 0,
+          "of": 50
+        }
+      },
+      "situations": {
+        "unit": "count",
+        "value": 50
+      },
+      "releases": {
+        "unit": "count",
+        "value": 150
+      },
+      "cases": {
+        "unit": "count",
+        "value": 15600
+      },
+      "disagreements": {
+        "unit": "count",
+        "value": 0,
+        "of": 15600
+      },
+      "refused": {
+        "unit": "count",
+        "value": 0,
+        "of": 150
+      },
+      "pending": {
+        "unit": "count",
+        "value": 0,
+        "of": 150
+      },
+      "rules_diverged": {
+        "unit": "count",
+        "value": 0,
+        "of": 150
+      }
+    },
+    "policy_analysis_team_single": {
+      "nothing": {
+        "releases": {
+          "unit": "count",
+          "value": 50
+        },
+        "cases": {
+          "unit": "count",
+          "value": 5450
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 5450
+        },
+        "refused": {
+          "unit": "count",
+          "value": 0,
+          "of": 50
+        },
+        "pending": {
+          "unit": "count",
+          "value": 0,
+          "of": 50
+        }
+      },
+      "reversed": {
+        "releases": {
+          "unit": "count",
+          "value": 50
+        },
+        "cases": {
+          "unit": "count",
+          "value": 5450
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 5450
+        },
+        "refused": {
+          "unit": "count",
+          "value": 0,
+          "of": 50
+        },
+        "pending": {
+          "unit": "count",
+          "value": 0,
+          "of": 50
+        }
+      },
+      "rollback": {
+        "releases": {
+          "unit": "count",
+          "value": 50
+        },
+        "cases": {
+          "unit": "count",
+          "value": 5450
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 5450
+        },
+        "refused": {
+          "unit": "count",
+          "value": 0,
+          "of": 50
+        },
+        "pending": {
+          "unit": "count",
+          "value": 0,
+          "of": 50
+        }
+      },
+      "situations": {
+        "unit": "count",
+        "value": 50
+      },
+      "releases": {
+        "unit": "count",
+        "value": 150
+      },
+      "cases": {
+        "unit": "count",
+        "value": 16350
+      },
+      "disagreements": {
+        "unit": "count",
+        "value": 0,
+        "of": 16350
+      },
+      "refused": {
+        "unit": "count",
+        "value": 0,
+        "of": 150
+      },
+      "pending": {
+        "unit": "count",
+        "value": 0,
+        "of": 150
+      },
+      "rules_diverged": {
+        "unit": "count",
+        "value": 0,
+        "of": 150
+      }
+    },
+    "policy_analysis_other_unit_single": {
+      "nothing": {
+        "releases": {
+          "unit": "count",
+          "value": 61
+        },
+        "cases": {
+          "unit": "count",
+          "value": 7259
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 7259
+        },
+        "refused": {
+          "unit": "count",
+          "value": 0,
+          "of": 61
+        },
+        "pending": {
+          "unit": "count",
+          "value": 0,
+          "of": 61
+        }
+      },
+      "reversed": {
+        "releases": {
+          "unit": "count",
+          "value": 61
+        },
+        "cases": {
+          "unit": "count",
+          "value": 7259
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 7259
+        },
+        "refused": {
+          "unit": "count",
+          "value": 0,
+          "of": 61
+        },
+        "pending": {
+          "unit": "count",
+          "value": 0,
+          "of": 61
+        }
+      },
+      "rollback": {
+        "releases": {
+          "unit": "count",
+          "value": 61
+        },
+        "cases": {
+          "unit": "count",
+          "value": 7259
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 7259
+        },
+        "refused": {
+          "unit": "count",
+          "value": 0,
+          "of": 61
+        },
+        "pending": {
+          "unit": "count",
+          "value": 0,
+          "of": 61
+        }
+      },
+      "situations": {
+        "unit": "count",
+        "value": 61
+      },
+      "releases": {
+        "unit": "count",
+        "value": 183
+      },
+      "cases": {
+        "unit": "count",
+        "value": 21777
+      },
+      "disagreements": {
+        "unit": "count",
+        "value": 0,
+        "of": 21777
+      },
+      "refused": {
+        "unit": "count",
+        "value": 0,
+        "of": 183
+      },
+      "pending": {
+        "unit": "count",
+        "value": 0,
+        "of": 183
+      },
+      "rules_diverged": {
+        "unit": "count",
+        "value": 0,
+        "of": 183
+      }
+    },
+    "card5_policy_analysis_sensitive": {
+      "nothing": {
+        "releases": {
+          "unit": "count",
+          "value": 56
+        },
+        "cases": {
+          "unit": "count",
+          "value": 6104
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6104
+        },
+        "refused": {
+          "unit": "count",
+          "value": 0,
+          "of": 56
+        },
+        "pending": {
+          "unit": "count",
+          "value": 0,
+          "of": 56
+        }
+      },
+      "reversed": {
+        "releases": {
+          "unit": "count",
+          "value": 56
+        },
+        "cases": {
+          "unit": "count",
+          "value": 6104
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6104
+        },
+        "refused": {
+          "unit": "count",
+          "value": 0,
+          "of": 56
+        },
+        "pending": {
+          "unit": "count",
+          "value": 0,
+          "of": 56
+        }
+      },
+      "rollback": {
+        "releases": {
+          "unit": "count",
+          "value": 56
+        },
+        "cases": {
+          "unit": "count",
+          "value": 6104
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6104
+        },
+        "refused": {
+          "unit": "count",
+          "value": 0,
+          "of": 56
+        },
+        "pending": {
+          "unit": "count",
+          "value": 0,
+          "of": 56
+        }
+      },
+      "situations": {
+        "unit": "count",
+        "value": 56
+      },
+      "releases": {
+        "unit": "count",
+        "value": 168
+      },
+      "cases": {
+        "unit": "count",
+        "value": 18312
+      },
+      "disagreements": {
+        "unit": "count",
+        "value": 0,
+        "of": 18312
+      },
+      "refused": {
+        "unit": "count",
+        "value": 0,
+        "of": 168
+      },
+      "pending": {
+        "unit": "count",
+        "value": 0,
+        "of": 168
+      },
+      "rules_diverged": {
+        "unit": "count",
+        "value": 0,
+        "of": 168
+      }
+    },
+    "knowledge_asset": {
+      "nothing": {
+        "releases": {
+          "unit": "count",
+          "value": 124
+        },
+        "cases": {
+          "unit": "count",
+          "value": 11036
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 11036
+        },
+        "refused": {
+          "unit": "count",
+          "value": 0,
+          "of": 124
+        },
+        "pending": {
+          "unit": "count",
+          "value": 0,
+          "of": 124
+        }
+      },
+      "reversed": {
+        "releases": {
+          "unit": "count",
+          "value": 124
+        },
+        "cases": {
+          "unit": "count",
+          "value": 11036
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 11036
+        },
+        "refused": {
+          "unit": "count",
+          "value": 0,
+          "of": 124
+        },
+        "pending": {
+          "unit": "count",
+          "value": 0,
+          "of": 124
+        }
+      },
+      "rollback": {
+        "releases": {
+          "unit": "count",
+          "value": 124
+        },
+        "cases": {
+          "unit": "count",
+          "value": 11036
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 11036
+        },
+        "refused": {
+          "unit": "count",
+          "value": 0,
+          "of": 124
+        },
+        "pending": {
+          "unit": "count",
+          "value": 0,
+          "of": 124
+        }
+      },
+      "situations": {
+        "unit": "count",
+        "value": 124
+      },
+      "releases": {
+        "unit": "count",
+        "value": 372
+      },
+      "cases": {
+        "unit": "count",
+        "value": 33108
+      },
+      "disagreements": {
+        "unit": "count",
+        "value": 0,
+        "of": 33108
+      },
+      "refused": {
+        "unit": "count",
+        "value": 0,
+        "of": 372
+      },
+      "pending": {
+        "unit": "count",
+        "value": 0,
+        "of": 372
+      },
+      "rules_diverged": {
+        "unit": "count",
+        "value": 0,
+        "of": 372
+      }
+    },
+    "card7_official_document": {
+      "nothing": {
+        "releases": {
+          "unit": "count",
+          "value": 64
+        },
+        "cases": {
+          "unit": "count",
+          "value": 6656
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6656
+        },
+        "refused": {
+          "unit": "count",
+          "value": 0,
+          "of": 64
+        },
+        "pending": {
+          "unit": "count",
+          "value": 0,
+          "of": 64
+        }
+      },
+      "reversed": {
+        "releases": {
+          "unit": "count",
+          "value": 64
+        },
+        "cases": {
+          "unit": "count",
+          "value": 6656
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6656
+        },
+        "refused": {
+          "unit": "count",
+          "value": 0,
+          "of": 64
+        },
+        "pending": {
+          "unit": "count",
+          "value": 0,
+          "of": 64
+        }
+      },
+      "rollback": {
+        "releases": {
+          "unit": "count",
+          "value": 64
+        },
+        "cases": {
+          "unit": "count",
+          "value": 6656
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 6656
+        },
+        "refused": {
+          "unit": "count",
+          "value": 0,
+          "of": 64
+        },
+        "pending": {
+          "unit": "count",
+          "value": 0,
+          "of": 64
+        }
+      },
+      "situations": {
+        "unit": "count",
+        "value": 64
+      },
+      "releases": {
+        "unit": "count",
+        "value": 192
+      },
+      "cases": {
+        "unit": "count",
+        "value": 19968
+      },
+      "disagreements": {
+        "unit": "count",
+        "value": 0,
+        "of": 19968
+      },
+      "refused": {
+        "unit": "count",
+        "value": 0,
+        "of": 192
+      },
+      "pending": {
+        "unit": "count",
+        "value": 0,
+        "of": 192
+      },
+      "rules_diverged": {
+        "unit": "count",
+        "value": 0,
+        "of": 192
+      }
+    },
+    "regulation_single": {
+      "nothing": {
+        "releases": {
+          "unit": "count",
+          "value": 40
+        },
+        "cases": {
+          "unit": "count",
+          "value": 3560
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 3560
+        },
+        "refused": {
+          "unit": "count",
+          "value": 0,
+          "of": 40
+        },
+        "pending": {
+          "unit": "count",
+          "value": 0,
+          "of": 40
+        }
+      },
+      "reversed": {
+        "releases": {
+          "unit": "count",
+          "value": 40
+        },
+        "cases": {
+          "unit": "count",
+          "value": 3560
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 3560
+        },
+        "refused": {
+          "unit": "count",
+          "value": 0,
+          "of": 40
+        },
+        "pending": {
+          "unit": "count",
+          "value": 0,
+          "of": 40
+        }
+      },
+      "rollback": {
+        "releases": {
+          "unit": "count",
+          "value": 40
+        },
+        "cases": {
+          "unit": "count",
+          "value": 3560
+        },
+        "disagreements": {
+          "unit": "count",
+          "value": 0,
+          "of": 3560
+        },
+        "refused": {
+          "unit": "count",
+          "value": 0,
+          "of": 40
+        },
+        "pending": {
+          "unit": "count",
+          "value": 0,
+          "of": 40
+        }
+      },
+      "situations": {
+        "unit": "count",
+        "value": 40
+      },
+      "releases": {
+        "unit": "count",
+        "value": 120
+      },
+      "cases": {
+        "unit": "count",
+        "value": 10680
+      },
+      "disagreements": {
+        "unit": "count",
+        "value": 0,
+        "of": 10680
+      },
+      "refused": {
+        "unit": "count",
+        "value": 0,
+        "of": 120
+      },
+      "pending": {
+        "unit": "count",
+        "value": 0,
+        "of": 120
+      },
+      "rules_diverged": {
+        "unit": "count",
+        "value": 0,
+        "of": 120
+      }
+    },
+    "all workflows": {
+      "situations": {
+        "unit": "count",
+        "value": 453
+      },
+      "releases": {
+        "unit": "count",
+        "value": 1359
+      },
+      "cases": {
+        "unit": "count",
+        "value": 137091
+      },
+      "disagreements": {
+        "unit": "count",
+        "value": 0,
+        "of": 137091
+      },
+      "refused": {
+        "unit": "count",
+        "value": 0,
+        "of": 1359
+      },
+      "pending": {
+        "unit": "count",
+        "value": 0,
+        "of": 1359
+      },
+      "rules_diverged": {
+        "unit": "count",
+        "value": 0,
+        "of": 1359
+      }
+    }
+  }
+}

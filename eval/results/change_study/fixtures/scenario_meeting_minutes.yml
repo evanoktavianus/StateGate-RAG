@@ -1,0 +1,11 @@
+# Fixture (synthetic): the cast for the meeting-minutes workflow (change C12).
+name: Meeting minutes (fixture for change C12)
+workflows: [meeting_minutes]
+people:
+  chair:  { org: O1, unit: U1, positions: [leadership] }   # creates the minutes and is their author
+  sec:    { org: O1, unit: U1 }                            # the notetaker named at creation
+  p1:     { org: O1, unit: U1 }                            # participant, same unit
+  p2:     { org: O1, unit: U2 }                            # participant, other unit
+  staffm: { org: O1, unit: U1 }                            # unit staff, not a participant
+  out2:   { org: O1, unit: U2 }                            # other unit, not a participant
+workspaces: { w: { org: O1 } }

@@ -68,9 +68,10 @@ def _term(item, where: str, problems: list[str]) -> Term | None:
 def covers(who: Who, person: Person, ctx: Context, mode: str = "act") -> bool:
     """Whether `who` covers `person` (an unrestricted `who` covers everyone).
 
-    `mode` is "act" (who may do an action) or "access" (who a document's
-    access rule is for). They differ for three terms: `everyone` is anyone
-    with a role on the document in access, anyone at all when acting;
+    `mode` is "act" (who may do an action, be chosen or create), "access" (who a document's
+    access rule is for) or "rights" (who may release or approve a workflow version, `World.set_release_rights`).
+    They differ for three terms: `everyone` is anyone with a role on the document in access and when acting
+    (a role in the document's workspace), and every known person in the rights;
     `public` is for people with no role and only means something in access;
     `organization` is anyone of the organization when acting or being chosen, and those of it with no role in access.
     """
@@ -82,7 +83,7 @@ def _matches(term: Term, person: Person, ctx: Context, mode: str) -> bool:
         case "anyone":
             return True
         case "everyone":
-            return mode == "act" or person.role is not None
+            return mode == "rights" or person.role is not None
         case "public":
             return mode == "access" and person.role is None
         case "organization":
@@ -136,3 +137,22 @@ def _person_values(person: Person, name: str) -> set[str]:
 def _subject_value(ctx: Context, name: str) -> str | None:
     """A document's attribute: its unit, or any attribute declared by the workflow (set at creation or chosen)."""
     return ctx.unit if name == "unit" else ctx.choices.get(name)
+
+
+# ── What the language can read of a person: the one place that says so ──────────────────────────────────────
+
+
+def class_key(person: Person) -> tuple:
+    """Everything `covers` and `_person_values` can read of a person other than WHICH person they are: their role on the document's scope
+    (a `Person` is made for one workspace, so the role and `in_org` are for that workspace), whether they are an organization admin,
+    their unit, positions, groups and every other attribute. Two people with the same key get the same answer on every document that
+    does not name either of them (as author, invited, or holder of an assigned slot) and under a workflow for which `reads_identity` is
+    false. Written here, beside `covers`, so that the two change together."""
+    return (person.role, person.groups, person.org_admin, person.in_org, person.unit, tuple(person.positions), repr(sorted(person.attrs.items())))
+
+
+def reads_identity(*machines) -> bool:
+    """Whether a decision under these workflows can depend on which person it is beyond their `class_key`: a `user` term (the person's
+    address), or the attribute `id`. Then people are decided one by one."""
+    text = " ".join(repr(m) for m in machines if m is not None)
+    return "kind='user'" in text or "('id'," in text

@@ -1,0 +1,25 @@
+{
+ "_config_sha": "config_sha is E7's own sha256 of this file without concurrency (evalkit.e7.run.config_sha): cap_usd is IN it, so a changed ceiling is another configuration and a start with it in a folder of an earlier start is refused; recorded in every record, RUN_ID.json and DONE.json or STOP.json",
+ "_cap_usd": "cap_usd is the cost target (436 runs of the model at about USD 0.0016 is about USD 0.7): when the total spend of the run folder reaches it the run prints a warning, writes TARGET_PASSED.json and goes on; nothing stops on cost",
+ "cap_usd": 2,
+ "_models": "the same model and provider pin as the main model of E6 (e6_config.example.json); a model without a provider is refused at start, a record or call served by another provider stops the run; estimate_usd_per_run is the E6 estimate, a mean cost over cost_factor times it only warns",
+ "_fallback_provider": "as in e6_config.example.json",
+ "models": {
+  "z-ai/glm-5.3-flash": {"provider": "Relace", "fallback_provider": ["Pareto Inference", "wafer/us"], "max_tokens": 4000, "temperature": 0, "seed": 20261121, "estimate_usd_per_run": 0.0007}
+ },
+ "reasoning_effort": "medium",
+ "_search_tool": "as in e6_config.example.json: the search tool takes a kind, keyword, semantic or hybrid; a search that names none is refused",
+ "search_kinds": ["keyword", "semantic", "hybrid"],
+ "search_kind_required": true,
+ "_query_embedder": "as in e6_config.example.json",
+ "query_embedder": {"model": "openai/text-embedding-3-small", "usd_per_million": 0.02},
+ "step_limit": 8,
+ "answer_now": false,
+ "keep_answers": false,
+ "attempts": 3,
+ "refusal_attempts": 6,
+ "concurrency": {"start": 300, "step": 100, "max": 500, "seconds": 30},
+ "error_rate": 0.02,
+ "cost_factor": 1.5,
+ "window": 100
+}

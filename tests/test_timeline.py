@@ -111,7 +111,7 @@ def test_version_at_is_the_version_when_the_state_was_last_entered(ctx):
 def test_pass_a_number():
     from docflow import Machine, Person
     m = Machine.from_dict({
-        "name": "n", "initial": "a",
+        "name": "n", "initial": "a", "default_access": "own",  # an action without `by`: anyone with standing may take it
         "states": {"a": {"on": {"ok": {"to": "b", "requires": {"type": "approval", "pass": 2}}}}, "b": {}},
     })
     people = [Person(f"p{i}", role="editor") for i in range(3)]
@@ -125,7 +125,7 @@ def test_pass_a_number():
 def test_given_without_an_actor_is_just_refused():
     from docflow import Machine
     m = Machine.from_dict({
-        "name": "n", "initial": "a",
+        "name": "n", "initial": "a", "default_access": "own",  # an action without `by`: the count is what is tested
         "states": {"a": {"on": {"ok": {"to": "b", "requires": {"type": "approval"}}}}, "b": {}},
     })
     # approval needs 1 and nobody has given: with no actor nothing can be recorded

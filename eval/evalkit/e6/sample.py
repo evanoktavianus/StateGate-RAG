@@ -1,7 +1,7 @@
 """The 200 stratified questions (88 content, 25 version, 33 status, 54 regulation), drawn with a fixed seed.
 
-Used for the human check file and for the second model of E6. The 54 regulation questions are shared over their kinds in the proportion of the 291 regulation questions
-(content 158, version 75, status 58); inside a kind the questions are shared over the workflows (regulation: over the states) in proportion, by largest remainder; inside a
+Used for the human check file and for the second model of E6. The 54 regulation questions are shared over their kinds in the proportion of the 286 regulation questions
+(content 154, version 74, status 58); inside a kind the questions are shared over the workflows (regulation: over the states) in proportion, by largest remainder; inside a
 cell they are taken in the order of a checksum of (seed, id), so the draw does not depend on the order of the file.
 """
 

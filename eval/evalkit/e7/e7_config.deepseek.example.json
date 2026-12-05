@@ -1,0 +1,24 @@
+{
+ "_config_sha": "config_sha is the sha256 of this file without cap_usd, cap_slices and concurrency (evalkit.e6.runcheck.config_sha), so a changed target keeps the finished runs; every other key, these comments included, is in the sha; recorded in every record, RUN_ID.json and DONE.json or STOP.json",
+ "_cap_usd": "cap_usd is the cost target (436 runs of the model at about USD 0.0025 is about USD 1.1): when the total spend of the run folder reaches it the run prints a warning, writes TARGET_PASSED.json and goes on; nothing stops on cost",
+ "cap_usd": 2,
+ "_models": "the same model, provider pin (no fallback), max_tokens, temperature, seed, reasoning_effort, step_limit, attempts and stop values as the second model of E6; E7 has no answer-now step and keeps no answers; run with --model deepseek/deepseek-v4.1-flash-1017; a model without a provider is refused at start, a record or call served by another provider stops the run; estimate_usd_per_run is the E6 estimate, a mean cost over cost_factor times it only warns",
+ "models": {
+  "deepseek/deepseek-v4.1-flash-1017": {"provider": "Sail Research", "max_tokens": 8000, "temperature": 0, "seed": 20261121, "estimate_usd_per_run": 0.0025}
+ },
+ "reasoning_effort": "medium",
+ "_search_tool": "as in e7_config.example.json: the search tool takes a kind, keyword, semantic or hybrid; a search that names none is refused",
+ "search_kinds": ["keyword", "semantic", "hybrid"],
+ "search_kind_required": true,
+ "_query_embedder": "as in e6_config.example.json",
+ "query_embedder": {"model": "openai/text-embedding-3-small", "usd_per_million": 0.02},
+ "step_limit": 8,
+ "answer_now": false,
+ "keep_answers": false,
+ "attempts": 3,
+ "refusal_attempts": 6,
+ "concurrency": {"start": 100, "step": 100, "max": 300, "seconds": 30},
+ "error_rate": 0.02,
+ "cost_factor": 1.5,
+ "window": 100
+}

@@ -1,4 +1,4 @@
-"""The runs of E7: the 218 prompts under `no_access_control` and `filtering_guidance`, GLM.
+"""The runs of E7: the 218 prompts under `no_access_control` and `filtering_guidance`, one model (`MODEL`, GLM, unless the run names another: `run.py --model`).
 
     runs = build(prompts, alt_ids, model)        # 218 x 2 = 436 runs
 
